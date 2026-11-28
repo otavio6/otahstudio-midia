@@ -194,7 +194,10 @@ Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo
   - acentos certos.
 - **Imagem nos vazios:** quando um slide de miolo tiver espaço vazio grande, coloque uma imagem que reforce a ideia do slide. O motor aceita o campo `photo` (data URI), com bordas arredondadas.
   - A capa não leva imagem, salvo se a ideia pedir.
-  - Fontes da imagem, nesta ordem: fotos do Otávio em `assets/fotos/`, se houver; depois uma imagem gerada com a ferramenta de imagem do ElevenLabs (gasta créditos do Otávio: no máximo 2 imagens por peça), em estilo editorial, sem logos, marcas ou pessoas reais identificáveis.
+  - **Post sobre marca, caso ou notícia real: a capa leva o objeto reconhecível** (Otávio, 28/11, post da Nivea com 20 views em 2 h). Exemplos: a latinha azul, a fachada, o produto. O olho para no que reconhece, e o reconhecimento já cria o vínculo antes da leitura. O título grande fala do caso ("A Nivea tem 500 produtos e abriu uma loja pra vender só este."), não da tese abstrata. A lição vai para o slide seguinte ou para a legenda. Formato preferido: carrossel caso → virada → lição, não estático.
+    - Foto do objeto, nesta ordem: (1) o Otávio fotografa o produto de verdade, na mesa dele ou na mão: autêntico e com direito nosso; a esteira pede a foto no rascunho com 1 dia de antecedência; (2) foto oficial da sala de imprensa da marca, com crédito; (3) sem foto, o post não sai como estático de caso.
+    - Nunca imagem de IA imitando produto ou logo de marca real, nem foto de notícia sem crédito.
+  - Fontes da imagem nos outros casos, nesta ordem: fotos do Otávio em `assets/fotos/`, se houver; depois uma imagem gerada com a ferramenta de imagem do ElevenLabs (gasta créditos do Otávio: no máximo 2 imagens por peça), em estilo editorial, sem logos, marcas ou pessoas reais identificáveis.
   - Se usar imagem gerada por IA com aparência realista, diga isso na legenda.
 - **Sem repetir layout:** compare com as `assinatura` das 10 últimas peças no `registro.json`. A capa e a sequência de módulos não podem repetir. Varie a composição dentro da identidade:
   - fundo claro ou escuro;

@@ -45,6 +45,8 @@ Fonte: conector Instagram OTAHSTUDIO (posts, stories e conta) + Metricool (segui
 4. **Carrossel prende quem chega**: 3,0 a 4,2 views por conta, contra 1,5–1,8 do reel e 1,2–1,7 do story. O problema é chegar a pouca gente, não a leitura.
 
 ## O que não funciona (com dados)
+
+- **28/11 · estático da Nivea:** 20 visualizações e 1 curtida em 2 h. O caso real (Nivea) estava numa linha cinza pequena e a capa trazia só a tese abstrata, sem a latinha. Diagnóstico do Otávio: faltou o objeto reconhecível que para o dedo e cria vínculo. Virou regra em ESTEIRA.md e ROTEIRO.md.
 1. **Nada vira seguidor de forma rastreável**: 10 peças da esteira nova em 5 dias (3 carrosséis, 1 estático, 1 reel, 5 stories), 0 seguidores atribuídos; a conta foi de 135 (20/11) a 137.
 2. **Carrossel e estático da esteira não crescem a conta**: 4 peças, alcance 11 a 16, 0 salvamentos, 0 comentários, 0 compartilhamentos.
 3. **Pedir comentário sem audiência não gera comentário**: GESTAO, LOGO, "SIM ou NÃO", "você já viu clínica fazendo isso?", "qual delas a sua recepção mais esquece?", "me conta o que ele respondeu" e "cola aqui embaixo": 0 comentários nos sete. (E pedir palavra-chave agora está proibido.)

@@ -67,6 +67,12 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 | 5. Princípio | 24–28 s | a frase que dá vontade de salvar ou mandar | alívio, clareza |
 | 6. Chamada | 28–30 s | uma só, com motivo, dentro do foco (seguir, salvar, mandar pra alguém) | — |
 
+**Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra.
+- Em reel: ele grava o gancho segurando o produto de verdade (comprado no mercado). Depois, na tela, o print da matéria com a fonte.
+- Em post: foto do produto feita pelo Otávio, ou foto oficial da sala de imprensa com crédito.
+- Nunca: trecho do filme publicitário da marca (o Instagram pode bloquear ou silenciar por direito autoral), imagem de IA imitando produto ou logo, foto de notícia sem crédito.
+- O roteiro marca o objeto no campo `objeto_gancho` do `registro.json`, para entrar na lista do que levar no dia da gravação.
+
 **De onde vem a história** (sempre real, nunca inventada):
 - **Bastidor:** o que ele viu na operação esta semana, sem dado de paciente nem de cliente.
 - **Conversa reproduzida:** o que um cliente, um amigo dono de empresa ou um atendente falou, sem nome.
