@@ -1,0 +1,15 @@
+# Moldes de estrutura (engenharia reversa do olheiro)
+
+Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
+
+**Vence** quando ganha da mediana dos nossos últimos 10 reels em pelo menos 3 de 5 medidas, em 3 reels diferentes. As medidas são: taxa de pulo, tempo médio, % assistida, compartilhamentos e salvamentos por 1.000 de alcance, e alcance de quem não segue. **Cai** quando perde em 2 reels seguidos.
+
+| Data | Molde (estrutura com tempo) | Mecanismo | Base (vídeos de fora e medidas) | Nossos testes (reel → resultado) | Status |
+|---|---|---|---|---|---|
+
+## Nossa linha de base (medida com engine/olheiro/desmontar.py)
+
+| Reel | Duração | Algo novo a cada | 1ª mudança na tela | Trecho parado mais longo | Palavras/s |
+|---|---|---|---|---|---|
+| 2026-11-28-reel-orcamento-parado | 52,2 s | 3,3 s | 5,8 s | 7,1 s | 3,15 |
+| 2026-11-27-reel-fevereiro | 70,8 s | 3,1 s | 6,8 s | 9,8 s | (sem transcrição do final) |

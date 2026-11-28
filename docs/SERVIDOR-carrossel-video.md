@@ -98,8 +98,13 @@ O que o servidor precisa fazer:
 
 Pedido do Otávio em 28/11/2026. Três ferramentas novas no MCP `Instagram OTAHSTUDIO`, todas **só de leitura**:
 
-1. `olheiro_conta(username, limite=12)`: usa a **Business Discovery** da Graph API (`GET /{ig-user-id}?fields=business_discovery.username(X){followers_count,media_count,media.limit(N){id,caption,media_type,media_product_type,like_count,comments_count,permalink,timestamp}}`). Só serve para contas Business ou Creator. Devolve os posts e a média de curtidas e comentários da conta, e calcula o "fator de estouro" de cada post (curtidas / média).
+1. `olheiro_conta(username, limite=12)`: usa a **Business Discovery** da Graph API (`GET /{ig-user-id}?fields=business_discovery.username(X){followers_count,media_count,media.limit(N){id,caption,media_type,media_product_type,like_count,comments_count,permalink,timestamp,media_url,thumbnail_url}}`). Só serve para contas Business ou Creator. Devolve os posts e a média de curtidas e comentários da conta, e calcula o "fator de estouro" de cada post (curtidas / média).
 2. `olheiro_hashtag(tag, tipo="top")`: `GET /ig_hashtag_search?q=` e depois `/{hashtag-id}/top_media`. Precisa da permissão "Instagram Public Content Access" da Meta (revisão do app). Se não houver, a ferramenta responde só isso.
 3. `olheiro_baixar(permalink)`: quando a API devolver `media_url` do vídeo, baixa o arquivo para o repositório **privado** `otahstudio-brutos` em `olheiro/AAAA-MM-DD/<id>.mp4`, tira o áudio em mp3 e devolve o caminho, para usar com `transcrever`. Nunca guarda no repositório público. Se a API não der `media_url`, responde que não há.
+
+4. `olheiro_baixar` também aceita **o que o Otávio salvar como ideia no painel**: link de reel ou arquivo de vídeo (gravação de tela). Vai para o mesmo lugar no repositório privado.
+5. O `transcrever` precisa aceitar esses caminhos (`olheiro/...`) do repositório privado, como já aceita os brutos.
+
+Observação: na Business Discovery, peça também `media_url` e `thumbnail_url` dos reels. Sem `media_url`, o `olheiro_baixar` não tem o que baixar. A Meta às vezes omite o `media_url` de reel com música protegida: aí a ferramenta responde que não há.
 
 Limites: respeitar a cota da Graph API (200 chamadas por hora por usuário). O olheiro roda 1 vez por dia, com no máximo 20 contas e 5 hashtags.
