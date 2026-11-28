@@ -44,11 +44,19 @@ Fora de propósito: designers de identidade visual (público de designer), conta
 | 3 | thiagoreis ✔ | processo comercial, CRM e automação (Growth Machine) | bastidor de operação comercial | pt |
 | 4 | denerlippert ✔ | marketing para pequena e média empresa vender mais (V4) | provocação ao dono, inimigo comum | pt |
 | 5 | Leandro Ladeira (a confirmar; aparece como leandroladeiran) | marketing digital com humor e gancho forte | humor sem perder o argumento | pt |
-| 6 | Conrado Adolpho (a confirmar) | marketing e vendas para PME | método explicado com exemplo de pequeno negócio | pt |
+| 6 | alfredosoares (a confirmar; cofundador do G4) | vendas e varejo para dono, com marca no meio (livros "Bora Vender" e "Todos Somos uma Marca") | bastidor de empresa e corte de palestra com gancho | pt |
 | 7 | rafaelkiso (a confirmar) | Instagram para negócio com dado (mLabs) | dado da semana trazido para o dono | pt |
 | 8 | Ícaro de Carvalho (a confirmar) | copy e narrativa: ganchos fortes e histórias | abertura de loop na 2ª frase | pt |
 
+Saiu na avaliação de 28/11: Conrado Adolpho (no lugar dele entrou Alfredo Soares, que fala com o mesmo público e tem mais bastidor).
+
 Fora de propósito: técnica de venda e negociação (Thiago Concer, Grant Cardone), tráfego pago técnico (Pedro Sobral), política (Pablo Marçal, Thiago Nigro).
+
+## Só para formato (não entram nos temas)
+
+| @ | Por quê | Idioma |
+|---|---|---|
+| oandrelona (a confirmar) | "o cara do branding": conta história pessoal e fecha com a lição, mas fala com designer que vende marca (reprova no item 1). Serve de molde de narrativa e de referência para a Pozt, não para os temas do @otaviohenriqve | pt |
 
 ## Mandadas pelo Otávio
 
