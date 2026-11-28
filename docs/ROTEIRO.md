@@ -1,0 +1,112 @@
+# Motor de alcance: reel todo dia, gancho que para o dedo, história que segura
+
+Pedido do Otávio em 28/11/2026. A régua é a escada de 5 degraus que ele trouxe: **postar sempre → gancho → história → mostrar transformação → cliente.** Agora a esteira trabalha só os 3 primeiros. Transformação e cliente ficam para depois, de propósito, porque o fundo de funil está pausado ("no momento eu não quero clientes").
+
+Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), para quem edita (skill `edicao-video-otaviohenriqve`, `docs/EDICAO.md`) e para os revisores.
+
+---
+
+## Degrau 1 · Reel todo dia
+
+- **No mínimo 1 reel por dia, todos os dias.** Quando houver material, 2 por dia, com pelo menos 4 h entre os posts. Exemplo: 10h e 18h, ou 10h e 14h.
+- O calendário sempre tem pelo menos 7 dias de reel à frente com roteiro pronto. Se um dia ficar sem reel gravado, o roteiro do dia seguinte sobe e o buraco aparece no painel ("Atrasei").
+- O Otávio grava em lote. Cada lote cobre 7 dias: 7 roteiros de feed mais, quando der, 1 a 3 Trial Reels para testar gancho.
+- Carrossel, estático e story continuam, mas não ocupam o lugar do reel. Reel é o único formato que leva o perfil a quem não segue (aprendizados de 26/11).
+
+## Degrau 2 · Gancho
+
+**O que os números já mostraram (data/aprendizados.md):**
+- Gancho visual com pergunta escrita perdeu 73% das pessoas nos primeiros segundos (reel da Black, 25/11).
+- Perguntas escritas não geram resposta.
+- Faltava testar o **conflito ou dado falado no 1º segundo**, em reel de **20 a 35 s**.
+
+**Regras de todo gancho:**
+1. A primeira frase falada já tem o conflito. Nada de "oi", nem de "hoje eu vou falar". Exemplos: "Seu cliente não sabe se você é bom." / "Tem concorrente pior que você cobrando o dobro."
+2. O texto na tela no quadro 0 diz a mesma ideia com outras palavras (máximo 6 palavras). Funciona sem som.
+3. O loop abre na 2ª frase: a pessoa precisa querer saber o fim.
+4. Tamanho: 20 a 35 s falados, cerca de 70 a 95 palavras. Passou disso, corta ideia, não acelera fala.
+5. Cada roteiro traz **3 ganchos**, de tipos diferentes. O Otávio grava os 3. O mais forte vai no feed e outro vira Trial Reel quando der.
+
+**Tipos de gancho** (registrar em `registro.json` → `edicao.gancho_tipo`):
+
+| Tipo | Exemplo |
+|---|---|
+| Afirmação contraintuitiva | "Desconto deixa sua empresa mais pobre em fevereiro." |
+| Inimigo comum | "Tem concorrente pior que você vendendo mais." |
+| Acusação gentil | "Seu WhatsApp tem dinheiro parado agora." |
+| Cena | "Ontem uma pessoa me mandou o print do perfil dela e eu travei." |
+| Número de fonte | "45% das 'promoções' da última Black não tinham desconto nenhum." (só com fonte aberta) |
+| Pergunta que dói (falada) | "Se você sumir uma semana, o que trava?" |
+
+**Ângulos de marketing** (cada semana usa pelo menos 4 diferentes; nunca 2 dias seguidos no mesmo):
+- marca e posicionamento;
+- preço e valor;
+- atendimento como marca;
+- Instagram e perfil;
+- concorrência;
+- conteúdo e algoritmo;
+- erro de dono;
+- bastidor da operação;
+- tendência da semana trazida para o dono de negócio;
+- comportamento do cliente.
+
+**Banco de ganchos (`data/ganchos.md`):** a análise noturna e o olheiro atualizam. Cada linha tem o gancho, o tipo, o ângulo, a fonte (nosso reel com taxa de pulo e tempo médio, ou vídeo de fora com views e @) e o status (testar, vencedor ou descartado). O roteirista sempre começa por ele.
+
+**Olheiro** (tarefa agendada, ver `docs/OLHEIRO.md`): procura vídeos de marketing, marca e negócio que estão performando muito acima da média da própria conta. Desmonta cada um em gancho, ângulo, estrutura, tempo das viradas e edição, e traduz o padrão para a identidade do Otávio. Nunca copia fala, roteiro, imagem ou música de ninguém: só o padrão.
+
+## Degrau 3 · História (todo roteiro é uma história, não uma dica)
+
+**Estrutura de todo roteiro**, com o tempo aproximado num reel de 30 s:
+
+| Batida | Tempo | O que acontece | Emoção |
+|---|---|---|---|
+| 1. Gancho | 0–3 s | conflito falado + texto na tela | estranhamento |
+| 2. Cena | 3–10 s | uma situação concreta, com gente, lugar e fala ("o cliente pergunta o valor, recebe, visualiza e some") | "isso acontece comigo" |
+| 3. Tensão | 10–18 s | o que está em jogo, o erro que quase todo mundo comete, o loop ainda aberto | incômodo |
+| 4. Virada | 18–24 s | a revelação: o porquê real, dito numa frase só | "caramba" (**o pico do vídeo**) |
+| 5. Princípio | 24–28 s | a frase que dá vontade de salvar ou mandar | alívio, clareza |
+| 6. Chamada | 28–30 s | uma só, com motivo, dentro do foco (seguir, salvar, mandar pra alguém) | — |
+
+**De onde vem a história** (sempre real, nunca inventada):
+- **Bastidor:** o que ele viu na operação esta semana, sem dado de paciente nem de cliente.
+- **Conversa reproduzida:** o que um cliente, um amigo dono de empresa ou um atendente falou, sem nome.
+- **Erro dele:** algo que ele fez errado e o que aprendeu.
+- **Cena do dia a dia:** restaurante, loja, mercado. Todo mundo é cliente de alguém.
+- **Caso público:** marca conhecida ou notícia, com fonte aberta.
+
+**Banco de histórias (`data/historias.md`):** o Otávio manda áudios contando o que aconteceu, a esteira transcreve e guarda cada história com a data e o que pode ou não ser mostrado. O roteirista escolhe uma história antes de escolher o gancho.
+
+**O que proíbe a nota 8 no revisor de copy:**
+- roteiro sem cena concreta nas batidas 2 e 3;
+- virada que é só uma dica ("faz X");
+- duas viradas no mesmo vídeo;
+- mais de 35 s;
+- o mesmo argumento de outro reel dos 14 dias anteriores.
+
+## Edição para a emoção (o editor lê o roteiro com as batidas)
+
+O roteiro marca as batidas em `registro.json` → `roteiro.batidas` (tempo aproximado de cada uma). O editor monta o **mapa de emoção** antes do storyboard:
+
+1. **Gancho (0–3 s):** o texto na tela entra no quadro 0. Corte ou zoom no primeiro acento forte da fala. Sem música alta.
+2. **Cena e tensão:** algo novo na tela a cada 1,5 a 2 s, ligado à fala. A música, se houver, entra baixa e cresce aos poucos.
+3. **Virada (o pico):** é o único lugar do vídeo com **impacto**:
+   - um efeito de batida (hit) seco ou a entrada da trilha;
+   - um punch-in rápido;
+   - a frase da virada em destaque na tela;
+   - meio segundo de silêncio antes, se a fala permitir.
+4. **Princípio:** respiro. A trilha abaixa, a tela fica limpa e a frase fica sozinha.
+5. **Cartela final:** chamada como maior texto e "Seguir".
+
+**Trilha:**
+- Só música com licença para uso comercial no Instagram, ou feita para nós.
+- O estilo segue o tom do vídeo: tensão (cordas, violino, piano grave) para alerta e erro; groove (hip hop, beat) para bastidor e provocação leve.
+- A trilha fica pelo menos 18 dB abaixo da voz enquanto ele fala (o `som.py` já abaixa sozinho com `--musica`). Ela só sobe na virada e na cartela.
+- Nunca use música de artista sem licença, nem áudio em alta do app colocado por fora da API (a API não aplica música do Instagram).
+
+**Ritmo:** 20 a 35 s. Nenhum trecho de mais de 2 s sem novidade. No máximo 2 trocas de linguagem visual por ideia.
+
+## O que muda na revisão
+
+- **Revisor de copy (roteiro):** além dos critérios de `ESTEIRA.md` A5, dá nota a **gancho no 1º segundo**, **história (cena, tensão, virada)** e **duração de 20 a 35 s**. Tudo ≥ 8 para passar.
+- **Revisor final de vídeo:** o critério "Propósito" passa a olhar também se a virada é o pico do vídeo (som, imagem e texto juntos) e se nada fica parado mais de 2 s.
+- **Análise noturna:** para cada reel, cruza a taxa de pulo com `gancho_tipo` e o tempo médio com `batidas`. Escreve em `data/ganchos.md` o que venceu e o que perdeu. Um padrão só vira regra com 3 reels a favor.

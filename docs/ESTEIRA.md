@@ -21,6 +21,7 @@ Sobre o que a esteira lê e grava:
 | Tom | Direto, provocativo, de quem está dentro da operação. Confronta crenças sem ofender pessoas ou grupos. |
 | Nunca | Faturamento de cliente, dados ou fotos de paciente, conversas internas, estratégia não lançada, nome de hospital sem autorização (Dr. Felipe e Realizza são permitidos), política partidária, tragédias, promessa de resultado. |
 | Foco agora (27/11/2026) | **Autoridade e alcance: só topo e meio de funil.** Fundo de funil está pausado até ele lançar um produto. **Topo** (metade das peças): alcance, tema que qualquer dono de negócio entende, gancho forte, dá vontade de mandar pra alguém. **Meio** (a outra metade): autoridade, bastidor de quem está dentro da operação, opinião com argumento, explicação que faz a pessoa pensar "esse cara sabe do que fala". **Proibido por enquanto:** oferta, vaga, preço do Otávio, "manda DIAGNÓSTICO/palavra no direct", "comente X que eu te mando", isca de lead, chamada para comprar ou agendar com ele. **Chamadas que valem:** seguir ("me segue que eu falo muito disso"), salvar, mandar pra alguém, comentar a opinião ou a experiência da pessoa. |
+| Escada (28/11/2026) | Régua do Otávio: **postar sempre → gancho → história** → (transformação → cliente, pausados até o produto). **Reel todo dia, no mínimo 1** (2 quando houver material, 4 h entre eles). Todo roteiro segue `docs/ROTEIRO.md`: conflito falado no 1º segundo, 20 a 35 s, estrutura de história (cena, tensão, virada, princípio, chamada). Ganchos vêm do banco `data/ganchos.md`, alimentado pela análise noturna e pelo olheiro (`docs/OLHEIRO.md`). |
 
 ---
 
@@ -117,7 +118,7 @@ Antes de escrever, leia `docs/COPY.md` (público, ângulos, voz e a lista do que
    - desenvolva com o erro comum, depois a prova (fato verificável, com fonte) e depois a virada para o público;
    - feche com um princípio curto e salvável, que deixe a sensação de "aprendi algo de verdade";
    - termine com uma chamada simples (salvar, enviar, seguir ou comentar).
-5. **Forma:** frases curtas, voz ativa, acentos corretos, nada de clichê de coach. Reel no jeito de falar do Otávio ("cara", "pô", "olha só"), com 30 a 45 s e o texto do gancho na tela.
+5. **Forma:** frases curtas, voz ativa, acentos corretos, nada de clichê de coach. Reel no jeito de falar do Otávio ("cara", "pô", "olha só"), com **20 a 35 s** e o texto do gancho na tela. **Antes de escrever reel, leia `docs/ROTEIRO.md`** (história, ganchos, batidas) e `data/ganchos.md`; registre `roteiro.batidas` e `edicao.gancho_tipo`.
 5b. **Roteiro de reel = conversa, não aula** (regra do Otávio, 24/11/2026: "a pessoa tem que sentir que está numa conversa comigo, não que eu sou um charlatão explicando alguma coisa"). Escreva como ele fala, não como texto:
    - Fala de quem está do lado da pessoa: "eu vou te ajudar a achar esse vazamento", "quer fazer um teste simples?", "viu?", "entende?".
    - Marcas da fala dele podem ficar: "ó", "cara", "todo santo dia", "rapidinho", "pronto", "tipo", "pode até ser".

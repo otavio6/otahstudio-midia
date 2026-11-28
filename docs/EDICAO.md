@@ -150,6 +150,10 @@ Quem faz a revisão é o agente revisor separado (`docs/REVISOR.md`), nunca quem
 - **Legenda contínua na troca de cena** (o `montar.py` não esconde mais a legenda antes do corte).
 - **Balão de pensamento:** fundo #F2F2ED com rabinho, no máximo em 2 blocos do vídeo, com as palavras dele; a legenda daquele trecho some (`oculta`).
 
+## 6d. Mapa de emoção (28/11/2026)
+
+Antes do storyboard, leia `roteiro.batidas` no registro e `docs/ROTEIRO.md` → "Edição para a emoção". O vídeo tem **um pico**, na virada: hit seco ou entrada da trilha, punch-in e a frase em destaque, de preferência com meio segundo de silêncio antes. O gancho entra no quadro 0. Cena e tensão têm algo novo a cada 1,5 a 2 s. O princípio é respiro. A trilha (só com licença) fica 18 dB abaixo da voz e só sobe na virada e na cartela.
+
 ## 7. Aprender com as métricas (a edição evolui)
 
 Cada reel é um experimento. A esteira guarda **como** ele foi editado e, depois, **como** ele performou. Com o tempo, ela descobre o formato que mais segura e espalha, e o mapeamento de edição (etapa 4) passa a partir dele.

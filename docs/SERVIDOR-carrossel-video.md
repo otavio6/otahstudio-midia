@@ -91,3 +91,15 @@ O que o servidor precisa fazer:
 3. **Story que chama post** tem o campo `"chama": "<id do post>"` no registro (já preenchido nos stories). O agendador só solta o story se o post chamado já estiver `publicado` (com permalink). Se o post atrasar ou der erro, o story fica segurado e o painel avisa ("Story segurado: o post X ainda não saiu").
 4. **Texto com tempo:** antes de publicar story, legenda ou arte, procure "hoje", "amanhã", "agora", "às HHh", "no feed", "post de hoje", "domingo", "sexta" etc. Se a data/hora de publicação não bater com o que o texto diz, segure e avise no painel. Exemplo: a legenda do estático da Nivea diz "até amanhã, domingo" e só pode sair em 28/11.
 5. **Volta para o registro:** quando algo é publicado, o servidor grava `status: publicado`, `instagram_media_id` e `permalink` no `registro.json` (ou a esteira faz isso a cada execução, lendo `painel_decisoes`). Hoje o registro só é atualizado à noite e passa o dia dizendo "agendado" para o que já está no ar.
+
+---
+
+# Pedido 5: ferramentas do olheiro (ver docs/OLHEIRO.md)
+
+Pedido do Otávio em 28/11/2026. Três ferramentas novas no MCP `Instagram OTAHSTUDIO`, todas **só de leitura**:
+
+1. `olheiro_conta(username, limite=12)`: usa a **Business Discovery** da Graph API (`GET /{ig-user-id}?fields=business_discovery.username(X){followers_count,media_count,media.limit(N){id,caption,media_type,media_product_type,like_count,comments_count,permalink,timestamp}}`). Só serve para contas Business ou Creator. Devolve os posts e a média de curtidas e comentários da conta, e calcula o "fator de estouro" de cada post (curtidas / média).
+2. `olheiro_hashtag(tag, tipo="top")`: `GET /ig_hashtag_search?q=` e depois `/{hashtag-id}/top_media`. Precisa da permissão "Instagram Public Content Access" da Meta (revisão do app). Se não houver, a ferramenta responde só isso.
+3. `olheiro_baixar(permalink)`: quando a API devolver `media_url` do vídeo, baixa o arquivo para o repositório **privado** `otahstudio-brutos` em `olheiro/AAAA-MM-DD/<id>.mp4`, tira o áudio em mp3 e devolve o caminho, para usar com `transcrever`. Nunca guarda no repositório público. Se a API não der `media_url`, responde que não há.
+
+Limites: respeitar a cota da Graph API (200 chamadas por hora por usuário). O olheiro roda 1 vez por dia, com no máximo 20 contas e 5 hashtags.
