@@ -1,6 +1,56 @@
 # Contas de referência do olheiro
 
-Lista aprovada pelo Otávio. Contas de marketing, marca e negócio, em português e em inglês, que ele acha boas. Precisa ser Business ou Creator para a Business Discovery funcionar.
+Contas de marketing, marca e negócio, em português e em inglês. A conta precisa ser Business ou Creator para a Business Discovery funcionar.
+
+**Status: proposta de 28/11/2026, esperando o ok do Otávio.** O Otávio pediu "os 12 melhores em branding e os 8 melhores em marketing", com o crivo de quem escolheu. Em marketing entra comercial (CRM, automação, aumento de vendas com o básico), mas não técnica de venda.
+
+## O crivo (a conta precisa passar nos 5)
+
+1. **Fala com dono de negócio**, não com marqueteiro nem com designer. Se o público é de quem faz marketing, não entra.
+2. **Tem reel que estoura a média da própria conta.** O que importa é o vídeo que vai muito além dos próprios seguidores, não o tamanho da conta. O olheiro mede isso (fator de estouro) quando o pedido 5 estiver no servidor.
+3. **Gancho e história, não aula.** Abre com conflito e conta caso, cena ou bastidor.
+4. **Formato que o Otávio consegue gravar:** pessoa falando, documental ou corte de conversa. Produção cara não serve de molde.
+5. **Fora:** política partidária, guru de enriquecimento rápido, promessa de renda, técnica de pressão em venda.
+
+Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aproveitável. Entra outra conta no lugar.
+
+✔ = @ conferido em base pública de criadores (creatordb). "a confirmar" = o nome é certo, mas o olheiro confere o @ na primeira execução antes de usar.
+
+## Branding (12)
+
+| # | @ | Por quê | Padrão a estudar | Idioma |
+|---|---|---|---|---|
+| 1 | paulocuenca ✔ | marca e conteúdo como narrativa, referência de conteúdo no Brasil | gancho visual e estética que segura sem fala | pt |
+| 2 | João Branco, ex-CMO do McDonald's Brasil (a confirmar; no LinkedIn é falajoaobranco) | marca contada com caso real ("Méqui"), linguagem de dono | caso público virado história | pt |
+| 3 | joaoadibe (a confirmar) | dono de empresa construindo marca no próprio perfil, com bastidor | o dono como rosto da marca, bastidor que vira assunto | pt |
+| 4 | Walter Longo (a confirmar) | marca e comportamento do consumidor para empresário | tendência traduzida para o dono | pt |
+| 5 | thechrisdo ✔ | posicionamento, preço e valor (o tema do reel do concorrente) | pergunta que dói, discussão de preço | en |
+| 6 | profgalloway (a confirmar) | marca e estratégia com opinião forte e dados | afirmação contraintuitiva com número de fonte | en |
+| 7 | Donald Miller / StoryBrand (a confirmar) | o cliente é o herói, a marca é o guia | estrutura de história aplicada a marca | en |
+| 8 | thediaryofaceo (a confirmar) | cortes de conversa sobre marca (ex.: Rory Sutherland) que passam de 1 milhão | edição de corte: legenda, gancho no quadro 0, pausa antes da virada | en |
+| 9 | danielpriestley (a confirmar) | marca pessoal e autoridade para dono de negócio | princípio dito numa frase salvável | en |
+| 10 | simonsinek (a confirmar) | propósito e o porquê da marca | virada calma e frase final forte | en |
+| 11 | garyvee (a confirmar) | atenção e volume (degrau 1: postar todo dia) | ritmo de corte e reaproveitamento | en |
+| 12 | jasminestar (a confirmar) | marca e Instagram para pequeno negócio | cena do dia a dia do pequeno empresário | en |
+
+Fora de propósito: designers de identidade visual (público de designer), contas de "branding estético" sem fala.
+
+## Marketing e aumento de vendas (8)
+
+| # | @ | Por quê | Padrão a estudar | Idioma |
+|---|---|---|---|---|
+| 1 | hormozi (a confirmar) | oferta e aumento de vendas com o básico, para dono | gancho de número e conta simples na tela | en |
+| 2 | leilahormozi (a confirmar) | operação, time e retenção: o que trava a venda dentro da empresa | erro de dono contado como cena | en |
+| 3 | thiagoreis ✔ | processo comercial, CRM e automação (Growth Machine) | bastidor de operação comercial | pt |
+| 4 | denerlippert ✔ | marketing para pequena e média empresa vender mais (V4) | provocação ao dono, inimigo comum | pt |
+| 5 | Leandro Ladeira (a confirmar; aparece como leandroladeiran) | marketing digital com humor e gancho forte | humor sem perder o argumento | pt |
+| 6 | Conrado Adolpho (a confirmar) | marketing e vendas para PME | método explicado com exemplo de pequeno negócio | pt |
+| 7 | rafaelkiso (a confirmar) | Instagram para negócio com dado (mLabs) | dado da semana trazido para o dono | pt |
+| 8 | Ícaro de Carvalho (a confirmar) | copy e narrativa: ganchos fortes e histórias | abertura de loop na 2ª frase | pt |
+
+Fora de propósito: técnica de venda e negociação (Thiago Concer, Grant Cardone), tráfego pago técnico (Pedro Sobral), política (Pablo Marçal, Thiago Nigro).
+
+## Mandadas pelo Otávio
 
 | @ | Por quê | Idioma |
 |---|---|---|
