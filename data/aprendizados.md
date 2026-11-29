@@ -1,64 +1,62 @@
-# Aprendizados · atualizado em 2026-11-27 23:25 (-03:00)
+# Aprendizados · atualizado em 2026-11-28 23:25 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (posts, stories e conta) + Metricool (seguidores, ganhos/perdas e alcance diário até 26/11; taxa de pulo dos 2 reels). Contas feitas em código; dados em `data/performance/2026-11-27.json`.
+Fonte: conector Instagram OTAHSTUDIO (posts, reels, conta, comentários) + Metricool (seguidores, ganhos/perdas e alcance diário até 27/11; taxa de pulo). Contas feitas em código; dados em `data/performance/2026-11-28.json`.
 
-## Placar (sexta, fechamento da semana)
-- Seguidores: **137**. Faltam **863** para 1.000.
-- Ganho do dia: **0** (137→137). Semana (20/11→27/11): **+2** (135→137). Mês: a série de seguidores só começa em 13/11; de 13/11 a hoje, **+3** (134→137). Nenhuma peça registrou seguidor (todas com `follows` 0; reel a API não informa).
-- Conta, últimos 30 dias (29/10–27/11, conector): alcance 258, views 1.882, 33 contas engajadas, 103 interações, 0 toques em links do perfil.
-- Semana 20–27/11 (conector, alcance único): **71** contas, 847 views, 12 contas engajadas, 45 interações. Soma do alcance diário 21–27/11: **163**, contra 49 em 14–20/11 (**3,3×**).
-- Alcance do dia: **20** (janela da API, 26/11 21h → 27/11 21h). Sequência desde o último reel: 47 (25/11) → 27 (26/11) → 20 (27/11), **−57%** em 2 dias sem reel novo.
-- Hoje saíram 2 peças, as duas no horário aprovado: carrossel "qual o valor?" (10:00) e story "às 14:31 ela estava online" (18:01). Nenhum erro de publicação.
-- Próximos no ar (agendados no painel): estático da Nivea (28/11 18h), estático "alguém bom em" (29/11 10h), carrossel do novato (30/11 18h), estático da avaliação (01/12 10h), carrossel das 3 opções (02/12 10h) e carrossel da atendente (03/12 10h). Nenhum reel aprovado na fila; 4 reels foram gravados hoje e esperam edição.
-- Leads: painel **vazio** (0 na semana), sem erro na varredura. Comentários pendentes: **0**.
-- Mudança de rumo do Otávio (27/11): só topo e meio de funil; sem oferta, sem "comente PALAVRA", CTA de seguir/salvar/mandar pra alguém. Máximo 1 em cada 3 peças só de clínica (24/11).
+## Placar (sábado)
+- Seguidores: **138**. Faltam **862** para 1.000.
+- Ganho do dia: **+1** (137→138). Semana (21/11→28/11): **+3** (135→138). Mês: a série só começa em 13/11; de 13/11 a hoje, **+4** (134→138). Nenhuma peça de feed registrou seguidor (`follows` 0 em todas); reel a API não informa.
+- Conta, últimos 30 dias (30/10–28/11, conector): alcance 285, views 2.074, 36 contas engajadas, 126 interações.
+- Semana 22–28/11 (conector, alcance único): **101** contas, 1.092 views, 20 contas engajadas, 69 interações. Soma do alcance diário 22–28/11: **230**, contra 9 em 15–21/11.
+- Alcance do dia: **67** (janela da API, 27/11 21h → 28/11 21h), o maior desde 07/11 (67). Sequência: 47 (25/11, reel) → 27 → 21 (dois dias sem reel) → **67** (28/11, 2 reels). **3,2×** o dia anterior.
+- Hoje saíram 3 peças no horário aprovado: reel do orçamento parado (10:01), reel de fevereiro (14:02) e estático da Nivea (18:00). **O story "a pergunta do direct" (19:00) não saiu**: às 23:18 o painel ainda mostrava "programado" e a cota de 24 h só contava 3 publicações.
+- Próximos no ar (agendados): estático "alguém bom em" (29/11 10h), carrossel do novato (30/11 18h), estático da avaliação (01/12 10h), carrossel das 3 opções (02/12 10h), carrossel da atendente (03/12 10h), carrossel da reunião (07/12 10h). **Nenhum reel aprovado na fila.** Reels dos próximos 7 dias: 29/11 e 30/11 gravados (sem aprovação), 02, 04 e 05/12 só roteiro, **01/12 e 03/12 vazios**.
+- Leads: painel **vazio**, sem erro na varredura. Comentários pendentes: **0** (os 2 comentários de hoje já têm resposta).
 
-## Ranking dos últimos 30 dias (amostra pequena: tratar como sinal, não regra)
+## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
 | Peça | Formato | Data/hora | Tempo no ar | Alcance | Views | Salv. | Compart. | Interações | Views/alcance |
 |---|---|---|---|---|---|---|---|---|---|
-| Reel 06/11 | reel | 06/11 12:40 | 21 dias | **201** | 294 | 0 | 1 | 37 (26 curt., 8 coment.) | 1,46 |
-| Reel da Black (v5) | reel | 25/11 12:02 | 59 h | **51** | 89 | 0 | 0 | 9 (8 curt.) | 1,75 |
-| Microgerenciar (Comente GESTAO) | carrossel | 30/10 11:49 | 28 dias | 29 | 98 | 0 | 0 | 4 | 3,38 |
-| Story da Black 23/11 | story | 23/11 14:36 | expirou | 26 | 30 | n/a | 0 | 1 (0 respostas) | 1,15 |
-| Logo não faz a marca (Comente LOGO) | carrossel | 29/10 12:16 | 29 dias | 21 | 80 | 0 | 0 | 1 (3 visitas ao perfil) | 3,81 |
-| Story do carrossel da Black | story | 24/11 17:30 | expirou | 20 | 27 | n/a | 0 | 1 (0 respostas) | 1,35 |
-| Story do orçamento sumiu | story | 25/11 18:31 | expirou | 18 | 22 | n/a | 0 | 1 (0 respostas) | 1,22 |
-| Black Friday em clínica | carrossel | 24/11 11:00 | 84 h | 16 | 48 | 0 | 0 | 3 | 3,00 |
-| WhatsApp: 3 mensagens programadas | carrossel | 25/11 18:01 | 53 h | 14 | 47 | 0 | 0 | 4 (1 visita ao perfil) | 3,36 |
-| Estático "achei caro" | estático | 26/11 11:00 | 36 h | 12 | 27 | 0 | 0 | 2 | 2,25 |
-| **Carrossel "qual o valor?"** | carrossel | 27/11 10:00 | 13 h | 11 | 46 | 0 | 0 | 2 (1 visita ao perfil) | 4,18 |
-| Story "achou caro?" | story | 26/11 19:00 | expirou | 10 | 12 | n/a | 0 | 1 (0 respostas) | 1,20 |
-| **Story "às 14:31 ela estava online"** | story | 27/11 18:01 | 5 h | 9 | 15 | n/a | 0 | 2 (0 respostas) | 1,67 |
+| Reel 06/11 | reel | 06/11 12:40 | 22 dias | **201** | 295 | 0 | 1 | 37 (26 curt., 8 coment.) | 1,47 |
+| Reel da Black (v5) | reel | 25/11 12:02 | 83 h | **52** | 90 | 0 | 0 | 9 | 1,73 |
+| **Reel "fevereiro vai ser pior"** | reel | 28/11 14:02 | 9 h | **46** | 79 | 0 | 0 | 10 (8 curt., 1 coment. do público) | 1,72 |
+| **Reel "antes do anúncio, o WhatsApp"** | reel | 28/11 10:01 | 13 h | **42** | 73 | 0 | 0 | 10 (7 curt., 1 coment. do público) | 1,74 |
+| Microgerenciar (GESTAO) | carrossel | 30/10 11:49 | 29 dias | 29 | 99 | 0 | 0 | 4 | 3,41 |
+| Logo não faz a marca (LOGO) | carrossel | 29/10 12:16 | 30 dias | 21 | 81 | 0 | 0 | 1 | 3,86 |
+| Black Friday em clínica | carrossel | 24/11 11:00 | 108 h | 16 | 51 | 0 | 0 | 3 | 3,19 |
+| WhatsApp: 3 mensagens | carrossel | 25/11 18:01 | 77 h | 15 | 48 | 0 | 0 | 4 | 3,20 |
+| Estático "achei caro" | estático | 26/11 11:00 | 60 h | 13 | 28 | 0 | 0 | 2 | 2,15 |
+| Carrossel "qual o valor?" | carrossel | 27/11 10:00 | 37 h | 12 | 51 | 0 | 0 | 2 | 4,25 |
+| **Estático da Nivea** | estático | 28/11 18:00 | 5 h | **7** | 20 | 0 | 0 | 1 | 2,86 |
 
-- **Campeão da semana (20–27/11)**: reel da Black (51). **Pior da semana**: story de hoje (9 em 5 h); no feed, carrossel "qual o valor?" (11 em 13 h).
-- **Top 5 por alcance**: reel 06/11 (201), reel da Black (51), GESTAO (29), story Black 23/11 (26), LOGO (21). **Bottom 5**: story de hoje (9), story achou caro (10), qual o valor (11), estático do preço (12), WhatsApp (14).
-- **Compartilhamento, salvamento e seguidores**: não dá para ranquear. Salvamentos = 0 nas 13 peças; compartilhamentos = 1 no total (reel 06/11); seguidores atribuídos = 0 em todas as peças com o dado.
-- **Média de alcance** (posts e reels do período, 8 peças): 44,4; só carrosséis e estático (6): **17,2**. O reel da Black tem **3,0×** a média de carrossel/estático.
-- **Crescimento depois do 1º dia**: carrossel Black 14 → 16, WhatsApp 11 → 14, estático do preço 10 → 12, reel da Black 48 → 51. Feed praticamente para de crescer depois de 24 h.
-- **Carrossel "qual o valor?"** (ângulo bastidor, PAS, gancho "Ela perguntou o valor e sumiu.", 10h, Black Friday): 11 em 13 h, 4,2 views por conta (o maior do período: quem viu passou os slides), 0 comentários no "cola aqui embaixo".
-- **Story "às 14:31"** (PAS, chamada para o carrossel, 18h): 9 em 5 h, 0 respostas. Os 5 stories da série somam 83 contas alcançadas e **0 respostas**.
+Stories (expirados, última medição): Black 23/11 26, carrossel da Black 20, orçamento sumiu 18, achou caro 10, "às 14:31" 9. Soma 83, **0 respostas**.
+
+- **Campeão do dia**: reel de fevereiro (46 em 9 h). **Pior do dia**: estático da Nivea (7 em 5 h; 1 curtida, 0 visitas ao perfil).
+- **Top 5 por alcance**: reel 06/11 (201), reel da Black (52), reel fevereiro (46), reel orçamento (42), GESTAO (29). Os 4 primeiros são todos os reels do período. **Bottom 5**: Nivea (7), qual o valor (12), achei caro (13), WhatsApp (15), Black carrossel (16), todos da esteira e todos carrossel/estático.
+- **Compartilhamento, salvamento e seguidores**: não dá para ranquear. Salvamentos = 0 nas 11 peças de feed; compartilhamentos = 1 no total (reel 06/11); `follows` = 0 em todos os carrosséis/estáticos.
+- **Médias de alcance** (11 peças de feed): geral 41,3; reels (4) **85,2**; carrossel/estático (7) **16,1**. Sem o reel de 06/11, os 3 reels da esteira têm média **46,7**, **2,9×** carrossel/estático.
+- **Crescimento depois do 1º dia** continua parado no feed: qual o valor 11 → 12, achei caro 12 → 13, WhatsApp 14 → 15, Black carrossel 16 → 16; reel da Black 51 → 52.
+- **Por ângulo/método/assinatura** (do registro): reel orçamento = bastidor + bolso, Hook-Story-Lesson, gancho "a primeira coisa que você deve fazer"; reel fevereiro = sem ângulo/método no registro, gancho pergunta-condição + consequência ("deu desconto… fevereiro vai ser pior"); Nivea = bastidor de marca + identidade, Hook-Story-Lesson, assinatura "olho-fato + manchete clara". Com 1 peça por combinação, nenhum cruzamento vira regra; o que separa os números é o formato.
+- **Horário**: reel das 10h (42 em 13 h) × reel das 14h (46 em 9 h); feed das 18h (Nivea 7) × 10–11h (12 a 16). Sem diferença que dê para atribuir ao horário.
 
 ## O que funciona (com dados)
-1. **Reel é o único formato que sai da bolha.** Os 2 reels do período: 201 e 51. Os 4 carrosséis da esteira e o estático: 11 a 16, média 13,3.
-2. **Reel puxa o alcance da conta**: com reel novo (23–25/11) o alcance diário foi 33 → 35 → 47; nos 2 dias seguintes, só com estático, carrossel e story, caiu para 27 e 20.
-3. **Postar todo dia tira a conta do zero**: soma do alcance diário 21–27/11 = 163, 3,3× a semana anterior (49), que teve 5 dias sem nada.
-4. **Carrossel prende quem chega**: 3,0 a 4,2 views por conta, contra 1,5–1,8 do reel e 1,2–1,7 do story. O problema é chegar a pouca gente, não a leitura.
+1. **Reel é o único formato que sai da bolha.** 4 de 4 reels no top 4 (201, 52, 46, 42); 7 carrosséis/estáticos entre 7 e 29.
+2. **Reel puxa o alcance da conta.** Dia do reel da Black (25/11): 47; dia dos 2 reels (28/11): **67**; dias só com carrossel/estático/story: 33 e 35 (23–24/11), 27 e 21 (26–27/11). Dois reels no mesmo dia (4 h de intervalo) deram o melhor dia desde 07/11 e +1 seguidor.
+3. **Postar todo dia tira a conta do zero**: alcance diário somado 22–28/11 = 230, contra 9 em 15–21/11.
+4. **Carrossel prende quem chega**: 3,2 a 4,3 views por conta, contra ~1,7 do reel. O gargalo é chegar a gente, não a leitura.
+5. **Reel com tema geral de negócio puxa conversa**: os dois reels de hoje (sem "clínica") tiveram 1 comentário do público cada, um deles uma pergunta real sobre o tema. Antes, 0 comentários do público em todas as peças da esteira de 23 a 27/11.
 
 ## O que não funciona (com dados)
-
-- **28/11 · estático da Nivea:** 20 visualizações e 1 curtida em 2 h. O caso real (Nivea) estava numa linha cinza pequena e a capa trazia só a tese abstrata, sem a latinha. Diagnóstico do Otávio: faltou o objeto reconhecível que para o dedo e cria vínculo. Virou regra em ESTEIRA.md e ROTEIRO.md.
-1. **Nada vira seguidor de forma rastreável**: 10 peças da esteira nova em 5 dias (3 carrosséis, 1 estático, 1 reel, 5 stories), 0 seguidores atribuídos; a conta foi de 135 (20/11) a 137.
-2. **Carrossel e estático da esteira não crescem a conta**: 4 peças, alcance 11 a 16, 0 salvamentos, 0 comentários, 0 compartilhamentos.
-3. **Pedir comentário sem audiência não gera comentário**: GESTAO, LOGO, "SIM ou NÃO", "você já viu clínica fazendo isso?", "qual delas a sua recepção mais esquece?", "me conta o que ele respondeu" e "cola aqui embaixo": 0 comentários nos sete. (E pedir palavra-chave agora está proibido.)
+- **28/11 · estático da Nivea:** 7 de alcance e 20 views em 5 h, 1 curtida, 0 visitas ao perfil: o pior do período. O caso real (Nivea) estava numa linha cinza pequena e a capa trazia só a tese abstrata, sem a latinha. Diagnóstico do Otávio: faltou o objeto reconhecível que para o dedo e cria vínculo. Virou regra em ESTEIRA.md e ROTEIRO.md.
+1. **Carrossel e estático da esteira não crescem a conta**: 5 peças, alcance 7 a 16, 0 salvamentos, 0 comentários, 0 compartilhamentos, 0 seguidores.
+2. **Nada vira seguidor de forma rastreável**: a conta foi de 135 (21/11) a 138 em uma semana de postagem diária; nenhuma peça de feed com `follows` > 0.
+3. **Pedir comentário em carrossel/estático sem audiência não gera comentário**: GESTAO, LOGO, "SIM ou NÃO", "você já viu clínica fazendo isso?", "qual delas a sua recepção mais esquece?", "me conta o que ele respondeu", "cola aqui embaixo" e "qual pergunta mais chega no seu direct?": 0 comentários nos oito.
 4. **Pergunta escrita no story não gera resposta**: 5 stories, 83 contas somadas, 0 respostas.
-5. **Gancho do reel da Black perdeu gente cedo**: pulo 70,4% contra 56,3% da base (+14,1 pontos) e tempo médio 24,6% menor (9,85 s contra 13,07 s).
-6. **Horário não decide nada nesse volume**: 10–11h (Black 16, preço 12, qual o valor 11) × 18h (WhatsApp 14).
-7. **Sinal fraco, tema só de clínica**: os 4 carrosséis/estático da esteira (todos de clínica) têm média 13,3; os 2 carrosséis gerais de outubro (gestão e marca), 25,0. Os de outubro estão no ar há 4 semanas e os da esteira há 0,5 a 3,5 dias, mas o feed para de crescer depois de 24 h, então a diferença dificilmente fecha. Bate com o pedido do Otávio de 24/11 (no máximo 1 em 3 só de clínica).
+5. **Story aprovado pode não sair**: o de hoje (19h) ficou em "programado" e não foi publicado. Conferir no painel antes de criar story que chama post do mesmo dia.
+6. **Horário não decide nada nesse volume** (ver ranking).
 
 ## O que testar a seguir (até 3)
-1. **Editar e soltar os 4 reels gravados hoje, um a cada 1–2 dias**, cada um com uma variável de gancho (dado falado no 1º segundo; frase na tela atrás da cabeça; corte seco com pergunta). Meta: pulo < 56,3% e tempo médio > 30% do vídeo; alcance diário de volta acima de 35.
-2. **Story com figurinha de enquete ou caixa de pergunta** (não pergunta escrita na arte): meta de respostas > 0, contra 0 em 5 stories.
-3. **Feed de tema geral de negócio com CTA de seguir com motivo** ("me segue que eu falo muito disso") no lugar de pedir comentário: comparar alcance e `follows` com a média de 13,3 dos carrosséis/estático de clínica.
+1. **Reel todo dia, sem buraco**: aprovar e soltar os reels gravados de 29/11 (concorrente) e 30/11 (agenda de maio) e preencher 01/12 e 03/12. Meta: alcance diário acima de 35 em todo dia com reel; ver se 2 reels/dia repetem o 67.
+2. **Gancho contraintuitivo × "a primeira coisa que você deve fazer"**: medir os dois reels de hoje com 48 h (30/11). Leitura parcial: fevereiro 15,7 s de tempo médio (22,2% do vídeo), 20,7% acima da base de 06/11 (13,0 s); orçamento 10,3 s (19,8%), 20,7% abaixo.
+3. **Objeto da marca no quadro 0** (regra nova do Otávio depois da Nivea): primeiro teste no reel da Coca-Cola (04/12). Meta: passar a média de 46,7 dos reels da esteira.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
 Notas de copy entre 6,1 e 6,3 e de visual entre 6,4 e 7,1. Os problemas se repetiram nos três:
@@ -99,12 +97,13 @@ Nota mínima aceitável 8 em todo critério, meta 10. Vale para arte e vídeo. O
 
 ## Vídeo (edição × métricas)
 - **Fase atual: 1 · Gancho.** Miolo e CTA ficam no padrão até o gancho estar acertado (vencedor em 3+ reels e taxa de pulo caindo de forma consistente). Depois miolo, depois CTA.
-- **1º reel medido (Black, v5, 25/11 12:02, 59 h no ar, medido em 27/11).** Variável em teste: gancho visual com fundo da marca e BLACK FRIDAY em lima desde o 1º quadro (3,2 s), gancho falado "pergunta-condição + promessa". Resultado: alcance 51 (41 → 48 → 51), tempo médio **9,85 s de 55,1 s (17,9%)** (Metricool: 9,97 s), **taxa de pulo 70,4%**, 1,7 views por conta, 0 compartilhamentos, 0 salvamentos, 0 comentários. Seguidores por reel: a API não informa.
-- Leitura: contra o reel de 06/11 (13,07 s, pulo 56,3% na leitura de hoje do Metricool), o pulo está 14,1 pontos acima e o tempo médio 24,6% menor. O gancho visual sozinho (BLACK FRIDAY em lima, com o dado forte só depois) **perdeu** para a base. Ponto contra; ainda não vira regra (precisa de 3+ reels).
-- Placar das variáveis: 1 reel medido. Gancho visual de tema na tela + pergunta-condição falada: **0 a favor, 1 contra** (pulo 70,4% vs 56,3%). Nenhuma regra ainda.
-- Fila: 4 reels gravados em 27/11 (orçamento parado, fevereiro, concorrente, agenda de maio) esperando edição. São as próximas medições de gancho; cada um deve testar uma variável só.
-- Próximas variáveis de gancho: dado chocante falado no 1º segundo × texto atrás da cabeça × zoom com palavra-chave × corte seco com pergunta na tela, via Trial Reels.
-- Base de comparação: o reel de 06/11 tem 201 de alcance, 13,07 s de tempo médio assistido e 56,3% de taxa de pulo (medido em 27/11).
+- **Base de comparação:** reel de 06/11: alcance 201, tempo médio 13,0 s, taxa de pulo 56,3% (Metricool, medida em 27/11).
+- **Reel da Black (v5, 25/11 12:02, 83 h no ar).** Gancho visual BLACK FRIDAY em lima + pergunta-condição falada. Alcance 52, tempo médio 9,9 s de 55,1 s (**18,0%**), pulo **70,4%**, 0 compartilhamentos/salvamentos/comentários. Contra a base: pulo +14,1 pontos, tempo médio −24%. Ponto contra.
+- **Reel do orçamento parado (v2, 28/11 10:01, 13 h no ar, ainda sem 48 h).** Gancho falado "a primeira coisa que você deve fazer" + título ANTES DO ANÚNCIO no 1º quadro; nota do revisor 9 (v10). Alcance 42, 73 views, tempo médio **10,3 s de 52,2 s (19,8%)**, 1 comentário do público, 0 compartilhamentos/salvamentos. Pulo: Metricool mostrou 35,7%, mas numa leitura antiga dele com só 26 views e 10 de alcance (provisório).
+- **Reel de fevereiro (v2, 28/11 14:02, 9 h no ar, ainda sem 48 h).** Gancho falado "deu desconto na Black pra vender mais?" + título DEU DESCONTO NA BLACK? no 1º quadro; nota do revisor 9 (v8). Alcance 46, 79 views, tempo médio **15,7 s de 70,8 s (22,2%)**, o maior tempo médio absoluto dos reels medidos, 1 comentário do público (pergunta), 0 compartilhamentos/salvamentos. Pulo: Metricool ainda não tem.
+- Leitura parcial: os dois reels editados com nota 9 do revisor têm % assistida acima do da Black (19,8% e 22,2% contra 18,0%), mas nenhum perto de 30%. Compartilhamento continua em 0 (CTA "manda pra aquele amigo" no de fevereiro não gerou envio até agora).
+- Placar das variáveis (regra só com 3+ reels): gancho visual de tema na tela + pergunta-condição falada: **0 a favor, 1 contra**. Pergunta direta ao dono + título que repete a pergunta no 1º quadro (fevereiro): **medir em 30/11**. "A primeira coisa que você deve fazer" (orçamento): **medir em 30/11**. Nenhuma regra ainda.
+- Fila: reels do concorrente (29/11) e da agenda de maio (30/11) gravados, sem aprovação no painel. Cada um deve testar uma variável de gancho só.
 
 - 2026-11-23 · **Fala de gente, não de relatório** (Otávio): "o consumidor percebeu" soa como IA e ninguém se identifica. Escrever como conversa, com cena e emoção ("não adianta tentar enganar o cliente, ele percebe: está namorando aquele produto faz tempo, dá um Google e acha o preço de antes"). Nunca "consumidor". Para empresário: "até você é cliente de alguma coisa". Regra em docs/COPY.md §6.
 

@@ -422,10 +422,10 @@
    "copy": 8.4,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "publicado",
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18121075514002804",
+  "permalink": "https://www.instagram.com/reel/DgSvkCVBLbB/",
   "fonte": "https://mercadoeconsumo.com.br/16/10/2026/ecommerce/black-friday-45-dos-produtos-nao-tiveram-desconto-real-em-2025-aponta-estudo/amp/",
   "versao": 2,
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 6); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Reescrito no tom de conversa (regra 5b da esteira, 24/11). Remanejado para 28/11 14h (18h já tem estático agendado) (não gravado a tempo); chamada final adaptada para depois da Black.",
@@ -556,9 +556,9 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "rascunho",
-  "instagram_media_id": null,
-  "permalink": null,
+  "status": "publicado",
+  "instagram_media_id": "18120661837835241",
+  "permalink": "https://www.instagram.com/reel/DgSUFMRBz8f/",
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 6); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Reescrito no tom de conversa (regra 5b da esteira, 24/11).",
   "bruto": {
    "id": "mwzgnw3jbf4e9d",
@@ -876,9 +876,9 @@
   },
   "obs": "Loja fica aberta até 29/11; a legenda diz 'até amanhã, domingo', então só vale se sair em 28/11. Serve a qualquer negócio.",
   "metricool": null,
-  "status": "agendado",
-  "instagram_media_id": null,
-  "permalink": null,
+  "status": "publicado",
+  "instagram_media_id": "17979891099156672",
+  "permalink": "https://www.instagram.com/p/DgTK9kXmA2_/",
   "agendado_para": "2026-11-28T18:00-03:00"
  },
  {
@@ -1084,10 +1084,11 @@
    "uuid": "",
    "horario": "2026-11-28T19:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null,
-  "chama": "2026-11-28-nivea-cliente-escreveu"
+  "chama": "2026-11-28-nivea-cliente-escreveu",
+  "obs_postagem": "Aprovado para 28/11 19:00; às 23:18 o painel ainda mostrava 'programado' e a cota de 24 h só registrava 3 publicações (2 reels + Nivea). Não saiu no horário."
  },
  {
   "id": "2026-12-04-reel-quem-odeia-natal",
@@ -1205,7 +1206,7 @@
    "uuid": "",
    "horario": "2026-12-07T10:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null
  }
