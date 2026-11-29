@@ -36,7 +36,19 @@ def impacto(d=0.45):
     return (corpo + rng.standard_normal(len(t)) * np.exp(-t * 120) * 0.4).astype(np.float32)
 
 
-SONS = {"whoosh": (whoosh, 0.9), "pop": (pop, 0.9), "click": (click, 0.8), "impacto": (impacto, 1.3)}
+def impacto_cel(d=0.45):
+    """Impacto que também aparece no alto-falante do celular (revisor 29/11: o impacto só tinha 30–90 Hz).
+    Mesmo corpo grave, mais saturação (harmônicos de 140 a 600 Hz) e um ataque de ruído entre 150 e 2000 Hz."""
+    from scipy.signal import butter, sosfilt
+    t = np.arange(int(d * SR)) / SR
+    corpo = np.sin(2 * np.pi * (70 - 30 * t / d) * t) * np.exp(-t * 9)
+    harm = np.tanh(5 * corpo) * np.exp(-t * 14)
+    ataque = sosfilt(butter(2, [150, 2000], "bp", fs=SR, output="sos"), rng.standard_normal(len(t))) * np.exp(-t * 35)
+    x = corpo + 0.55 * harm + 1.6 * ataque / (np.abs(ataque).max() + 1e-6)
+    return (x / (np.abs(x).max() + 1e-6) * 1.4).astype(np.float32)
+
+
+SONS = {"whoosh": (whoosh, 0.9), "pop": (pop, 0.9), "click": (click, 0.8), "impacto": (impacto, 1.3), "impacto_cel": (impacto_cel, 1.3)}
 
 
 def main():
@@ -51,7 +63,7 @@ def main():
     sfx = np.zeros(L, np.float32)
     ultimo = -9.0
     for e in sorted(ev, key=lambda x: x["t"]):
-        if e["t"] - ultimo < 0.18 and e["som"] != "impacto":  # nada de efeito em cima de efeito
+        if e["t"] - ultimo < 0.18 and not e["som"].startswith("impacto"):  # nada de efeito em cima de efeito
             continue
         fn, g = SONS[e["som"]]
         sig = fn() * g * a.nivel_sfx * e.get("ganho", 1.0)  # ganho por evento: o hit da virada fica audível acima dos outros
@@ -120,10 +132,14 @@ def main():
                 ant[-cf:] = ant[-cf:] * (1 - w) + nov[:cf] * w
                 partes.append(nov[cf:])
             cauda = np.vstack(partes)[:falta]
+        # Revisor 29/11: entre o fim da voz e o ambiente ficavam 5–10 ms de silêncio digital. Agora o ambiente sobe em 25 ms
+        # e cruza com os últimos 25 ms da voz (sem vazio).
+        rampa = np.linspace(0, 1, SR // 40)[:, None]
         cauda[:len(rampa)] *= rampa
-        cauda[-len(rampa) * 4:] *= np.linspace(1, 0, len(rampa) * 4)[:, None]
-        x[-SR // 125:] *= np.linspace(1, 0, SR // 125)[:, None]  # 8 ms de fade no fim da voz antes do ambiente
-        x = np.vstack([x, cauda])
+        cauda[-SR // 5:] *= np.linspace(1, 0, SR // 5)[:, None]
+        x[-SR // 125:] *= np.linspace(1, 0, SR // 125)[:, None]  # 8 ms de fade no fim da voz
+        ov = SR // 40
+        x = np.vstack([x[:-ov], x[-ov:] + cauda[:ov], cauda[ov:]])
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ac", "2", "-ar", str(SR), "-i", "-", "-c:a", "pcm_s24le", out], input=x.astype(np.float32).tobytes(), check=True)
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
     I = re.findall(r"I:\s+(-?[\d.]+) LUFS", r); TP = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", r)

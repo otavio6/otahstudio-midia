@@ -285,6 +285,11 @@ def main():
             return fundo
         if modo == "canto":
             pc = c["pessoa"]
+            if c.get("disfarca_saltos", True):  # revisor 29/11: salto visível dentro da moldura → troca de enquadramento na emenda
+                ks = escala_salto(t)
+                if ks != 1.0:
+                    M = np.float32([[ks, 0, (1 - ks) * rosto[0]], [0, ks, (1 - ks) * rosto[1]]])
+                    f = cv2.warpAffine(f, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
             e = ease_io(encolhe)
             w = int(lerp(W, pc["w"], e)); h = int(lerp(H, pc["h"], e))
             cx, cy = lerp(W / 2, pc["x"], e), lerp(H / 2, pc["y"], e)
