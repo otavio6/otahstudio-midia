@@ -70,7 +70,7 @@ LIGA = {"a", "o", "as", "os", "de", "do", "da", "dos", "das", "que", "e", "com",
         "em", "pro", "pra", "por", "eu", "ele", "ela", "eles", "numa", "num", "sem", "seu", "sua", "é", "aí", "tá", "me", "mais", "muito"}
 
 
-def grupos_legenda(palavras, max_chars=16, max_pal=4):
+def grupos_legenda(palavras, max_chars=16, max_pal=4, max_juntos=24):
     """Legenda em unidades de sentido (2 a 4 palavras), sem terminar em artigo ou preposição, sem atravessar pausa ou pontuação."""
     # vício que ficou no áudio não vira legenda; "oculta" = a cena já mostra essa fala (balão, mensagem digitada)
     palavras = [w for w in palavras if not w.get("vicio") and not w.get("oculta")]
@@ -84,6 +84,11 @@ def grupos_legenda(palavras, max_chars=16, max_pal=4):
     for k, w in enumerate(palavras):
         if w.get("quebra") and atual:  # "quebra": esta palavra abre legenda nova (não junta duas frases)
             fecha()
+        if atual and len(" ".join(x["texto"] for x in atual)) + 1 + len(w["texto"]) > max_juntos:  # não passa do limite: abre bloco novo
+            if lig(atual[-1]) and len(atual) > 1:
+                ult = atual.pop(); fecha(); atual.append(ult)
+            else:
+                fecha()
         atual.append(w)
         prox = palavras[k + 1] if k + 1 < len(palavras) else None
         pontua = w["texto"][-1:] in ",.;:!?…"
@@ -103,7 +108,7 @@ def grupos_legenda(palavras, max_chars=16, max_pal=4):
     for k in range(len(out) - 2, -1, -1):
         g, nx = out[k], out[k + 1]
         if len(g["palavras"]) == 1 and re.sub(r"[,.;:!?…]", "", g["palavras"][0]).lower() in LIGA and nx["ini"] - g["fim"] < 0.8 \
-                and not g["palavras"][0][-1:] in ",.;:!?…" and len(g["texto"]) + 1 + len(nx["texto"]) <= 24:
+                and not g["palavras"][0][-1:] in ",.;:!?…" and len(g["texto"]) + 1 + len(nx["texto"]) <= max_juntos:
             nx["texto"] = g["texto"] + " " + nx["texto"]; nx["ini"] = g["ini"]; nx["palavras"] = g["palavras"] + nx["palavras"]
             del out[k]
     # legenda que termina em ligação ("CONDIZENTE COM") passa essa palavra para a seguinte ("COM O SEU NEGÓCIO")
@@ -120,7 +125,7 @@ def grupos_legenda(palavras, max_chars=16, max_pal=4):
                 g["fim"] = min(g["fim"], ws[-1]["inicio"]); nx["ini"] = ws[-1]["inicio"]
     juntos = []
     for g in out:
-        if juntos and not g.get("quebra") and len(g["palavras"]) == 1 and g["ini"] - juntos[-1]["fim"] < 0.5 and len(juntos[-1]["texto"]) + 1 + len(g["texto"]) <= 24:
+        if juntos and not g.get("quebra") and len(g["palavras"]) == 1 and g["ini"] - juntos[-1]["fim"] < 0.5 and len(juntos[-1]["texto"]) + 1 + len(g["texto"]) <= max_juntos:
             j = juntos[-1]; j["texto"] += " " + g["texto"]; j["fim"] = g["fim"]; j["palavras"] += g["palavras"]
         else:
             juntos.append(g)
@@ -217,7 +222,7 @@ def main():
     pal = json.load(open(os.path.join(P, "03_cortes.json")))["palavras"]
     dur = float(plano.get("duracao") or json.load(open(os.path.join(P, "03_cortes.json")))["duracao_final"])
     base = os.path.join(P, plano.get("base", "base.mp4"))
-    leg = grupos_legenda(pal)
+    leg = grupos_legenda(pal, plano.get("legenda_max_chars", 16), 4, plano.get("legenda_max_juntos", 24))  # revisor 29/11: legenda que encolhe vira dois blocos
     # Pontos de corte (fim de cada trecho) para disfarçar o salto com troca de escala, como um editor faz
     segs = json.load(open(os.path.join(P, "03_cortes.json")))["segmentos"]
     bordas, acc = [], 0.0
@@ -326,7 +331,7 @@ def main():
         enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                                 "-i", os.path.join(P, plano.get("audio", "mix.wav")), "-map", "0:v", "-map", "1:a",
                                 "-vf", ENC_YUV, "-af", "apad", "-t", f"{dur:.3f}",
-                                "-c:v", "libx264", "-preset", "slow", "-crf", "15", "-pix_fmt", "yuv420p", "-profile:v", "high",
+                                "-c:v", "libx264", "-preset", "slow", "-crf", str(plano.get("crf", 15)), "-pix_fmt", "yuv420p", "-profile:v", "high",
                                 "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
                                 "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", os.path.join(P, a.saida)], stdin=subprocess.PIPE)
     n = int(round(dur * FPS))

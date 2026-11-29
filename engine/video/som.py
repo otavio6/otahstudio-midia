@@ -44,7 +44,7 @@ def impacto_cel(d=0.45):
     corpo = np.sin(2 * np.pi * (70 - 30 * t / d) * t) * np.exp(-t * 9)
     harm = np.tanh(5 * corpo) * np.exp(-t * 14)
     ataque = sosfilt(butter(2, [150, 2000], "bp", fs=SR, output="sos"), rng.standard_normal(len(t))) * np.exp(-t * 35)
-    x = corpo + 0.55 * harm + 1.6 * ataque / (np.abs(ataque).max() + 1e-6)
+    x = 0.6 * corpo + 1.0 * harm + 2.6 * ataque / (np.abs(ataque).max() + 1e-6)  # revisor 29/11: mais corpo em 150–2000 Hz
     return (x / (np.abs(x).max() + 1e-6) * 1.4).astype(np.float32)
 
 
