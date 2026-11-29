@@ -16,6 +16,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 ✔ = @ conferido em base pública de criadores (creatordb). "a confirmar" = o nome é certo, mas o olheiro confere o @ na primeira execução antes de usar.
 
+**Conferência de @ em 29/11 (olheiro):** joaoadibe, icarodecarvalho e walterlongo deram "Invalid user id" (o @ não existe ou não é Business/Creator). thediaryofaceo é outra pessoa (1.051 seguidores). Funcionaram: hormozi, leilahormozi, garyvee, simonsinek, profgalloway, danielpriestley, jasminestar, alfredosoares, rafaelkiso, leandroladeiran, handshakesnhugz. Ainda não consultadas: falajoaobranco, Donald Miller.
+
 ## Branding (12)
 
 | # | @ | Por quê | Padrão a estudar | Idioma |
