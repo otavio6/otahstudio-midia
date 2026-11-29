@@ -166,6 +166,11 @@ Antes do storyboard, leia `roteiro.batidas` no registro e `docs/ROTEIRO.md` → 
 - **Não alternar pessoa / tela preta em loop.** Depois de duas cenas cheias escuras, a próxima ideia vai para outra família (dividida clara, pessoa no canto).
 - **Mensagem digitada acompanha a fala** com quadros-chave por frase (cada frase termina de aparecer quando ele termina de dizê-la), não em velocidade constante.
 - **A cena seguinte limpa a anterior:** o que sai some antes do que entra (sem rótulo sobreposto a título novo).
+- **Depois da virada, respiro:** a palavra do pico fica sozinha na tela de 1,3 a 1,6 s, com 0,5 a 0,7 s de sala da mesma tomada antes da chamada.
+- **A frase que fecha um bloco aparece na tela** ("você já tem a resposta"): se a legenda está oculta, a cena escreve a frase no tempo da fala.
+- **Hit que não come a consoante:** quando a palavra depois do pico começa com consoante fraca ("te"), o impacto entra uns 40 ms antes e dura pouco (`cauda` no evento do `som.py`), já mais de 10 dB abaixo quando a consoante começa. Meça na mixagem final, não só na voz.
+- **Zoom fixo numa cena** (tirar um ponto de LED na borda, por exemplo) começa antes do corte (`de` um pouco antes da cena), senão o primeiro quadro sai sem zoom e vira um tranco.
+- **Recorte à mão (`recortar_base.py`):** rode o kit inteiro com `VIDEO_FPS=24` exportado (montar e som também; sem isso sai em 30 fps). Depois de restaurar o `03_cortes.json` remapeado, grave nele os `segmentos` novos: o `montar.py` usa as bordas dos trechos para a troca de escala.
 
 ## 7. Aprender com as métricas (a edição evolui)
 
