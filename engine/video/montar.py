@@ -273,7 +273,7 @@ def main():
                 M = np.float32([[ks, 0, (1 - ks) * rosto[0]], [0, ks, (1 - ks) * rosto[1]]])
                 img = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
             for z in plano.get("zoom", []):
-                if z["de"] <= t < z["ate"]:
+                if z["de"] <= t < z["ate"] + z.get("segura", 0.0):  # segura: punch-in que fica no lugar depois da subida
                     k = 1 + (z.get("escala", 1.06) - 1) * ease_io((t - z["de"]) / max(0.01, z["ate"] - z["de"]))
                     M = np.float32([[k, 0, (1 - k) * rosto[0]], [0, k, (1 - k) * rosto[1]]])
                     img = cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_LANCZOS4, borderMode=cv2.BORDER_REFLECT)
