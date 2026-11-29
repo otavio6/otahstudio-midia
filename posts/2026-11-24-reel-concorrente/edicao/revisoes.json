@@ -91,6 +91,24 @@
    "nota_final": 7,
    "decisao": "refaz",
    "principais": "murmúrio do 'então' depois de 'posicionamento'; cinza nos desenhos; 'também' sem referência"
+  },
+  {
+   "versao": 16,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "emendas de áudio e detalhes de legenda (rodada anterior à v17)"
+  },
+  {
+   "versao": 17,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "virada sem respiro depois de 'posicionamento'; 'você já tem a resposta' fora da tela; quadro da tomada anterior em 24,29 e 29,88 (conferido depois: a troca de tomada cai no quadro certo, contando a partir de 0); ponto do LED na borda"
+  },
+  {
+   "versao": 18,
+   "nota_final": null,
+   "decisao": "em revisão",
+   "mudancas": "pausa de 0,58 s de sala depois de 'posicionamento'; título 'VOCÊ JÁ TEM A RESPOSTA' em 23,14; zoom fixo 1,04 na cena final com ele (tira o LED)"
   }
  ]
 }
