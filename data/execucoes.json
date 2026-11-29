@@ -303,10 +303,20 @@
       "id": "criacao-2026-11-29T06:48",
       "tarefa": "criacao",
       "inicio": "2026-11-29T06:48:50-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-11-29T07:18:42-03:00",
+      "resumo": "Story de hoje 17h30 (copy 8,46, arte 8,33) e carrossel do Pix (05/12 10h; copy 8,75, arte 8,38) enviados como melhor versão após 3 rodadas; roteiros dos reels de 01/12 (copy 8,60) e 03/12 (copy 8,53) aprovados pelos revisores; esperando o ok do Otávio. Reel de hoje 18h (concorrente) gravado e sem edição: não sai. 0 comentários, 0 leads, sem decisões novas no painel.",
+      "etapas": {
+        "ideias": 7,
+        "aprovadas_potencia": 4,
+        "pecas": 2,
+        "reels": 2,
+        "stories": 1,
+        "rascunhos": 2,
+        "roteiros": 2,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0
+      }
     }
   ]
 }
