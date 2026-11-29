@@ -306,7 +306,7 @@ def main():
             return img
         if modo == "dividida":
             meio = int(c.get("meio", H // 2))
-            y0 = int(np.clip(rosto[1] - (H - meio) * 0.40, 0, meio))
+            y0 = int(np.clip(rosto[1] - (H - meio) * c.get("rosto_pos", 0.40), 0, meio))
             fundo[meio:] = f[y0:y0 + (H - meio)]
             return fundo
         return f

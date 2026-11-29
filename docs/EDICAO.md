@@ -154,6 +154,19 @@ Quem faz a revisão é o agente revisor separado (`docs/REVISOR.md`), nunca quem
 
 Antes do storyboard, leia `roteiro.batidas` no registro e `docs/ROTEIRO.md` → "Edição para a emoção". O vídeo tem **um pico**, na virada: hit seco ou entrada da trilha, punch-in e a frase em destaque, de preferência com meio segundo de silêncio antes. O gancho entra no quadro 0. Cena e tensão têm algo novo a cada 1,5 a 2 s. O princípio é respiro. A trilha (só com licença) fica 18 dB abaixo da voz e só sobe na virada e na cartela.
 
+## 6e. Lições das revisões de 28–29/11/2026 (reels do concorrente e dos clientes de 6 meses)
+
+- **Gancho entende sem som.** O texto do quadro 0 tem sujeito e conflito ("CONCORRENTE / PIOR QUE VOCÊ / MAIS CARO"), no máximo 6 palavras. Nem o gancho fica parado 2 s: um leve avanço de zoom e um detalhe que entra na palavra (sublinhado, pílula nova).
+- **Rosto baixo no quadro:** a legenda das cenas com ele vai para a parede, acima da cabeça (`legenda_y` e `legenda_tam` na cena). Abaixo do queixo só quando cabe dentro dos 340 px de baixo.
+- **Tela dividida mostra a cabeça inteira:** `rosto_pos` na cena (0,55 desce o recorte; o padrão 0,40 cortava a testa).
+- **Um pico só, no tempo da palavra:** hit, palavra grande e punch-in juntos no começo medido da palavra da virada. Whoosh e pop no resto do vídeo ficam baixos; nada de whoosh em toda troca de cena.
+- **Pausa entre frases é real:** quando duas frases do bruto ficariam coladas, a emenda entra no silêncio antes da palavra (ex.: 0,17 s antes de "Quer") ou um trecho de som de sala do próprio bruto entra como pausa, sob tela cheia em motion. Nunca começar o trecho na cauda da palavra anterior: meça o médio (300–3000 Hz) e entre só quando ele estiver abaixo de -40 dB.
+- **Nada de fala inventada na tela.** Balão, mensagem e título usam as palavras dele. Exemplo de cliente ("Faz um descontinho?") que ele não disse reprova.
+- **Legenda:** palavra que não está no áudio cortado sai (`oculta`); legenda escondida no fim de uma cena não vaza para a seguinte; a legenda entra no começo medido da fala; quando a cena já escreve a frase, a legenda some; quando a legenda encolhe para caber, quebre em dois blocos (`quebra`).
+- **Não alternar pessoa / tela preta em loop.** Depois de duas cenas cheias escuras, a próxima ideia vai para outra família (dividida clara, pessoa no canto).
+- **Mensagem digitada acompanha a fala** com quadros-chave por frase (cada frase termina de aparecer quando ele termina de dizê-la), não em velocidade constante.
+- **A cena seguinte limpa a anterior:** o que sai some antes do que entra (sem rótulo sobreposto a título novo).
+
 ## 7. Aprender com as métricas (a edição evolui)
 
 Cada reel é um experimento. A esteira guarda **como** ele foi editado e, depois, **como** ele performou. Com o tempo, ela descobre o formato que mais segura e espalha, e o mapeamento de edição (etapa 4) passa a partir dele.

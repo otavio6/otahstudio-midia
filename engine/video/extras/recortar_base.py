@@ -12,6 +12,7 @@ def b2v(b):  # bruto -> tempo no base.mp4 velho
         if s["ini"] - 0.05 <= b <= s["fim"] + 0.05: return acc + max(0.0, b - s["ini"])
         acc += s["fim"] - s["ini"]
     return None
+SEG_FADEIN = json.loads(os.environ.get("SEG_FADEIN", "{}"))  # fade de entrada por trecho (s)
 SEG_FADE = json.loads(os.environ.get("SEG_FADE", "{}"))  # fade de saída por trecho (s)
 SEG_VF = json.loads(os.environ.get("SEG_VF", "{}"))  # filtro de imagem por trecho (ex.: tirar o laranja de um take)
 EXTRAS = json.loads(os.environ.get("EXTRAS", "[]"))  # [[arquivo, inicio_no_bruto, fim_no_bruto]] trechos já com cor fora do corte velho
@@ -28,10 +29,11 @@ for k, s in enumerate(segs):
         fonte, v = os.path.join(job, ex[0]), max(0.0, s["ini"] - ex[1])
     tv = round(v * FPS) / FPS
     out = os.path.join(tmp, f"{k:03d}.mkv")
+    fi = float(SEG_FADEIN.get(str(k), 0.015))
     fo = float(SEG_FADE.get(str(k), 0.05 if k == len(segs) - 1 else 0.015))  # fim do último trecho: fade mais longo (revisor 29/11)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, tv - 0.25 / FPS):.5f}", "-i", fonte, "-ss", f"{s['ini']:.5f}", "-i", wav,
                     "-map", "0:v", "-map", "1:a", "-t", f"{d:.5f}",
-                    "-af", f"atrim=end={d:.5f},afade=t=in:d=0.015,afade=t=out:st={max(0, d - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
+                    "-af", f"atrim=end={d:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
                     *(["-vf", SEG_VF[str(k)]] if str(k) in SEG_VF else []), "-frames:v", str(n), "-c:v", "libx264", "-preset", "medium", "-crf", "10", "-pix_fmt", "yuv420p", "-r", str(FPS),
                     "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "pcm_s24le", "-ar", "48000", out], check=True)
     lista.append(f"file '{out}'")
