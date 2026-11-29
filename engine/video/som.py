@@ -54,7 +54,7 @@ def main():
         if e["t"] - ultimo < 0.18 and e["som"] != "impacto":  # nada de efeito em cima de efeito
             continue
         fn, g = SONS[e["som"]]
-        sig = fn() * g * a.nivel_sfx
+        sig = fn() * g * a.nivel_sfx * e.get("ganho", 1.0)  # ganho por evento: o hit da virada fica audível acima dos outros
         s = max(0, int((e["t"] - (0.12 if e["som"] == "whoosh" else 0)) * SR)); f = min(L, s + len(sig))
         if s >= L:  # depois do fim da fala (cartão final): fica para a montagem
             continue
