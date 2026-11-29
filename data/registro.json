@@ -222,10 +222,10 @@
    "copy": null,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "publicado",
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18114580649340058",
+  "permalink": "https://www.instagram.com/reel/DgVx76zhImX/",
   "fonte": null,
   "versao": 2,
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele).",
@@ -260,7 +260,8 @@
     "cta": "Manda pro seu amigo que acha que Instagram tá de boa",
     "variavel_testada": "formato curto (33 s de fala) com virada como único pico"
    }
-  }
+  },
+  "publicado_em": "2026-11-29T21:20:24Z"
  },
  {
   "id": "2026-11-25-efeito-halo",
@@ -655,7 +656,7 @@
   },
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele).",
   "metricool": null,
-  "status": "rascunho",
+  "status": "programado",
   "instagram_media_id": null,
   "permalink": null,
   "bruto": {

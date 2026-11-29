@@ -67,6 +67,8 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 | 5. Princípio | 24–28 s | a frase que dá vontade de salvar ou mandar | alívio, clareza |
 | 6. Chamada | 28–30 s | uma só, com motivo, dentro do foco (seguir, salvar, mandar pra alguém) | — |
 
+**Começo, meio e fim** (regra do Otávio, 29/11): todo roteiro tem gancho, desenvolvimento (cena, tensão e virada) e **uma finalização que chega num lugar**: o princípio conclui o que foi dito e fecha a história, e só depois vem a chamada. Vídeo que termina do nada, ou que pula da virada direto para o CTA, não passa no revisor de copy.
+
 **Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra.
 - Em reel: ele grava o gancho segurando o produto de verdade (comprado no mercado). Depois, na tela, o print da matéria com a fonte.
 - Em post: foto do produto feita pelo Otávio, ou foto oficial da sala de imprensa com crédito.

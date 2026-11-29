@@ -28,6 +28,7 @@ Nada de "vou ver e editar". O vídeo passa por etapas na ordem abaixo, e **depoi
 - Corta junto vídeo e respiros do áudio: silêncios, vícios, gaguejos, repetições. Escolhe o melhor take do gancho.
 - Respiro certo: curto na explicação, um pouco mais longo antes de frase forte.
 - O começo pega no primeiro segundo.
+- **Começo, meio e fim** (regra do Otávio, 29/11): o vídeo cortado precisa ter gancho, desenvolvimento e **uma conclusão que fecha o que foi dito**, antes da chamada. Não pode acabar do nada. Antes de cortar, marque na transcrição as quatro partes (gancho, corpo, conclusão, CTA). Se a conclusão gravada é fraca ou some no corte, avise o Otávio no storyboard em vez de pular direto para o CTA.
 - **Todo corte cai dentro de um silêncio medido no áudio, nunca no tempo do Whisper** (`cortar.py` faz isso sozinho). O Whisper erra o começo e o fim das palavras em dezenas de milissegundos; cortar pelo tempo dele deixou pedaço de palavra ("é de", "re", "recosto", "s" repetido) e comeu começo de palavra no reel da Black Friday.
 - Vício ou repetição **colado** numa palavra que fica (sem silêncio entre os dois, como "verdade a" ou "assim no") **não sai**: fica inteiro no áudio e só some da legenda. Melhor um "na verdade" inteiro do que meia palavra. Eles aparecem em `03_cortes.json → mantidas`. Se o Otávio quiser tirar um desses, a saída é regravar a frase ou cobrir com corte de imagem, nunca cortar no meio da fala.
 - Entrega `03_cortes.json` + prévia cortada.

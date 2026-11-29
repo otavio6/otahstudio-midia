@@ -21,7 +21,7 @@ O revisor assiste por quadros: um a cada 0,5 s, mais os quadros de troca de cena
 6. **Composição.** Textos centralizados no eixo do vídeo (ou num grid claro), nada cortado na borda, nada fora da zona segura, nada em cima do rosto ou da boca, hierarquia clara.
 7. **Identidade.** Só preto e lima no texto, sem contorno nem sombra no texto, Inter, cara premium e minimalista. Nada parece efeito pronto jogado.
 8. **Nível da referência.** Lado a lado com a referência aprovada, está no mesmo nível de acabamento?
-9. **Propósito.** Uma pessoa que nunca viu o Otávio entende a ideia, fica até o fim e sabe o que fazer depois?
+9. **Propósito.** Uma pessoa que nunca viu o Otávio entende a ideia, fica até o fim e sabe o que fazer depois? O vídeo tem **começo, meio e fim**: gancho, desenvolvimento e uma conclusão que fecha o que foi dito, antes da chamada (regra do Otávio, 29/11). Vídeo que acaba do nada, ou que vai da virada direto para o CTA, fica no máximo com 7 neste critério.
 
 ## Regras da nota
 
