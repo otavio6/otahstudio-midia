@@ -91,6 +91,7 @@ O que o servidor precisa fazer:
 3. **Story que chama post** tem o campo `"chama": "<id do post>"` no registro (já preenchido nos stories). O agendador só solta o story se o post chamado já estiver `publicado` (com permalink). Se o post atrasar ou der erro, o story fica segurado e o painel avisa ("Story segurado: o post X ainda não saiu").
 4. **Texto com tempo:** antes de publicar story, legenda ou arte, procure "hoje", "amanhã", "agora", "às HHh", "no feed", "post de hoje", "domingo", "sexta" etc. Se a data/hora de publicação não bater com o que o texto diz, segure e avise no painel. Exemplo: a legenda do estático da Nivea diz "até amanhã, domingo" e só pode sair em 28/11.
 5. **Volta para o registro:** quando algo é publicado, o servidor grava `status: publicado`, `instagram_media_id` e `permalink` no `registro.json` (ou a esteira faz isso a cada execução, lendo `painel_decisoes`). Hoje o registro só é atualizado à noite e passa o dia dizendo "agendado" para o que já está no ar.
+6. **Atraso máximo (28/11):** o story `2026-11-28-story-pergunta-direct` era das 19:00 e saiu sozinho às 23:27, 4h27 depois, sem aviso. Regra: se a peça não saiu até 30 minutos depois do horário (falha, servidor reiniciado, fila travada), **não sai sozinha**. Fica "atrasada" no painel com a pergunta "Sair agora (atraso de X) ou cancelar?". Grave o motivo da falha no log da peça e mostre no painel.
 
 ---
 

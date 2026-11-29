@@ -1084,11 +1084,13 @@
    "uuid": "",
    "horario": "2026-11-28T19:00:00"
   },
-  "status": "agendado",
-  "instagram_media_id": null,
-  "permalink": null,
+  "status": "publicado",
+  "instagram_media_id": "18135955174765910",
+  "permalink": "https://www.instagram.com/stories/otaviohenriqve/4040785765986363993",
   "chama": "2026-11-28-nivea-cliente-escreveu",
-  "obs_postagem": "Aprovado para 28/11 19:00; às 23:18 o painel ainda mostrava 'programado' e a cota de 24 h só registrava 3 publicações (2 reels + Nivea). Não saiu no horário."
+  "obs_postagem": "Aprovado para 28/11 19:00; às 23:18 o painel ainda mostrava 'programado' e a cota de 24 h só registrava 3 publicações (2 reels + Nivea). Não saiu no horário.",
+  "publicado_em": "2026-11-28T23:27:09-03:00",
+  "observacao": "Programado para 19:00, saiu às 23:27 (4h27 de atraso, sem aviso). Pedido 4, item 6."
  },
  {
   "id": "2026-12-04-reel-quem-odeia-natal",
