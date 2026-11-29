@@ -222,7 +222,7 @@
    "copy": null,
    "qualidade": null
   },
-  "status": "gravado",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -233,6 +233,33 @@
    "id": "mwzgxdz47036d5",
    "titulo": "Porque ele cobra mais q vc",
    "gravado_em": "2026-11-27"
+  },
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "ficha": {
+   "edicao": {
+    "revisao_final": {
+     "nota": 9,
+     "versao": "v18",
+     "revisor": "agente separado",
+     "data": "2026-11-29"
+    },
+    "duracao_s": 36.6,
+    "gancho": "título CONCORRENTE / PIOR QUE VOCÊ / MAIS CARO no quadro 0, com zoom e punch-in em 'mais caro'",
+    "tecnicas": [
+     "botão TESTAR com cursor",
+     "perfis genéricos lado a lado com cursor",
+     "pergunta QUAL PARECE MAIS CARO? com ele no canto",
+     "COBRAR MAIS CARO riscado virando PARECER",
+     "você $ x concorrente $$$",
+     "virada POSICIONAMENTO sozinha com impacto",
+     "balão com a fala dele",
+     "cartela final com Seguir"
+    ],
+    "som": "voz mono -14 LUFS, sem trilha, efeitos baixos e um impacto na virada",
+    "cta": "Manda pro seu amigo que acha que Instagram tá de boa",
+    "variavel_testada": "formato curto (33 s de fala) com virada como único pico"
+   }
   }
  },
  {

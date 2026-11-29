@@ -67,6 +67,9 @@ def main():
             continue
         fn, g = SONS[e["som"]]
         sig = fn() * g * a.nivel_sfx * e.get("ganho", 1.0)  # ganho por evento: o hit da virada fica audível acima dos outros
+        if "cauda" in e:  # revisor 29/11: hit curto que some antes da consoante seguinte. cauda = [início do fade, fim] em s
+            c0, c1 = e["cauda"]; tt = np.arange(len(sig)) / SR
+            sig = (sig * np.clip((c1 - tt) / max(1e-3, c1 - c0), 0, 1)).astype(np.float32)
         s = max(0, int((e["t"] - (0.12 if e["som"] == "whoosh" else 0)) * SR)); f = min(L, s + len(sig))
         if s >= L:  # depois do fim da fala (cartão final): fica para a montagem
             continue

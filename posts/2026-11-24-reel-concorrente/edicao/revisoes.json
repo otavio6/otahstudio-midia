@@ -106,9 +106,12 @@
   },
   {
    "versao": 18,
-   "nota_final": null,
-   "decisao": "em revisão",
-   "mudancas": "pausa de 0,58 s de sala depois de 'posicionamento'; título 'VOCÊ JÁ TEM A RESPOSTA' em 23,14; zoom fixo 1,04 na cena final com ele (tira o LED)"
+   "nota_final": 9,
+   "decisao": "libera",
+   "mudancas": "pausa de 0,58 s de sala depois de 'posicionamento'; título 'VOCÊ JÁ TEM A RESPOSTA' em 23,14; zoom fixo 1,04 na cena final com ele (tira o LED)",
+   "principais": "todos os 9 critérios em 9; ressalvas: ouvir de fone a entrada de 'Manda' (30,25 s); próximos reels: animar a troca de tamanho dos perfis em 13,4 s e testar encode com mais nitidez",
+   "revisor": "agente separado",
+   "data": "2026-11-29"
   }
  ]
 }
