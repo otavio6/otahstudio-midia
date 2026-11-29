@@ -1,0 +1,15 @@
+{
+ "peca": "2026-11-30-reel-agenda-maio",
+ "regra": "revisor separado; libera só com 9+ em todos os critérios (docs/REVISOR.md)",
+ "rodadas": [
+  {
+   "versao": 15,
+   "nota_final": 9,
+   "decisao": "libera",
+   "revisor": "agente separado",
+   "data": "2026-11-29",
+   "principais": "todos os 9 critérios em 9; ressalva: ouvir 28,3–28,6 s (fim de 'proposta', ruído curto de boca do próprio bruto); legenda do post ajustada para 'quando ela comprou'",
+   "antes": "v14 nota 8 (trecho parado no começo, impacto em cima do 't' de 'te', pausa curta antes de 'com uma mensagem', fala em 35,04 s)"
+  }
+ ]
+}

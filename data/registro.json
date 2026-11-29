@@ -655,13 +655,41 @@
   },
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele).",
   "metricool": null,
-  "status": "gravado",
+  "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
   "bruto": {
    "id": "mwzh6ogt20fa32",
    "titulo": "Seu cliente de 6 meses atrás",
    "gravado_em": "2026-11-27"
+  },
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "ficha": {
+   "edicao": {
+    "revisao_final": {
+     "nota": 9,
+     "versao": "v15",
+     "revisor": "agente separado",
+     "data": "2026-11-29"
+    },
+    "duracao_s": 37.5,
+    "gancho": "CLIENTE DE 6 MESES ATRÁS / SUMIU no quadro 0, com o calendário de maio enchendo na fala",
+    "tecnicas": [
+     "calendário MAIO com a lista de quem comprou",
+     "etiqueta SUMIU que troca para VOLTARAM?",
+     "lista com SUMIU e barras de meses fracos",
+     "PROMOÇÃO riscada",
+     "cartão do pico TE ESQUECERAM. com impacto",
+     "lista TEM MOTIVO e botão Mandar mensagem",
+     "mensagem digitada com as palavras dele",
+     "PROMOÇÃO x COM UMA MENSAGEM → CONEXÃO",
+     "cartela final com Seguir"
+    ],
+    "som": "voz mono -14 LUFS, sem trilha, efeitos baixos e um impacto curto na virada",
+    "cta": "Me segue pra mais jeitos de trazer cliente de volta",
+    "variavel_testada": "formato curto (35 s de fala) com virada como único pico"
+   }
   }
  },
  {
