@@ -367,7 +367,7 @@ def main():
             if g and any(re.sub(r"[,.;:!?…]", "", w).lower() in ocultar for w in g["palavras"]):
                 g = None
             if g:
-                pinta_legenda(img, g, t, c.get("legenda_y", H - SAFE["bottom"] - 70))
+                pinta_legenda(img, g, t, c.get("legenda_y", plano.get("legenda_y", H - SAFE["bottom"] - 70)), c.get("legenda_tam", plano.get("legenda_tam", 84)))
         out = (np.clip(img, 0, 1) * 255).astype(np.uint8)
         if so:
             cv2.imwrite(os.path.join(P, f"m_{t:06.2f}.jpg"), cv2.cvtColor(out, cv2.COLOR_RGB2BGR), [cv2.IMWRITE_JPEG_QUALITY, 90])
