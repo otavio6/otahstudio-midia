@@ -1,0 +1,96 @@
+{
+ "peca": "2026-11-24-reel-concorrente",
+ "regra": "revisor separado por rodada (docs/REVISOR.md); libera só com 9+ em todos",
+ "rodadas": [
+  {
+   "versao": 1,
+   "nota_final": 5,
+   "decisao": "refaz",
+   "principais": ""
+  },
+  {
+   "versao": 2,
+   "nota_final": 5,
+   "decisao": "refaz",
+   "principais": ""
+  },
+  {
+   "versao": 3,
+   "nota_final": 7,
+   "decisao": "refaz",
+   "principais": ""
+  },
+  {
+   "versao": 4,
+   "nota_final": 6,
+   "decisao": "refaz",
+   "principais": ""
+  },
+  {
+   "versao": 5,
+   "nota_final": 6,
+   "decisao": "refaz",
+   "principais": ""
+  },
+  {
+   "versao": 6,
+   "nota_final": 7,
+   "decisao": "refaz",
+   "principais": "gancho sem sujeito sem som; loop pessoa/tela preta; legenda 'E' fora do áudio"
+  },
+  {
+   "versao": 7,
+   "nota_final": 7,
+   "decisao": "refaz",
+   "principais": "gancho sem o conflito no quadro 0; boca cortada na tela dividida (corrigido com moldura)"
+  },
+  {
+   "versao": 8,
+   "nota_final": 5,
+   "decisao": "refaz",
+   "principais": "emendas 'pode|Ele', 'desconto', 'lá'; mesmo truque 3 vezes; boca cortada na dividida"
+  },
+  {
+   "versao": 9,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "legenda piscando em 'ENTRA'; 'DECIDE POR ALI' mudando de estilo; rótulos pequenos"
+  },
+  {
+   "versao": 10,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "buraco de legenda; botão cinza; export a 8,7 Mb/s"
+  },
+  {
+   "versao": 11,
+   "nota_final": 5,
+   "decisao": "refaz",
+   "principais": "'você' sem o 'ê' final; legenda sobre título; entrada de 'o cliente'"
+  },
+  {
+   "versao": 12,
+   "nota_final": 5,
+   "decisao": "refaz",
+   "principais": "'O' de 'o cliente' ausente; 'e' dobrado em 'ali e faz'; fim do 'lá'"
+  },
+  {
+   "versao": 13,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "'f' de 'faz' comido; 'antes' curto; resto de 'pode' antes de 'Ele'"
+  },
+  {
+   "versao": 14,
+   "nota_final": 8,
+   "decisao": "refaz",
+   "principais": "áudio 9 e quase tudo 9; legenda encostando no cabelo (composição 8)"
+  },
+  {
+   "versao": 15,
+   "nota_final": 7,
+   "decisao": "refaz",
+   "principais": "murmúrio do 'então' depois de 'posicionamento'; cinza nos desenhos; 'também' sem referência"
+  }
+ ]
+}
