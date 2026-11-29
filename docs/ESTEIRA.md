@@ -192,6 +192,7 @@ Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo
   - contraste legível;
   - nada sobreposto ou cortado;
   - acentos certos.
+- **Foto (desde 29/11):** como escolher, tratar e compor foto no padrão da marca em `docs/FOTO.md` (análise da Walks).
 - **Imagem nos vazios:** quando um slide de miolo tiver espaço vazio grande, coloque uma imagem que reforce a ideia do slide. O motor aceita o campo `photo` (data URI), com bordas arredondadas.
   - A capa não leva imagem, salvo se a ideia pedir.
   - **Post sobre marca, caso ou notícia real: a capa leva o objeto reconhecível** (Otávio, 28/11, post da Nivea com 20 views em 2 h). Exemplos: a latinha azul, a fachada, o produto. O olho para no que reconhece, e o reconhecimento já cria o vínculo antes da leitura. O título grande fala do caso ("A Nivea tem 500 produtos e abriu uma loja pra vender só este."), não da tese abstrata. A lição vai para o slide seguinte ou para a legenda. Formato preferido: carrossel caso → virada → lição, não estático.

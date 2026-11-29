@@ -6,6 +6,7 @@ Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia revers
 
 | Data | Molde (estrutura com tempo) | Mecanismo | Base (vídeos de fora e medidas) | Nossos testes (reel → resultado) | Status |
 |---|---|---|---|---|---|
+| 2026-11-29 | Reel "post do X": moldura de post com texto em 3 tempos (tese contraintuitiva + caso de marca + loop aberto) e o vídeo embaixo | curiosidade + caso público | @walksbr, Prada (print enviado pelo Otávio; 44,1 mi de visualizações mostradas no próprio print, não conferidas) | — | testar |
 
 ## Nossa linha de base (medida com engine/olheiro/desmontar.py)
 
