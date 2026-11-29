@@ -1,0 +1,25 @@
+{
+ "potencia": {
+  "nota": 7.75,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   8.33,
+   8.75,
+   8.75
+  ],
+  "final": 8.75,
+  "aprovada": true
+ },
+ "qualidade": {
+  "rodadas": [
+   6.81,
+   8.31,
+   8.38
+  ],
+  "final": 8.38,
+  "aprovada": false,
+  "obs": "3 rodadas (máximo); melhor versão; contorno da pílula do slide 6 corrigido depois da 3ª rodada, sem nova nota"
+ }
+}

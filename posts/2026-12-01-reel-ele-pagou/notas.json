@@ -1,0 +1,17 @@
+{
+ "potencia": {
+  "nota": 8.17,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   7.67,
+   8.4,
+   8.6
+  ],
+  "final": 8.6,
+  "aprovada": true,
+  "legenda": 8.56
+ },
+ "qualidade": null
+}

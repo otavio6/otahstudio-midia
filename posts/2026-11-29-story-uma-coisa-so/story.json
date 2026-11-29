@@ -1,0 +1,80 @@
+{
+ "id": "2026-11-29-story-uma-coisa-so",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 620,
+   "label": "Domingo, grupo da família",
+   "pics": [
+    {
+     "src": "pergunta.png",
+     "x": 80,
+     "y": 720,
+     "w": 920,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/055"
+   ]
+  },
+  {
+   "theme": "light",
+   "top": 600,
+   "size": 120,
+   "title": "Uma coisa só.",
+   "pics": [
+    {
+     "src": "lista.png",
+     "x": 80,
+     "y": 910,
+     "w": 920,
+     "h": 340
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/055"
+   ]
+  },
+  {
+   "theme": "dark",
+   "top": 560,
+   "size": 104,
+   "title": "Faz de tudo\num pouco?\n||Seu nome quase\nnunca aparece aí.",
+   "pics": [
+    {
+     "src": "tags.png",
+     "x": 80,
+     "y": 1110,
+     "w": 920,
+     "h": 200
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/055"
+   ]
+  },
+  {
+   "theme": "light",
+   "top": 560,
+   "size": 76,
+   "title": "Post novo\nno feed.\n||Toca no meu nome\naqui em cima.",
+   "pics": [
+    {
+     "src": "mini.png",
+     "x": 300,
+     "y": 960,
+     "w": 900,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/055"
+   ]
+  }
+ ]
+}

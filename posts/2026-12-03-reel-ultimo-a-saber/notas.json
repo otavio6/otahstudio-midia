@@ -1,0 +1,19 @@
+{
+ "potencia": {
+  "nota": 8.08,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   7.6,
+   8.47,
+   8.53
+  ],
+  "final": 8.53,
+  "aprovada": true,
+  "condicao": "Otávio confirmar que 'vejo muito isso' é verdade",
+  "legenda": 8.56,
+  "legenda_obs": "prova 7; troca do revisor aplicada sem nova nota"
+ },
+ "qualidade": null
+}

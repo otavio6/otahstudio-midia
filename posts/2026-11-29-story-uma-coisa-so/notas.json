@@ -1,0 +1,23 @@
+{
+ "potencia": null,
+ "copy": {
+  "rodadas": [
+   8.0,
+   8.23,
+   8.46
+  ],
+  "final": 8.46,
+  "aprovada": false,
+  "obs": "3 rodadas (máximo); melhor versão"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.67,
+   8.0,
+   8.33
+  ],
+  "final": 8.33,
+  "aprovada": false,
+  "obs": "3 rodadas (máximo); melhor versão; hora cortada na tela 4 corrigida depois, sem nova nota"
+ }
+}
