@@ -2006,5 +2006,75 @@
   "permalink": null,
   "versao": 1,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-04-escada-do-post",
+  "data": "2026-12-01",
+  "horario": "12:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 04 · Escada do post",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Posta e ninguém te chama? Falta degrau.",
+  "roteiro": {
+   "tela": "SÓ O SERVIÇO NÃO TRAZ CLIENTE",
+   "fala": [
+    "Posta e ninguém te chama? Falta degrau.",
+    "Se você posta só o serviço, quase ninguém para.",
+    "Se junta o caso de um cliente, tipo \"ele chegou achando que ia ser caro\", a pessoa se vê ali.",
+    "E se ainda aparece você fazendo, aí ela pensa em te chamar.",
+    "Então, no próximo post, junta os três degraus. Me segue que eu falo muito de Instagram pra quem tem negócio."
+   ],
+   "cena": "Começa com a parede vazia e os três post-its na mão, escritos SERVIÇO, CASO, VOCÊ FAZENDO. A cada degrau ele cola um acima do outro; no fim aponta para o de cima.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-08-nome-do-perfil-na-busca",
+  "data": "2026-12-01",
+  "horario": "18:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 08 · Nome do perfil na busca",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "No nome do seu perfil tá só o seu nome? Quem procura o que você faz tem mais dificuldade de te achar.",
+  "roteiro": {
+   "tela": "SEU NOME DO PERFIL ESTÁ ERRADO",
+   "fala": [
+    "No nome do seu perfil tá só o seu nome? Quem procura o que você faz tem mais dificuldade de te achar.",
+    "Esse campo aparece na busca do Instagram.",
+    "Muda pra nome e o que você faz, tipo Ana Souza, Contabilidade.",
+    "Aí quem digita contabilidade na busca tem mais chance de cair em você.",
+    "Salva e troca o seu hoje."
+   ],
+   "cena": "Sentado na mesa de um café ou padaria, celular na mão abrindo a edição do perfil (tela sem aparecer). Na fala 3, digita e depois olha para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
