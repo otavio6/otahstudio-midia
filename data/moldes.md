@@ -6,6 +6,7 @@ Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia revers
 
 | Data | Molde (estrutura com tempo) | Mecanismo | Base (vídeos de fora e medidas) | Nossos testes (reel → resultado) | Status |
 |---|---|---|---|---|---|
+| 2026-11-29 | Reel de Teste curto: frase do gancho na tela no quadro 0 + 5 a 15 s falados (gancho → desenvolvimento → conclusão → CTA), cena que combina com a frase | identificação (dor, desejo ou crença) + volume | reel enviado pelo Otávio sobre Reels de Teste (relato do autor: 80 testes, 12 viralizaram; números não conferidos) | 10 roteiros para 01/12 | testar |
 | 2026-11-29 | Reel "post do X": moldura de post com texto em 3 tempos (tese contraintuitiva + caso de marca + loop aberto) e o vídeo embaixo | curiosidade + caso público | @walksbr, Prada (print enviado pelo Otávio; 44,1 mi de visualizações mostradas no próprio print, não conferidas) | — | testar |
 
 ## Nossa linha de base (medida com engine/olheiro/desmontar.py)

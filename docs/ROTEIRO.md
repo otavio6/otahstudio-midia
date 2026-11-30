@@ -91,6 +91,18 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 - mais de 35 s;
 - o mesmo argumento de outro reel dos 14 dias anteriores.
 
+## Reels de Teste em volume (pedido do Otávio, 29/11)
+
+Linha separada do reel do feed, só para quem não segue (Trial Reel, `"trial": true` no registro). O objetivo é testar muitas frases e contextos para achar os vencedores, que depois viram reel do feed com edição completa.
+
+- **Formato:** 5 a 15 s falados para a câmera, gravados no celular. Frase do gancho na tela no quadro 0. Mesmo curto, tem começo, meio e fim: gancho → desenvolvimento → conclusão → CTA curto.
+- **Gancho:** pega uma dor, um desejo ou uma crença do dono de negócio, para quem nunca viu o Otávio entender e mandar para alguém.
+- **Cena combina com a frase:** cada roteiro diz onde gravar e o que ele faz (celular no sofá, mesa de reunião, fechando o notebook). Os lugares variam entre os testes do dia.
+- **Volume:** até 10 por dia, espalhados (um a cada 1h30, das 8h às 21h30). O Otávio grava com um dia de antecedência e sobe cada vídeo no painel com o título do roteiro. A esteira edita no mesmo dia e ele aprova os do dia seguinte em lote.
+- **Edição leve:** corte dos respiros, gancho na tela, legenda e cor do look. Sem cenas em motion. Revisão em lote por revisor separado (legível, marca, frase com sentido, sem palavra cortada, sem direito autoral). Os 9 critérios completos ficam para o feed.
+- **Medir:** alcance fora da base, retenção, compartilhamentos e seguidores de cada teste. Vencedor: repete o formato, troca a frase ou o contexto e entra num novo ciclo. Registrar em `data/ganchos.md`.
+- **Título:** `Teste NN · assunto` para o bruto casar com o roteiro.
+
 ## Edição para a emoção (o editor lê o roteiro com as batidas)
 
 O roteiro marca as batidas em `registro.json` → `roteiro.batidas` (tempo aproximado de cada uma). O editor monta o **mapa de emoção** antes do storyboard:
