@@ -1980,17 +1980,17 @@
   "trial": true,
   "titulo": "Teste 06 · Vive de indicação",
   "tema": "Reel de Teste (só para quem não segue)",
-  "gancho": "Se quase todo cliente seu chega por indicação, você depende da memória dos outros.",
+  "gancho": "Vive de indicação? Então você depende da memória do cliente.",
   "roteiro": {
-   "tela": "INDICAÇÃO DEPENDE DA MEMÓRIA DO CLIENTE",
+   "tela": "UM MÊS CHEIO, OUTRO VAZIO?",
    "fala": [
-    "Se quase todo cliente seu chega por indicação, você depende da memória dos outros.",
-    "Indicação acontece quando o cliente lembra de você na hora que alguém pergunta.",
-    "Então lembra ele. Depois de cada atendimento, manda: \"se alguém te perguntar quem resolve isso, pode passar meu contato, tá?\"",
-    "Aí ele sabe exatamente quando lembrar de você.",
+    "Vive de indicação? Então você depende da memória do cliente.",
+    "E fica esperando ele lembrar de você.",
+    "Pede. No fim de um atendimento que deu certo, pergunta: \"quem você conhece que também precisa disso? Me passa o contato, que eu falo que foi você que indicou.\"",
+    "Você sai com um nome na mão, e quem escolhe a hora de chamar é você.",
     "Manda pra quem vive de indicação."
    ],
-   "cena": "Despedindo-se de alguém na porta (pode ser só o gesto, sem mostrar a pessoa), depois pega o celular e digita a mensagem. Na conclusão, olha para a câmera.",
+   "cena": "Na porta, terminando um atendimento (só o gesto de despedida, sem mostrar a pessoa). Na frase pronta, fala como se perguntasse ao cliente ali; na conclusão, olha para a câmera.",
    "tipo": "teste",
    "duracao": "5 a 15 s"
   },
@@ -2004,7 +2004,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  },
  {
