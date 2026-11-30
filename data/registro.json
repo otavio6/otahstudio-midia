@@ -1443,5 +1443,179 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota."
+ },
+ {
+  "id": "2026-12-01-teste-02-mandou-so-o-preco-no-direct",
+  "data": "2026-12-01",
+  "horario": "09:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 02 · Mandou só o preço no direct",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "O cliente pergunta o preço, você manda só o número e ele some.",
+  "roteiro": {
+   "tela": "MANDOU SÓ O PREÇO NO DIRECT?",
+   "fala": [
+    "O cliente pergunta o preço, você manda só o número e ele some.",
+    "Cara, ele ficou com um valor e nenhum motivo pra pagar.",
+    "Antes do número, conta rapidinho o que está incluso.",
+    "Aí o preço chega com o motivo junto.",
+    "Salva pra lembrar na próxima."
+   ],
+   "cena": "Digitando no celular como quem responde um direct, de pé no balcão ou na mesa.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-05-te-indicariam-pra-que",
+  "data": "2026-12-01",
+  "horario": "14:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 05 · Te indicariam pra quê?",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Se alguém fosse te indicar, ia dizer que você é bom em quê?",
+  "roteiro": {
+   "tela": "TE INDICARIAM PRA QUÊ?",
+   "fala": [
+    "Se alguém fosse te indicar, ia dizer que você é bom em quê?",
+    "(1 segundo calado, olhando a câmera)",
+    "Se você demorou pra responder, o seu cliente também não sabe.",
+    "E aí fica difícil ele te indicar. Escolhe uma coisa pra ser lembrado.",
+    "Comenta aqui a sua."
+   ],
+   "cena": "Sentado, celular apoiado na mesa. Faz a pergunta e fica 1 s calado olhando a lente, como quem espera a resposta. Na frase seguinte, aponta para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-06-ja-foi-cliente-da-sua-empresa",
+  "data": "2026-12-01",
+  "horario": "15:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 06 · Já foi cliente da sua empresa?",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Você já mandou mensagem pra sua própria empresa como se fosse cliente?",
+  "roteiro": {
+   "tela": "JÁ FOI CLIENTE DA SUA EMPRESA?",
+   "fala": [
+    "Você já mandou mensagem pra sua própria empresa como se fosse cliente?",
+    "Faz isso hoje, de outro número. Vê quanto tempo demora e o que te respondem.",
+    "Aí você sente na pele o que o seu cliente sente.",
+    "Me conta aqui o que aconteceu."
+   ],
+   "cena": "No computador com o WhatsApp Web aberto (tela sem aparecer). Digita, para e fica esperando. Na frase \"aí você sente na pele\", vira a cadeira para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-08-pediu-desconto-e-voce-deu",
+  "data": "2026-12-01",
+  "horario": "18:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 08 · Pediu desconto e você deu",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "O cliente pediu desconto e você deu?",
+  "roteiro": {
+   "tela": "PEDIU DESCONTO E VOCÊ DEU?",
+   "fala": [
+    "O cliente pediu desconto e você deu?",
+    "Pode apostar que na próxima ele pede de novo.",
+    "Em vez de baixar, inclui um retorno ou um horário melhor.",
+    "Aí o preço fica e ele sai sentindo que ganhou.",
+    "Manda pra aquele amigo que sempre cede."
+   ],
+   "cena": "Sentado, lendo uma mensagem no celular (tela sem aparecer). Solta um \"hum\" e olha para a câmera na primeira frase.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-10-nao-sabe-o-que-postar",
+  "data": "2026-12-01",
+  "horario": "21:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 10 · Não sabe o que postar",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Não sabe o que postar? Abre o seu direct.",
+  "roteiro": {
+   "tela": "SEU DIRECT JÁ TEM SEUS POSTS",
+   "fala": [
+    "Não sabe o que postar? Abre o seu direct.",
+    "A pergunta que o cliente mais te faz já é um post.",
+    "Anota as próximas cinco e responde uma por vídeo.",
+    "Pronto, cinco posts que alguém já te pediu.",
+    "Me conta aqui qual mais chega pra você."
+   ],
+   "cena": "Anotando num bloco de notas ou caderno na mesa, com o celular do lado.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
