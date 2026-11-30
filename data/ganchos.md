@@ -12,3 +12,24 @@ Atualizado pela análise noturna (desempenho dos nossos reels) e pelo olheiro (v
 | 2026-11-29 | Frase contraintuitiva + inversão de 1 palavra logo depois ("…Backwards." / "…Your tone is.") | afirmação contraintuitiva | marca e posicionamento / atendimento como marca | olheiro: @leilahormozi DgELT-hHIey (14.026 curtidas, fator 109 com base baixa), @garyvee DgKqwcdA6o3 (103.003, fator 6,5), @thechrisdo DfLEY_wySrr (6.599, fator 4,5); views indisponíveis; lido só na legenda | assistir na segunda | testar |
 | 2026-11-29 | Provocação pública virada em cena ("me marcaram perguntando se…" → "Não sou. E nem quero ser.") | cena | erro de dono | olheiro: @thiagoreis DgNM0w-pdQt (1.542 curtidas, 290 comentários, fator 6,3); lido só na legenda | assistir na segunda | testar |
 | 2026-11-29 | Título CONCORRENTE / PIOR QUE VOCÊ / MAIS CARO no quadro 0 + fala "Tem concorrente pior que você cobrando mais caro" | afirmação contraintuitiva | preço e valor | nosso reel 2026-11-24-reel-concorrente | parcial 5 h: alcance 49, tempo médio 5,3 s (14,4%), pulo ainda sem dado; 48 h em 01/12 | testar |
+
+## Os 10 mecanismos de gancho (curso que o Otávio comprou, 30/11)
+
+Lista completa com os 200 ganchos prontos, só para uso interno: `otahstudio-brutos/cursos/afonso-molina/200-ganchos.pdf` (bônus do Perfil 100K). Aqui fica o resumo com as nossas palavras e como adaptamos.
+
+| Mecanismo | Por que prende | Quando usar no nosso perfil |
+|---|---|---|
+| Quebra de crença | a pessoa acredita numa coisa e ouve o contrário logo de cara | conselho repetido no mercado que o Otávio sabe que está errado (desconto, seguidor, postar mais) |
+| Curiosidade retida | existe uma informação e ela não é entregue na hora | quando o vídeo tem um insight no meio ou no fim |
+| Prova com número específico | número exato parece verificável | só com caso real e número real (nunca inventado) |
+| Erro e advertência | medo de estar cometendo um erro caro sem saber | o mais forte para quem já tenta e não vê resultado |
+| Confissão | quem admite um erro ganha confiança | conteúdo pessoal da semana, com história verdadeira do Otávio |
+| Identificação direta | a pessoa se reconhece e o vídeo filtra o público | "pra quem tem consultório, escritório ou loja…" |
+| Inimigo comum | público e criador do mesmo lado contra algo | com moderação, para não virar reclamação |
+| Urgência e comando | uma ordem tira a pessoa do modo automático | vídeos curtos e stories ("abre o seu perfil agora") |
+| Transformação | a pessoa se projeta no "depois" | caso real de cliente, com autorização |
+| Pergunta e provocação | pergunta desconfortável o cérebro responde sozinho | posicionamento e comentário (falada; escrita na tela já perdeu 73% aqui) |
+
+**Regras do material que valem para nós:** só usar o que for verdade no caso do Otávio; o gancho é a primeira coisa que sai da boca, olhando para a câmera, sem "oi gente"; o gancho que funcionou pode voltar meses depois em outro vídeo.
+**Adaptação obrigatória:** os ganchos do material passam pela seção 7 do `docs/COPY.md` antes de entrar. Vários usam "não é X, é Y", que é proibido aqui: reescreva no jeito do Otávio.
+**Ganchos de cena (25 no material):** cenas com equipe e ambiente de trabalho, com a mensagem do negócio entrando no meio ou no fim. Servem para a clínica, a recepção e os clientes da OTAHSTUDIO.
