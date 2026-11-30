@@ -105,6 +105,19 @@ Material completo, só para uso interno, no repositório privado: `otahstudio-br
 - A promessa da chamada tem que ser verdadeira (não dizer "todo dia" se não for todo dia).
 - Medir visitas ao perfil e seguidores de cada teste para ver que chamada funciona.
 
+### Fala da coisa, prova com o que ele vive (modelo do Otávio, 30/11)
+O assunto é sempre geral (marketing, vendas, branding, para qualquer negócio). O exemplo é dele: "eu trabalho com clínica, hospital, grupo de saúde, e nesse caso a gente fez isso". O exemplo prova; ele não vira o público. Nunca "você, dono de clínica".
+
+Ordem do roteiro-modelo que ele ditou:
+1. **Gancho geral** que mexe no bolso ("será que você sabe quanto de venda está perdendo no seu negócio?").
+2. **Ação na hora**: o que abrir e olhar agora (o WhatsApp, quem perguntou preço e sumiu).
+3. **Prova vivida**: o caso real dele, com o número que ele contou ("numa clínica de cirurgia plástica que eu atendo, só esse movimento gerou 13 vendas de cirurgia no mês"). Só número que o Otávio passou; nunca inventar; sem nome do cliente a não ser os autorizados.
+4. **Princípio**: a lição em uma frase ("você foca tanto em marketing e lead que esquece o arroz com feijão").
+5. **Passo com frase pronta**: a mensagem para copiar ("Oi, fulano, tudo bem? Vi que você…").
+6. **Chamada**: comentar no que deu + seguir para mais vídeos assim.
+
+Para isso, o roteirista precisa do **banco de casos reais** do Otávio em `data/casos.md` (o que foi feito, o resultado, o que pode ser dito). Sem caso real, o roteiro usa o passo e o princípio sem prova, e nunca inventa uma.
+
 ### Perfil antes de crescer (checklist do curso)
 Antes de mandar gente nova para o perfil, ele não pode espantar quem chega: foto com o rosto grande e luz boa; bio em 3 linhas (o que a pessoa ganha, a prova, o próximo passo); link direto ou com no máximo 3 botões; destaques "quem sou · resultados · serviços" com capas no mesmo padrão; 2 posts fixados (apresentação + o vídeo de maior alcance); nome do perfil com nome + segmento (é campo de busca); seguindo enxuto.
 
