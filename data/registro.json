@@ -974,7 +974,7 @@
   "data": "2026-12-09",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: se você sumir uma semana, o que trava?",
   "tema": "Seguidor · a empresa que depende do dono (férias de fim de ano): o teste das perguntas da semana",
   "fonte": null,
@@ -987,16 +987,15 @@
    "Vai passar as férias respondendo funcionário de novo?"
   ],
   "roteiro": {
-   "tela": "SE VOCÊ SUMIR UMA SEMANA, O QUE TRAVA?",
+   "tela": "FÉRIAS NA PISCINA, CELULAR NA MÃO",
    "fala": [
-    "Se você sumir uma semana, o que trava na sua empresa?",
-    "Tô perguntando porque o fim de ano tá chegando, e eu conheço muito dono que passa as férias respondendo funcionário na beira da piscina.",
-    "Eu me chamo Otávio, cuido da operação e do marketing de um grupo de saúde, e uma das primeiras coisas que eu olho é o que só o dono sabe fazer.",
-    "Quer fazer um teste rapidinho? Pega o celular e anota tudo que te perguntaram essa semana. Preço, desconto, aquele cliente difícil.",
-    "E aí, ó: tudo nessa lista que só você sabe responder tá segurando a empresa. Ela anda na velocidade que você aguenta.",
-    "E não precisa resolver tudo de uma vez, não. Escolhe uma coisa e escreve como você faz, tipo uma receita, pra outra pessoa fazer igual.",
+    "Se você sumir uma semana, o que trava?",
+    "Fim de ano chegando, e muito dono que eu conheço passa as férias respondendo funcionário na piscina.",
+    "Anota tudo que te perguntaram essa semana. Preço, desconto, aquele cliente difícil.",
+    "O que só você sabe responder tá segurando as suas vendas. Elas andam na velocidade que você aguenta.",
+    "Escolhe uma dessas perguntas e escreve o passo a passo pra outra pessoa fazer.",
     "Uma por mês. No outro fim de ano, são doze coisas que já não dependem de você.",
-    "Me segue aqui que eu vou te mostrando como tirar a empresa das suas costas."
+    "Salva e escreve a primeira ainda hoje."
    ],
    "tipo": "seguidor"
   },
@@ -1006,7 +1005,7 @@
    "copy": 8.5,
    "qualidade": null
   },
-  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida).",
+  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\".",
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
@@ -1155,10 +1154,10 @@
   "data": "2026-12-04",
   "horario": "10:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: propaganda de Natal pra quem odeia o Natal",
   "tema": "Seguidor · falar com quem resiste à sua categoria (gancho: campanha de Natal 2026 da Coca-Cola)",
-  "fonte": "https://marcaspelomundo.com.br/anunciantes/coca-cola-brinca-com-quem-odeia-o-natal-em-campanha-que-celebra-os-encontros-de-fim-de-ano/",
+  "fonte": "https://propmark.com.br/anunciantes/coca-cola-lanca-campanha-de-natal-2026-com-foco-em-conexao-e-convivencia/ ; https://marcaspelomundo.com.br/anunciantes/coca-cola-brinca-com-quem-odeia-o-natal-em-campanha-que-celebra-os-encontros-de-fim-de-ano/",
   "angulo": "crença errada",
   "metodo": "AIDA",
   "pensamento": "Eu falo com quem já gosta do que eu faço.",
@@ -1168,15 +1167,15 @@
    "Tem gente que precisa de você e morre de medo de você."
   ],
   "roteiro": {
-   "tela": "A COCA-COLA FEZ PROPAGANDA DE NATAL PRA QUEM ODEIA O NATAL",
+   "tela": "COCA-COLA PROVOCOU QUEM ODEIA NATAL",
    "fala": [
-    "A marca que todo mundo liga ao Natal fez a campanha desse ano brincando com quem odeia o Natal.",
-    "Pensa comigo. Ela podia ter feito mais uma propaganda pra quem já ama essa época. E foi brincar justo com quem torce o nariz. E você, fala com quem no seu Instagram?",
-    "Aposto que com quem já gosta do que você vende.",
-    "Só que tem um monte de gente que precisa de você e tem um pé atrás. Tipo quem tem pavor de dentista, ou quem acha que contador é só mais um custo.",
-    "E é raro ver alguém fazendo um post pensando nessa pessoa.",
-    "Faz assim, ó. Pega a desculpa que você mais escuta pra pessoa não vir, tipo \"contador é só mais um custo\". E abre o post com ela: se você acha que contador é só mais um custo, esse aqui é pra você. Sem dar bronca e sem rir da pessoa.",
-    "Me segue aqui que eu vou trazendo jeitos de conversar com quem ainda não te escolheu."
+    "Logo a Coca-Cola foi mexer com quem diz que não aguenta o Natal.",
+    "A campanha admite o estresse da data e depois fala de estar junto.",
+    "E você? Aposto que só posta pra quem já gosta de você.",
+    "Só que tem gente que torce o nariz. Tipo quem tem pavor de dentista: passa reto pelo post da clínica.",
+    "Abre o post com a frase dele: \"Tem pavor de dentista? Esse é pra você.\"",
+    "Quem torce o nariz escuta quando se sente entendido.",
+    "Manda pra quem só posta pros clientes de sempre."
    ],
    "gravacao": "Não mostrar logo nem peça da campanha da Coca-Cola na tela; só falar.",
    "tipo": "seguidor"
@@ -1191,7 +1190,7 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Notícia de 11/11: o revisor pediu que vá ao ar até 04/12.",
+  "obs": "Notícia de 11/11: o revisor pediu que vá ao ar até 04/12. | 30/11: v2 com as regras novas; revisor independente deu 8.",
   "objeto_gancho": "Gravar o gancho segurando uma Coca-Cola da edição de Natal (lata ou garrafa comprada no mercado), visível no quadro 0. Na tela, depois: print da matéria (Marcas pelo Mundo) com a fonte. Não usar trecho do filme da campanha (risco de bloqueio por direito autoral da marca)."
  },
  {
@@ -2137,10 +2136,10 @@
   "data": "2026-12-07",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: promover o melhor vendedor",
   "tema": "Seguidor · vendas/equipe: promover o melhor vendedor a gerente pode piorar as vendas da equipe (estudo com 214 empresas)",
-  "fonte": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly",
+  "fonte": "https://www.nber.org/papers/w24343 (Benson, Li e Shue, 2018); resumo: https://www.weforum.org/stories/2018/06/he-peter-principle-isnt-just-real-its-costly/",
   "angulo": "crença errada",
   "metodo": "Hook-Story-Lesson",
   "pensamento": "Meu melhor vendedor merece virar gerente.",
@@ -2150,28 +2149,19 @@
    "Quem é o seu melhor vendedor hoje? Agora pensa nele de gerente."
   ],
   "roteiro": {
-   "tela": "PROMOVER O MELHOR VENDEDOR CUSTA VENDAS",
+   "tela": "VIROU GERENTE. A EQUIPE CAIU.",
    "fala": [
     "Promover o seu melhor vendedor pode deixar a sua equipe vendendo menos.",
+    "Ele bate toda meta, você promove. Na outra semana ele tá apartando briga.",
     "Uma pesquisa olhou vendedores de 214 empresas.",
     "Quanto mais o cara vendia antes da promoção, pior a equipe dele vendia depois.",
     "E os que vendiam menos? A equipe deles melhorou.",
-    "Pra mim, é que ele vira gerente e passa o dia apartando briga.",
     "Vender e cuidar de gente são trabalhos diferentes.",
-    "Antes de promover, pergunta, ó: você quer passar o dia resolvendo problema dos outros?",
-    "Se não, aumenta a comissão e deixa ele vendendo.",
+    "Antes de promover, pergunta: quem aqui você já ensinou a vender?",
+    "Se ninguém, aumenta a comissão e deixa ele vendendo.",
     "Manda pro seu sócio antes da próxima promoção."
    ],
    "tipo": "seguidor",
-   "batidas": {
-    "gancho": "0–3 s (fala 1)",
-    "tensao": "3–12 s (falas 2–3: o dado)",
-    "virada": "12–15 s (fala 4)",
-    "cena": "15–19 s (fala 5)",
-    "principio": "19–22 s (fala 6)",
-    "passo": "22–30 s (falas 7–8)",
-    "chamada": "30–32 s (fala 9)"
-   },
    "gravacao": "Gravar os 3 ganchos. Mostrar na tela '214 empresas · NBER, 2018' nas falas 2 a 4."
   },
   "edicao": {
@@ -2188,6 +2178,6 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir."
+  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8."
  }
 ]
