@@ -2076,5 +2076,40 @@
   "permalink": null,
   "versao": 1,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-02-vou-pensar",
+  "data": "2026-12-01",
+  "horario": "09:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 02 · Vou pensar",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Quando o cliente diz \"vou pensar\", muitas vezes ele vai decidir com outra pessoa.",
+  "roteiro": {
+   "tela": "\"VOU PENSAR\" TEM OUTRA PESSOA DECIDINDO",
+   "fala": [
+    "Quando o cliente diz \"vou pensar\", muitas vezes ele vai decidir com outra pessoa.",
+    "O sócio, a família. E quem decide é justo quem não ouviu você explicar.",
+    "Responde assim: \"claro! Quer que eu te mande um resumo de três linhas pra você mostrar pra quem vai decidir junto?\"",
+    "Aí quem decide fica sabendo o que você explicou, e não só o preço.",
+    "Manda pra quem ouve \"vou pensar\" toda semana."
+   ],
+   "cena": "De pé no escritório ou na loja, acabou de desligar uma ligação e baixa o telefone no quadro 0; fala direto para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
