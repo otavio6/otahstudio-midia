@@ -1757,5 +1757,40 @@
   "permalink": null,
   "versao": 5,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-04-cliente-que-sumiu-ha-6-meses",
+  "data": "2026-12-01",
+  "horario": "12:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 04 · Cliente que sumiu há 6 meses",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Mês fraco? Antes da promoção, olha quem comprou em maio e sumiu.",
+  "roteiro": {
+   "tela": "MÊS FRACO? QUEM COMPROU EM MAIO?",
+   "fala": [
+    "Mês fraco? Antes da promoção, olha quem comprou em maio e sumiu.",
+    "Ela já te conhece, só faz tempo.",
+    "Pergunta, \"Oi, Ana, como ficou o que você levou?\"",
+    "Pronto, ela lembra de você sem você baixar o preço.",
+    "Me segue pra mais mensagens assim."
+   ],
+   "cena": "Encostado na porta, rolando a lista de contatos no celular (tela sem aparecer) e parando num nome.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 7,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
