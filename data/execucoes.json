@@ -346,10 +346,21 @@
       "id": "criacao-2026-11-30T06:49",
       "tarefa": "criacao",
       "inicio": "2026-11-30T06:49:17-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-11-30T07:15:09-03:00",
+      "resumo": "Dia fraco (1 de 7 ideias passou na potência, 8,0): story de hoje 17h (copy 8,15, arte 7,17) e roteiro do reel de 07/12 sobre promover o melhor vendedor (copy 7,66) enviados como melhor versão após 3 rodadas; nenhuma peça de feed nova; 08/12 sem reel; esperando o ok do Otávio. 0 comentários, 0 leads, sem decisões novas no painel.",
+      "etapas": {
+        "ideias": 7,
+        "aprovadas_potencia": 1,
+        "pecas": 0,
+        "stories": 1,
+        "reels": 1,
+        "rascunhos": 1,
+        "aprovadas_copy": 0,
+        "aprovadas_qualidade": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0
+      }
     }
   ]
 }
