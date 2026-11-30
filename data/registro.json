@@ -2111,5 +2111,98 @@
   "permalink": null,
   "versao": 1,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-11-30-story-ela-comprou-em-maio",
+  "data": "2026-11-30",
+  "horario": "17:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "titulo": "Story: ela comprou em maio",
+  "tema": "Quem comprou há 6 meses e nunca mais ouviu falar de você; chamada para o reel das 10h",
+  "fonte": "chamada para 2026-11-30-reel-agenda-maio (sem fonte externa)",
+  "angulo": "controle",
+  "metodo": "Hook-Story-Lesson",
+  "pensamento": "Vivo de indicação e um mês é cheio, o outro é vazio.",
+  "gancho": "Ela comprou em maio. Nunca mais ouviu falar de você.",
+  "ganchos_reserva": [
+   "Ela comprou de você em maio. De lá pra cá, nenhuma mensagem sua.",
+   "No mês fraco, você pensa em promoção. E esquece dela."
+  ],
+  "assinatura": "story: lista-conversas-1-parada-14/05-azul-claro | titulo-topo+faixa-meses-1-aceso-lima-escuro | card-capa-reel-inclinado-vazando+cta-grande-claro",
+  "notas": {
+   "potencia": null,
+   "copy": 8.15,
+   "qualidade": 7.17
+  },
+  "metricool": {
+   "id": 0,
+   "uuid": "",
+   "horario": "2026-11-30T17:00:00"
+  },
+  "status": "rascunho",
+  "chama": "2026-11-30-reel-agenda-maio",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,46 → 8,42 → 8,15) e 3 de arte (7,56 → 7,61 → 7,17; novidade do layout 4). 'Meu último reel' só vale se o reel das 10h sair."
+ },
+ {
+  "id": "2026-12-07-reel-vendedor-gerente",
+  "data": "2026-12-07",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: promover o melhor vendedor",
+  "tema": "Seguidor · vendas/equipe: promover o melhor vendedor a gerente pode piorar as vendas da equipe (estudo com 214 empresas)",
+  "fonte": "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly",
+  "angulo": "crença errada",
+  "metodo": "Hook-Story-Lesson",
+  "pensamento": "Meu melhor vendedor merece virar gerente.",
+  "gancho": "Promover o seu melhor vendedor pode deixar a sua equipe vendendo menos.",
+  "ganchos_reserva": [
+   "Uma pesquisa com 214 empresas mostrou que promover o melhor vendedor piora as vendas da equipe.",
+   "Quem é o seu melhor vendedor hoje? Agora pensa nele de gerente."
+  ],
+  "roteiro": {
+   "tela": "PROMOVER O MELHOR VENDEDOR CUSTA VENDAS",
+   "fala": [
+    "Promover o seu melhor vendedor pode deixar a sua equipe vendendo menos.",
+    "Uma pesquisa olhou vendedores de 214 empresas.",
+    "Quanto mais o cara vendia antes da promoção, pior a equipe dele vendia depois.",
+    "E os que vendiam menos? A equipe deles melhorou.",
+    "Pra mim, é que ele vira gerente e passa o dia apartando briga.",
+    "Vender e cuidar de gente são trabalhos diferentes.",
+    "Antes de promover, pergunta, ó: você quer passar o dia resolvendo problema dos outros?",
+    "Se não, aumenta a comissão e deixa ele vendendo.",
+    "Manda pro seu sócio antes da próxima promoção."
+   ],
+   "tipo": "seguidor",
+   "batidas": {
+    "gancho": "0–3 s (fala 1)",
+    "tensao": "3–12 s (falas 2–3: o dado)",
+    "virada": "12–15 s (fala 4)",
+    "cena": "15–19 s (fala 5)",
+    "principio": "19–22 s (fala 6)",
+    "passo": "22–30 s (falas 7–8)",
+    "chamada": "30–32 s (fala 9)"
+   },
+   "gravacao": "Gravar os 3 ganchos. Mostrar na tela '214 empresas · NBER, 2018' nas falas 2 a 4."
+  },
+  "edicao": {
+   "gancho_tipo": "afirmação contraintuitiva",
+   "molde": "M6 (tese dita e escrita no quadro 0, sem vivência)"
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": 8.0,
+   "copy": 7.66,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir."
  }
 ]

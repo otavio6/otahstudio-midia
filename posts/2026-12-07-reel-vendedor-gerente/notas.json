@@ -1,0 +1,42 @@
+{
+ "potencia": {
+  "nota": 8.0,
+  "revisor": "agente separado",
+  "criterios": {
+   "relevancia": 9,
+   "timing": 7,
+   "ponte": 9,
+   "compartilhamento": 8,
+   "angulo_novo": 5,
+   "risco": 10
+  }
+ },
+ "copy": [
+  {
+   "rodada": 1,
+   "media": 7.69,
+   "passa": false
+  },
+  {
+   "rodada": 2,
+   "media": 7.62,
+   "passa": false
+  },
+  {
+   "rodada": 3,
+   "media": 7.66,
+   "passa": false,
+   "abaixo_de_8": [
+    "ângulo e identificação 7",
+    "retenção 7",
+    "prova 7",
+    "impacto de mercado 7",
+    "roteiro como conversa 7",
+    "público e ângulo 7,5",
+    "história 6"
+   ]
+  }
+ ],
+ "obs": "Melhor versão após 3 rodadas. Depois da 3ª, só correções de fato apontadas pelo revisor (tirado 'americanas', fala 5 virou opinião 'pra mim', gancho reserva 'piora' no lugar de 'derruba'), sem nova nota.",
+ "revisor": "agentes separados"
+}

@@ -1,0 +1,41 @@
+{
+ "copy": [
+  {
+   "rodada": 1,
+   "media": 7.46
+  },
+  {
+   "rodada": 2,
+   "media": 8.42
+  },
+  {
+   "rodada": 3,
+   "media": 8.15,
+   "abaixo_de_8": [
+    "clareza 7,5",
+    "prova 7",
+    "impacto 7,5",
+    "leitura 3 s 7"
+   ]
+  }
+ ],
+ "qualidade": [
+  {
+   "rodada": 1,
+   "media": 7.56
+  },
+  {
+   "rodada": 2,
+   "media": 7.61
+  },
+  {
+   "rodada": 3,
+   "media": 7.17,
+   "abaixo_de_7": [
+    "novidade do layout 4"
+   ]
+  }
+ ],
+ "obs": "Melhor versão após 3 rodadas de copy e 3 de arte. Depois das últimas notas: texto da tela 3 encurtado, card vazando a borda e faixa de meses descida 60 px, sem nova nota.",
+ "revisor": "agentes separados"
+}
