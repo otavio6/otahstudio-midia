@@ -1652,5 +1652,40 @@
   "permalink": null,
   "versao": 3,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-09-foto-de-banco-no-perfil",
+  "data": "2026-12-01",
+  "horario": "20:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 09 · Foto de banco no perfil",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Tem foto de banco de imagem no seu perfil?",
+  "roteiro": {
+   "tela": "FOTO DE BANCO DE IMAGEM?",
+   "fala": [
+    "Tem foto de banco de imagem no seu perfil?",
+    "O cliente quer ver quem vai atender ele.",
+    "Tira hoje uma foto sua trabalhando e troca.",
+    "Aí ele já chega sabendo quem vai encontrar.",
+    "Me segue que eu vou te mostrando outros ajustes rápidos no perfil."
+   ],
+   "cena": "Rola o próprio perfil no celular (tela sem aparecer), para e faz careta. Na frase \"tira hoje uma foto sua trabalhando\", levanta o celular como quem vai tirar a foto e sorri para a câmera. Tudo no mesmo lugar, numa tomada só.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 4,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
