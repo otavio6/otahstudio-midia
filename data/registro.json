@@ -369,15 +369,16 @@
   "metodo": null,
   "gancho": "Seu cliente não sabe se você é bom.",
   "roteiro": {
-   "tela": "SEU CLIENTE NÃO SABE SE VOCÊ É BOM",
+   "tela": "VOCÊ DEMOROU. ELE JÁ DECIDIU.",
    "tipo": "Seguidor · Trial Reel · marca (atendimento como marca)",
    "fala": [
     "Seu cliente não sabe se você é bom.",
-    "Ele pergunta uma coisa simples no WhatsApp e você responde dois dias depois.",
+    "Antes de comprar, ele pergunta uma coisa simples no WhatsApp, e você responde dois dias depois.",
     "Pronto. Ele já decidiu que você é ruim, sem nunca ter te testado.",
-    "É injusto? Pode até ser. Mas pra ele, a sua marca começa ali.",
-    "Pega o celular agora, ó. Abre a última mensagem de alguém que ainda não comprou de você. Quanto tempo você levou pra responder?",
-    "Me segue que eu falo muito de como o cliente enxerga a sua marca."
+    "Pega o celular. Abre a última mensagem de alguém que ainda não comprou de você. Quanto tempo você levou pra responder?",
+    "Demorou? Responde hoje e já puxa o próximo passo: \"Desculpa a demora. Te mando os horários de amanhã?\"",
+    "Antes de provar que é bom, você prova que responde.",
+    "Salva e repete esse teste toda segunda."
    ]
   },
   "assinatura": "reel",
@@ -391,8 +392,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "fonte": null,
-  "versao": 3,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão."
+  "versao": 4,
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
  },
  {
   "id": "2026-11-27-copiar-concorrente",
@@ -1311,10 +1312,10 @@
   "data": "2026-12-01",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: ele pagou e você sumiu",
   "tema": "Seguidor · pós-venda: a reclamação nº 1 da Black foi produto que não chegou; o silêncio depois do pagamento",
-  "fonte": "https://mercadoeconsumo.com.br/27/11/2026/black-friday/produto-nao-recebido-e-atraso-na-entrega-lideram-ocorrencias-na-black-friday/",
+  "fonte": "https://ndmais.com.br/economia/consumidores-gastaram-ate-300-reais-black-friday/ (dados do Reclame Aqui: produto não recebido em 1º, atraso na entrega em 2º); original: https://mercadoeconsumo.com.br/27/11/2026/black-friday/produto-nao-recebido-e-atraso-na-entrega-lideram-ocorrencias-na-black-friday/",
   "angulo": "atendimento como marca",
   "metodo": "Hook-Story-Lesson",
   "pensamento": "Vendi, recebeu, pronto. Agora é só entregar.",
@@ -1326,23 +1327,16 @@
   "roteiro": {
    "tela": "ELE PAGOU. E VOCÊ SUMIU.",
    "fala": [
-    "O seu cliente acabou de pagar. E é agora que você pode perder ele.",
-    "Sabe a reclamação que mais apareceu nessa Black? Produto que não chegou.",
-    "A pessoa pagou, contou pra amiga. Passa um dia, dois, e ninguém fala nada com ela.",
+    "Seu cliente acabou de pagar. É agora que você pode perder ele.",
+    "Sabe o que mais deu reclamação nessa Black? Produto que não chegou e entrega atrasada.",
+    "A pessoa pagou, contou pra amiga. Passa um dia, dois, e ninguém fala nada.",
     "Com serviço é igual. Muita empresa recebe e some até o dia marcado.",
-    "Aposto que muitas dessas começaram no silêncio. É ali que ela desconfia de você.",
-    "Ó, pagou, manda mensagem no mesmo dia. Tipo: \"Recebi, Ana! Quinta eu te dou notícia aqui.\"",
-    "Me segue que eu falo muito do depois da venda."
+    "É nesse silêncio que ela desconfia de você.",
+    "Pagou, manda mensagem no mesmo dia: \"Recebi, Ana! Quinta eu te dou notícia aqui.\"",
+    "Com notícia, ela para de imaginar o pior.",
+    "Manda pra quem responde o WhatsApp da sua empresa."
    ],
    "tipo": "seguidor",
-   "batidas": {
-    "gancho": "0–3 s (fala 1)",
-    "cena": "3–12 s (falas 2–3; na tela: print da matéria + 16,72% · Reclame Aqui, até 16h de 27/11)",
-    "tensao": "12–17 s (fala 4)",
-    "virada": "17–22 s (fala 5)",
-    "principio": "22–29 s (fala 6, mensagem-modelo na tela)",
-    "chamada": "29–32 s (fala 7)"
-   },
    "gravacao": "Gravar os 3 ganchos. No 1º quadro, texto ELE PAGOU. E VOCÊ SUMIU. Na fala 2, print da matéria do Mercado&Consumo com a fonte."
   },
   "edicao": {
@@ -1357,14 +1351,15 @@
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "obs": " | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
  },
  {
   "id": "2026-12-03-reel-ultimo-a-saber",
   "data": "2026-12-03",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: você é o último a saber",
   "tema": "Seguidor · gestão: o dono que só chama o time quando dá errado recebe o problema tarde",
   "fonte": "opinião / bastidor de gestão (sem número)",
@@ -1380,22 +1375,13 @@
    "tela": "VOCÊ É O ÚLTIMO A SABER",
    "fala": [
     "Seu time tá escondendo um problema de você agora. E pode ser por sua causa.",
-    "Quando alguém da equipe te chama no canto, você já espera coisa ruim, né?",
-    "Eu cuido da operação de um grupo de saúde e vejo muito isso.",
-    "É que você só chama alguém pra conversar quando deu errado.",
     "O cliente reclamou na terça, a pessoa tenta resolver sozinha, e você só sabe na sexta, quando ele já cancelou.",
-    "Ó, quando alguém te trouxer problema, a primeira coisa que você fala é \"obrigado por me contar\".",
-    "Me segue que eu falo muito de time."
+    "É que você só chama alguém pra conversar quando deu errado. Aí ninguém quer ser quem traz a notícia.",
+    "Quando alguém te trouxer problema, a primeira coisa que você fala é \"obrigado por me contar\".",
+    "Se contar problema não der bronca, você fica sabendo na terça.",
+    "Manda pra quem lidera a equipe com você."
    ],
    "tipo": "seguidor",
-   "batidas": {
-    "gancho": "0–3 s (fala 1)",
-    "cena": "3–10 s (falas 2–3)",
-    "virada": "10–14 s (fala 4)",
-    "tensao": "14–22 s (fala 5: terça, sexta, cancelou)",
-    "principio": "22–30 s (fala 6)",
-    "chamada": "30–33 s (fala 7)"
-   },
    "gravacao": "Gravar os 3 ganchos. Confirmar que 'vejo muito isso' é verdade antes de gravar (condição do revisor)."
   },
   "edicao": {
@@ -1411,7 +1397,7 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota."
+  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
