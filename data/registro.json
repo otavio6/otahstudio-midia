@@ -1687,5 +1687,75 @@
   "permalink": null,
   "versao": 4,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-01-sem-tempo-pra-gravar",
+  "data": "2026-12-01",
+  "horario": "08:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 01 · Sem tempo pra gravar",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Você leva uma hora pra gravar um vídeo?",
+  "roteiro": {
+   "tela": "VOCÊ LEVA 1 HORA PRA GRAVAR?",
+   "fala": [
+    "Você leva uma hora pra gravar um vídeo?",
+    "Esse aqui eu tô gravando no carro, antes de entrar.",
+    "Liga a câmera e fala uma coisa só.",
+    "Pronto, o vídeo de hoje saiu antes do primeiro cliente.",
+    "Me segue pra mais jeitos de gravar rápido."
+   ],
+   "cena": "No carro estacionado, celular na mão, gravando de uma vez. Pode mostrar o volante e a janela: o lugar prova o que ele diz.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 5,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-07-sexta-18h-orcamento-sem-resposta",
+  "data": "2026-12-01",
+  "horario": "17:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 07 · Sexta, 18h, orçamento sem resposta",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Sexta, seis da tarde, chega um orçamento.",
+  "roteiro": {
+   "tela": "SEXTA, 18H. CHEGOU UM ORÇAMENTO.",
+   "fala": [
+    "Sexta, seis da tarde, chega um orçamento.",
+    "Você responde na segunda, e a pessoa já fechou com outro.",
+    "Deixa uma mensagem de ausência avisando que segunda você responde.",
+    "Aí ela não fica no vácuo e tem motivo pra esperar.",
+    "Salva pra configurar hoje."
+   ],
+   "cena": "Fala \"Sexta, seis da tarde, chega um orçamento\" enquanto olha o notebook e fecha a tampa, sem pausa antes de falar. O som de notificação entra na edição. Luz acesa até o final.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 5,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
