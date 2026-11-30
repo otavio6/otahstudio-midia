@@ -656,7 +656,7 @@
   },
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele).",
   "metricool": null,
-  "status": "programado",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null,
   "bruto": {
@@ -1070,13 +1070,14 @@
    "uuid": "",
    "horario": "2026-11-29T10:00:00"
   },
-  "status": "agendado",
+  "status": "publicado",
   "versao": 1,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "17934967293165376",
+  "permalink": "https://www.instagram.com/p/DgU4yqDjDZ9/",
   "horario": "10:00",
   "titulo": "Conhece alguém bom em ___?",
-  "slides": 1
+  "slides": 1,
+  "publicado_em": "2026-11-29T10:00:28-03:00"
  },
  {
   "id": "2026-11-30-novato-copia",
@@ -1297,11 +1298,13 @@
    "uuid": "",
    "horario": "2026-11-29T17:30:00"
   },
-  "status": "rascunho",
+  "status": "publicado",
   "chama": "2026-11-29-alguem-bom-em",
-  "instagram_media_id": null,
-  "permalink": null,
-  "obs": "Copy e arte enviadas como melhor versão após 3 rodadas (copy 8,46; arte 8,33). Depois da 3ª rodada de arte, corrigido o fragmento de hora cortado na tela 4, sem nova nota."
+  "instagram_media_id": "18206267863331956",
+  "permalink": "https://www.instagram.com/stories/otaviohenriqve/4041355031454689966",
+  "obs": "Copy e arte enviadas como melhor versão após 3 rodadas (copy 8,46; arte 8,33). Depois da 3ª rodada de arte, corrigido o fragmento de hora cortado na tela 4, sem nova nota.",
+  "publicado_em": "2026-11-29T18:18:12-03:00",
+  "observacao": "Aprovado para 17:30; saiu às 18:18 (48 min de atraso)."
  },
  {
   "id": "2026-12-01-reel-ele-pagou",
@@ -1439,7 +1442,7 @@
    "uuid": "",
    "horario": "2026-12-05T10:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota."

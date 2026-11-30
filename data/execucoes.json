@@ -322,10 +322,25 @@
       "id": "analise-2026-11-29T23:19",
       "tarefa": "analise",
       "inicio": "2026-11-29T23:19:32-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-11-29T23:23:44-03:00",
+      "resumo": "Estático \"alguém bom em\" (10h, 8 de alcance, o pior do período), story das 17h30 (saiu 18h18, 48 min atrasado; o de ontem saiu 23h27) e reel do concorrente (18h20, 49 em 5 h, o início mais rápido da esteira) publicados; alcance do dia 62; 138 seguidores (0 no dia, +3 na semana, faltam 862); reels de 30/11 a 06/12 cobertos (só 30/11 aprovado); sem leads e 0 comentários pendentes.",
+      "etapas": {
+        "posts_medidos": 11,
+        "stories_medidos": 2,
+        "seguidores": 138,
+        "ganho_dia": 0,
+        "ganho_semana": 3,
+        "publicados_conferidos": 3,
+        "agendados_conferidos": 7,
+        "atrasos_publicacao": 2,
+        "falhas_publicacao": 0,
+        "leads_novos": 0,
+        "leads_status_novo": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "dias_sem_reel_7d": 0
+      }
     }
   ]
 }
