@@ -1936,5 +1936,75 @@
   "permalink": null,
   "versao": 1,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
+  "data": "2026-12-01",
+  "horario": "08:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 01 · Cada post de um jeito",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Se cada post seu tem uma cor e uma fonte, o cliente não te reconhece no feed.",
+  "roteiro": {
+   "tela": "SEU FEED NÃO PARECE SEU",
+   "fala": [
+    "Se cada post seu tem uma cor e uma fonte, o cliente não te reconhece no feed.",
+    "A pessoa já viu você cinco vezes e acha que é a primeira.",
+    "Escolhe duas cores e uma fonte e usa em tudo nos próximos trinta dias.",
+    "É a repetição que faz a pessoa saber que é você antes de ler o nome.",
+    "Salva e escolhe as suas hoje."
+   ],
+   "cena": "De pé na frente de uma parede ou vitrine, segurando o celular com o feed aberto virado para a câmera de longe (sem dar para ler). Na regra, mostra uma folha com duas manchas de cor.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-06-vive-de-indicacao",
+  "data": "2026-12-01",
+  "horario": "15:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 06 · Vive de indicação",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Se quase todo cliente seu chega por indicação, você depende da memória dos outros.",
+  "roteiro": {
+   "tela": "INDICAÇÃO DEPENDE DA MEMÓRIA DO CLIENTE",
+   "fala": [
+    "Se quase todo cliente seu chega por indicação, você depende da memória dos outros.",
+    "Indicação acontece quando o cliente lembra de você na hora que alguém pergunta.",
+    "Então lembra ele. Depois de cada atendimento, manda: \"se alguém te perguntar quem resolve isso, pode passar meu contato, tá?\"",
+    "Aí ele sabe exatamente quando lembrar de você.",
+    "Manda pra quem vive de indicação."
+   ],
+   "cena": "Despedindo-se de alguém na porta (pode ser só o gesto, sem mostrar a pessoa), depois pega o celular e digita a mensagem. Na conclusão, olha para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
