@@ -1865,5 +1865,76 @@
   "permalink": null,
   "versao": 1,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
+  "data": "2026-12-01",
+  "horario": "11:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 03 · Venda parada no WhatsApp",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Será que você sabe quanto de venda está perdendo no seu negócio?",
+  "roteiro": {
+   "tela": "TEM VENDA PARADA NO SEU WHATSAPP",
+   "fala": [
+    "Será que você sabe quanto de venda está perdendo no seu negócio?",
+    "Abre o seu WhatsApp, vê quem perguntou preço e não fechou, e chama de novo.",
+    "Eu trabalho com uma clínica de cirurgia plástica, e só esse movimento, num mês, gerou 13 vendas de cirurgia.",
+    "Às vezes você foca tanto em marketing e em lead que esquece o arroz com feijão.",
+    "Pega essas conversas e manda: \"Oi, fulano, tudo bem? Vi que você perguntou sobre aquilo. Ainda faz sentido pra você?\"",
+    "Depois comenta aqui no que deu. E se quiser mais vídeos assim, me segue."
+   ],
+   "cena": "Sentado com o celular na mão, rolando o WhatsApp (tela sem aparecer). No número das 13 vendas, olha firme para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
+  "data": "2026-12-01",
+  "horario": "21:30",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 10 · Posta só quando sobra tempo",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Você só posta quando sobra tempo. E sobra tempo justo quando o movimento está fraco.",
+  "roteiro": {
+   "tela": "SEU INSTAGRAM SOME NA AGENDA CHEIA",
+   "fala": [
+    "Você só posta quando sobra tempo. E sobra tempo justo quando o movimento está fraco.",
+    "Aí o Instagram fica parado quando a agenda está cheia, e lá na frente o movimento cai de novo.",
+    "Num dia mais tranquilo, grava três vídeos e deixa agendado.",
+    "Assim o seu Instagram continua trabalhando mesmo quando você está lotado.",
+    "Salva e marca hoje o dia de gravar."
+   ],
+   "cena": "No fim do expediente, fechando a loja ou o escritório, olhando o celular cansado. Na regra, apoia o celular e fala para a câmera.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 1,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
