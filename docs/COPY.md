@@ -75,6 +75,21 @@ O público já viu muito conteúdo de marketing. Promessa genérica não para ni
 - Pode começar frase com "E" ou "Mas".
 - Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço". Nunca "siga @otaviohenriqve".
 
+### Maldade comercial (regra do Otávio, 30/11)
+
+Conselho de venda e frase pronta têm que ser **incisivos sem parecer idiota**: a agressividade vem educada, dentro da conversa, de modo indireto. Nunca passivo.
+
+- Objeção dita pela metade é objeção escondida. "Vou pensar" pede pergunta: "no que você vai pensar, efetivamente? Posso te dar informação que ajuda nisso." Aí aparece a de verdade (dinheiro, sócio, medo).
+- A frase pronta deixa a pessoa dizer o que trava, e não oferece uma saída fácil. "Ainda faz sentido pra você?" convida o "não"; "o que ficou faltando pra você?" traz a objeção.
+- Pedir, não esperar: indicação, retorno e agenda se pedem na conversa, com hora e nome.
+- Sem pressão grosseira ("última chance", insistir depois do não claro). O incisivo é a pergunta certa, não o tom.
+
+| Passivo (reprova) | Incisivo e educado (passa) |
+|---|---|
+| "Tá bom, pensa e amanhã você me fala." | "Claro. Só pra eu te ajudar: no que você vai pensar, efetivamente?" |
+| "Ainda faz sentido pra você?" | "O que ficou faltando pra você?" |
+| "Se alguém te perguntar, pode passar meu contato." | "Quem você conhece que também precisa disso? Me passa o contato que eu falo que foi você que indicou." |
+
 ### Fala de gente, não de relatório
 
 Roteiro é para ser **falado**. O texto tem que soar como o Otávio conversando com uma pessoa que começa a se indignar junto com ele, não como alguém lendo a conclusão de uma pesquisa.
@@ -123,6 +138,7 @@ Comparar dois lados num **visual** (tabela "no varejo / na saúde", "em vez de /
 5. Lendo em voz alta, o Otávio falaria assim num story? A pessoa se reconhece na frase (cena, sujeito "você"/"cliente"), ou parece conclusão de pesquisa?
 6. Alguém pararia no primeiro segundo?
 7. Termina com uma ação ou uma pergunta que a pessoa quer responder?
+8. Conselho de venda ou frase pronta: é incisivo e educado ("Maldade comercial", seção 6), ou passivo, esperando o cliente?
 
 ## 10. Voz do público
 

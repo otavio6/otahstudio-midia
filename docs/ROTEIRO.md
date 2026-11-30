@@ -105,7 +105,7 @@ Material completo, só para uso interno, no repositório privado: `otahstudio-br
 - A promessa da chamada tem que ser verdadeira (não dizer "todo dia" se não for todo dia).
 - Medir visitas ao perfil e seguidores de cada teste para ver que chamada funciona.
 
-**Antes de escrever qualquer conselho, leia `data/visoes-do-otavio.md`:** o conselho do roteiro tem que ser o que o Otávio faria.
+**Antes de escrever qualquer conselho, leia `data/visoes-do-otavio.md`:** o conselho do roteiro tem que ser o que o Otávio faria. Conselho de venda segue a "Maldade comercial" de `docs/COPY.md` §6: incisivo e educado, nunca passivo.
 
 ### Fala da coisa, prova com o que ele vive (modelo do Otávio, 30/11)
 O assunto é sempre geral (marketing, vendas, branding, para qualquer negócio). O exemplo é dele: "eu trabalho com clínica, hospital, grupo de saúde, e nesse caso a gente fez isso". O exemplo prova; ele não vira o público. Nunca "você, dono de clínica".
