@@ -127,7 +127,7 @@ Antes de mandar gente nova para o perfil, ele não pode espantar quem chega: fot
 
 Linha separada do reel do feed, só para quem não segue (Trial Reel, `"trial": true` no registro). O objetivo é testar muitas frases e contextos para achar os vencedores, que depois viram reel do feed com edição completa.
 
-- **Formato:** 5 a 15 s falados para a câmera, gravados no celular. Frase do gancho na tela no quadro 0. Mesmo curto, tem começo, meio e fim: gancho → desenvolvimento → conclusão → CTA curto.
+- **Formato:** 5 a 25 s falados (até ~70 palavras) para a câmera, gravados no celular. Frase do gancho na tela no quadro 0. Mesmo curto, tem começo, meio e fim: gancho → desenvolvimento → conclusão → CTA curto.
 - **Gancho:** pega uma dor, um desejo ou uma crença do dono de negócio, para quem nunca viu o Otávio entender e mandar para alguém.
 - **Cena combina com a frase:** cada roteiro diz onde gravar e o que ele faz (celular no sofá, mesa de reunião, fechando o notebook). Os lugares variam entre os testes do dia.
 - **Volume:** até 10 por dia, espalhados (um a cada 1h30, das 8h às 21h30). O Otávio grava com um dia de antecedência e sobe cada vídeo no painel com o título do roteiro. A esteira edita no mesmo dia e ele aprova os do dia seguinte em lote.
