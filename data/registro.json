@@ -1617,5 +1617,40 @@
   "permalink": null,
   "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+ },
+ {
+  "id": "2026-12-01-teste-03-orcamento-no-visualizado",
+  "data": "2026-12-01",
+  "horario": "11:00",
+  "formato": "reel",
+  "trial": true,
+  "titulo": "Teste 03 · Orçamento no visualizado",
+  "tema": "Reel de Teste (só para quem não segue)",
+  "gancho": "Mandou o orçamento, visualizou e sumiu?",
+  "roteiro": {
+   "tela": "ORÇAMENTO NO VISUALIZADO",
+   "fala": [
+    "Mandou o orçamento, visualizou e sumiu?",
+    "Às vezes ela ficou com uma dúvida e não quis perguntar.",
+    "Espera um dia e manda assim, ó, \"ficou alguma dúvida no valor ou no prazo?\".",
+    "É fácil de responder, e a conversa volta a andar.",
+    "Salva aí."
+   ],
+   "cena": "De pé na cozinha ou no corredor, olhando o celular esperando resposta. Deixa o celular de lado e, no \"manda assim, ó\", pega de volta e digita.",
+   "tipo": "teste",
+   "duracao": "5 a 15 s"
+  },
+  "assinatura": "reel-teste",
+  "notas": {
+   "potencia": null,
+   "copy": 8,
+   "qualidade": null
+  },
+  "status": "roteiro",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "versao": 3,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  }
 ]
