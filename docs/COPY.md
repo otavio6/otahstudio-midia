@@ -16,20 +16,21 @@ O gancho nasce da resposta 2. Se não der para dizer qual pensamento do público
 
 São hipóteses. Elas são confirmadas e corrigidas com frases reais de comentários e directs, guardadas em `data/voz-do-publico.md`.
 
-- **Quem:** dono ou dona de clínica (estética, odontologia, dermatologia, harmonização, fisioterapia), ou o profissional de saúde que atende e também toca o negócio. Atende o dia todo e cuida do marketing nas sobras.
+**Posicionamento (regra do Otávio, 30/11):** o Otávio fala de **marketing, vendas e branding** para quem tem negócio, no geral. Ele quer virar referência no assunto, e os clientes vêm como consequência. Não é um perfil de nicho em clínica. A experiência dele num grupo de saúde é o que ele vive e aplica no dia a dia, então entra como exemplo e bastidor ("no grupo que eu cuido, a gente…"), nunca como o público do perfil.
+
+- **Quem:** dono ou dona de negócio (serviço, loja, consultório, escritório, prestador, pequena empresa) e quem cuida do marketing ou das vendas dele. Faz tudo ao mesmo tempo e cuida do marketing nas sobras.
 - **O que pensa (na voz dele):**
   - "Postei e ninguém chamou."
-  - "Paciente só pergunta o preço e some."
-  - "A clínica do lado cobra metade."
+  - "Cliente só pergunta o preço e some."
+  - "O concorrente do lado cobra metade."
   - "Já paguei agência e não deu em nada."
   - "Não tenho tempo nem jeito para gravar."
-  - "Minha secretária não fecha."
+  - "Quem atende não fecha."
   - "Vivo de indicação e um mês é cheio, o outro é vazio."
-  - "Será que se eu baixar o preço a agenda enche?"
-  - "O conselho não deixa eu falar disso."
-- **O que quer:** agenda previsível, paciente que valoriza e não pechincha, ser reconhecido como o melhor da região, sair do operacional.
+  - "Será que se eu baixar o preço eu vendo mais?"
+- **O que quer:** vender com previsibilidade, cliente que valoriza e não pechincha, ser lembrado como referência no que faz, sair do operacional.
 - **Do que tem medo:** parecer vendedor, queimar o nome, gastar de novo sem retorno, ficar para trás da concorrência.
-- **Palavras dele:** agenda, paciente, procedimento, avaliação, orçamento, fechar, retorno, falta, "paciente de preço", recepção, WhatsApp. Evite jargão de marketing (funil, lead, conversão, branding) quando falar com ele.
+- **Palavras dele:** cliente, venda, orçamento, fechar, preço, desconto, concorrente, Instagram, WhatsApp, marca. Evite jargão de marketing (funil, lead, conversão) quando falar com ele; "marca" e "posicionamento" podem, explicados com cena.
 
 ## 3. Ângulos
 
@@ -37,13 +38,13 @@ O mesmo público entra por portas diferentes. A mesma ideia pode virar peças co
 
 | Ângulo | O que mexe | Exemplo de gancho |
 |---|---|---|
-| Bolso | Dinheiro que está saindo sem ele perceber | "Quanto vale cada orçamento que morre no WhatsApp da sua recepção?" |
-| Emocional | Frustração de ser bom e não ser escolhido | "Você estudou anos e perde paciente para quem só posta melhor." |
-| Racional | Número, processo, lógica | "Fiz a conta de quanto custa uma falta na agenda de uma clínica de estética." |
-| Concorrente | Comparação e medo de ficar para trás | "A clínica que abriu perto de você está fazendo isso no Instagram." |
-| Identidade | Quem ele quer ser | "Clínica que cobra bem tem uma coisa em comum na recepção." |
-| Tempo e alívio | Cansaço do operacional | "Você não precisa gravar todo dia para a sua clínica aparecer." |
-| Controle | Previsibilidade | "Por que um mês a agenda lota e no outro ninguém chama." |
+| Bolso | Dinheiro que está saindo sem ele perceber | "Quanto vale cada orçamento que morre no seu WhatsApp?" |
+| Emocional | Frustração de ser bom e não ser escolhido | "Você é melhor no que faz e perde cliente para quem só posta melhor." |
+| Racional | Número, processo, lógica | "Fiz a conta de quanto custa um orçamento que fica sem resposta." |
+| Concorrente | Comparação e medo de ficar para trás | "O concorrente que abriu perto de você está fazendo isso no Instagram." |
+| Identidade | Quem ele quer ser | "Quem cobra bem tem uma coisa em comum no atendimento." |
+| Tempo e alívio | Cansaço do operacional | "Você não precisa gravar todo dia para o seu negócio aparecer." |
+| Controle | Previsibilidade | "Por que um mês você vende muito e no outro ninguém chama." |
 | Bastidor | Curiosidade do que acontece por dentro | "O que eu vi na reunião de marketing de um grupo de saúde essa semana." |
 | Prova | Caso e resultado real (com autorização) | Só com dado verdadeiro, sem nome de paciente. |
 
@@ -72,7 +73,7 @@ O público já viu muito conteúdo de marketing. Promessa genérica não para ni
 - Coloquial natural, como ele fala num story. "Está" e "tá" convivem; use "estava", "estavam" quando soar melhor. No máximo uma marca de fala ("cara", "olha") por legenda. Não force gíria.
 - Opinião com convicção, sem arrogância. Pode discordar do mercado.
 - Pode começar frase com "E" ou "Mas".
-- Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço em clínica". Nunca "siga @otaviohenriqve".
+- Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço". Nunca "siga @otaviohenriqve".
 
 ### Fala de gente, não de relatório
 
@@ -111,7 +112,7 @@ Comparar dois lados num **visual** (tabela "no varejo / na saúde", "em vez de /
 | "Seu preço não é caro. Sua explicação é que é barata." | "Antes de baixar o preço da consulta, faz um teste. Pergunta pro último paciente que achou caro se alguém explicou o que estava incluso. Aposto que ninguém explicou." |
 | "Desconto não cria paciente. Antecipa quem já vinha." | "O desconto só adianta quem já ia marcar." |
 | "Se alguma resposta foi não, o problema não é o preço." | "Respondeu não em alguma? Comece por ela, antes de mexer no preço." |
-| "Responde SIM ou NÃO. E segue @otaviohenriqve." | "Me conta aqui embaixo, SIM ou NÃO, e por quê. Me segue que essa semana eu só vou falar de preço em clínica." |
+| "Responde SIM ou NÃO. E segue @otaviohenriqve." | "Me conta aqui embaixo, SIM ou NÃO, e por quê. Me segue que essa semana eu só vou falar de preço." |
 
 ## 9. Checklist do revisor (A5)
 

@@ -17,7 +17,7 @@ Sobre o que a esteira lê e grava:
 | Quem fala | Otávio Henrique, diretor de operações e marketing num grupo de saúde, dono da OTAHSTUDIO. |
 | Posicionamento | "Construo marcas de saúde que faturam milhões." Método próprio: Método EDEN. |
 | Pilares | Marketing, marca/branding e gestão, sempre vistos de dentro da operação. |
-| Público | Donos de negócio em geral que querem uma marca que vende. Saúde é a experiência do Otávio (exemplos, bastidor), não o único tema: no máximo 1 em cada 3 peças fala só de clínica (pedido dele em 24/11/2026). Prefira "cliente", "empresa", "negócio" a "paciente" e "clínica" quando a ideia servir para todos. |
+| Público | Donos de negócio em geral. Temas: **marketing, vendas e branding**. O objetivo é o Otávio virar referência no assunto; cliente é consequência (regra dele, 30/11). Saúde é a experiência dele (exemplos, bastidor do grupo que ele cuida), não o nicho: nada de nichar em clínica. Use "cliente", "empresa", "negócio", nunca "paciente" ou "clínica" como público. |
 | Tom | Direto, provocativo, de quem está dentro da operação. Confronta crenças sem ofender pessoas ou grupos. |
 | Nunca | Faturamento de cliente, dados ou fotos de paciente, conversas internas, estratégia não lançada, nome de hospital sem autorização (Dr. Felipe e Realizza são permitidos), política partidária, tragédias, promessa de resultado. |
 | Foco agora (27/11/2026) | **Autoridade e alcance: só topo e meio de funil.** Fundo de funil está pausado até ele lançar um produto. **Topo** (metade das peças): alcance, tema que qualquer dono de negócio entende, gancho forte, dá vontade de mandar pra alguém. **Meio** (a outra metade): autoridade, bastidor de quem está dentro da operação, opinião com argumento, explicação que faz a pessoa pensar "esse cara sabe do que fala". **Proibido por enquanto:** oferta, vaga, preço do Otávio, "manda DIAGNÓSTICO/palavra no direct", "comente X que eu te mando", isca de lead, chamada para comprar ou agendar com ele. **Chamadas que valem:** seguir ("me segue que eu falo muito disso"), salvar, mandar pra alguém, comentar a opinião ou a experiência da pessoa. |
@@ -82,7 +82,7 @@ Dá nota de 0 a 10 para cada ideia, como média destes critérios:
 
 | Critério | A pergunta |
 |---|---|
-| Relevância | O dono de clínica ou negócio se importa com isso? |
+| Relevância | Quem tem negócio se importa com isso? |
 | Timing | Está quente agora ou é atemporal de verdade? |
 | Ponte | A lição de marca, marketing ou gestão é clara e não forçada? |
 | Compartilhamento | Alguém mandaria isso para um sócio ou colega? |
@@ -132,11 +132,11 @@ Antes de escrever, leia `docs/COPY.md` (público, ângulos, voz e a lista do que
 6. **Legenda:** 4 a 8 linhas e 3 a 5 hashtags, **na voz do Otávio**, como se ele estivesse falando com uma pessoa só:
    - primeira pessoa e "você": "eu vejo isso toda semana", "você corta o preço e…";
    - coloquial, do jeito que ele fala nos reels: "cara", "olha", "pô", "tá", "pra", "pera", frases curtas;
-   - **nunca terceira pessoa**: nada de "siga @otaviohenriqve", "o Otávio explica", "confira". Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço em clínica";
+   - **nunca terceira pessoa**: nada de "siga @otaviohenriqve", "o Otávio explica", "confira". Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço";
    - pergunta no fim como se fosse conversa: "me conta aqui", "me fala aqui embaixo";
    - nada de tom de agência ou de release ("descubra", "neste post", "confira", "não perca").
-   - Exemplo ruim: "Responde SIM ou NÃO e o porquê. E segue @otaviohenriqve: esta semana é só sobre preço em clínica."
-   - Exemplo bom: "E aí, você vai fazer Black esse ano? Me conta aqui embaixo, SIM ou NÃO, e por quê. Me segue que essa semana eu só vou falar de preço em clínica."
+   - Exemplo ruim: "Responde SIM ou NÃO e o porquê. E segue @otaviohenriqve: esta semana é só sobre preço."
+   - Exemplo bom: "E aí, você vai fazer Black esse ano? Me conta aqui embaixo, SIM ou NÃO, e por quê. Me segue que essa semana eu só vou falar de preço."
 
 ### A5 · Revisor de copy (subagente, com visão de mercado)
 Dá nota de 0 a 10 em cada critério:
