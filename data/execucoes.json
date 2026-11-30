@@ -317,6 +317,15 @@
         "comentarios_pendentes": 0,
         "leads_novos": 0
       }
+    },
+    {
+      "id": "analise-2026-11-29T23:19",
+      "tarefa": "analise",
+      "inicio": "2026-11-29T23:19:32-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
