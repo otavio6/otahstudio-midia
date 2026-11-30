@@ -70,6 +70,9 @@ LIGA = {"a", "o", "as", "os", "de", "do", "da", "dos", "das", "que", "e", "com",
         "em", "pro", "pra", "por", "eu", "ele", "ela", "eles", "numa", "num", "sem", "seu", "sua", "é", "aí", "tá", "me", "mais", "muito"}
 
 
+LEG_OPCOES = {"altura_fixa": False, "interrogacao": False}  # Reels de Teste (revisor 30/11): faixa de altura fixa e "?" na legenda
+
+
 def grupos_legenda(palavras, max_chars=16, max_pal=4, max_juntos=24):
     """Legenda em unidades de sentido (2 a 4 palavras), sem terminar em artigo ou preposição, sem atravessar pausa ou pontuação."""
     # vício que ficou no áudio não vira legenda; "oculta" = a cena já mostra essa fala (balão, mensagem digitada)
@@ -77,7 +80,7 @@ def grupos_legenda(palavras, max_chars=16, max_pal=4, max_juntos=24):
     out, atual = [], []
     def fecha():
         if atual:
-            txt = " ".join(re.sub(r"[,.;:!?…]", "", w["texto"]) for w in atual).upper()
+            txt = " ".join(re.sub(r"[,.;:!…]" if LEG_OPCOES["interrogacao"] else r"[,.;:!?…]", "", w["texto"]) for w in atual).upper()
             out.append({"texto": txt, "ini": atual[0]["inicio"], "fim": atual[-1]["fim"], "palavras": [w["texto"] for w in atual], "quebra": bool(atual[0].get("quebra"))})
             atual.clear()
     lig = lambda w: re.sub(r"[,.;:!?…]", "", w["texto"]).lower() in LIGA
@@ -142,7 +145,15 @@ _cache_txt = {}
 def mascara_txt(s, tam):
     k = (s, tam)
     if k not in _cache_txt:
-        _cache_txt[k] = texto(s, FONTE_LEG, tam, 0.01)
+        if "\n" in s:  # legenda em duas linhas (Reels de Teste, revisor 30/11): linhas centralizadas, um bloco só
+            ms = [texto(l.strip(), FONTE_LEG, tam, 0.01) for l in s.split("\n")]
+            gap = int(0.22 * tam); w = max(m.shape[1] for m in ms); h = sum(m.shape[0] for m in ms) + gap * (len(ms) - 1)
+            out = np.zeros((h, w), ms[0].dtype); y = 0
+            for m in ms:
+                x = (w - m.shape[1]) // 2; out[y:y + m.shape[0], x:x + m.shape[1]] = m; y += m.shape[0] + gap
+            _cache_txt[k] = out
+        else:
+            _cache_txt[k] = texto(s, FONTE_LEG, tam, 0.01)
     return _cache_txt[k]
 
 
@@ -160,7 +171,8 @@ def pinta_legenda(img, g, t, y, tam=84):
     h, w = m.shape
     cx = W / 2  # eixo do quadro (não o meio da zona segura: isso jogava a legenda 40 px para a esquerda)
     px, py = int(0.34 * tam * pop), int(0.2 * tam * pop)
-    x0, y0, x1, y1 = int(cx - w / 2 - px), int(y - h / 2 - py), int(cx + w / 2 + px), int(y + h / 2 + py)
+    hb = max(h, int(mascara_txt("ÇÃÉ", tam).shape[0] * pop)) if LEG_OPCOES["altura_fixa"] else h
+    x0, y0, x1, y1 = int(cx - w / 2 - px), int(y - hb / 2 - py), int(cx + w / 2 + px), int(y + hb / 2 + py)
     faixa = np.zeros((H, W), np.uint8)
     r = int(0.16 * tam)
     cv2.rectangle(faixa, (x0 + r, y0), (x1 - r, y1), 255, -1); cv2.rectangle(faixa, (x0, y0 + r), (x1, y1 - r), 255, -1)
@@ -222,6 +234,7 @@ def main():
     pal = json.load(open(os.path.join(P, "03_cortes.json")))["palavras"]
     dur = float(plano.get("duracao") or json.load(open(os.path.join(P, "03_cortes.json")))["duracao_final"])
     base = os.path.join(P, plano.get("base", "base.mp4"))
+    LEG_OPCOES["altura_fixa"] = bool(plano.get("legenda_altura_fixa")); LEG_OPCOES["interrogacao"] = bool(plano.get("legenda_interrogacao"))
     leg = grupos_legenda(pal, plano.get("legenda_max_chars", 16), 4, plano.get("legenda_max_juntos", 24))  # revisor 29/11: legenda que encolhe vira dois blocos
     # Pontos de corte (fim de cada trecho) para disfarçar o salto com troca de escala, como um editor faz
     segs = json.load(open(os.path.join(P, "03_cortes.json")))["segmentos"]

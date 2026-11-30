@@ -1,0 +1,41 @@
+"""Monta um Reel de Teste leve: pessoa + gancho na tela (até 2 linhas, etiqueta lima) nos primeiros segundos + legenda.
+uso: python3 montar_leve.py JOB 'LINHA 1|LINHA 2' [fim_gancho_s] [topo_px]"""
+import json, os, sys, shutil
+job, txt = sys.argv[1], sys.argv[2]
+fim = float(sys.argv[3]) if len(sys.argv) > 3 else 2.8
+topo = int(sys.argv[4]) if len(sys.argv) > 4 else 330
+cen = os.path.join(job, "cenas"); os.makedirs(cen, exist_ok=True)
+mot = os.path.join(job, "motion")
+if not os.path.exists(mot): shutil.copytree("/home/claude/otahstudio-midia/engine/video/motion", mot)
+shutil.copy("/home/claude/video/maio/job/cenas/comum.css", os.path.join(cen, "comum.css"))
+linhas = txt.split("|")
+divs = "".join(f'<div id="t{i}" class="etq" style="left:540px;top:{topo + i * int(os.environ.get("PASSO_GANCHO", 112))}px;background:var(--ink);color:var(--lima);font-size:{int(os.environ.get("FONTE_GANCHO", 76 if len(l) <= 22 else 64))}px">{l}</div>' for i, l in enumerate(linhas))
+js = "".join(f'mostra("#t{i}",f,0,1+0.03*p(t,0,{fim:.2f}));' for i in range(len(linhas)))  # gancho inteiro já no quadro 0
+open(os.path.join(cen, "gancho.html"), "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../motion/base.css"><link rel="stylesheet" href="comum.css">
+<script src="../motion/base.js"></script></head><body><div class="palco">{divs}</div><script>
+function cena(t){{ const f=1-p(t,{fim - 0.15:.2f},0.15); {js} }}
+</script></body></html>''')
+dur = json.load(open(os.path.join(job, "03_cortes.json")))["duracao_final"]
+plano = {"base": "base.mp4", "audio": "mix.wav", "escala_salto": 1.04, "zoom": [],
+         "cenas": [{"de": 0, "ate": fim, "modo": "pessoa", "html": "cenas/gancho.html", "transparente": True, "disfarca_saltos": False, "legenda": False},
+                   {"de": fim, "ate": dur, "modo": "pessoa", "disfarca_saltos": False}],
+         "duracao": dur, "legenda_max_chars": 16, "legenda_max_juntos": 16}
+if os.environ.get("LEGENDA_Y"): plano["legenda_y"] = int(os.environ["LEGENDA_Y"])
+plano["legenda_tam"] = int(os.environ.get("LEGENDA_TAM", 58)); plano["legenda_altura_fixa"] = True; plano["legenda_interrogacao"] = True
+if os.environ.get("CARTAO"):  # cartão de texto em tela cheia (cobre gesto ou destaca a frase): "de,ate,LINHA 1|LINHA 2"
+    de_, ate_, tx = os.environ["CARTAO"].split(",", 2); de_, ate_ = float(de_), float(ate_)
+    ls = tx.split("|"); dv = "".join(f'<div class="etq" style="left:540px;top:{900 + (i - (len(ls) - 1) / 2) * 120:.0f}px;font-size:74px">{l}</div>' for i, l in enumerate(ls))
+    open(os.path.join(cen, "cartao.html"), "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../motion/base.css"><link rel="stylesheet" href="comum.css">
+<script src="../motion/base.js"></script></head><body><div class="palco" style="background:#0B0B0C">{dv}</div><script>function cena(t){{}}</script></body></html>''')
+    novas = []
+    for c in plano["cenas"]:
+        if c["ate"] <= de_ or c["de"] >= ate_: novas.append(c); continue
+        if c["de"] < de_: novas.append({**c, "ate": de_})
+        novas.append({"de": de_, "ate": ate_, "modo": "cheia", "html": "cenas/cartao.html", "legenda": False})
+        if c["ate"] > ate_: novas.append({**c, "de": ate_, "html": None} if False else {k: v for k, v in {**c, "de": ate_}.items() if k not in ("html", "transparente")})
+    plano["cenas"] = novas
+plano["legenda_max_chars"] = 40; plano["legenda_max_juntos"] = 40
+json.dump(plano, open(os.path.join(job, "montagem.json"), "w"), ensure_ascii=False, indent=1)
+print("montagem ok", dur)
