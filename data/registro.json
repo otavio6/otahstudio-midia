@@ -302,14 +302,14 @@
   "metodo": null,
   "gancho": "Qualidade, compromisso e excelência. Se a sua bio tem isso, cara, ninguém sabe o que você faz.",
   "roteiro": {
-   "tela": "“QUALIDADE, COMPROMISSO E EXCELÊNCIA”",
+   "tela": "“EXCELÊNCIA” NA BIO NÃO DIZ NADA",
    "tipo": "Seguidor · marca (ser lembrado e indicado)",
    "fala": [
-    "Qualidade, compromisso e excelência. Se a sua bio tem isso, cara, ninguém sabe o que você faz.",
-    "Eu cuido do marketing de um grupo de saúde. A primeira coisa que eu olho num perfil é a bio.",
-    "Um amigo pergunta pra pessoa: conhece alguém bom nisso? Ela até viu o seu perfil semana passada. Mas não lembra o seu nome.",
-    "Mostra a sua bio pra alguém de fora. Se ele não conseguir explicar numa frase o que você faz, começa por ali.",
-    "Manda isso pra aquele amigo que tem a bio igual à de todo mundo."
+    "Qualidade, compromisso e excelência. Se a sua bio tem isso, ninguém sabe o que você faz.",
+    "Um amigo pergunta: conhece alguém bom nisso? A pessoa viu seu perfil semana passada e não lembra. Nada ali dizia o que você faz.",
+    "Troca por uma frase: o que você faz e pra quem. Tipo: contabilidade pra restaurante.",
+    "Bio boa é a que alguém consegue repetir pro amigo.",
+    "Manda pra quem tem a bio igual à de todo mundo."
    ]
   },
   "assinatura": "reel",
@@ -323,8 +323,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "fonte": null,
-  "versao": 3,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão."
+  "versao": 4,
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas; revisor independente deu 8."
  },
  {
   "id": "2026-11-26-preco-explicacao",
