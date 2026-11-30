@@ -1874,16 +1874,15 @@
   "trial": true,
   "titulo": "Teste 03 · Venda parada no WhatsApp",
   "tema": "Reel de Teste (só para quem não segue)",
-  "gancho": "Será que você sabe quanto de venda está perdendo no seu negócio?",
+  "gancho": "Quanto de venda você tá perdendo no seu WhatsApp?",
   "roteiro": {
-   "tela": "TEM VENDA PARADA NO SEU WHATSAPP",
+   "tela": "QUEM PEDIU PREÇO E SUMIU AINDA TÁ NO SEU WHATSAPP",
    "fala": [
-    "Será que você sabe quanto de venda está perdendo no seu negócio?",
-    "Abre o seu WhatsApp, vê quem perguntou preço e não fechou, e chama de novo.",
-    "Eu trabalho com uma clínica de cirurgia plástica, e só esse movimento, num mês, gerou 13 vendas de cirurgia.",
-    "Às vezes você foca tanto em marketing e em lead que esquece o arroz com feijão.",
-    "Pega essas conversas e manda: \"Oi, fulano, tudo bem? Vi que você perguntou sobre aquilo. Ainda faz sentido pra você?\"",
-    "Depois comenta aqui no que deu. E se quiser mais vídeos assim, me segue."
+    "Quanto de venda você tá perdendo no seu WhatsApp?",
+    "Numa clínica de cirurgia plástica que eu atendo, a gente chamou quem pediu preço e não fechou: 13 cirurgias vendidas no mês.",
+    "Procura quem pediu preço e manda: \"Oi, fulano, você me pediu orçamento e acabou não fechando. O que ficou faltando pra você?\"",
+    "Esse é o arroz com feijão que você não tá fazendo.",
+    "Comenta aqui no que deu."
    ],
    "cena": "Sentado com o celular na mão, rolando o WhatsApp (tela sem aparecer). No número das 13 vendas, olha firme para a câmera.",
    "tipo": "teste",
@@ -1899,7 +1898,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
  },
  {
