@@ -91,6 +91,23 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 - mais de 35 s;
 - o mesmo argumento de outro reel dos 14 dias anteriores.
 
+## Método TCCC e chamada por intenção (curso que o Otávio comprou, 30/11)
+
+Material completo, só para uso interno, no repositório privado: `otahstudio-brutos/cursos/afonso-molina/`. Aqui fica só como a gente aplica, com as nossas palavras.
+
+- **TCCC = Título → Contexto → Conteúdo → Chamada.** Título é o gancho dos primeiros segundos. Contexto é a identificação ("isso acontece com você"). Conteúdo é a entrega de valor. Chamada vem no fim. Combina com as nossas batidas: a conclusão fica no fim do Conteúdo, antes da Chamada.
+- **Nada compete com o gancho.** Nenhum pedido nos primeiros segundos.
+- **Uma chamada principal por vídeo**, escolhida pela emoção que o vídeo acabou de provocar:
+  - **seguir** pede uma promessa verdadeira de valor futuro ("me segue que essa semana eu mostro…"), depois de entregar valor;
+  - **compartilhar** pede que a pessoa lembre de alguém (o amigo que vive dando desconto, quem atende o WhatsApp), depois de um alerta ou de uma dica prática;
+  - **curtir** pede concordância, logo depois de uma opinião forte.
+- Pode ter uma segunda chamada curta no meio (curtida depois da identificação) só se não quebrar o raciocínio.
+- A promessa da chamada tem que ser verdadeira (não dizer "todo dia" se não for todo dia).
+- Medir visitas ao perfil e seguidores de cada teste para ver que chamada funciona.
+
+### Perfil antes de crescer (checklist do curso)
+Antes de mandar gente nova para o perfil, ele não pode espantar quem chega: foto com o rosto grande e luz boa; bio em 3 linhas (o que a pessoa ganha, a prova, o próximo passo); link direto ou com no máximo 3 botões; destaques "quem sou · resultados · serviços" com capas no mesmo padrão; 2 posts fixados (apresentação + o vídeo de maior alcance); nome do perfil com nome + segmento (é campo de busca); seguindo enxuto.
+
 ## Reels de Teste em volume (pedido do Otávio, 29/11)
 
 Linha separada do reel do feed, só para quem não segue (Trial Reel, `"trial": true` no registro). O objetivo é testar muitas frases e contextos para achar os vencedores, que depois viram reel do feed com edição completa.
