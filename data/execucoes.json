@@ -391,10 +391,22 @@
       "id": "criacao-2026-12-01T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-01T06:48:56-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-01T07:28:30-03:00",
+      "resumo": "Dia fraco (3 de 9 ideias passaram na potência): story de hoje 17h (copy 8,58, arte 7,94), carrossel do nome do serviço (04/12 15h; copy 8,00, arte 8,06), carrossel da retrospectiva (06/12 18h; copy 8,33, arte 7,88) e roteiro do reel da farofa Yoki (08/12 18h; copy 8,15) enviados como melhor versão após 3 rodadas; esperando o ok do Otávio. Legenda do Teste 03 gravada como o painel ('Comenta aí!!'); refazer do Teste 01 já atendido na v2. 0 comentários, 0 leads, 0 ideias novas.",
+      "etapas": {
+        "ideias": 9,
+        "aprovadas_potencia": 3,
+        "pecas": 2,
+        "stories": 1,
+        "reels": 1,
+        "rascunhos": 3,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "aprovadas_revisores": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0
+      }
     }
   ]
 }
