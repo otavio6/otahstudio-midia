@@ -42,7 +42,8 @@ for k, seg in enumerate(segs_b):
     import re as _re
     _p = _re.search(r"pausa=([\d.]+)", modo); _f = _re.search(r"fo=([\d.]+)", modo)
     segs.append({"ini": ini, "fim": fim, "fi": 0.015 if oka else 0.03, "fo": float(_f.group(1)) if _f else (0.015 if okb else 0.03),
-                 "pausa": float(_p.group(1)) if _p else 0.0})
+                 "pausa": float(_p.group(1)) if _p else 0.0,
+                 "ganho": float(_re.search(r"ganho=(-?[\d.]+)", modo).group(1)) if "ganho=" in modo else None})  # pedaços da mesma tomada: mesmo ganho
     print(f"trecho {k}: {a:.2f}-{b:.2f} -> {ini:.3f}-{fim:.3f}  silêncio {'ok' if oka else 'NÃO'} / {'ok' if okb else 'NÃO'}")
 tmp = tempfile.mkdtemp(prefix="cl_", dir=job); lista = []
 src, wav = os.path.join(job, "base_cor.mp4"), os.path.join(job, "proxy_audio.wav")
@@ -68,7 +69,7 @@ for k, s in enumerate(segs):
         o = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-map", "0:a", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
         m = _r2.findall(r"I:\s+(-?[\d.]+) LUFS", o)
         if m and float(m[-1]) > -70:
-            g = max(-8.0, min(8.0, -16.0 - float(m[-1]))); out2 = out.replace(".mkv", "_n.mkv")
+            g = s["ganho"] if s.get("ganho") is not None else max(-8.0, min(8.0, -16.0 - float(m[-1]))); out2 = out.replace(".mkv", "_n.mkv")
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "copy", "-af", f"volume={g:.2f}dB", "-c:a", "pcm_s24le", out2], check=True)
             os.replace(out2, out); print(f"  trecho {k}: {float(m[-1]):.1f} LUFS, ganho {g:+.1f} dB")
     lista.append(f"file '{out}'")

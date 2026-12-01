@@ -33,7 +33,7 @@ print("legenda_y", plano["legenda_y"], "(fundo do gancho", _fundo_gancho, ")")
 plano["legenda_tam"] = int(os.environ.get("LEGENDA_TAM", 58)); plano["legenda_altura_fixa"] = True; plano["legenda_interrogacao"] = True
 if os.environ.get("CARTAO"):  # cartão de texto em tela cheia (cobre gesto ou destaca a frase): "de,ate,LINHA 1|LINHA 2"
     de_, ate_, tx = os.environ["CARTAO"].split(",", 2); de_, ate_ = float(de_), float(ate_)
-    ls = tx.split("|"); dv = "".join(f'<div class="etq" style="left:540px;top:{900 + (i - (len(ls) - 1) / 2) * 120:.0f}px;font-size:74px">{l}</div>' for i, l in enumerate(ls))
+    ls = tx.split("|"); dv = "".join(f'<div class="etq" style="left:540px;top:{900 + (i - (len(ls) - 1) / 2) * 120:.0f}px;font-size:{int(os.environ.get("CARTAO_TAM", 74))}px">{l}</div>' for i, l in enumerate(ls))
     open(os.path.join(cen, "cartao.html"), "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="../motion/base.css"><link rel="stylesheet" href="comum.css">
 <script src="../motion/base.js"></script></head><body><div class="palco" style="background:#0B0B0C">{dv}</div><script>function cena(t){{}}</script></body></html>''')
@@ -49,7 +49,7 @@ if os.environ.get("ROTULO"):  # etiqueta com o nome de quem fala (revisor: convi
         de_, ate_, tx = item.split(",", 2); de_, ate_ = float(de_), float(ate_)
         open(os.path.join(cen, f"rotulo{k}.html"), "w").write(f'''<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="../motion/base.css"><link rel="stylesheet" href="comum.css">
-<script src="../motion/base.js"></script></head><body><div class="palco"><div id="r" class="etq" style="left:540px;top:1470px;background:var(--ink);color:var(--lima);font-size:46px">{tx}</div></div><script>
+<script src="../motion/base.js"></script></head><body><div class="palco"><div id="r" class="etq" style="left:540px;top:1470px;background:var(--ink);color:var(--lima);font-size:{int(os.environ.get("ROTULO_TAM", 62))}px">{tx}</div></div><script>
 function cena(t){{ mostra("#r",1,0,1); }}
 </script></body></html>''')
         novas = []
