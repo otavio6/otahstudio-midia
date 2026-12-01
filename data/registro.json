@@ -2018,12 +2018,28 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "video": "video.mp4",
+  "bruto": {
+   "id": "mx3kgz6h72dc58",
+   "titulo": "Teste 06",
+   "gravado_em": "2026-11-30"
+  },
+  "ficha": {
+   "edicao": {
+    "formato": "leve (Reel de Teste)",
+    "revisao_final": {
+     "nota": 9,
+     "revisor": "agente separado",
+     "rodada": 8
+    }
+   }
+  }
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
