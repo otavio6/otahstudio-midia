@@ -56,7 +56,7 @@ for k, s in enumerate(segs):
     n0 = max(1, round((s["fim"] - s["ini"]) * FPS)); d0 = n0 / FPS
     np_ = round(s.get("pausa", 0) * FPS); n = n0 + np_; d = n / FPS  # pausa: segura o último quadro e põe silêncio (respiro que não existia no bruto)
     out = os.path.join(tmp, f"{k:03d}.mkv")
-    fi, fo = s["fi"], (0.05 if k == len(segs) - 1 else s["fo"])
+    fi, fo = s["fi"], (float(os.environ.get("FO_FIM", 0.35)) if k == len(segs) - 1 else s["fo"])  # revisor: fim sem silêncio digital seco
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, vtempo(s['ini']) - 0.25 / FPS):.5f}", "-i", src, "-ss", f"{s['ini']:.5f}", "-i", wav,
                     "-map", "0:v", "-map", "1:a", "-t", f"{d:.5f}",
                     "-af", f"atrim=end={d0:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d0 - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
