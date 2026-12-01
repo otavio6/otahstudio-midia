@@ -1973,7 +1973,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "video": "video.mp4",
   "bruto": {
@@ -1987,9 +1987,10 @@
     "revisao_final": {
      "nota": 9,
      "revisor": "agente separado",
-     "rodada": 4
+     "rodada": 10
     },
-    "legenda_nota": 8
+    "legenda_nota": 8,
+    "correcao_otavio": "Trocada a tomada da frase da repetição: agora ele fala olhando para a câmera (pedido de 01/12: 'não pode ser eu lendo')."
    }
   },
   "observacao": "Painel 30/11 21:28: REFAZER. Nota do Otávio: o trecho \"É a repetição que faz a pessoa saber de você...\" é ele lendo o texto, não falando para a câmera; tirar esse trecho, tem que ser ele falando para a câmera."
