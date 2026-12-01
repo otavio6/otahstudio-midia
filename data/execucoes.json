@@ -386,6 +386,15 @@
         "sugestoes_resposta": 0,
         "dias_sem_reel_7d": 0
       }
+    },
+    {
+      "id": "criacao-2026-12-01T06:48",
+      "tarefa": "criacao",
+      "inicio": "2026-12-01T06:48:56-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
