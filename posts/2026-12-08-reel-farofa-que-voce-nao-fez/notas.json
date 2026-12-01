@@ -1,0 +1,18 @@
+{
+ "potencia": {
+  "nota": 7.83,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   6.81,
+   7.75,
+   8.15
+  ],
+  "final": 8.15,
+  "aprovada": false,
+  "revisor": "subagentes A5 independentes"
+ },
+ "qualidade": null,
+ "obs": "Melhor versão após 3 rodadas; cortado para ~92 palavras e tela alinhada ao gancho A depois da 3ª, sem nova nota."
+}

@@ -1,0 +1,27 @@
+{
+ "potencia": {
+  "nota": 8.0,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   7.83,
+   8.25,
+   8.0
+  ],
+  "final": 8.0,
+  "aprovada": false,
+  "revisor": "subagentes A5 independentes (1 por rodada)"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.5,
+   7.75,
+   8.06
+  ],
+  "final": 8.06,
+  "aprovada": false,
+  "revisor": "subagentes A7 independentes (1 por rodada)"
+ },
+ "obs": "Melhor versão após 3 rodadas de copy e 3 de arte (nenhuma passou na régua 8,5). Depois da 3ª rodada, sem nova nota: 'bio e destaques' virou 'nome do perfil e bio' (destaque não entra na busca), slide 5 enxuto, linha do Otávio na legenda, contraste do resultado apagado no slide 3."
+}

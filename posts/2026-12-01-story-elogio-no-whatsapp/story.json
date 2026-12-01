@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-01-story-elogio-no-whatsapp",
+ "telas": [
+  {
+   "theme": "light",
+   "top": 1000,
+   "size": 92,
+   "title": "Ela te elogiou\nno WhatsApp.\n||Na internet,\nnem uma linha.",
+   "pics": [
+    {
+     "src": "gfx/elogio.png",
+     "x": 60,
+     "y": 480,
+     "w": 960,
+     "h": 560
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/060"
+   ]
+  },
+  {
+   "theme": "dark",
+   "top": 440,
+   "size": 104,
+   "title": "Ela agradeceu?\n||Manda o link\nna resposta.",
+   "pics": [
+    {
+     "src": "gfx/resposta.png",
+     "x": 60,
+     "y": 880,
+     "w": 960,
+     "h": 560
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/060"
+   ]
+  },
+  {
+   "theme": "light",
+   "top": 450,
+   "size": 72,
+   "title": "A mensagem pra mandar\njunto com o link\n||tá na legenda do post novo.",
+   "cta": "Corre lá.",
+   "ctaTop": 1310,
+   "ctaSize": 96,
+   "pics": [
+    {
+     "src": "gfx/post-topo.png",
+     "x": 80,
+     "y": 740,
+     "w": 920,
+     "h": 464,
+     "r": 28
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/060"
+   ]
+  }
+ ]
+}

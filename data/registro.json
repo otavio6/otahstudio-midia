@@ -2236,5 +2236,165 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8."
+ },
+ {
+  "id": "2026-12-04-nome-do-servico",
+  "data": "2026-12-04",
+  "horario": "15:00",
+  "formato": "carrossel",
+  "slides": 6,
+  "versao": 1,
+  "titulo": "Nome do serviço × palavra do cliente",
+  "tema": "Branding: o nome que o negócio dá ao serviço (pacote, termo técnico) não é a palavra que o cliente digita para procurar; trocar no nome do perfil e na bio",
+  "fonte": "opinião (sem número)",
+  "angulo": "crença errada",
+  "metodo": "PAS",
+  "pensamento": "Tá tudo explicado no meu perfil e ninguém chama.",
+  "gancho": "No seu perfil está escrito “Protocolo Glow”. O cliente digitou “tirar mancha do rosto”.",
+  "ganchos_reserva": [
+   "Lê a sua lista de serviços pra alguém de fora. O que ela não souber explicar, o cliente também não sabe.",
+   "Pensa em você procurando mecânico: você digita “barulho no freio”."
+  ],
+  "assinatura": "capa:barra-busca-digitando+resultados-fantasma-escura | baloes-direct-duvida-claro | MS busca-mecanico-1-resultado-aceso+frase-escuro | cards-nome-riscado→palavra-cliente-claro | MS 3-passos-ultimo-lime-escuro | M2 busca-achando-perfil+salvar-claro",
+  "notas": {
+   "potencia": 8.0,
+   "copy": 8.0,
+   "qualidade": 8.06
+  },
+  "metricool": {
+   "id": 0,
+   "uuid": "",
+   "horario": "2026-12-04T15:00:00"
+  },
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h."
+ },
+ {
+  "id": "2026-12-06-retrospectiva-do-cliente",
+  "data": "2026-12-06",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "slides": 5,
+  "versao": 1,
+  "titulo": "Retrospectiva do cliente em dezembro",
+  "tema": "Relacionamento/marca: em vez da arte genérica de boas festas, mandar a cada cliente a retrospectiva do ano dele com você (contraste com a retrospectiva do Spotify)",
+  "fonte": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/",
+  "angulo": "identidade",
+  "metodo": "AIDA",
+  "pensamento": "Em dezembro eu mando aquela arte de boas festas pra todo mundo e pronto.",
+  "gancho": "Lembra de alguma arte de “Boas festas” que uma empresa te mandou ano passado?",
+  "ganchos_reserva": [
+   "A retrospectiva do Spotify você lembra. Porque era sobre você.",
+   "A mensagem de dezembro que o seu cliente vai lembrar em 2027."
+  ],
+  "assinatura": "capa:pergunta+lista-conversas-3-iguais-boas-festas-escura | card-azul-unico-meu-2026-claro | T linha-do-tempo-4-pontos+frase-escuro | MS mensagem-enviada+resposta-cliente-claro | M2 5-cards-clientes-com-nome+salvar-escuro",
+  "notas": {
+   "potencia": 7.83,
+   "copy": 8.33,
+   "qualidade": 7.88
+  },
+  "metricool": {
+   "id": 0,
+   "uuid": "",
+   "horario": "2026-12-06T18:00:00"
+  },
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h."
+ },
+ {
+  "id": "2026-12-01-story-elogio-no-whatsapp",
+  "data": "2026-12-01",
+  "horario": "17:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "titulo": "Story: elogio no WhatsApp",
+  "tema": "Cliente que elogia no WhatsApp e não escreve avaliação; mandar o link na resposta ao agradecimento; chama o estático das 10h",
+  "fonte": "chamada para 2026-12-01-avaliacao-paciente (sem fonte externa)",
+  "angulo": "identidade",
+  "metodo": "Hook-Story-Lesson",
+  "pensamento": "Meus clientes me elogiam, mas na internet ninguém fala nada.",
+  "gancho": "Ela te elogiou no WhatsApp. Na internet, nem uma linha.",
+  "ganchos_reserva": [
+   "Ela agradeceu? Manda o link na resposta.",
+   "Amei o atendimento! E zero avaliações."
+  ],
+  "assinatura": "story: balao-elogio+card-estrelas-vazias-0-avaliacoes-azul-claro | frase-grande+conversa-elogio→resposta-com-link-escuro | titulo-topo+recorte-largo-topo-do-post+cta-claro",
+  "notas": {
+   "potencia": null,
+   "copy": 8.58,
+   "qualidade": 7.94
+  },
+  "metricool": {
+   "id": 0,
+   "uuid": "",
+   "horario": "2026-12-01T17:00:00"
+  },
+  "status": "rascunho",
+  "chama": "2026-12-01-avaliacao-paciente",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora."
+ },
+ {
+  "id": "2026-12-08-reel-farofa-que-voce-nao-fez",
+  "data": "2026-12-08",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: a farofa que você não fez",
+  "tema": "Seguidor · marketing/branding: campanha de Natal 2026 da Yoki (“Eu Que Fiz”, Simone Mendes de advogada de quem leva elogio por farofa pronta); o cliente compra pensando no que vai contar depois",
+  "fonte": "https://marcaspelomundo.com.br/anunciantes/simone-mendes-vira-advogada-da-farofa-na-campanha-de-natal-da-yoki",
+  "angulo": "comportamento do cliente",
+  "metodo": "Hook-Story-Lesson",
+  "pensamento": "Eu explico tudo do meu serviço no post e mesmo assim não dá em nada.",
+  "gancho": "Seu post explica tudo e não vende? Olha essa farofa aqui.",
+  "ganchos_reserva": [
+   "Na ceia, alguém prova a farofa e pergunta quem fez. É isso que a Yoki tá vendendo.",
+   "A Yoki fez uma campanha de Natal pra você levar o elogio da farofa que não fez."
+  ],
+  "objeto_gancho": "Gravar o gancho segurando um pacote de farofa Yoki comprado no mercado, visível no quadro 0. Na fala 2, print da matéria (Marcas pelo Mundo, 30/11/2026) com a fonte na tela. Não usar trecho do filme da campanha.",
+  "roteiro": {
+   "tela": "SEU POST EXPLICA E NÃO VENDE?",
+   "fala": [
+    "Seu post explica tudo e não vende? Olha essa farofa aqui.",
+    "A Yoki pôs a Simone Mendes defendendo quem leva elogio por farofa pronta.",
+    "Pensa na ceia, ó. A tia prova e pergunta quem fez. É esse segundo que eles vendem.",
+    "E o seu post fala o que você faz e quanto custa.",
+    "O seu cliente também quer ter o que contar depois.",
+    "Abre o seu último post. Depois de comprar, o que a pessoa conta?",
+    "Sem resposta? O post tá falando só de você.",
+    "Me segue que eu vivo traduzindo campanha grande."
+   ],
+   "batidas": {
+    "gancho": "0-3 s",
+    "cena": "3-11 s (falas 2 e 3)",
+    "tensao": "11-14 s (fala 4)",
+    "virada": "14-17 s (fala 5)",
+    "principio": "17-27 s (falas 6 e 7)",
+    "chamada": "27-30 s"
+   },
+   "tipo": "seguidor",
+   "gravacao": "Gravar os 3 ganchos com o pacote na mão. Cerca de 92 palavras (~30 s)."
+  },
+  "edicao": {
+   "gancho_tipo": "pergunta que dói",
+   "molde": null
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": 7.83,
+   "copy": 8.15,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente."
  }
 ]

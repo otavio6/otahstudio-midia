@@ -1,0 +1,27 @@
+{
+ "potencia": {
+  "nota": null,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   7.75,
+   8.17,
+   8.58
+  ],
+  "final": 8.58,
+  "aprovada": false,
+  "revisor": "subagentes A5 independentes (1 por rodada)"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.56,
+   7.39,
+   7.94
+  ],
+  "final": 7.94,
+  "aprovada": false,
+  "revisor": "subagentes A7 independentes (1 por rodada)"
+ },
+ "obs": "Melhor versão após 3 rodadas. Copy 8,58 na 3ª com prova e impacto 7,5. Depois da 3ª rodada de arte, sem nova nota: balões da tela 2 mais distintos e link sem quebra; 'na legenda do post' corrigido antes."
+}

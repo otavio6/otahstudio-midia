@@ -1,0 +1,94 @@
+{
+ "id": "RT01",
+ "series": "2026 · OH/059",
+ "template": "Retrospectiva do cliente (esteira 01/12)",
+ "slides": [
+  {
+   "m": "A",
+   "theme": "dark",
+   "grid": false,
+   "top": 228,
+   "label": "Marca · Fim de ano",
+   "title": "Lembra de alguma arte de “Boas festas” ||que uma empresa te mandou ano passado?",
+   "tsize": 84,
+   "maxw": 920,
+   "imgSrc": "gfx/boasfestas.png",
+   "imgX": 60,
+   "imgY": 700,
+   "imgW": 960,
+   "imgH": 470
+  },
+  {
+   "m": "B",
+   "theme": "light",
+   "top": 240,
+   "eyebrow": "Agora pensa na retrospectiva do Spotify.",
+   "titleTop": 330,
+   "tsize": 66,
+   "title": "O app te mostrou o seu ano: ||a música no repeat, as horas de fone.",
+   "imgSrc": "gfx/meuano.png",
+   "imgX": 60,
+   "imgY": 620,
+   "imgW": 960,
+   "imgH": 560
+  },
+  {
+   "m": "T",
+   "theme": "dark",
+   "grid": false,
+   "title": "A retrospectiva do seu cliente com você ||cabe em quatro linhas:",
+   "lineY": 760,
+   "points": [
+    {
+     "y": "Início",
+     "t": "Quando ele chegou e o que queria"
+    },
+    {
+     "y": "No ano",
+     "t": "O que vocês fizeram juntos"
+    },
+    {
+     "y": "Hoje",
+     "t": "O que mudou pra ele"
+    },
+    {
+     "y": "2027",
+     "t": "Próximo passo",
+     "hot": true
+    }
+   ],
+   "foot": "Uma mensagem por cliente. ||Do jeito que você falaria com ele.",
+   "footTop": 1030
+  },
+  {
+   "m": "MS",
+   "theme": "light",
+   "top": 240,
+   "title": "A mensagem, ||pra trocar pelo seu caso:",
+   "quote": "",
+   "quoteTop": 1050,
+   "body": "Troca os detalhes pelos de verdade. É deles que a pessoa lembra.",
+   "imgSrc": "gfx/mensagem.png",
+   "imgX": 60,
+   "imgY": 400,
+   "imgW": 960,
+   "imgH": 760
+  },
+  {
+   "m": "M2",
+   "theme": "dark",
+   "top": 240,
+   "tsize": 72,
+   "title": "Leva uns minutos por cliente. ||Começa pelos cinco que você mais quer ver em 2027.",
+   "cta": "Salvar",
+   "icon": "save",
+   "ctaTop": 1000,
+   "note": "Salva pra fazer antes do Natal.",
+   "imgSrc": "gfx/cinco.png",
+   "imgX": 60,
+   "imgY": 580,
+   "imgW": 960,
+   "imgH": 330
+  }
+ ]
+}

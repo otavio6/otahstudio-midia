@@ -1,0 +1,27 @@
+{
+ "potencia": {
+  "nota": 7.83,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   7.25,
+   8.17,
+   8.33
+  ],
+  "final": 8.33,
+  "aprovada": false,
+  "revisor": "subagentes A5 independentes (1 por rodada)"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.5,
+   7.0,
+   7.88
+  ],
+  "final": 7.88,
+  "aprovada": false,
+  "revisor": "subagentes A7 independentes (1 por rodada)"
+ },
+ "obs": "Melhor versão após 3 rodadas de copy e 3 de arte. Depois da 3ª rodada de copy, sem nova nota: 1ª pessoa e opinião na legenda. Conferir antes de 06/12 se o Spotify Wrapped 2026 já saiu (previsto para 02/12, sem data oficial em 30/11)."
+}
