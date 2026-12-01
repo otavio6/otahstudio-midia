@@ -41,7 +41,8 @@ for k, seg in enumerate(segs_b):
     ini = math.floor(a2 * FPS + 1e-6) / FPS; fim = math.ceil(b2 * FPS - 1e-6) / FPS  # arredonda para fora (não volta para dentro da palavra)
     import re as _re
     _p = _re.search(r"pausa=([\d.]+)", modo); _f = _re.search(r"fo=([\d.]+)", modo)
-    segs.append({"ini": ini, "fim": fim, "fi": 0.015 if oka else 0.03, "fo": float(_f.group(1)) if _f else (0.015 if okb else 0.03),
+    _fi = _re.search(r"fi=([\d.]+)", modo)
+    segs.append({"ini": ini, "fim": fim, "fi": float(_fi.group(1)) if _fi else (0.015 if oka else 0.03), "fo": float(_f.group(1)) if _f else (0.015 if okb else 0.03),
                  "pausa": float(_p.group(1)) if _p else 0.0,
                  "ganho": float(_re.search(r"ganho=(-?[\d.]+)", modo).group(1)) if "ganho=" in modo else None})  # pedaços da mesma tomada: mesmo ganho
     print(f"trecho {k}: {a:.2f}-{b:.2f} -> {ini:.3f}-{fim:.3f}  silêncio {'ok' if oka else 'NÃO'} / {'ok' if okb else 'NÃO'}")
