@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:960px;height:560px;background:transparent}
+.card{position:absolute;left:20px;top:20px;width:920px;height:510px;border-radius:30px;background:#1F4FFF;box-shadow:0 8px 18px rgba(17,18,20,.10);color:#fff;overflow:hidden}
+.lab{position:absolute;left:52px;top:50px;font:400 21px 'DejaVu Sans Mono';letter-spacing:.12em;opacity:.85}
+.tit{position:absolute;left:52px;top:118px;font:400 68px/1.06 'Inter Display';letter-spacing:-.035em;width:640px}
+.row{position:absolute;left:52px;right:52px;top:318px;height:100px;display:flex;align-items:center;gap:26px}
+.art{width:100px;height:100px;border-radius:16px;background:linear-gradient(140deg,#7C9BFF 0%,#3A63FF 55%,#163FE0 100%);position:relative;flex:none}
+.art:before{content:"";position:absolute;left:24px;top:24px;width:52px;height:52px;border-radius:50%;border:3px solid rgba(255,255,255,.55)}
+.art:after{content:"";position:absolute;left:44px;top:44px;width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.75)}
+.txt{flex:1}
+.mus{font:600 31px 'Inter';letter-spacing:-.01em}
+.art2{font:400 24px 'Inter';opacity:.72;margin-top:6px}
+.eq{display:inline-flex;gap:4px;align-items:flex-end;height:20px;margin-right:10px;vertical-align:-1px}
+.eq i{display:block;width:4px;background:#fff;border-radius:2px}
+.play{width:84px;height:84px;border-radius:50%;background:#fff;flex:none;position:relative}
+.play:after{content:"";position:absolute;left:33px;top:25px;border-left:26px solid #1F4FFF;border-top:17px solid transparent;border-bottom:17px solid transparent}
+.bar{position:absolute;left:52px;right:52px;top:446px;height:6px;border-radius:3px;background:rgba(255,255,255,.28)}
+.bar b{position:absolute;left:0;top:0;height:6px;width:62%;border-radius:3px;background:#fff}
+.bar u{position:absolute;left:62%;top:-6px;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:#fff}
+.t{position:absolute;top:466px;font:500 19px 'Inter';opacity:.75;font-variant-numeric:tabular-nums}
+</style></head><body><div class="card">
+<div class="lab">MEU 2026</div>
+<div class="tit">A música que eu ouvi no repeat</div>
+<div class="row"><div class="art"></div>
+<div class="txt"><div class="mus">A música do seu ano</div><div class="art2"><span class="eq"><i style="height:9px"></i><i style="height:18px"></i><i style="height:13px"></i></span>Tocando agora</div></div>
+<div class="play"></div></div>
+<div class="bar"><b></b><u></u></div>
+<div class="t" style="left:52px">2:14</div><div class="t" style="right:52px">3:28</div>
+</div></body></html>
