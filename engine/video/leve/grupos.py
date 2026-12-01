@@ -11,6 +11,8 @@ for b in blocos:
     pal_b = b.replace(" / ", " ").split(); n = len(pal_b); grupo = ws[i:i + n]
     if [norm(w["texto"]) for w in grupo] != [norm(x) for x in pal_b]:
         sys.exit(f"bloco '{b}' não bate com: {' '.join(w['texto'] for w in grupo)}")
-    out.append({"texto": b.replace(" / ", "\n"), "inicio": grupo[0]["inicio"], "fim": grupo[-1]["fim"], "quebra": True}); i += n
+    ini = grupo[0]["inicio"] - float(os.environ.get("ADIANTA", 0.1))  # a legenda entra um pouco antes da fala (a transcrição marca a palavra tarde)
+    if out: ini = max(ini, out[-1]["inicio"] + 0.2)
+    out.append({"texto": b.replace(" / ", "\n"), "inicio": round(max(0, ini), 3), "fim": grupo[-1]["fim"], "quebra": True}); i += n
 if i != len(ws): sys.exit(f"sobraram palavras: {' '.join(w['texto'] for w in ws[i:])}")
 c["palavras"] = out; json.dump(c, open(p, "w"), ensure_ascii=False, indent=1); print(len(out), "blocos")

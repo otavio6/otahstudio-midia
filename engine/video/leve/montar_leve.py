@@ -36,6 +36,8 @@ if os.environ.get("CARTAO"):  # cartão de texto em tela cheia (cobre gesto ou d
         novas.append({"de": de_, "ate": ate_, "modo": "cheia", "html": "cenas/cartao.html", "legenda": False})
         if c["ate"] > ate_: novas.append({**c, "de": ate_, "html": None} if False else {k: v for k, v in {**c, "de": ate_}.items() if k not in ("html", "transparente")})
     plano["cenas"] = novas
+if os.environ.get("ZOOM"):  # "de,ate,escala;de,ate,escala" (punch-in leve para tirar mancha da borda)
+    plano["zoom"] = [{"de": float(a), "ate": float(b), "escala": float(e), "segura": True} for a, b, e in (z.split(",") for z in os.environ["ZOOM"].split(";"))]
 plano["legenda_max_chars"] = 40; plano["legenda_max_juntos"] = 40
 json.dump(plano, open(os.path.join(job, "montagem.json"), "w"), ensure_ascii=False, indent=1)
 print("montagem ok", dur)

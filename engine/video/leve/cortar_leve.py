@@ -39,19 +39,38 @@ for k, seg in enumerate(segs_b):
     b2, okb = (b, False) if "fim_exato" in modo else _fim(b)
     if k == len(segs_b) - 1: b2, okb = _fim(b, folga=float(os.environ.get("CAUDA_FIM", 0.6)))
     ini = math.floor(a2 * FPS + 1e-6) / FPS; fim = math.ceil(b2 * FPS - 1e-6) / FPS  # arredonda para fora (não volta para dentro da palavra)
-    segs.append({"ini": ini, "fim": fim, "fi": 0.015 if oka else 0.03, "fo": 0.015 if okb else 0.03})
+    import re as _re
+    _p = _re.search(r"pausa=([\d.]+)", modo); _f = _re.search(r"fo=([\d.]+)", modo)
+    segs.append({"ini": ini, "fim": fim, "fi": 0.015 if oka else 0.03, "fo": float(_f.group(1)) if _f else (0.015 if okb else 0.03),
+                 "pausa": float(_p.group(1)) if _p else 0.0})
     print(f"trecho {k}: {a:.2f}-{b:.2f} -> {ini:.3f}-{fim:.3f}  silêncio {'ok' if oka else 'NÃO'} / {'ok' if okb else 'NÃO'}")
 tmp = tempfile.mkdtemp(prefix="cl_", dir=job); lista = []
 src, wav = os.path.join(job, "base_cor.mp4"), os.path.join(job, "proxy_audio.wav")
+_mp = os.path.join(job, "mapa.json"); MAPA = json.load(open(_mp)) if os.path.exists(_mp) else None
+def vtempo(t):  # tempo do bruto -> tempo no base_cor (quando a cor foi tratada só nos trechos)
+    if not MAPA: return t
+    for a, b, off in MAPA:
+        if a - 1e-3 <= t <= b + 1e-3: return off + (t - a)
+    raise SystemExit(f"tempo {t:.2f} fora dos trechos tratados (mapa.json)")
 for k, s in enumerate(segs):
-    n = max(1, round((s["fim"] - s["ini"]) * FPS)); d = n / FPS
+    n0 = max(1, round((s["fim"] - s["ini"]) * FPS)); d0 = n0 / FPS
+    np_ = round(s.get("pausa", 0) * FPS); n = n0 + np_; d = n / FPS  # pausa: segura o último quadro e põe silêncio (respiro que não existia no bruto)
     out = os.path.join(tmp, f"{k:03d}.mkv")
     fi, fo = s["fi"], (0.05 if k == len(segs) - 1 else s["fo"])
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, s['ini'] - 0.25 / FPS):.5f}", "-i", src, "-ss", f"{s['ini']:.5f}", "-i", wav,
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, vtempo(s['ini']) - 0.25 / FPS):.5f}", "-i", src, "-ss", f"{s['ini']:.5f}", "-i", wav,
                     "-map", "0:v", "-map", "1:a", "-t", f"{d:.5f}",
-                    "-af", f"atrim=end={d:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
+                    "-af", f"atrim=end={d0:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d0 - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
+                    *(["-vf", f"tpad=stop_mode=clone:stop_duration={np_ / FPS:.5f}"] if np_ else []),
                     "-frames:v", str(n), "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p", "-r", str(FPS),
                     "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "pcm_s24le", "-ar", "48000", out], check=True)
+    if os.environ.get("NIVELAR"):  # tomadas com volume diferente (revisor 30/11): cada trecho vai a -16 LUFS antes do mix final
+        import re as _r2
+        o = subprocess.run(["ffmpeg", "-hide_banner", "-i", out, "-map", "0:a", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+        m = _r2.findall(r"I:\s+(-?[\d.]+) LUFS", o)
+        if m and float(m[-1]) > -70:
+            g = max(-8.0, min(8.0, -16.0 - float(m[-1]))); out2 = out.replace(".mkv", "_n.mkv")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out, "-c:v", "copy", "-af", f"volume={g:.2f}dB", "-c:a", "pcm_s24le", out2], check=True)
+            os.replace(out2, out); print(f"  trecho {k}: {float(m[-1]):.1f} LUFS, ganho {g:+.1f} dB")
     lista.append(f"file '{out}'")
 lp = os.path.join(tmp, "lista.txt"); open(lp, "w").write("\n".join(lista) + "\n")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lp, "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", os.path.join(job, "base.mp4")], check=True)
@@ -60,6 +79,7 @@ shutil.rmtree(tmp, ignore_errors=True)
 pal = json.load(open(os.path.join(job, "01_analise.json")))["palavras"]
 for s in segs:
     s["palavras"] = [i for i, w in enumerate(pal) if s["ini"] <= (w["inicio"] + w["fim"]) / 2 < s["fim"]]
+for s in segs: s["fim"] += s.get("pausa", 0)  # a pausa entra na conta do tempo (as palavras do trecho já foram escolhidas)
 novas, dur = cortar.remapear(pal, segs)
 res = {"segmentos": [{"ini": s["ini"], "fim": s["fim"]} for s in segs], "duracao_final": round(dur, 3), "palavras": novas, "mantidas": [], "manual": "corte leve à mão (Reel de Teste)"}
 json.dump(res, open(os.path.join(job, "03_cortes.json"), "w"), ensure_ascii=False, indent=1)
