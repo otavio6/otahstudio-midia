@@ -44,6 +44,7 @@ for k, seg in enumerate(segs_b):
     _fi = _re.search(r"fi=([\d.]+)", modo)
     segs.append({"ini": ini, "fim": fim, "fi": float(_fi.group(1)) if _fi else (0.015 if oka else 0.03), "fo": float(_f.group(1)) if _f else (0.015 if okb else 0.03),
                  "pausa": float(_p.group(1)) if _p else 0.0,
+                 "tom": float(_re.search(r"tom=([\d.]+)", modo).group(1)) if "tom=" in modo else None,
                  "ganho": float(_re.search(r"ganho=(-?[\d.]+)", modo).group(1)) if "ganho=" in modo else None})  # pedaços da mesma tomada: mesmo ganho
     print(f"trecho {k}: {a:.2f}-{b:.2f} -> {ini:.3f}-{fim:.3f}  silêncio {'ok' if oka else 'NÃO'} / {'ok' if okb else 'NÃO'}")
 tmp = tempfile.mkdtemp(prefix="cl_", dir=job); lista = []
@@ -59,9 +60,16 @@ for k, s in enumerate(segs):
     np_ = round(s.get("pausa", 0) * FPS); n = n0 + np_; d = n / FPS  # pausa: segura o último quadro e põe silêncio (respiro que não existia no bruto)
     out = os.path.join(tmp, f"{k:03d}.mkv")
     fi, fo = s["fi"], (float(os.environ.get("FO_FIM", 0.35)) if k == len(segs) - 1 else s["fo"])  # revisor: fim sem silêncio digital seco
+    _af = f"atrim=end={d0:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d0 - fo):.5f}:d={fo}"
+    if s.get("tom") is not None and np_:  # pausa com o ruído da sala (tirado de um silêncio do próprio bruto), sem silêncio digital
+        _pad = d - d0
+        _aud = ["-ss", f"{s['tom']:.5f}", "-t", f"{_pad + 0.05:.5f}", "-i", wav,
+                "-filter_complex", f"[1:a]{_af},asetpts=PTS-STARTPTS[a0];[2:a]atrim=end={_pad:.5f},asetpts=PTS-STARTPTS,afade=t=in:d=0.01,afade=t=out:st={max(0, _pad - 0.01):.5f}:d=0.01[a1];[a0][a1]concat=n=2:v=0:a=1[a]",
+                "-map", "0:v", "-map", "[a]", "-t", f"{d:.5f}"]
+    else:
+        _aud = ["-map", "0:v", "-map", "1:a", "-t", f"{d:.5f}", "-af", f"{_af},apad=whole_dur={d:.5f}"]
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, vtempo(s['ini']) - 0.25 / FPS):.5f}", "-i", src, "-ss", f"{s['ini']:.5f}", "-i", wav,
-                    "-map", "0:v", "-map", "1:a", "-t", f"{d:.5f}",
-                    "-af", f"atrim=end={d0:.5f},afade=t=in:d={fi},afade=t=out:st={max(0, d0 - fo):.5f}:d={fo},apad=whole_dur={d:.5f}",
+                    *_aud,
                     *(["-vf", f"tpad=stop_mode=clone:stop_duration={np_ / FPS:.5f}"] if np_ else []),
                     "-frames:v", str(n), "-c:v", "libx264", "-preset", "medium", "-crf", "12", "-pix_fmt", "yuv420p", "-r", str(FPS),
                     "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-c:a", "pcm_s24le", "-ar", "48000", out], check=True)

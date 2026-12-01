@@ -139,7 +139,7 @@ def main():
         # e cruza com os últimos 25 ms da voz (sem vazio).
         rampa = np.linspace(0, 1, SR // 40)[:, None]
         cauda[:len(rampa)] *= rampa
-        cauda[-SR // 5:] *= np.linspace(1, 0, SR // 5)[:, None]
+        _nf = min(len(cauda), SR // 5); cauda[len(cauda) - _nf:] *= np.linspace(1, 0, _nf)[:, None]  # cauda curta: fade do tamanho dela
         x[-SR // 125:] *= np.linspace(1, 0, SR // 125)[:, None]  # 8 ms de fade no fim da voz
         ov = SR // 40
         x = np.vstack([x[:-ov], x[-ov:] + cauda[:ov], cauda[ov:]])
