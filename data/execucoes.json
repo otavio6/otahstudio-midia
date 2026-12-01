@@ -366,10 +366,26 @@
       "id": "analise-2026-11-30T23:19",
       "tarefa": "analise",
       "inicio": "2026-11-30T23:19:18-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-11-30T23:24:24-03:00",
+      "resumo": "Reel da agenda de maio (10:02, 19 de alcance em 14 h, o mais fraco da conta), carrossel do novato (18:01) e story \"ela comprou em maio\" (saiu 19:10, 2h10 atrasado, 3º story seguido fora do horário) publicados; reel do concorrente vira o melhor da esteira (79, +30 em 24 h); alcance do dia 44 (75 ontem); 138 seguidores (0 no dia, +2 na semana, faltam 862); Teste 03 aprovado para 01/12 11h e Teste 01 voltou para refazer; sem leads e 0 comentários pendentes.",
+      "etapas": {
+        "posts_medidos": 13,
+        "stories_medidos": 1,
+        "seguidores": 138,
+        "ganho_dia": 0,
+        "ganho_semana": 2,
+        "publicados_conferidos": 3,
+        "agendados_conferidos": 7,
+        "atrasos_publicacao": 1,
+        "falhas_publicacao": 0,
+        "refazer": 1,
+        "leads_novos": 0,
+        "leads_status_novo": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "dias_sem_reel_7d": 0
+      }
     }
   ]
 }
