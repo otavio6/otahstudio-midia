@@ -31,6 +31,56 @@ O revisor assiste por quadros: um a cada 0,5 s, mais os quadros de troca de cena
 - Se ele achar que o problema é de repertório (o editor não tem o recurso certo), diz qual recurso faltou.
 - Na dúvida, nota menor. Melhor refazer do que chegar ruim no Otávio.
 
+## Diagnóstico para o editor (regra do Otávio, 01/12)
+
+A nota sozinha não serve. O revisor **sempre** entrega um diagnóstico que o editor consegue executar sem adivinhar, em ordem do que mais sobe a nota. A nota do vídeo é a menor entre os critérios, então os primeiros itens são sempre os do critério mais baixo.
+
+Cada item do diagnóstico tem:
+
+| Campo | O que é | Exemplo |
+|---|---|---|
+| `id` | número do item | `D3` |
+| `tempo` | segundo exato no vídeo (ou intervalo) | `16,125 s` |
+| `criterio` | qual critério ele derruba | `4. Nenhuma palavra cortada` |
+| `tipo` | `reprova` (medido), `ouvir` (suspeita sem medida conclusiva) ou `sugestao` | `reprova` |
+| `evidencia` | o que foi medido, com número | `graves a -18 dB 20 ms antes do corte; nas outras emendas < -40 dB` |
+| `acao` | a mudança concreta, com número | `atrasar o fim do trecho em 80 ms` |
+| `ganho` | quanto o critério sobe se o item for resolvido | `4: 7 → 9` |
+
+Regras do diagnóstico:
+- **Só `reprova` derruba a nota.** Suspeita sem medida conclusiva vira `ouvir` e vai para o Otávio conferir em poucos segundos; não gera rodada nova.
+- **Item sem `acao` concreta não vale.** "Melhorar o ritmo" não é ação; "tirar a pausa de 0,45 s em 8,85 s" é.
+- O revisor fecha com a frase: "resolvidos D1 a Dn, a nota vai para X". Se X < 9, ele diz o que falta e se depende de regravar.
+- Formato em arquivo: `posts/<id>/edicao/diagnostico-rN.json` (lista de itens com os campos acima, mais `notas` por critério e `nota_final`).
+
+## Resposta do editor
+
+O editor atua **só** sobre o diagnóstico, na ordem dele, e responde item por item em `posts/<id>/edicao/resposta-rN.json`:
+- `feito`: o que mudou, com os números novos (ex.: "fim do trecho 52,90 → 52,98 s");
+- `contestado`: quando a medida do revisor está errada, com a evidência (ex.: transcrição do trecho mostrando que a palavra termina antes do corte). Contestar sem evidência não vale;
+- `para_otavio`: quando a correção depende de regravar ou de uma decisão dele.
+
+Na rodada seguinte, o revisor (de novo um agente novo, sem o histórico da produção) recebe o vídeo novo, o diagnóstico anterior e a resposta do editor. Primeiro ele confere se cada item `feito` foi resolvido e se cada `contestado` procede; só depois procura defeito novo, e defeito novo só entra como `reprova` se for medido. **Máximo de 3 rodadas**: o que sobrar vai para o Otávio decidir, com a lista aberta.
+
+## Régua fixa (Reels de Teste, formato leve)
+
+Números iguais para todo revisor, para duas revisões não medirem a mesma coisa de jeitos diferentes. O editor roda `engine/video/leve/checar.py <pasta do job> <pasta do post>` antes de chamar o revisor. O script separa cada item em **ok**, **atenção** e **reprova**: com qualquer "reprova", o editor corrige antes de chamar o revisor; os itens de "atenção" vão no relatório (`checagem.json`) para o revisor conferir. O revisor não precisa remedir o que já está ok. Régua calibrada em 01/12 com os 5 Reels de Teste aprovados nesse dia.
+
+| Item | Passa se |
+|---|---|
+| Resolução e quadros | 1080×1920, 24 fps (ou o do bruto) |
+| Volume | -15 a -13 LUFS integrado, pico real até -1 dBTP |
+| Duração | até 28 s |
+| Gancho | texto no quadro 0, até 6 palavras |
+| Bloco de legenda | reprova abaixo de 0,6 s na tela ou acima de 30 caracteres por segundo; atenção de 0,6 a 0,8 s ou de 20 a 30 car/s (fala rápida não tem como ficar abaixo disso sem a legenda sair de sincronia) |
+| Sincronia | o bloco entra até 0,2 s antes ou depois da primeira palavra dele (pela transcrição do trecho) |
+| Emenda | nos 20 ms antes de cada corte, som até 12 dB acima do ruído de sala do próprio vídeo; acima disso, atenção: o revisor confere na transcrição se o corte cai entre duas palavras |
+| Silêncio digital | nenhum trecho de silêncio absoluto maior que 30 ms (pausa vai com ruído de sala) |
+| Legenda do post | `legenda.txt` existe e não está vazia |
+| Zona segura | nenhum texto acima de 250 px nem abaixo de 1580 px |
+
+Para a sincronia e as emendas, o editor transcreve de novo, no servidor, os trechos curtos do vídeo final e entrega a transcrição ao revisor: o revisor não ouve, e sem isso ele mede palavra por forma de onda e erra.
+
 ## O que fica registrado
 
 `posts/<id>/edicao/revisoes.json`, uma entrada por portão: etapa, versão, notas por critério, defeitos, decisão (passa ou refaz) e `"revisor": "agente separado"`. A ficha `edicao` do registro só recebe as notas do revisor.
