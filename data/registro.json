@@ -777,9 +777,9 @@
    "qualidade": 8.63
   },
   "metricool": null,
-  "status": "agendado",
-  "instagram_media_id": null,
-  "permalink": null
+  "status": "publicado",
+  "instagram_media_id": "18137195089739012",
+  "permalink": "https://www.instagram.com/p/DgaCXmyHe04/"
  },
  {
   "id": "2026-12-04-reel-conta-da-black",
@@ -1832,7 +1832,8 @@
      "rodada": 13
     }
    }
-  }
+  },
+  "observacao": "Painel 01/12 10:21: REFAZER. Nota do Otávio: \"Muitos cortes seco evitando a explicação... Tá muito brusco, ficou sem pé nem cabeça o desenvovimento da copy...\""
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -1897,7 +1898,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "agendado",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -1920,7 +1921,13 @@
     "legenda_nota": 8
    }
   },
-  "observacao": "Aprovado no painel em 30/11 21:29 para 01/12 11:00; legenda editada pelo Otávio no painel (v2): \"Comenta aí!!\"."
+  "observacao": "Aprovado no painel em 30/11 21:29 para 01/12 11:00; legenda editada pelo Otávio no painel (v2): \"Comenta aí!!\". | Análise 01/12: aprovado (v2) e a postagem deu ERRO no servidor (01/12 11:00): Graph API: Application does not have permission for this action (code 10/2207081). Não saiu; voltou para rascunho.",
+  "erro_publicacao": {
+   "em": "2026-12-01",
+   "quando": "01/12 11:00",
+   "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
+   "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
+  }
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2009,7 +2016,13 @@
     "correcao_otavio": "Trocada a tomada da frase da repetição: agora ele fala olhando para a câmera (pedido de 01/12: 'não pode ser eu lendo')."
    }
   },
-  "observacao": "Painel 30/11 21:28: REFAZER. Nota do Otávio: o trecho \"É a repetição que faz a pessoa saber de você...\" é ele lendo o texto, não falando para a câmera; tirar esse trecho, tem que ser ele falando para a câmera."
+  "observacao": "Painel 30/11 21:28: REFAZER. Nota do Otávio: o trecho \"É a repetição que faz a pessoa saber de você...\" é ele lendo o texto, não falando para a câmera; tirar esse trecho, tem que ser ele falando para a câmera. | Análise 01/12: aprovado (v2) e a postagem deu ERRO no servidor (01/12 10:19 (aprovado para sair na hora)): Graph API: Application does not have permission for this action (code 10/2207081). Não saiu; voltou para rascunho.",
+  "erro_publicacao": {
+   "em": "2026-12-01",
+   "quando": "01/12 10:19 (aprovado para sair na hora)",
+   "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
+   "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
+  }
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
@@ -2181,7 +2194,8 @@
      "rodada": 13
     }
    }
-  }
+  },
+  "observacao": "Painel 01/12 10:19: REFAZER. Nota do Otávio: \"Falta conteúdo que foi falado, tá meio sem contexto...\""
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -2298,10 +2312,11 @@
    "uuid": "",
    "horario": "2026-12-04T15:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h."
+  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h.",
+  "observacao": "Aprovado no painel em 01/12 para 15:00."
  },
  {
   "id": "2026-12-06-retrospectiva-do-cliente",
@@ -2332,10 +2347,11 @@
    "uuid": "",
    "horario": "2026-12-06T18:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h."
+  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h.",
+  "observacao": "Aprovado no painel em 01/12 para 18:00."
  },
  {
   "id": "2026-12-01-story-elogio-no-whatsapp",
@@ -2366,11 +2382,12 @@
    "uuid": "",
    "horario": "2026-12-01T17:00:00"
   },
-  "status": "rascunho",
+  "status": "agendado",
   "chama": "2026-12-01-avaliacao-paciente",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora."
+  "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora.",
+  "observacao": "Aprovado no painel 01/12 10:21 para 17:00; servidor segurou (post das 10h ainda não estava como publicado no registro). Liberado pela análise de 01/12 ~23:30."
  },
  {
   "id": "2026-12-08-reel-farofa-que-voce-nao-fez",
