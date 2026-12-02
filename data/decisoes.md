@@ -8,6 +8,14 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 - Meta 1: **200 seguidores** (libera Reels de Teste). Hoje: **137** (era 138 em 01/12). Faltam **63**.
 - Ritmo de novembro: +4 no mês. Nesse ritmo não chega: o sistema precisa de reel que saia da bolha e de distribuição (rede, collab).
 
+## Correção do Guardião (02/12/2026, ~12h40) · vale até a análise reescrever
+Base: API do Instagram conferida às 12h20 de 02/12 e `data/registro.json` (auditoria em `data/auditoria/2026-12-02.md`).
+- **A estratégia atual não está trazendo seguidor.** 7 dias: +1 (136 → 137). 11 dias (21/11 → 02/12): +2. Foram ~13 posts de feed e reel no período: ~0,08 seguidor por peça. Nesse ritmo os 63 que faltam levam mais de um ano. Para 200 até 31/01/2027 seriam ~1 por dia (estimativa, prazo não definido pelo Otávio).
+- **O gargalo é o reel não sair.** Dias com reel novo: alcance médio 60; sem reel: 28 (aprendizados de 01/12). 01/12 e 02/12 ficaram sem reel, e os 7 reels de 03 a 09/12 estão só em roteiro (nenhum gravado). Enquanto isso, a semana de 30/11 a 06/12 tem **7 peças de feed aprovadas** (limite: 3) com alcance de 6 a 18 cada.
+- **Criação:** nenhuma peça de feed nova até 13/12, além de no máximo 1 na semana de 07 a 13/12 (já tem a reunião em 07/12 aprovada e o reajuste de 08/12 em rascunho: o reajuste é essa 1). No lugar, nos dias sem reel gravado, rodar o **E7** (reel curto feito do carrossel, ver `data/experimentos.md`).
+- **Roteirista:** os reels de 04/12 e 06/12 estão às 10h: passar para 14h–18h (reel das 10h: média 35 contra 66 à tarde, n=5). Os roteiros vencidos de 01/12 ("ele pagou e você sumiu") e 02/12 ("perfil reprova em 10 segundos") não foram gravados: reagendar ou descartar, com o motivo em `revisoes[]`.
+- **E4 (isca "comenta PALAVRA")** precisa do ok do Otávio antes de qualquer roteiro: contraria o "proibido por enquanto" de `docs/ESTEIRA.md`.
+
 ## Mix de amanhã
 | Formato | Quantos | Horário | Andar | Por quê (dado) |
 |---|---|---|---|---|
