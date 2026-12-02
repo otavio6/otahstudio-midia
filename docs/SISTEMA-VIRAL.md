@@ -13,6 +13,7 @@ Assunto: construção de marca que vende (branding, marketing e vendas), com os 
    │                                                                 aprovação do Otávio → posta
    └──────────── 23:17 ANÁLISE (mede, decide, corrige regras) ◄────────────────┘
                  sexta 18:07 ESTRATEGISTA (olha o sistema inteiro)
+04:37 GUARDIÃO: confere tarefas, ligações e contas; corrige o sistema (inclusive os prompts)
 ```
 
 Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para o repositório.
@@ -25,6 +26,7 @@ Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para
 | Edição | a regra de corte de `docs/EDICAO.md`, o roteiro da peça | vídeo + `checagem.json` + diagnóstico do revisor |
 | Análise | tudo acima + métricas | `data/performance/`, `data/aprendizados.md`, **`data/decisoes.md`**, status de moldes, contas e experimentos |
 | Estrategista | o sistema inteiro da semana | `data/experimentos.md`, mudanças de regra com o motivo, mensagem ao Otávio |
+| Guardião | as tarefas agendadas, todos os arquivos acima, a API do Instagram | `data/auditoria/AAAA-MM-DD.md`, correções com antes → depois, versões anteriores dos prompts |
 
 ## 1. Olheiro (todo dia): descobrir, desmontar, adaptar
 
@@ -83,6 +85,26 @@ Olha o sistema inteiro da semana e pensa como quem cuida da marca:
 - muda as regras dos documentos quando os dados mandarem e registra o motivo;
 - responde às falhas de proatividade da semana e traz a conta "ideias do sistema × ideias do Otávio";
 - manda ao Otávio: placar, o que o sistema mudou sozinho, o que propõe e o que precisa dele (gravar, aprovar, mandar história).
+
+## 6. Guardião (todo dia, 4h37): o agente que cuida do sistema
+
+Pedido do Otávio (02/12): um agente que vê se o sistema está rodando certo, se tudo está interligado, se as análises do Instagram estão certas, e que se corrige sozinho, inclusive escrevendo o próprio prompt de correção. Roda antes do olheiro, para consertar o que quebrou na noite antes de o dia começar.
+
+**O que ele confere todo dia:**
+1. **Tarefas agendadas** (`list_triggers`): cada tarefa do sistema rodou no horário, terminou com sucesso, e o resultado chegou no repositório (o arquivo que ela devia gravar mudou depois do horário dela). Tarefa que falhou ou não deixou rastro é problema.
+2. **Ligações do ciclo:** o relatório do olheiro do dia anterior existe e tem roteiros adaptados; `data/decisoes.md` foi reescrito pela análise da noite; os roteiros pendentes têm `andar`, `molde`, `fonte` e `historia`; o roteirista revisou (há `revisoes[]` recentes); a criação seguiu o mix das decisões; os moldes em teste têm reel no registro; os experimentos têm medida; `data/execucoes.json` sem entrada presa em "rodando".
+3. **As contas da análise:** refaz com código, a partir da API (conector Instagram OTAHSTUDIO), os números principais da última análise (seguidores, alcance dos reels, campeão e pior) e compara com o que foi gravado em `data/performance/` e `data/aprendizados.md`. Diferença relevante: corrige o arquivo e registra.
+4. **A estratégia:** olha a tendência (seguidores, alcance de quem não segue, seguidores por peça) dos últimos 7 e 14 dias. Se a meta não está andando no ritmo necessário, diz com franqueza "essa estratégia não está dando certo" e muda: abre experimento novo, troca o mix ou os moldes em `decisoes.md`, e explica o porquê.
+5. **Fidelidade ao Otávio:** as correções dele viraram regra (`visoes-do-otavio.md`)? Alguma etapa está fazendo o que ele já disse para não fazer?
+
+**O que ele pode fazer sozinho:**
+- corrigir documentos e arquivos de dados (com data e motivo);
+- **reescrever o prompt de uma tarefa agendada do sistema** (olheiro, roteirista, criação, análise, estrategista) quando o problema estiver na instrução dela: antes de mudar, guarda a versão anterior em `data/auditoria/prompts/<nome-da-tarefa>/AAAA-MM-DD.md`, e a mudança tem que ser a menor que resolve o problema;
+- reativar uma tarefa do sistema que ficou desligada por engano.
+
+**O que ele nunca faz:** publicar, agendar, aprovar ou cancelar post; mexer nas regras de aprovação do Otávio, de privacidade ou de direitos autorais dos prompts; trocar modelo; apagar tarefa; criar tarefa agendada nova (propõe ao Otávio); gastar dinheiro; falar com terceiros; mexer em tarefas que não são do sistema (ex.: vigia do pozt.com.br). Se a mesma correção falhar 2 dias seguidos, ele para de insistir e pede ajuda ao Otávio.
+
+**Registro:** `data/auditoria/AAAA-MM-DD.md` com o que conferiu (ok / problema), o que corrigiu (antes → depois), o que propõe e o que precisa do Otávio. Ele avisa o Otávio só quando corrigiu algo importante, quando algo quebrou e não conseguiu consertar, ou quando concluiu que a estratégia precisa mudar.
 
 ## Como o sistema melhora a si mesmo (sem o Otávio pedir)
 
