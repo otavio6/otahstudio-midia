@@ -65,3 +65,9 @@ Fora de propósito: técnica de venda e negociação (Thiago Concer, Grant Cardo
 | @ | Por quê | Idioma |
 |---|---|---|
 | handshakesnhugz | reel da escada de blocos que o Otávio mandou em 28/11 | en |
+
+## Indicadas pelo Otávio (entram direto)
+
+| Desde | @ | Por que | O que olhar |
+|---|---|---|---|
+| 2026-12-02 | abarbaratorres | "tem vídeos incríveis" (Otávio) | Formato, não assunto: reel longo (50 a 95 s) de opinião sobre valores e vida, legenda em pergunta que puxa comentário, carrossel de frase curta. Também é de Minas (público de BH, como o Otávio). Medir o estouro só entre os reels, porque os carrosséis dela puxam a média de curtidas para cima |
