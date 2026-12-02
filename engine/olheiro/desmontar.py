@@ -77,6 +77,59 @@ def envelope(v, passo=0.05, sr=16000):
     return 20 * np.log10(np.sqrt((x ** 2).mean(1)) + 1e-6)
 
 
+def medir_voz(v, pal, sr=16000, passo=0.02):
+    """Jeito de falar: tom (F0 por autocorrelação nos trechos de fala), variação de tom em semitons,
+    ritmo por janela de 3 s (onde acelera e desacelera), ênfase (palavras 4 dB acima da mediana)
+    e efeitos sonoros (transientes fora da fala)."""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", v, "-vn", "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"], capture_output=True).stdout
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    if len(x) < sr or not pal:
+        return {}
+    n = int(sr * passo); w = 2 * n
+    f0 = []
+    for p in pal:
+        a, b = int(p["inicio"] * sr), int(p["fim"] * sr)
+        for i in range(a, max(a + 1, b - w), n):
+            seg = x[i:i + w]
+            if len(seg) < w or np.sqrt((seg ** 2).mean()) < 0.01:
+                continue
+            seg = seg - seg.mean(); ac = np.correlate(seg, seg, "full")[w - 1:]
+            lo, hi = int(sr / 400), int(sr / 70)  # 70 a 400 Hz
+            k = lo + int(np.argmax(ac[lo:hi]))
+            if ac[k] > 0.35 * ac[0]:
+                f0.append(sr / k)
+    tom = {}
+    if len(f0) > 20:
+        f = np.array(f0); st = 12 * np.log2(f / np.median(f))
+        tom = {"f0_mediana_hz": round(float(np.median(f)), 1),
+               "variacao_semitons_p10_p90": round(float(np.percentile(st, 90) - np.percentile(st, 10)), 1),
+               "leitura": "entonação viva" if np.percentile(st, 90) - np.percentile(st, 10) >= 6 else ("média" if np.percentile(st, 90) - np.percentile(st, 10) >= 4 else "monótona")}
+    # ritmo por janela de 3 s
+    fim = pal[-1]["fim"]; ritmo = []
+    for t in np.arange(0, fim, 3.0):
+        k = sum(1 for p in pal if t <= p["inicio"] < t + 3)
+        ritmo.append({"de": round(float(t), 1), "palavras_s": round(k / 3, 2)})
+    pps = [r["palavras_s"] for r in ritmo if r["palavras_s"] > 0]
+    # ênfase: palavra 6 dB acima da mediana das palavras
+    def db(a, b):
+        s = x[int(a * sr):max(int(a * sr) + 1, int(b * sr))]
+        return 20 * np.log10(np.sqrt((s ** 2).mean()) + 1e-6)
+    niveis = [db(p["inicio"], p["fim"]) for p in pal]
+    m = float(np.median(niveis))
+    enfase = [{"t": round(p["inicio"], 2), "palavra": p["texto"]} for p, l in zip(pal, niveis) if l > m + 4][:20]
+    # efeitos: transiente forte (sobe 12 dB em 40 ms) fora das palavras
+    e = 20 * np.log10(np.sqrt((x[: len(x) // n * n].reshape(-1, n) ** 2).mean(1)) + 1e-6)
+    em_fala = np.zeros(len(e), bool)
+    for p in pal:
+        em_fala[int(p["inicio"] / passo):int(p["fim"] / passo) + 1] = True
+    sfx = [round(i * passo, 2) for i in range(2, len(e)) if not em_fala[i] and e[i] - e[i - 2] >= 12 and e[i] > np.median(e) + 6]
+    sfx = [t for j, t in enumerate(sfx) if j == 0 or t - sfx[j - 1] > 0.3]
+    return {"tom": tom, "ritmo_por_3s": ritmo,
+            "acelera_em_s": [r["de"] for r in ritmo if pps and r["palavras_s"] >= np.percentile(pps, 85)],
+            "desacelera_em_s": [r["de"] for r in ritmo if pps and 0 < r["palavras_s"] <= np.percentile(pps, 15)],
+            "enfase": enfase, "efeitos_fora_da_fala_s": sfx[:30]}
+
+
 def ler_transcricao(p):
     j = json.load(open(p))
     ws = j.get("palavras") or j.get("words") or j if isinstance(j, dict) else j
@@ -149,7 +202,8 @@ def main():
            "n_cortes_fortes": len(fortes), "primeira_mudanca": cs[0] if cs else None,
            "plano_medio_s": round(float(np.mean(planos)), 2), "plano_mais_longo_s": round(float(planos.max()), 2),
            "trecho_mais_parado": round(float(([0.0] + cs)[int(np.argmax(planos))]), 2),
-           "picos_de_som": picos, "loudness_mediana_db": round(float(ref), 1), "fala": fala}
+           "picos_de_som": picos, "loudness_mediana_db": round(float(ref), 1), "fala": fala,
+           "voz": medir_voz(a.video, pal) if (tem_audio and pal) else {}}
     json.dump(med, open(os.path.join(a.pasta, "medidas.json"), "w"), indent=1, ensure_ascii=False)
 
     # linha do tempo segundo a segundo
@@ -164,6 +218,11 @@ def main():
         L.append(f"| {s} | {txt} | {nc} | {np.mean(v):.0f} | {pk} |" if len(v) else f"| {s} | {txt} | {nc} | | {pk} |")
     if fala.get("pausas"):
         L += ["", "Pausas na fala (≥ 0,35 s): " + "; ".join(f"{p['t']} s ({p['dur']} s) antes de \"{p['antes_de']}\"" for p in fala["pausas"])]
+    vz = med["voz"]
+    if vz:
+        L += ["", f"Voz: tom {vz.get('tom', {}).get('leitura', '?')} (variação {vz.get('tom', {}).get('variacao_semitons_p10_p90', '?')} semitons) · acelera em {vz['acelera_em_s']} s · desacelera em {vz['desacelera_em_s']} s",
+              "Ênfase: " + ", ".join(f"{e['t']} s \"{e['palavra']}\"" for e in vz["enfase"]),
+              f"Efeitos fora da fala: {vz['efeitos_fora_da_fala_s']}"]
     open(os.path.join(a.pasta, "linha_do_tempo.md"), "w").write("\n".join(L) + "\n")
 
     cap = cv2.VideoCapture(a.video)

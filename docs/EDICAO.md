@@ -213,3 +213,7 @@ A fase atual fica escrita no topo da seção "Vídeo" de `data/aprendizados.md`.
 ## 8. Referências
 
 - **@fillrocha (anúncio "Possibilidades infinitas", nov/2026):** edição totalmente estilizada, com um sistema visual coerente. A decupagem do sistema dele (grade, tipografia, movimento, cor, som) entra aqui quando for feita.
+
+## Regra de corte do Otávio (01/12)
+
+A ideia completa fica. Corta erro, repetição e respiro; nunca a explicação que dá sentido. Começo, meio e fim têm que se entender sem o roteiro. Um reel mais longo com sentido vale mais que um curto "sem pé nem cabeça" (retorno dele nos testes 02 e 07).

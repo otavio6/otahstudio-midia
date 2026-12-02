@@ -162,3 +162,7 @@ O roteiro marca as batidas em `registro.json` → `roteiro.batidas` (tempo aprox
 - **Revisor de copy (roteiro):** além dos critérios de `ESTEIRA.md` A5, dá nota a **gancho no 1º segundo**, **história (cena, tensão, virada)** e **duração de 20 a 35 s**. Tudo ≥ 8 para passar.
 - **Revisor final de vídeo:** o critério "Propósito" passa a olhar também se a virada é o pico do vídeo (som, imagem e texto juntos) e se nada fica parado mais de 2 s.
 - **Análise noturna:** para cada reel, cruza a taxa de pulo com `gancho_tipo` e o tempo médio com `batidas`. Escreve em `data/ganchos.md` o que venceu e o que perdeu. Um padrão só vira regra com 3 reels a favor.
+
+## Sistema viral (02/12)
+
+O roteirista roda **todo dia** e revisa todos os roteiros pendentes dos próximos 7 dias contra `data/decisoes.md`, o olheiro do dia e os moldes (mantém, melhora ou substitui, com o motivo em `revisoes[]`). Todo roteiro declara `andar` (topo, meio ou fundo, pelo assunto), `molde` (ou "controle"), `fonte` (o estouro de origem, com @ e link) e `historia` (id do banco ou o que pedir ao Otávio). 80% no formato que os dados mandam, 20% testando. Método completo em `docs/SISTEMA-VIRAL.md`.

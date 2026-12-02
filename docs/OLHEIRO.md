@@ -1,5 +1,7 @@
 # Olheiro: o que está performando lá fora, traduzido para a identidade do Otávio
 
+> **Desde 02/12 o olheiro é a 1ª etapa do sistema viral (`docs/SISTEMA-VIRAL.md`).** Além do que está aqui: descobre 3 a 5 contas novas por dia (`data/olheiro/candidatas.md`), mede o jeito de falar (bloco `voz` do `desmontar.py`: tom, aceleração, ênfase, efeitos), dá nota de produção (edição, som, design), classifica o andar (topo, meio, fundo, pelo assunto) e entrega um roteiro adaptado por estouro aproveitável. Lê e obedece `data/decisoes.md`.
+
 Pedido do Otávio em 28/11/2026: um agente que procure vídeos sobre marketing, marca e negócio que estão batendo muito acima da média, assista, entenda o roteiro e a edição, e traga o padrão para a nossa identidade. A ideia é testar e validar um método.
 
 ## O que ele entrega (a cada execução)

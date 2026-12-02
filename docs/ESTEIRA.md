@@ -1,5 +1,7 @@
 # Esteira de conteúdo · @otaviohenriqve
 
+> **Sistema viral (02/12):** esta esteira é uma etapa do ciclo descrito em `docs/SISTEMA-VIRAL.md`. Antes do A1, leia `data/decisoes.md` (escrito pela análise da noite): o mix de formatos, horários e andares do dia é ordem, não sugestão. Feed (carrossel, estático, dump) é **fundo de funil** e sai no máximo 3 vezes por semana enquanto os dados mostrarem que não traz seguidor; reel é topo; story é meio. Na Parte B, a análise mede por andar, molde e fonte, atualiza moldes, contas e experimentos e reescreve `data/decisoes.md`. A meta atual é **200 seguidores** (depois 1.000).
+
 Este é o manual que as tarefas automáticas seguem. A meta é **chegar a 1.000 seguidores** (eram 134 em 13/11/2026). Não existe cota fixa de posts: cada ideia forte vira peça. Alguns limites práticos seguram a qualidade e estão descritos abaixo.
 
 Sobre o que a esteira lê e grava:
