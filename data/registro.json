@@ -995,9 +995,9 @@
     "Numa pesquisa com mil donos de empresa, um em cada três é o único que faz alguma parte do próprio negócio.",
     "Pensa na sua semana. Quantas vezes te perguntaram preço, desconto, o que fazer com aquele cliente difícil, e só você soube responder?",
     "O seu negócio anda na velocidade que você aguenta.",
-    "Essa semana, anota tudo que te perguntaram. Escolhe uma pergunta e escreve o passo a passo pra outra pessoa responder no seu lugar.",
+    "Essa semana, escolhe uma coisa que só você resolve, tipo desconto. Fala pra sua equipe até onde ela pode ir sem te chamar.",
     "Uma por mês. No fim do ano que vem, são doze coisas que já não dependem de você.",
-    "Salva e começa a anotar hoje."
+    "Salva e escolhe a primeira hoje."
    ],
    "batidas": {
     "gancho": "0-3 s",
@@ -1016,10 +1016,18 @@
   "assinatura": "reel",
   "notas": {
    "potencia": 7.67,
-   "copy": 8.5,
+   "copy": {
+    "rodadas": [
+     6,
+     8
+    ],
+    "final": 8,
+    "teto_sem_otavio": 8,
+    "com_fato_real": 9
+   },
    "qualidade": null
   },
-  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy.",
+  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy. | 02/12 rodada 2: 8 (passa); D1 aplicado (passo virou limite de decisão, para não repetir o de 05/12). Vai a 9 com o fato real do Otávio.",
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
@@ -2602,11 +2610,11 @@
    "tela": "SUA EQUIPE VAI TRABALHAR MENOS",
    "fala": [
     "A partir do dia 15, sua equipe tem duas horas a menos por semana. E o cliente não vai mandar menos mensagem.",
-    "Pra quem faz quarenta e quatro horas, cai pra quarenta e duas, com duas folgas, e pra quarenta em 2027. De onde você vai tirar essas horas?",
+    "Pra quem faz quarenta e quatro horas, cai pra quarenta e duas, com duas folgas, e pra quarenta em 2027. De onde saem essas horas?",
     "Sábado, dez da manhã. A recepção com uma pessoa a menos, e o WhatsApp cheio de gente pedindo horário.",
     "Tem dono pensando em fechar mais cedo. Só que mensagem que espera esfria.",
     "Boa parte dessas horas tá no que a sua equipe repete todo dia.",
-    "Pede pra quem atende anotar, por uma semana, as perguntas que mais chegam: preço, horário, endereço. Grava cada resposta pronta no WhatsApp Business, com atalho.",
+    "Por uma semana, quem atende anota as perguntas que mais chegam: preço, horário, endereço. Depois grava cada resposta no WhatsApp Business, com atalho.",
     "Quem atende para de digitar a mesma coisa e usa o tempo pra fechar.",
     "Manda pra quem cuida da sua equipe."
    ],
@@ -2622,7 +2630,7 @@
    },
    "tipo": "seguidor",
    "cena": "Na recepção ou no balcão do escritório, de pé, celular na mão com o WhatsApp aberto (tela sem aparecer). No passo, mostra o gesto de digitar a barra do atalho.",
-   "gravacao": "Gravar os 3 ganchos. 140 palavras (~44 s). Na tela, na fala 2: 'Emenda promulgada em 16/10/2026 · 42 h a partir de 15/12'. NÃO dar opinião sobre a lei (tema político): só a consequência prática. Se o Otávio tiver um caso real de resposta pronta (campo historia), ele entra no lugar da cena do sábado."
+   "gravacao": "Gravar os 3 ganchos. 136 palavras (~42 s). Na tela, na fala 2: 'Emenda promulgada em 16/10/2026 · 42 h a partir de 15/12'. NÃO dar opinião sobre a lei (tema político): só a consequência prática. Se o Otávio tiver um caso real de resposta pronta (campo historia), ele entra no lugar da cena do sábado."
   },
   "edicao": {
    "gancho_tipo": "número de fonte",
@@ -2631,14 +2639,22 @@
   "assinatura": "reel",
   "notas": {
    "potencia": null,
-   "copy": null,
+   "copy": {
+    "rodadas": [
+     5,
+     8
+    ],
+    "final": 8,
+    "teto_sem_otavio": 8,
+    "com_caso_real": 9
+   },
    "qualidade": null
   },
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12."
+  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12. | 02/12 rodada 2 do revisor de copy: 8 (passa); D1 aplicado. Vai a 9 com um caso real de resposta pronta do Otávio."
  },
  {
   "id": "2026-12-07-reel-equipe-de-ia",
@@ -2667,7 +2683,7 @@
     "Uma parte pesquisa o que tá funcionando, outra escreve, outra edita, e outra olha os números de noite.",
     "Semana passada ela editou dois vídeos meus cortando a explicação no meio. Ficou curto e sem pé nem cabeça.",
     "Se eu deixasse rodando sozinha, ia postar todo dia vídeo que ninguém entende.",
-    "Aí eu escrevi a regra: corta erro e respiro, a explicação fica. Agora toda edição passa por essa regra.",
+    "Aí eu escrevi a correção, e ela virou regra: corta erro e respiro, a explicação fica.",
     "A IA só acerta o seu jeito quando você escreve qual é o seu jeito.",
     "Quer começar? Escolhe uma tarefa que você repete toda semana, explica pra IA como você faz, e corrige o resultado. Cada correção vira uma regra escrita.",
     "Manda pra quem acha que IA só serve pra escrever legenda."
@@ -2684,7 +2700,7 @@
    },
    "tipo": "seguidor",
    "cena": "No escritório, à noite, notebook aberto (tela pode aparecer só com o painel genérico, sem dados de cliente). No gancho, olha para a câmera; na fala 3, aponta para a tela.",
-   "gravacao": "Gravar os 3 ganchos. 138 palavras (~43 s). Na tela, opcional na fala 7: 'Sebrae: 38% de quem não quer usar IA diz não saber o que ela faz'."
+   "gravacao": "Gravar os 3 ganchos. 135 palavras (~42 s). Na tela, opcional na fala 7: 'Sebrae: 38% de quem não quer usar IA cita falta de conhecimento'."
   },
   "edicao": {
    "gancho_tipo": "cena",
@@ -2693,14 +2709,20 @@
   "assinatura": "reel",
   "notas": {
    "potencia": null,
-   "copy": null,
+   "copy": {
+    "rodadas": [
+     5,
+     9
+    ],
+    "final": 9
+   },
    "qualidade": null
   },
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida)."
+  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados."
  },
  {
   "id": "2026-12-08-reel-presenca-sem-venda",
@@ -2728,10 +2750,10 @@
     "Tem gente pedindo preço no seu WhatsApp e ninguém fechando.",
     "A pessoa vê o post, chama, pergunta o preço. Você responde de noite, manda o valor, e ela visualiza.",
     "Aí você acha que o problema é o Instagram e vai postar mais.",
-    "Só que essa pessoa já chegou até você. E ninguém voltou a falar com ela.",
+    "Só que quem visualiza e some ainda não te disse o que travou. E ninguém perguntou.",
     "Numa clínica de cirurgia plástica que eu atendo, a gente só voltou em quem pediu preço e não fechou. Deu treze cirurgias vendidas no mês.",
     "Abre o seu WhatsApp hoje, procura quem pediu preço nos últimos trinta dias e manda assim: 'Oi, fulano, você me pediu um orçamento e acabou não fechando. O que ficou faltando pra você?'",
-    "Antes de correr atrás de cliente novo, cuida de quem já levantou a mão.",
+    "Antes de postar mais, pergunta pra quem já te chamou o que travou.",
     "Comenta aqui quantas pessoas você achou."
    ],
    "batidas": {
@@ -2755,13 +2777,20 @@
   "assinatura": "reel",
   "notas": {
    "potencia": null,
-   "copy": null,
+   "copy": {
+    "rodadas": [
+     5,
+     7
+    ],
+    "final": 7,
+    "com_D1": 9
+   },
    "qualidade": null
   },
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias."
+  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita). O revisor escreveu que, resolvido o D1, vai a 9. Se o Teste 03 (mesmo caso) for publicado antes, este vira a versão de feed dele."
  }
 ]

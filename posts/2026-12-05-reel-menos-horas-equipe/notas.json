@@ -1,6 +1,12 @@
 {
  "potencia": null,
- "copy": null,
- "qualidade": null,
- "obs": "roteiro novo de 02/12, aguardando revisor de copy separado"
+ "copy": {
+  "rodadas": [
+   5,
+   8
+  ],
+  "final": 8,
+  "revisor": "subagentes A5 separados, um por rodada, sem o histórico da produção"
+ },
+ "qualidade": null
 }
