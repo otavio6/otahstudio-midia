@@ -1823,10 +1823,10 @@
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
-  "data": "2026-12-01",
-  "horario": "17:00",
+  "data": "2026-12-04",
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 07 · Termina a conversa com uma data",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "\"Qualquer coisa me chama\" é onde o cliente some.",
@@ -1853,8 +1853,8 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "versao": 2,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3usry64a7e9f",
@@ -1863,7 +1863,7 @@
   },
   "ficha": {
    "edicao": {
-    "formato": "leve (Reel de Teste)",
+    "formato": "reel normal com cenas (ideia completa)",
     "revisao_final": {
      "nota": 9,
      "revisor": "agente separado",
@@ -2185,10 +2185,10 @@
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
-  "data": "2026-12-01",
-  "horario": "09:30",
+  "data": "2026-12-03",
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 02 · Vou pensar",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Quando o cliente diz \"vou pensar\", muitas vezes quem decide é outra pessoa.",
@@ -2215,8 +2215,8 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "versao": 3,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3jlzdu31e5c2",
@@ -2225,7 +2225,7 @@
   },
   "ficha": {
    "edicao": {
-    "formato": "leve (Reel de Teste)",
+    "formato": "reel normal com cenas (ideia completa)",
     "revisao_final": {
      "nota": 9,
      "revisor": "agente separado",
