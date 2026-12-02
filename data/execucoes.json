@@ -412,10 +412,26 @@
       "id": "analise-2026-12-01T23:19",
       "tarefa": "analise",
       "inicio": "2026-12-01T23:19:39-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-01T23:24:25-03:00",
+      "resumo": "Só o estático da avaliação saiu (10h; 14 de alcance e 5 curtidas em 14 h); Teste 03 e Teste 01 (Reels de Teste) deram erro de permissão da Meta (code 10/2207081) e não saíram, então o dia ficou sem reel; story do elogio segurado pelo servidor até o registro marcar o post como publicado (liberado ~23:30); alcance do dia 25 (46 ontem); 137 seguidores (−1 no dia, +1 na semana, faltam 863); Teste 02 e Teste 07 voltaram para refazer; sem leads e 0 comentários pendentes.",
+      "etapas": {
+        "posts_medidos": 14,
+        "stories_medidos": 0,
+        "seguidores": 137,
+        "ganho_dia": -1,
+        "ganho_semana": 1,
+        "publicados_conferidos": 1,
+        "agendados_conferidos": 7,
+        "atrasos_publicacao": 1,
+        "falhas_publicacao": 2,
+        "refazer": 2,
+        "leads_novos": 0,
+        "leads_status_novo": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "dias_sem_reel_7d": 0
+      }
     }
   ]
 }
