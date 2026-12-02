@@ -2593,7 +2593,7 @@
   "historia": "sem caso real do Otávio sobre isso; cena do dia a dia (recepção no sábado). Pedir ao Otávio: ele já fez resposta pronta com algum cliente?",
   "angulo": "tendência da semana trazida para o dono de negócio",
   "pensamento": "Com menos horas, vou ter que contratar ou fechar mais cedo.",
-  "gancho": "A partir do dia 15, a sua equipe tem duas horas a menos por semana. E o cliente não vai mandar menos mensagem.",
+  "gancho": "A partir do dia 15, sua equipe tem duas horas a menos por semana. E o cliente não vai mandar menos mensagem.",
   "ganchos_reserva": [
    "Se quem atende o seu WhatsApp trabalhar menos horas, quem responde o cliente?",
    "Sábado de manhã, a recepção fechada, e o WhatsApp cheio de gente pedindo horário."
@@ -2601,8 +2601,8 @@
   "roteiro": {
    "tela": "SUA EQUIPE VAI TRABALHAR MENOS",
    "fala": [
-    "A partir do dia 15, a sua equipe tem duas horas a menos por semana. E o cliente não vai mandar menos mensagem.",
-    "Pra quem faz quarenta e quatro horas, cai pra quarenta e duas, com duas folgas por semana, e pra quarenta em 2027. De onde você vai tirar essas horas?",
+    "A partir do dia 15, sua equipe tem duas horas a menos por semana. E o cliente não vai mandar menos mensagem.",
+    "Pra quem faz quarenta e quatro horas, cai pra quarenta e duas, com duas folgas, e pra quarenta em 2027. De onde você vai tirar essas horas?",
     "Sábado, dez da manhã. A recepção com uma pessoa a menos, e o WhatsApp cheio de gente pedindo horário.",
     "Tem dono pensando em fechar mais cedo. Só que mensagem que espera esfria.",
     "Boa parte dessas horas tá no que a sua equipe repete todo dia.",
@@ -2622,7 +2622,7 @@
    },
    "tipo": "seguidor",
    "cena": "Na recepção ou no balcão do escritório, de pé, celular na mão com o WhatsApp aberto (tela sem aparecer). No passo, mostra o gesto de digitar a barra do atalho.",
-   "gravacao": "Gravar os 3 ganchos. 143 palavras (~45 s). Na tela, na fala 2: 'Emenda promulgada em 16/10/2026 · 42 h a partir de 15/12'. NÃO dar opinião sobre a lei (tema político): só a consequência prática. Se o Otávio tiver um caso real de resposta pronta (campo historia), ele entra no lugar da cena do sábado."
+   "gravacao": "Gravar os 3 ganchos. 140 palavras (~44 s). Na tela, na fala 2: 'Emenda promulgada em 16/10/2026 · 42 h a partir de 15/12'. NÃO dar opinião sobre a lei (tema político): só a consequência prática. Se o Otávio tiver um caso real de resposta pronta (campo historia), ele entra no lugar da cena do sábado."
   },
   "edicao": {
    "gancho_tipo": "número de fonte",
