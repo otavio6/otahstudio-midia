@@ -166,3 +166,5 @@ O roteiro marca as batidas em `registro.json` → `roteiro.batidas` (tempo aprox
 ## Sistema viral (02/12)
 
 O roteirista roda **todo dia** e revisa todos os roteiros pendentes dos próximos 7 dias contra `data/decisoes.md`, o olheiro do dia e os moldes (mantém, melhora ou substitui, com o motivo em `revisoes[]`). Todo roteiro declara `andar` (topo, meio ou fundo, pelo assunto), `molde` (ou "controle"), `fonte` (o estouro de origem, com @ e link) e `historia` (id do banco ou o que pedir ao Otávio). 80% no formato que os dados mandam, 20% testando. Método completo em `docs/SISTEMA-VIRAL.md`.
+
+**Assunto vem do ouro (regra do Otávio, 02/12).** Antes de escolher o assunto, o roteirista lê `data/ouro.md`: pelo menos 3 de cada 5 roteiros saem da tabela "Ouro" (o que o Otávio curte falar e o comprador pararia para ouvir). Todo roteiro declara `ouro` (a linha da tabela, ou "fora"). A análise noturna compara alcance e seguidores por linha e atualiza a lista 2; a lista 1 só muda com o Otávio.
