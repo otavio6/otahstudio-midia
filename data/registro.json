@@ -2215,8 +2215,8 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes.",
+  "versao": 4,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes. | 02/12 v6: rodada 3 do revisor de vídeo deu 7; D1 a D5 aplicados; lista aberta para o Otávio.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3jlzdu31e5c2",
@@ -2227,9 +2227,19 @@
    "edicao": {
     "formato": "reel normal com cenas (ideia completa)",
     "revisao_final": {
-     "nota": 9,
-     "revisor": "agente separado",
-     "rodada": 13
+     "rodadas": [
+      4,
+      6,
+      7
+     ],
+     "nota": 7,
+     "revisor": "agentes separados, um por rodada",
+     "depois_da_r3": "D1 a D5 da rodada 3 aplicados (o revisor escreveu que assim vai a 8); sem nova rodada (máximo de 3)",
+     "aberto_para_otavio": [
+      "rótulos pequenos e tela preta quase vazia na cena das reuniões (D6, D7: sugestões que seguram o critério 8)",
+      "0,29 s sem voz no começo (D8)",
+      "ouvir: vales curtos nas emendas de 6,375, 39,04 e 44,5 s; queda de som antes da cartela"
+     ]
     }
    }
   },
