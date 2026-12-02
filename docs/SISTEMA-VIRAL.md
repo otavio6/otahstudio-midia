@@ -71,6 +71,7 @@ Além da Parte B do `docs/ESTEIRA.md`:
   - o que o roteirista tem que trocar nos roteiros pendentes;
   - os experimentos ativos e o que falta medir;
 - placar contra a meta atual (200; depois 1.000) e qual peça trouxe seguidor;
+- transforma cada correção do Otávio do dia (notas de refazer, legendas editadas) em regra (veja "Como o sistema melhora a si mesmo");
 - avisa o Otávio só quando há algo relevante, sempre com o que **o sistema já fez** a respeito.
 
 ## 5. Estrategista (sexta): o assessor da marca
@@ -80,7 +81,18 @@ Olha o sistema inteiro da semana e pensa como quem cuida da marca:
 - **até 3 estratégias novas por semana, sem esperar pedido** (exemplos: Reels de Teste quando a conta passar de 200; post em collab; série; isca de fundo num reel de topo; mudar horário; recurso novo da plataforma), cada uma como experimento em `data/experimentos.md` com hipótese, como testar, métrica, prazo e critério de sucesso;
 - fecha os experimentos vencidos (deu certo → vira regra; deu errado → sai, com o aprendizado);
 - muda as regras dos documentos quando os dados mandarem e registra o motivo;
+- responde às falhas de proatividade da semana e traz a conta "ideias do sistema × ideias do Otávio";
 - manda ao Otávio: placar, o que o sistema mudou sozinho, o que propõe e o que precisa dele (gravar, aprovar, mandar história).
+
+## Como o sistema melhora a si mesmo (sem o Otávio pedir)
+
+Pedido do Otávio (02/12): "como você vai se auto-melhorar sem eu ter que falar?". Três mecanismos, obrigatórios:
+
+1. **O comportamento mora nos documentos.** As tarefas agendadas só dizem "leia e siga". Quem muda uma regra aqui (`decisoes.md`, `ROTEIRO.md`, `COPY.md`, `EDICAO.md`, este arquivo) muda o sistema inteiro no dia seguinte. A análise e o estrategista **devem** editar os documentos quando os dados mandarem, sempre com data e motivo. Mudança que exigir mexer numa tarefa agendada: o estrategista descreve e pergunta ao Otávio.
+2. **Toda correção do Otávio vira regra na mesma noite.** A análise lê `painel_decisoes`: cada nota de "refazer", cada legenda editada por ele e cada correção que ele fez no chat (registrada em `data/visoes-do-otavio.md` ou no diário) vira uma linha em `visoes-do-otavio.md` e, se for de execução, uma regra no documento da etapa (ex.: "muitos cortes secos, sem pé nem cabeça" em 01/12 virou a regra de corte de `EDICAO.md`). Ele nunca deve precisar dizer a mesma coisa duas vezes.
+3. **Proatividade é medida.** Toda ideia nova (experimento, estratégia, formato, conta) registra a origem: `sistema` ou `Otávio`. Quando a ideia vem do Otávio, entra em "Falhas de proatividade" (`data/experimentos.md`) e o estrategista responde na sexta: por que o sistema não enxergou, o que estava faltando (dado, fonte, regra) e o que muda para enxergar da próxima vez. O placar de sexta traz a conta "ideias do sistema × ideias do Otávio" da semana. Meta: o Otávio aprovar, não propor.
+
+Além disso, o estrategista olha para fora toda sexta (recursos novos do Instagram, o que está funcionando no nicho, mudanças de regra da Meta) e cruza com a situação da conta: recurso que a conta não usa e poderia usar vira experimento.
 
 ## O que o sistema decide sozinho e o que é do Otávio
 
