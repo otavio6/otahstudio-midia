@@ -1853,8 +1853,8 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento.",
+  "versao": 4,
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento. | 02/12 v5: rodada 3 do revisor deu 8; D1 a D3 aplicados; lista aberta para o Otávio.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3usry64a7e9f",
@@ -1865,9 +1865,19 @@
    "edicao": {
     "formato": "reel normal com cenas (ideia completa)",
     "revisao_final": {
-     "nota": 9,
-     "revisor": "agente separado",
-     "rodada": 13
+     "rodadas": [
+      5,
+      5,
+      8
+     ],
+     "nota": 8,
+     "revisor": "agentes separados, um por rodada",
+     "depois_da_r3": "D1 a D3 da rodada 3 aplicados (frase 'fica muito mais fácil' de volta na tela; rótulo ANDRÉ fora da mão; 'Agora' na legenda); sem nova rodada (máximo de 3)",
+     "aberto_para_otavio": [
+      "gancho falado invertido: regravar a 1ª frase ou abrir pelo trecho dos atendentes (sem isso o revisor deixa em 8)",
+      "ouvir: emenda em ~35,6 s ('contrário')",
+      "CTA com a voz do Otávio fora de quadro e o André na tela"
+     ]
     }
    }
   },

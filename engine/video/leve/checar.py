@@ -79,13 +79,27 @@ item("silêncio digital", not buracos, f"{len(buracos)} trechos", "nenhum silên
 
 # 5. blocos de legenda: tempo na tela e leitura
 blocos = [b for b in cortes["palavras"] if not b.get("oculta")]
+# revisor 02/12: conta só o tempo em que o bloco aparece (cena com "legenda": false esconde; bloco que começa nela nunca aparece)
+_mp = os.path.join(job, "montagem.json")
+_ocultas = [(c["de"], c["ate"]) for c in json.load(open(_mp))["cenas"] if c.get("legenda") is False] if os.path.exists(_mp) else []
+def _visivel(a_, b_):
+    if any(x - 0.05 <= a_ < y for x, y in _ocultas): return 0.0
+    v = b_ - a_
+    for x, y in _ocultas: v -= max(0.0, min(b_, y) - max(a_, x))
+    return v
+sem_tela = []
 curtos, rapidos = [], []
 for k, b in enumerate(blocos):
     fim = blocos[k + 1]["inicio"] if k + 1 < len(blocos) else min(dur, b["fim"] + 0.6)
-    tela = max(0.001, fim - b["inicio"]); txt = b["texto"].replace("\n", " ")
+    txt = b["texto"].replace("\n", " ")
+    tela = _visivel(b["inicio"], fim)
+    if tela <= 0:
+        sem_tela.append({"tempo": round(b["inicio"], 2), "texto": txt}); continue
+    tela = max(0.001, tela)
     cps = len(txt) / tela
     if tela < 0.8: curtos.append({"tempo": round(b["inicio"], 2), "texto": txt, "s": round(tela, 2), "reprova": tela < 0.6})
     if cps > 20: rapidos.append({"tempo": round(b["inicio"], 2), "texto": txt, "car_por_s": round(cps, 1), "reprova": cps > 30})
+if sem_tela: item("fala sem legenda", True, f"{len(sem_tela)} blocos escondidos por cena (conferir se a cena mostra a frase)", "toda frase falada aparece em legenda ou na cena", sem_tela, nivel="atencao")
 def niv(l): return "reprova" if any(i["reprova"] for i in l) else ("atencao" if l else "ok")
 item("bloco mínimo", True, f"{len(curtos)} blocos abaixo de 0,8 s", "reprova abaixo de 0,6 s; atenção de 0,6 a 0,8 s", curtos or None, nivel=niv(curtos))
 item("leitura", True, f"{len(rapidos)} blocos acima de 20 car/s", "reprova acima de 30 caracteres por segundo; atenção de 20 a 30", rapidos or None, nivel=niv(rapidos))
