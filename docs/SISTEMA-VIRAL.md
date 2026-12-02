@@ -1,0 +1,100 @@
+# Sistema viral · o ciclo que roda sozinho todo dia
+
+Pedido do Otávio (02/12/2026): "não é só um painel, é um sistema viral". Todo dia o sistema vê o que viralizou lá fora (inclusive em perfis que ninguém mandou olhar), faz a engenharia reversa completa, adapta para o nosso assunto, revisa todos os roteiros pendentes, mede o que funcionou aqui e corrige as próprias regras. **Ele age como o assessor da marca: propõe estratégia, testa e conta o resultado sem esperar o Otávio pedir.**
+
+Assunto: construção de marca que vende (branding, marketing e vendas), com os exemplos que o Otávio vive (Acelera, grupo de saúde, clínicas, pequenos negócios). Público: quem tem ou quer ter negócio e pode um dia comprar dele. Objetivo agora: **topo de funil, autoridade e seguidores qualificados. Meta 1: 200 seguidores (libera Reels de Teste). Meta 2: 1.000.** Cliente é consequência.
+
+## O ciclo (horários de Brasília)
+
+```
+05:41 OLHEIRO ──► 08:13 ROTEIRISTA ──► (Otávio grava e sobe no painel) ──► EDIÇÃO + REVISÃO
+   ▲                     │                                                     │
+   │                06:47 CRIAÇÃO (feed e stories, segue data/decisoes.md)      ▼
+   │                                                                 aprovação do Otávio → posta
+   └──────────── 23:17 ANÁLISE (mede, decide, corrige regras) ◄────────────────┘
+                 sexta 18:07 ESTRATEGISTA (olha o sistema inteiro)
+```
+
+Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para o repositório.
+
+| Etapa | Lê obrigatoriamente | Grava |
+|---|---|---|
+| Olheiro | `data/decisoes.md`, `data/olheiro/contas.md`, `data/olheiro/candidatas.md`, `data/moldes.md` | `data/olheiro/AAAA-MM-DD.md` (estouros, fichas, adaptações), `data/moldes.md`, `data/olheiro/candidatas.md`, `data/ganchos.md` |
+| Roteirista | `data/decisoes.md`, o olheiro do dia, `data/moldes.md`, `data/historias.md`, `data/casos.md`, `data/aprendizados.md`, `data/visoes-do-otavio.md`, `docs/ROTEIRO.md`, `data/registro.json` | roteiros novos e revisados no registro (com `andar`, `molde`, `fonte`, `historia`) |
+| Criação | `data/decisoes.md` (mix do dia), `data/aprendizados.md`, registro | peças de feed e stories no papel do andar delas |
+| Edição | a regra de corte de `docs/EDICAO.md`, o roteiro da peça | vídeo + `checagem.json` + diagnóstico do revisor |
+| Análise | tudo acima + métricas | `data/performance/`, `data/aprendizados.md`, **`data/decisoes.md`**, status de moldes, contas e experimentos |
+| Estrategista | o sistema inteiro da semana | `data/experimentos.md`, mudanças de regra com o motivo, mensagem ao Otávio |
+
+## 1. Olheiro (todo dia): descobrir, desmontar, adaptar
+
+**Descobrir (não ficar preso à lista).** Além das contas de `contas.md`, todo dia procure 3 a 5 contas novas que falam de marca, marketing ou vendas com dono de negócio:
+- @ marcados, citados ou em collab nas legendas dos estouros das referências;
+- busca na web por criadores e reels virais do tema (pt e en) e listas de criadores de negócio;
+- quem aparece nos comentários fortes dos estouros (perfis Business/Creator).
+Cada candidata passa pelo crivo de `contas.md` e entra em `candidatas.md` com o motivo. **Candidata que tiver estouro aproveitável em 2 execuções vira referência sozinha**, com a nota "entrou por mérito em DD/MM". Referência que passa 4 semanas sem padrão aproveitável sai. Tudo é avisado no resumo.
+
+**Desmontar de verdade** (estouros + controles, regras de `docs/OLHEIRO.md`). A ficha de cada vídeo cobre:
+- **roteiro:** o que é falado, batida por batida, com tempo (gancho, cena, tensão, virada, princípio, chamada);
+- **jeito de falar:** palavras por segundo, pausas e antes de qual palavra, variação de tom (`voz` do `desmontar.py`), onde ele acelera e onde desacelera;
+- **edição:** algo novo a cada X s, tipo de corte, zoom, texto na tela, b-roll, cartela;
+- **som:** música por baixo (sim/não, entra onde), efeitos e impactos (picos fora da fala), silêncio usado de propósito;
+- **design:** o que está no quadro 0, cores, legenda;
+- **nota de produção** (0–10) para edição, som e design: "estourou apesar da edição fraca" é informação (o assunto carregou) tanto quanto "estourou com edição forte";
+- **andar:** topo (assunto universal, tese, conflito, vida do dono), meio (como faço, bastidor, opinião para quem já segue) ou fundo (prova, case, oferta, isca). O andar é decidido pelo **assunto**, não pela chamada final: em 02/12, 160 posts de 4 referências estouraram na mesma taxa com ou sem chamada de venda; o maior estouro era um reel de topo com "comenta X" no fim.
+
+**Adaptar.** Para cada estouro aproveitável, entregue 1 roteiro adaptado ao nosso assunto e ao jeito do Otávio (estrutura, ritmo e mecanismo; nunca a fala, a imagem ou a música da pessoa), já com o molde, o andar e a história real que encaixa (de `historias.md`/`casos.md`). Se não houver história real, diga qual história o Otávio poderia contar.
+
+## 2. Roteirista (todo dia): escrever e **revisar tudo o que está pendente**
+
+Todo dia, não só segunda e quinta:
+1. **Revisa todos os roteiros dos próximos 7 dias** (status `roteiro`) contra o que mudou: decisões da noite, olheiro do dia, moldes que venceram ou caíram. Para cada um: mantém, melhora ou substitui, e grava o motivo em `revisoes[]` no registro ("trocado: o molde M2 caiu ontem; entrou M6 com o estouro de @x").
+2. Preenche os dias vazios.
+3. Todo roteiro declara `andar`, `molde` (ou "controle"), `fonte` (o estouro que inspirou, com @ e link) e `historia` (id do banco ou "sem história: pedir ao Otávio X").
+4. **80/20:** 80% dos reels no formato que os dados dizem que funciona (molde vencedor ou o melhor da casa), 20% testando molde novo. No máximo 2 moldes em teste por semana.
+5. Revisão independente como hoje (subagente novo, nota mínima 8), com os critérios de `docs/ROTEIRO.md` e a visão do Otávio (`visoes-do-otavio.md`).
+6. Manda ao Otávio só o que mudou e o que ele precisa gravar.
+
+## 3. Edição e revisão
+
+- Regra de corte (Otávio, 01/12): **a ideia completa fica**. Corta erro, repetição e respiro; nunca a explicação que dá sentido. Começo, meio e fim têm que se entender sem o roteiro.
+- `checar.py` antes do revisor; diagnóstico do revisor em ordem do que sobe a nota; resposta do editor item a item (`docs/REVISOR.md`).
+
+## 4. Análise (toda noite): medir, decidir, corrigir
+
+Além da Parte B do `docs/ESTEIRA.md`:
+- mede **por andar** (topo: alcance de quem não segue e seguidores; meio: respostas e toques; fundo: directs e conversas), **por molde** e **por fonte** (de qual referência veio);
+- atualiza o status dos moldes (vence em 3 de 5 medidas em 3 reels; cai em 2 derrotas seguidas) e dá crédito à referência de onde o molde veio;
+- **reescreve `data/decisoes.md`**, que é ordem para o dia seguinte, não sugestão:
+  - o mix de amanhã (quantos reels, carrosséis, stories e em que horário), puxado pelos números;
+  - os moldes que podem e não podem ser usados;
+  - o que o roteirista tem que trocar nos roteiros pendentes;
+  - os experimentos ativos e o que falta medir;
+- placar contra a meta atual (200; depois 1.000) e qual peça trouxe seguidor;
+- avisa o Otávio só quando há algo relevante, sempre com o que **o sistema já fez** a respeito.
+
+## 5. Estrategista (sexta): o assessor da marca
+
+Olha o sistema inteiro da semana e pensa como quem cuida da marca:
+- o que cresceu, o que travou e por quê, com números;
+- **até 3 estratégias novas por semana, sem esperar pedido** (exemplos: Reels de Teste quando a conta passar de 200; post em collab; série; isca de fundo num reel de topo; mudar horário; recurso novo da plataforma), cada uma como experimento em `data/experimentos.md` com hipótese, como testar, métrica, prazo e critério de sucesso;
+- fecha os experimentos vencidos (deu certo → vira regra; deu errado → sai, com o aprendizado);
+- muda as regras dos documentos quando os dados mandarem e registra o motivo;
+- manda ao Otávio: placar, o que o sistema mudou sozinho, o que propõe e o que precisa dele (gravar, aprovar, mandar história).
+
+## O que o sistema decide sozinho e o que é do Otávio
+
+| Sozinho (avisa depois) | Só com o Otávio |
+|---|---|
+| Trocar, melhorar ou descartar roteiro; mudar o mix e o horário das peças ainda não aprovadas | Aprovar o que vai ao ar (botão Aprovar ou "ok") |
+| Promover ou tirar conta de referência; criar e matar molde | Gastar dinheiro (impulsionar, ferramenta paga, créditos) |
+| Abrir e fechar experimento de conteúdo | Falar em nome dele com outra pessoa (collab, direct, comentário) |
+| Mudar regra de roteiro, edição e análise com base em dado | Visão e opinião dele (entram em `visoes-do-otavio.md` quando ele disser) |
+
+Regras de sempre: nada publicado sem aprovação; nada de fala, imagem ou música de terceiros (só estrutura); números só de fonte aberta ou medidos; vídeo de fora só no repositório privado; sem política partidária e tragédia; dados de clientes só com autorização.
+
+## Insumos que só o Otávio tem (o sistema pede, não inventa)
+
+- **Histórias reais:** 1 áudio por dia, até 2 min, com algo que aconteceu com cliente, equipe ou com ele. A criação transcreve e grava em `data/historias.md`. Sem história, o reel de história não sai.
+- **Gravação:** os roteiros da semana, em lote.
+- **Exportação de seguidores** (Instagram → Sua atividade → Baixar suas informações → Seguidores e seguindo), 1 vez por semana: a análise compara e anota quem entrou e quem saiu, só no repositório privado (`otahstudio-brutos/seguidores/`). A API da Meta não entrega essa lista.
