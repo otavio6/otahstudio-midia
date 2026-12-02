@@ -24,7 +24,7 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 1. A primeira frase falada já tem o conflito. Nada de "oi", nem de "hoje eu vou falar". Exemplos: "Seu cliente não sabe se você é bom." / "Tem concorrente pior que você cobrando o dobro."
 2. O texto na tela no quadro 0 diz a mesma ideia com outras palavras (máximo 6 palavras). Funciona sem som.
 3. O loop abre na 2ª frase: a pessoa precisa querer saber o fim.
-4. Tamanho: 20 a 35 s falados, cerca de 70 a 95 palavras. Passou disso, corta ideia, não acelera fala.
+4. Tamanho: 30 a 45 s falados, cerca de 95 a 140 palavras (mudou em 02/12: o Otávio pediu a ideia completa, "cortes secos evitando a explicação deixam sem pé nem cabeça", e as referências que estouram, como @abarbaratorres e Thiago Reis, têm reels de 40 a 90 s). Passou de 45 s, corta ideia, não acelera fala. Encurtar tirando explicação é proibido.
 5. Cada roteiro traz **3 ganchos**, de tipos diferentes. O Otávio grava os 3. O mais forte vai no feed e outro vira Trial Reel quando der.
 
 **Tipos de gancho** (registrar em `registro.json` → `edicao.gancho_tipo`):
@@ -88,7 +88,7 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 - roteiro sem cena concreta nas batidas 2 e 3;
 - virada que é só uma dica ("faz X");
 - duas viradas no mesmo vídeo;
-- mais de 35 s;
+- mais de 45 s, ou uma explicação cortada para caber no tempo;
 - o mesmo argumento de outro reel dos 14 dias anteriores.
 
 ## Método TCCC e chamada por intenção (curso que o Otávio comprou, 30/11)
@@ -159,7 +159,7 @@ O roteiro marca as batidas em `registro.json` → `roteiro.batidas` (tempo aprox
 
 ## O que muda na revisão
 
-- **Revisor de copy (roteiro):** além dos critérios de `ESTEIRA.md` A5, dá nota a **gancho no 1º segundo**, **história (cena, tensão, virada)** e **duração de 20 a 35 s**. Tudo ≥ 8 para passar.
+- **Revisor de copy (roteiro):** além dos critérios de `ESTEIRA.md` A5, dá nota a **gancho no 1º segundo**, **história (cena, tensão, virada)** e **duração de 30 a 45 s com a ideia completa**. Tudo ≥ 8 para passar.
 - **Revisor final de vídeo:** o critério "Propósito" passa a olhar também se a virada é o pico do vídeo (som, imagem e texto juntos) e se nada fica parado mais de 2 s.
 - **Análise noturna:** para cada reel, cruza a taxa de pulo com `gancho_tipo` e o tempo médio com `batidas`. Escreve em `data/ganchos.md` o que venceu e o que perdeu. Um padrão só vira regra com 3 reels a favor.
 

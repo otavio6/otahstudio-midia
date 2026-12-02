@@ -975,30 +975,44 @@
   "data": "2026-12-09",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 2,
+  "versao": 3,
   "titulo": "Reel: se você sumir uma semana, o que trava?",
   "tema": "Seguidor · a empresa que depende do dono (férias de fim de ano): o teste das perguntas da semana",
-  "fonte": null,
+  "fonte": "Instituto Locomotiva / Itaú Empresas, 'Cabeça de Dono' (1.001 donos de PME, 2024): 33% são os únicos a executar atividades do dia a dia em uma ou mais áreas; 62% querem mais tempo com a família — https://agenciabrasil.ebc.com.br/economia/noticia/2024-10/lideres-de-pequenas-e-medias-empresas-enfrentam-solidao-na-gestao",
   "angulo": "tempo e alívio / controle",
   "metodo": "PAS",
   "pensamento": "Não consigo tirar férias. Se eu sumir, a empresa para.",
-  "gancho": "Se você sumir uma semana, o que trava na sua empresa?",
+  "gancho": "Se você sumir uma semana, o que trava no seu negócio?",
   "ganchos_reserva": [
-   "Quantas perguntas da sua equipe só você sabe responder?",
-   "Vai passar as férias respondendo funcionário de novo?"
+   "Eu chego no escritório às nove e saio às dez da noite. E tem coisa que só eu resolvo.",
+   "Um em cada três donos de empresa é o único que toca alguma parte do próprio negócio."
   ],
   "roteiro": {
-   "tela": "FÉRIAS NA PISCINA, CELULAR NA MÃO",
+   "tela": "SE VOCÊ SUMIR, O QUE TRAVA?",
    "fala": [
-    "Se você sumir uma semana, o que trava?",
-    "Fim de ano chegando, e muito dono que eu conheço passa as férias respondendo funcionário na piscina.",
-    "Anota tudo que te perguntaram essa semana. Preço, desconto, aquele cliente difícil.",
-    "O que só você sabe responder tá segurando as suas vendas. Elas andam na velocidade que você aguenta.",
-    "Escolhe uma dessas perguntas e escreve o passo a passo pra outra pessoa fazer.",
-    "Uma por mês. No outro fim de ano, são doze coisas que já não dependem de você.",
+    "Se você sumir uma semana, o que trava no seu negócio?",
+    "Eu chego no escritório às nove e saio às dez da noite. E durante muito tempo eu achei que isso era trabalhar bem.",
+    "Uma pesquisa com mil donos de empresa mostrou que um em cada três é o único que toca alguma parte do próprio negócio.",
+    "Pensa na sua semana. Quantas vezes te perguntaram preço, desconto, o que fazer com aquele cliente difícil, e só você soube responder?",
+    "Cada resposta que só você sabe dar é uma venda esperando você ter tempo.",
+    "O seu negócio anda na velocidade que você aguenta.",
+    "Essa semana, anota tudo que te perguntaram. Escolhe uma pergunta e escreve o passo a passo pra outra pessoa responder no seu lugar.",
+    "Uma por mês. No fim do ano que vem, são doze coisas que já não dependem de você.",
     "Salva e escreve a primeira ainda hoje."
    ],
-   "tipo": "seguidor"
+   "batidas": {
+    "gancho": "0-3 s",
+    "cena": "3-9 s (fala 2, a rotina dele)",
+    "contexto": "9-15 s (fala 3)",
+    "tensao": "15-25 s (falas 4 e 5)",
+    "virada": "25-28 s (fala 6)",
+    "passo": "28-36 s (fala 7)",
+    "principio": "36-41 s (fala 8)",
+    "chamada": "41-43 s"
+   },
+   "tipo": "seguidor",
+   "cena": "No escritório à noite (gravar depois das 21h, de verdade), luz da mesa, mostrando o relógio do celular ou da parede no quadro 0.",
+   "gravacao": "Gravar os 3 ganchos. ~135 palavras (~43 s). Conferir com o Otávio: 'durante muito tempo eu achei que isso era trabalhar bem' é verdade? Se não, cortar essa frase. Linha opcional, só se ele quiser abrir a vida pessoal: depois da fala 2, 'E eu vou casar. Então isso aqui eu comecei a fazer primeiro comigo.' (só se for verdade). Na tela, na fala 3: 'Locomotiva/Itaú, 1.001 donos'."
   },
   "assinatura": "reel",
   "notas": {
@@ -1006,11 +1020,15 @@
    "copy": 8.5,
    "qualidade": null
   },
-  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\".",
+  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy.",
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "ouro": "1. O dono que faz tudo sozinho (lista 2: D, E)",
+  "andar": "topo",
+  "molde": "controle",
+  "historia": "real: a rotina do Otávio (chega 9h-9h30, sai às 22h), contada por ele em 02/12. Substitui 'muito dono que eu conheço…', que não tinha confirmação."
  },
  {
   "id": "2026-11-27-story-black-visto",
@@ -1189,10 +1207,10 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Notícia de 11/11: o revisor pediu que vá ao ar até 04/12. | 30/11: v2 com as regras novas; revisor independente deu 8.",
+  "obs": "Notícia de 11/11: o revisor pediu que vá ao ar até 04/12. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12: descartado na revisão pelo ouro: fora do ouro (campanha da Coca-Cola; meio de funil de marketing) e depende de marca de terceiro.",
   "objeto_gancho": "Gravar o gancho segurando uma Coca-Cola da edição de Natal (lata ou garrafa comprada no mercado), visível no quadro 0. Na tela, depois: print da matéria (Marcas pelo Mundo) com a fonte. Não usar trecho do filme da campanha (risco de bloqueio por direito autoral da marca)."
  },
  {
@@ -1350,14 +1368,14 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
+  "obs": " | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12: descartado na revisão pelo ouro: não gravado; gancho preso à Black Friday, que passou."
  },
  {
   "id": "2026-12-03-reel-ultimo-a-saber",
-  "data": "2026-12-03",
+  "data": "2026-12-11",
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -1398,7 +1416,7 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
+  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12: data movida de 2026-12-03 para 2026-12-11 (semana organizada pelo ouro)."
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
@@ -2236,7 +2254,7 @@
  },
  {
   "id": "2026-12-07-reel-vendedor-gerente",
-  "data": "2026-12-07",
+  "data": "2026-12-10",
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -2281,7 +2299,7 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8."
+  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12: data movida de 2026-12-07 para 2026-12-10 (semana organizada pelo ouro)."
  },
  {
   "id": "2026-12-04-nome-do-servico",
@@ -2441,10 +2459,10 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente."
+  "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente. | 02/12: descartado na revisão pelo ouro: fora do ouro (campanha da Yoki); vaga dada ao roteiro de presença que não vira venda."
  },
  {
   "id": "2026-12-02-story-logo-de-cabeca",
@@ -2508,7 +2526,7 @@
  },
  {
   "id": "2026-12-10-reel-cliente-fiel-paga-mais",
-  "data": "2026-12-10",
+  "data": "2026-12-12",
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -2558,6 +2576,192 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais."
+  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12: data movida de 2026-12-10 para 2026-12-12 (semana organizada pelo ouro)."
+ },
+ {
+  "id": "2026-12-05-reel-menos-horas-equipe",
+  "data": "2026-12-05",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: a jornada da sua equipe vai cair. De onde saem essas horas?",
+  "tema": "Topo · ouro 4 (menos horas de equipe, mesmo resultado): a jornada máxima cai de 44 para 42 h em 15/12 e para 40 h em 2027; as horas saem do que a equipe repete, com resposta pronta no WhatsApp Business",
+  "ouro": "4. Menos horas de equipe, mesmo resultado (lista 2: C, H, B)",
+  "andar": "topo",
+  "molde": "controle",
+  "fonte": "Folha de Pernambuco: emenda promulgada em 16/10/2026; 42 h depois de 60 dias (15/12/2026); 40 h 14 meses depois da promulgação — https://www.folhape.com.br/economia/saiba-quando-comeca-a-valer-o-fim-da-escala-6x1/518827/ · Capital Aberto, 16/10/2026 — https://capitalaberto.com.br/economia-e-financas/2026/10/fim-da-escala-6x1-ainda-divide-empresas-e-especialistas",
+  "historia": "sem caso real do Otávio sobre isso; cena do dia a dia (recepção no sábado). Pedir ao Otávio: ele já fez resposta pronta com algum cliente?",
+  "angulo": "tendência da semana trazida para o dono de negócio",
+  "pensamento": "Com menos horas, vou ter que contratar ou fechar mais cedo.",
+  "gancho": "A partir do dia 15, a sua equipe trabalha duas horas a menos por semana. De onde você vai tirar essas horas?",
+  "ganchos_reserva": [
+   "Se quem atende o seu WhatsApp trabalhar menos horas, quem responde o cliente?",
+   "Sábado de manhã, a recepção fechada, e o WhatsApp cheio de gente pedindo horário."
+  ],
+  "roteiro": {
+   "tela": "SUA EQUIPE VAI TRABALHAR MENOS",
+   "fala": [
+    "A partir do dia 15, a sua equipe trabalha duas horas a menos por semana. De onde você vai tirar essas horas?",
+    "A jornada máxima cai de quarenta e quatro pra quarenta e duas horas agora, e pra quarenta em 2027.",
+    "Pensa na sua recepção. É menos tempo por pessoa, toda semana, e o cliente continua mandando mensagem na hora que ele quer.",
+    "Tem dono pensando em fechar mais cedo. Só que mensagem que espera esfria, e o cliente chama o outro.",
+    "As horas que você precisa estão no que a sua equipe repete todo dia.",
+    "Pede pra quem atende anotar, por uma semana, as perguntas que mais chegam: preço, horário, endereço, como pagar. Grava cada resposta pronta no WhatsApp Business, com atalho.",
+    "Quem atende para de digitar a mesma coisa o dia inteiro e usa o tempo pra fechar.",
+    "Manda pra quem cuida da sua equipe."
+   ],
+   "batidas": {
+    "gancho": "0-5 s",
+    "contexto": "5-10 s (fala 2)",
+    "cena": "10-17 s (fala 3)",
+    "tensao": "17-22 s (fala 4)",
+    "virada": "22-25 s (fala 5)",
+    "passo": "25-36 s (fala 6)",
+    "principio": "36-40 s (fala 7)",
+    "chamada": "40-42 s"
+   },
+   "tipo": "seguidor",
+   "cena": "Na recepção ou no balcão do escritório, de pé, celular na mão com o WhatsApp aberto (tela sem aparecer). No passo, mostra o gesto de digitar a barra do atalho.",
+   "gravacao": "Gravar os 3 ganchos. ~125 palavras (~42 s). Na tela, na fala 2: 'Emenda promulgada em 16/10/2026 · 42 h a partir de 15/12'. NÃO dar opinião sobre a lei (tema político): só a consequência prática para o negócio."
+  },
+  "edicao": {
+   "gancho_tipo": "número de fonte",
+   "molde": null
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": null,
+   "copy": null,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12."
+ },
+ {
+  "id": "2026-12-07-reel-equipe-de-ia",
+  "data": "2026-12-07",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: montei uma equipe de IA e ela erra assim",
+  "tema": "Topo · ouro 2 (IA trabalhando de verdade num negócio pequeno): o Otávio mostra o time de agentes que faz o conteúdo dele, o erro que ela cometia e como a correção vira regra; o passo para o dono começar com uma tarefa",
+  "ouro": "2. IA trabalhando de verdade num negócio pequeno (lista 2: I, E, H)",
+  "andar": "topo",
+  "molde": "controle",
+  "fonte": "Sebrae, Transformação Digital nos Pequenos Negócios (7.182 entrevistas, mar-mai/2026): 52% usaram IA nas duas semanas anteriores; 38% dos que não pretendem usar dizem não saber o que ela faz — https://www.em.com.br/mundo-corporativo/2026/09/7507917-uso-de-ia-por-pequenos-negocios-atinge-52-no-brasil.html",
+  "historia": "real: o sistema de agentes do Otávio (roteirista, editor, revisor, análise noturna) e a correção dele de 01/12 ('muitos cortes secos evitando a explicação, ficou sem pé nem cabeça'), que virou regra no manual de edição",
+  "angulo": "bastidor da operação",
+  "pensamento": "IA é coisa de empresa grande, ou só serve pra escrever legenda.",
+  "gancho": "O roteiro desse vídeo foi escrito por uma equipe de IA que eu montei. E ela erra.",
+  "ganchos_reserva": [
+   "Eu coloquei IA pra trabalhar no meu negócio, e o mais difícil foi ensinar ela a errar menos.",
+   "Metade dos donos de negócio já usou IA nas últimas duas semanas. Eu montei uma equipe inteira."
+  ],
+  "roteiro": {
+   "tela": "MINHA EQUIPE DE IA ERRA ASSIM",
+   "fala": [
+    "O roteiro desse vídeo foi escrito por uma equipe de IA que eu montei. E ela erra.",
+    "Uma parte pesquisa o que tá funcionando, outra escreve, outra edita, e outra olha os números de noite.",
+    "Semana passada ela editou um vídeo meu cortando a explicação no meio. Ficou curto, bonito, e sem pé nem cabeça.",
+    "Se eu deixasse rodando sozinha, ia postar todo dia uma coisa que não parece eu.",
+    "Aí eu escrevi a regra: corta erro e respiro, a explicação fica. Ela leu e nunca mais fez.",
+    "A IA trabalha com o critério que você ensina. Sem o seu critério, ela faz rápido uma coisa que não é sua.",
+    "Quer começar? Escolhe uma tarefa que você repete toda semana, explica pra IA como você faz, e corrige o resultado. Cada correção vira uma regra escrita.",
+    "Me segue que eu vou mostrando o que essa equipe acerta e o que ela erra."
+   ],
+   "batidas": {
+    "gancho": "0-4 s",
+    "contexto": "4-9 s (fala 2)",
+    "cena": "9-15 s (fala 3)",
+    "tensao": "15-19 s (fala 4)",
+    "virada": "19-24 s (fala 5)",
+    "principio": "24-30 s (fala 6)",
+    "passo": "30-39 s (fala 7)",
+    "chamada": "39-42 s"
+   },
+   "tipo": "seguidor",
+   "cena": "No escritório, à noite, notebook aberto (tela pode aparecer só com o painel genérico, sem dados de cliente). No gancho, olha para a câmera; na fala 3, aponta para a tela.",
+   "gravacao": "Gravar os 3 ganchos. ~130 palavras (~43 s). Conferir com o Otávio antes de gravar: 'nunca mais fez' é verdade desde 01/12? Se não, trocar por 'e parou de fazer'. Na tela, opcional na fala 7: 'Sebrae: 38% de quem não usa IA não sabe o que ela faz'. A chamada de seguir promete uma série: só usar se a série for de fato gravada."
+  },
+  "edicao": {
+   "gancho_tipo": "cena",
+   "molde": null
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": null,
+   "copy": null,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida)."
+ },
+ {
+  "id": "2026-12-08-reel-presenca-sem-venda",
+  "data": "2026-12-08",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: tem Instagram e WhatsApp, cadê a venda?",
+  "tema": "Topo · ouro 3 (presença que não vira venda): o cliente chega e a venda se perde na conversa; voltar em quem pediu preço e não fechou (caso real das 13 cirurgias)",
+  "ouro": "3. Presença que não vira venda (lista 2: F, G, A)",
+  "andar": "topo",
+  "molde": "controle",
+  "fonte": "Sebrae, Pulso dos Pequenos Negócios 12ª ed. (8.273 respostas, fev-mar/2026): 82% vendem pelo WhatsApp e 57% pelo Instagram; 33% citam falta de clientes — https://datasebrae.com.br/wp-content/uploads/2026/05/Pulso-dos-Peq-Neg-12-ed_Principais-Resultados-v4.2.pdf · Sebrae, Maturidade Digital 2026: vender pelas plataformas é das práticas com pior desempenho — https://atarde.com.br/economia/ter-instagram-e-whatsapp-nao-basta-veja-o-desafio-dos-pequenos-negocios-1406123",
+  "historia": "real (data/casos.md, 30/11): clínica de cirurgia plástica, mensagem pessoal para quem falou de preço e não fechou: 13 vendas de cirurgia no mês",
+  "angulo": "comportamento do cliente",
+  "pensamento": "Preciso postar mais pra vender mais.",
+  "gancho": "Seu Instagram tem gente olhando, seu WhatsApp tem gente chamando, e a venda não vem.",
+  "ganchos_reserva": [
+   "Oito em cada dez pequenos negócios vendem pelo WhatsApp. E é lá dentro que a venda trava.",
+   "Quantas pessoas pediram preço no seu WhatsApp esse mês e não fecharam?"
+  ],
+  "roteiro": {
+   "tela": "TEM INSTAGRAM E WHATSAPP. CADÊ A VENDA?",
+   "fala": [
+    "Seu Instagram tem gente olhando, seu WhatsApp tem gente chamando, e a venda não vem.",
+    "A pessoa vê o post, chama, pergunta o preço. Você responde de noite, manda o valor, e ela visualiza.",
+    "Aí você acha que o problema é o Instagram e vai postar mais.",
+    "Só que o cliente chegou. Quem se perdeu foi a conversa.",
+    "Numa clínica de cirurgia plástica que eu atendo, a gente só voltou em quem pediu preço e não fechou. Deu treze cirurgias vendidas no mês.",
+    "Abre o seu WhatsApp hoje, procura quem pediu preço nos últimos trinta dias e manda assim: 'Oi, fulano, você me pediu um orçamento e acabou não fechando. O que ficou faltando pra você?'",
+    "Antes de correr atrás de cliente novo, cuida de quem já levantou a mão.",
+    "Comenta aqui quantas pessoas você achou."
+   ],
+   "batidas": {
+    "gancho": "0-4 s",
+    "cena": "4-10 s (fala 2)",
+    "tensao": "10-14 s (fala 3)",
+    "virada": "14-17 s (fala 4)",
+    "prova": "17-24 s (fala 5)",
+    "passo": "24-35 s (fala 6)",
+    "principio": "35-39 s (fala 7)",
+    "chamada": "39-41 s"
+   },
+   "tipo": "seguidor",
+   "cena": "Sentado, celular na mão rolando o WhatsApp (tela sem aparecer). No número das 13 cirurgias, olha firme para a câmera.",
+   "gravacao": "Gravar os 3 ganchos. ~125 palavras (~41 s). Na tela, na fala 5: '13 cirurgias no mês'. Opcional no gancho 2: 'Sebrae, 2026: 82% vendem pelo WhatsApp'. Não citar o nome da clínica."
+  },
+  "edicao": {
+   "gancho_tipo": "acusação gentil",
+   "molde": null
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": null,
+   "copy": null,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Criado em 02/12 a partir do ouro. O Teste 03 com o mesmo caso não chegou a ser publicado (erro de Reels de Teste em 01/12), então o argumento não repete no perfil."
  }
 ]
