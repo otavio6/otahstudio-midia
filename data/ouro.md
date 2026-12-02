@@ -36,10 +36,10 @@ Quem compra: dono de pequeno negócio de serviço que vende pelo WhatsApp e pelo
 | C | Fim da escala 6x1: menos horas da equipe pelo mesmo salário | PEC aprovada no Senado em out/26: jornada de 44 h cai para 42 h em 60 dias e depois para 40 h. A CNI estima até 9,1% a mais no custo da mão de obra. 21% dos pequenos negócios pensavam em reduzir equipe. | Capital Aberto, 16/10/2026; Sebrae Pulso 12ª ed. |
 | D | Sobrecarga, solidão e decidir sozinho | 46% citam sobrecarga, 50% cansaço e 44% estresse. 37% tomam sozinhos todas as decisões de alguma área. 33% são os únicos a executar alguma área. 62% querem mais tempo com a família. 52% tiveram problema de saúde ligado à rotina. | Instituto Locomotiva / Itaú, "Cabeça de Dono", 2024, 1.001 donos de PME |
 | E | O digital depende de uma pessoa só | Em 59,2% dos pequenos negócios, uma pessoa só toca a operação online (76,2% nos MEI). | Sebrae / E-Commerce Brasil, Radar Mercado Digital, jul/2026, 3.081 entrevistas |
-| F | Tem Instagram e WhatsApp, mas não vira venda | 82% vendem pelo WhatsApp e 57% pelo Instagram. 60% estão em maturidade digital média-baixa, e vender pelo digital é uma das práticas com pior desempenho. | Sebrae Pulso 12ª ed.; Sebrae, Maturidade Digital 2026 (A Tarde, 18/10/2026) |
+| F | Tem Instagram e WhatsApp, mas não vira venda | Entre os que vendem pela internet, 82% usam WhatsApp e 57% Instagram. 60% estão em maturidade digital média-baixa, e vender pelo digital é uma das práticas com pior desempenho. | Sebrae Pulso 12ª ed.; Sebrae, Maturidade Digital 2026 (A Tarde, 18/10/2026) |
 | G | Cliente desiste por atendimento ruim | 62% dos consumidores já desistiram de comprar depois de uma experiência ruim; demora e falta de follow-up são os motivos citados. | Opinion Box, via ABC da Comunicação, 04/05/2026 (amostra não informada) |
 | H | Não acha gente boa para contratar | 52,7% não pretendem aumentar a equipe. Entre os que vão contratar, 34,3% têm dificuldade em achar profissional qualificado. As vagas mais procuradas são atendimento (18,4%) e vendas (11,9%). | Serasa Experian, jun-jul/2026, 1.437 PMEs |
-| I | IA: muitos usam e poucos sabem usar | 52% usaram IA nas últimas duas semanas e 60% querem ampliar o uso. Entre os que não usam, 38% não sabem o que ela faz. | Sebrae, Transformação Digital nos Pequenos Negócios, mar-mai/2026, 7.182 entrevistas |
+| I | IA: muitos usam e poucos sabem usar | 52% usaram IA nas últimas duas semanas e 60% querem ampliar o uso. Entre os que não pretendem usar, 38% dizem não saber o que ela faz. | Sebrae, Transformação Digital nos Pequenos Negócios, mar-mai/2026, 7.182 entrevistas |
 | J | Reforma tributária | A transição começa em 2026-2027 e há dúvida e preocupação. | fonte fraca (Exame via Jornal Contábil, sem amostra): buscar pesquisa melhor antes de usar número |
 
 ## Ouro: nas duas listas
@@ -47,7 +47,7 @@ Quem compra: dono de pequeno negócio de serviço que vende pelo WhatsApp e pelo
 | Ouro | Lista 1 | Lista 2 | Ângulo do vídeo |
 |---|---|---|---|
 | 1. O dono que faz tudo sozinho | 1, 10 | D, E | "Eu trabalho das 9 às 22h. O que eu parei de fazer sozinho." Rotina real, a decisão do dia, o que passou para o time ou para a IA |
-| 2. IA trabalhando de verdade num negócio pequeno | 9 | I, E, H | Mostrar o time de agentes dele: o que faz, o que erra, quanto tempo devolve. Fala com os 38% que não sabem o que a IA faz |
+| 2. IA trabalhando de verdade num negócio pequeno | 9 | I, E, H | Mostrar o time de agentes dele: o que faz, o que erra, quanto tempo devolve. Fala com quem ainda não sabe o que a IA faz |
 | 3. Presença que não vira venda | 8 | F, G, A | Por que o perfil e o WhatsApp não vendem, e o que muda (resposta, follow-up, mensagem que termina em pergunta) |
 | 4. Menos horas de equipe, mesmo resultado | 1, 9, 10 | C, H, B | O que um negócio de serviço faz com a jornada menor: processo, atendimento e IA. **Cuidado:** a 6x1 é tema político; falar só da consequência prática, sem opinião sobre a lei |
 | 5. Trabalho e vida: casar, família, fé, saúde | 2, 3, 4 | D (62% querem mais tempo com a família; 52% com saúde afetada) | Vulnerável e verdadeiro: "vou casar e saio às 22h do trabalho". Só com o Otávio à vontade; fé entra nos valores, não como pregação |
