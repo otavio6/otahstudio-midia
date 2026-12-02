@@ -32,7 +32,8 @@ p = json.loads(sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_ent
 st = p["streams"][0]; n, d = st["r_frame_rate"].split("/"); fps = float(n) / float(d); dur = float(p["format"]["duration"])
 item("resolução", (st["width"], st["height"]) == (1080, 1920), f'{st["width"]}x{st["height"]}', "1080x1920")
 item("quadros", abs(fps - 24) < 0.01, round(fps, 3), "24 fps")
-item("duração", dur <= 28.0, round(dur, 2), "até 28 s")
+_max = float(os.environ.get("MAX_DUR", 28))  # Reel de Teste: 28 s; reel normal com a ideia completa (regra do Otávio, 01/12): MAX_DUR=90
+item("duração", dur <= _max, round(dur, 2), f"até {_max:g} s")
 
 # 2. volume e pico real
 r = sh("ffmpeg", "-nostats", "-i", video, "-vn", "-af", "ebur128=peak=true", "-f", "null", "-").stderr
