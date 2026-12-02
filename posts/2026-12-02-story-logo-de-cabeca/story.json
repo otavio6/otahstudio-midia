@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-02-story-logo-de-cabeca",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 88,
+   "title": "Tenta aí:\ndesenha de cabeça\na logo da Apple.\n||Sem olhar.",
+   "pics": [
+    {
+     "src": "gfx/folha.png",
+     "x": 40,
+     "y": 930,
+     "w": 1000,
+     "h": 560
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/062"
+   ],
+   "body": "Depois me manda no direct."
+  },
+  {
+   "theme": "light",
+   "top": 440,
+   "size": 80,
+   "title": "Uma universidade fez esse teste com 85 estudantes.",
+   "big": "1/85",
+   "bigTop": 740,
+   "bigSize": 360,
+   "cta": "acertou.\n||E quem usava Apple errou igual.",
+   "ctaTop": 1210,
+   "ctaSize": 50,
+   "source": "UCLA · Quarterly Journal of Experimental Psychology, 2015",
+   "srcTop": 1430,
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/062"
+   ],
+   "pics": [
+    {
+     "src": "gfx/tracos.png",
+     "x": 40,
+     "y": 1080,
+     "w": 1000,
+     "h": 110
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "top": 440,
+   "size": 96,
+   "title": "Nem quem vê todo dia\nlembra do desenho.",
+   "cta": "Pergunta pra três clientes:",
+   "ctaTop": 760,
+   "ctaSize": 52,
+   "pics": [
+    {
+     "src": "gfx/fichas.png",
+     "x": 40,
+     "y": 860,
+     "w": 1000,
+     "h": 600
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/062"
+   ]
+  }
+ ]
+}

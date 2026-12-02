@@ -1,0 +1,26 @@
+{
+ "potencia": {
+  "nota": null,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   8.54,
+   8.67
+  ],
+  "final": 8.67,
+  "aprovada": true,
+  "revisor": "subagente A5 separado (mesmo revisor nas 3 rodadas, sem o histórico da produção)"
+ },
+ "qualidade": {
+  "rodadas": [
+   7.44,
+   7.89,
+   8.39
+  ],
+  "final": 8.39,
+  "aprovada": false,
+  "revisor": "subagente A7 separado (mesmo revisor nas 3 rodadas)"
+ },
+ "obs": "Story não passa pela potência (fora da cota). Copy aprovada na 2ª rodada (8,67). Depois dela, sem nova nota: tela 2 virou '1/85' e a tela 3 ganhou as fichas (pedido do revisor de arte). Arte: melhor versão após 3 rodadas (8,39; leitura em 3 s 7,5 na tela 3 e novidade 7,5)."
+}

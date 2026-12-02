@@ -1,0 +1,26 @@
+{
+ "potencia": {
+  "nota": 7.6,
+  "revisor": "subagente A2"
+ },
+ "copy": {
+  "rodadas": [
+   8.17,
+   8.88
+  ],
+  "final": 8.88,
+  "aprovada": true,
+  "revisor": "subagente A5 separado (mesmo revisor nas 3 rodadas, sem o histórico da produção)"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.81,
+   7.5,
+   8.44
+  ],
+  "final": 8.44,
+  "aprovada": false,
+  "revisor": "subagente A7 separado (mesmo revisor nas 3 rodadas)"
+ },
+ "obs": "Copy aprovada na 2ª rodada (8,88). Arte: melhor versão após 3 rodadas (8,44, nenhum critério abaixo de 7; espaçamento 7,5 pesou: vazios nos slides 04, 05 e 06). Depois da nota de copy, sem nova nota: legenda trocou 'Pensa em quando…' por 'Lembra quando…' (repetição apontada pelo revisor)."
+}

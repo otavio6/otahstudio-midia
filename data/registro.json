@@ -1833,7 +1833,7 @@
     }
    }
   },
-  "observacao": "Painel 01/12 10:21: REFAZER. Nota do Otávio: \"Muitos cortes seco evitando a explicação... Tá muito brusco, ficou sem pé nem cabeça o desenvovimento da copy...\""
+  "observacao": "Painel 01/12 10:21: REFAZER. Nota do Otávio: \"Muitos cortes seco evitando a explicação... Tá muito brusco, ficou sem pé nem cabeça o desenvovimento da copy...\" · Criação 02/12: refazer pendente; o bruto fica no repositório privado de brutos, que esta execução não alcança. Lembrete: Reel de Teste ainda dá erro de permissão da Meta (code 10/2207081) no servidor."
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -2195,7 +2195,7 @@
     }
    }
   },
-  "observacao": "Painel 01/12 10:19: REFAZER. Nota do Otávio: \"Falta conteúdo que foi falado, tá meio sem contexto...\""
+  "observacao": "Painel 01/12 10:19: REFAZER. Nota do Otávio: \"Falta conteúdo que foi falado, tá meio sem contexto...\" · Criação 02/12: refazer pendente; o bruto fica no repositório privado de brutos, que esta execução não alcança. Lembrete: Reel de Teste ainda dá erro de permissão da Meta (code 10/2207081) no servidor."
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -2445,5 +2445,119 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente."
+ },
+ {
+  "id": "2026-12-02-story-logo-de-cabeca",
+  "data": "2026-12-02",
+  "horario": "18:30",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "titulo": "Story: desenha a logo de cabeça",
+  "tema": "Marca: nem quem usa todo dia lembra do desenho da logo (UCLA, 2015); logo nova sozinha não faz o cliente lembrar de você; pergunta pra três clientes do que eles lembram",
+  "fonte": "https://www.uclahealth.org/news/release/85-college-students-tried-to-draw-the-apple-logo-from-memory-84-failed",
+  "angulo": "crença errada (marca)",
+  "metodo": "desafio + dado + ação",
+  "pensamento": "Minha logo tá velha, se eu trocar vou vender mais.",
+  "gancho": "Tenta aí: desenha de cabeça a logo da Apple. Sem olhar.",
+  "ganchos_reserva": [
+   "Uma universidade fez esse teste com 85 estudantes. Só 1 acertou.",
+   "Nem quem vê todo dia lembra do desenho."
+  ],
+  "assinatura": "story: folha-em-branco+lapis+desafio-escuro | numero-gigante-1/85+regua-85-tracos-claro | titulo+3-fichas-cliente-com-linha-em-branco-escuro",
+  "notas": {
+   "potencia": null,
+   "copy": 8.67,
+   "qualidade": 8.39
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Sem 'chama' de propósito: story que chama post fica segurado pelo servidor até a análise da noite atualizar o registro. Sem figurinha; 'me manda no direct' funciona por resposta ao story. Arte: melhor versão após 3 rodadas (8,39)."
+ },
+ {
+  "id": "2026-12-08-reajuste-sem-infelizmente",
+  "data": "2026-12-08",
+  "horario": "10:00",
+  "formato": "carrossel",
+  "slides": 7,
+  "versao": 1,
+  "titulo": "Carrossel: reajuste sem 'infelizmente'",
+  "tema": "Preço: como avisar o reajuste de janeiro (em dezembro, com data, sem pedir desculpa, valor de hoje garantido para quem já é cliente) + mensagem pronta + resposta ao 'nossa, subiu?'",
+  "fonte": "atemporal/sazonal (sem fonte externa; nenhum número citado)",
+  "angulo": "preço e valor / bolso",
+  "metodo": "PAS",
+  "pensamento": "Vou ter que aumentar o preço em janeiro e morro de medo de perder cliente.",
+  "gancho": "Vai aumentar o preço em janeiro? Começa tirando essa palavra.",
+  "ganchos_reserva": [
+   "Você vai aumentar o preço em janeiro e já escreveu o aviso pedindo desculpa.",
+   "Seu aviso de reajuste vai chegar no meio dos boletos de janeiro?"
+  ],
+  "assinatura": "capa:balao-aviso-infelizmente-riscado+x-vermelho-clara | texto+conversa-pedido-de-desconto-escuro | MS pilha-boletos-iptu-ipva-1-azul-claro | calendario-duplo-dez-jan-20-lima-15-contorno-escuro | MS mensagem-na-caixa-de-digitacao-com-pilulas-claro | C card-escuro-citacao-traco-lima | M2 checklist-3-itens+salvar-claro",
+  "notas": {
+   "potencia": 7.6,
+   "copy": 8.88,
+   "qualidade": 8.44
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia."
+ },
+ {
+  "id": "2026-12-10-reel-cliente-fiel-paga-mais",
+  "data": "2026-12-10",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: o cliente fiel paga mais caro",
+  "tema": "Seguidor · relacionamento/marca: promoção só para cliente novo enquanto quem compra há anos paga cheio; dar a novidade primeiro a quem já é cliente",
+  "fonte": "atemporal (sem fonte externa). Prova opcional conferida: FCA, Reino Unido, proibição do 'price walking' em seguro de carro e casa desde 01/01/2022 — https://www.fca.org.uk/news/press-releases/new-year-delivers-fairer-home-motor-insurance-renewals",
+  "angulo": "identidade + bolso",
+  "metodo": "Hook-Story-Lesson",
+  "pensamento": "Preciso trazer cliente novo todo mês.",
+  "gancho": "O cliente mais fiel da sua empresa é o que paga mais caro.",
+  "ganchos_reserva": [
+   "Quem compra de você há anos paga mais caro do que quem chegou ontem?",
+   "Tem promoção só pra cliente novo aí? O seu cliente antigo tá vendo."
+  ],
+  "roteiro": {
+   "tela": "CLIENTE ANTIGO PAGANDO MAIS CARO",
+   "fala": [
+    "O cliente mais fiel da sua empresa é o que paga mais caro.",
+    "Sabe quando a operadora dá um preço bem menor pra quem acabou de chegar? Você se sente bobo.",
+    "Aí você faz promoção só pra cliente novo, e quem compra há anos vê tudo no story.",
+    "Você mostrou pro antigo que ele importa menos. E ele começa a ouvir o concorrente.",
+    "Antes da próxima promoção, dá a novidade primeiro pra quem já é cliente. Pra mim, quem fica tem que ganhar por ficar.",
+    "Manda pro seu sócio antes da promoção de janeiro."
+   ],
+   "batidas": {
+    "gancho": "0-3 s",
+    "cena": "3-15 s (falas 2 e 3)",
+    "virada": "15-21 s (fala 4)",
+    "principio": "21-28 s (fala 5)",
+    "chamada": "28-31 s"
+   },
+   "tipo": "seguidor",
+   "cena": "Na mesa do escritório, celular na mão rolando um story de promoção no quadro 0; olha para a câmera no gancho.",
+   "gravacao": "Gravar os 3 ganchos. ~92 palavras (~31 s). Opcional: trocar 'E ele começa a ouvir o concorrente.' por 'Na Inglaterra, cobrar mais de quem renova virou proibido pra seguradora em 2022.' (fonte FCA no registro; mostrar a fonte na tela)."
+  },
+  "edicao": {
+   "gancho_tipo": "afirmação contraintuitiva",
+   "molde": null
+  },
+  "assinatura": "reel",
+  "notas": {
+   "potencia": 7.8,
+   "copy": 8.41,
+   "qualidade": null
+  },
+  "metricool": null,
+  "status": "roteiro",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais."
  }
 ]

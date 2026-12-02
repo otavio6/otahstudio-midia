@@ -127,10 +127,10 @@ const M={
   <div class="blk" style="top:${s.top??250}px">${s.eyebrow?`<div class="eb" style="max-width:760px">${richB(s.eyebrow)}</div>`:''}</div>
   <div class="blk" style="top:${s.titleTop??560}px"><div class="h1" style="max-width:${s.maxw??900}px">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin-top:40px">${richB(s.body)}</div>`:''}</div>`,
  // C · card flutuante
- C:(s)=>`${V.glow({x:20,y:15,a:.18})}${V.glow({x:90,y:95,a:.14})}${gridlines()}
-  <div class="card white" style="left:80px;right:80px;top:${s.top??230}px;bottom:${s.bottom??230}px;padding:72px">
+ C:(s)=>`${V.glow({x:20,y:15,a:.18})}${V.glow({x:90,y:95,a:.14})}${s.grid===false?"":gridlines()}
+  <div class="card ${s.cardDark?'':'white'}" style="left:80px;right:80px;top:${s.top??230}px;bottom:${s.bottom??230}px;padding:72px;${s.cardDark?'background:#1A1A1C;border:1.5px solid rgba(255,255,255,.08);box-shadow:none;':''}">
    <div class="h2">${rich(s.title)}</div>${s.photo!==undefined?PH(s.photo,s.phLabel,`left:72px;right:72px;top:${s.phTop??330}px;height:${s.phH??300}px;border-radius:20px`):''}
-   <div style="position:absolute;left:72px;right:72px;bottom:72px"><div style="width:44px;height:6px;border-radius:3px;background:var(--blue);margin-bottom:28px"></div><div class="h3" style="font-size:44px">${rich(s.sub||'')}</div>${s.body?`<div class="bd" style="margin-top:20px;font-size:28px">${richB(s.body)}</div>`:''}</div></div>`,
+   <div style="position:absolute;left:72px;right:72px;bottom:72px"><div style="width:44px;height:6px;border-radius:3px;background:${s.cardDark?'var(--accent)':'var(--blue)'};margin-bottom:28px"></div><div class="h3" style="font-size:44px">${rich(s.sub||'')}</div>${s.body?`<div class="bd" style="margin-top:20px;font-size:28px">${richB(s.body)}</div>`:''}</div></div>`,
  // E · pílulas soltas num card + título
  E:(s)=>`${s.grid?gridlines():''}
   <div class="blk" style="top:230px">${s.eyebrow?`<div class="eb" style="max-width:800px">${richB(s.eyebrow)}</div>`:''}</div>

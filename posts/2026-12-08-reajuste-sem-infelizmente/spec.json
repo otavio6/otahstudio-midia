@@ -1,0 +1,111 @@
+{
+ "id": "RJ01",
+ "series": "2026 · OH/061",
+ "template": "Reajuste sem infelizmente (esteira 02/12)",
+ "slides": [
+  {
+   "m": "A",
+   "theme": "light",
+   "grid": false,
+   "top": 228,
+   "label": "Preço · Reajuste",
+   "title": "Vai aumentar o preço em janeiro? ||Começa tirando *essa* palavra.",
+   "tsize": 88,
+   "maxw": 920,
+   "imgSrc": "gfx/aviso.png",
+   "imgX": 40,
+   "imgY": 680,
+   "imgW": 1000,
+   "imgH": 470
+  },
+  {
+   "m": "B",
+   "theme": "dark",
+   "top": 250,
+   "titleTop": 240,
+   "tsize": 64,
+   "title": "Quando uma empresa te manda “infelizmente, a partir de janeiro…”, ||você pensa o quê?",
+   "body": "Que dá pra pedir desconto. O seu cliente pensa a mesma coisa antes de chegar no fim da mensagem.",
+   "imgSrc": "gfx/pensa.png",
+   "imgX": 40,
+   "imgY": 650,
+   "imgW": 1000,
+   "imgH": 500
+  },
+  {
+   "m": "MS",
+   "theme": "light",
+   "top": 240,
+   "tsize": 66,
+   "title": "Avisou em janeiro? ||Chegou junto com IPTU, IPVA e material escolar.",
+   "quote": "",
+   "quoteTop": 1070,
+   "body": "Em dezembro, o cliente decide com calma, antes da pilha de boletos.",
+   "imgSrc": "gfx/pilha.png",
+   "imgX": 40,
+   "imgY": 520,
+   "imgW": 1000,
+   "imgH": 540
+  },
+  {
+   "m": "B",
+   "theme": "dark",
+   "top": 250,
+   "titleTop": 240,
+   "tsize": 72,
+   "title": "Avisa em dezembro, ||com a data certa.",
+   "body": "E diz numa frase o que o cliente continua recebendo com você.",
+   "imgSrc": "gfx/cal.png",
+   "imgX": 40,
+   "imgY": 540,
+   "imgW": 1000,
+   "imgH": 640
+  },
+  {
+   "m": "MS",
+   "theme": "light",
+   "top": 240,
+   "title": "A mensagem, ||pra copiar e adaptar:",
+   "quote": "",
+   "quoteTop": 940,
+   "body": "Troca o nome, o serviço, o valor e as datas pelos seus.",
+   "imgSrc": "gfx/digitando.png",
+   "imgX": 40,
+   "imgY": 420,
+   "imgW": 1000,
+   "imgH": 640
+  },
+  {
+   "m": "C",
+   "theme": "dark",
+   "top": 320,
+   "bottom": 300,
+   "title": "Ela respondeu “nossa, subiu?”. ||Não volta atrás no primeiro minuto.",
+   "sub": "“Entendo. Você tá comparando com o quê, pra eu te explicar o que mudou?”",
+   "body": "Aí aparece se é dinheiro, concorrente ou só susto.",
+   "grid": false,
+   "cardDark": true
+  },
+  {
+   "m": "M2",
+   "theme": "light",
+   "visual": "grid16",
+   "top": 260,
+   "tsize": 76,
+   "title": "Avisa cedo, com data, ||e deixa quem já é cliente decidir antes do aumento.",
+   "cta": "Salvar",
+   "icon": "save",
+   "ctaTop": 960,
+   "note": "Salva pra mandar ainda em dezembro.",
+   "imgSrc": "gfx/resumo.png",
+   "imgX": 40,
+   "imgY": 560,
+   "imgW": 1000,
+   "imgH": 330
+  }
+ ],
+ "allowCaps": [
+  "IPTU",
+  "IPVA"
+ ]
+}
