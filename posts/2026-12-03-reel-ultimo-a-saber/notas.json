@@ -1,19 +1,14 @@
 {
- "potencia": {
-  "nota": 8.08,
-  "revisor": "subagente A2"
- },
+ "potencia": null,
  "copy": {
   "rodadas": [
-   7.6,
-   8.47,
-   8.53
+   8.53,
+   5
   ],
-  "final": 8.53,
-  "aprovada": true,
-  "condicao": "Otávio confirmar que 'vejo muito isso' é verdade",
-  "legenda": 8.56,
-  "legenda_obs": "prova 7; troca do revisor aplicada sem nova nota"
+  "final": 5,
+  "com_D1_D5": 8,
+  "com_caso_real": 9,
+  "revisor": "subagentes A5 separados, um por rodada"
  },
  "qualidade": null
 }

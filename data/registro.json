@@ -1402,14 +1402,15 @@
    "tela": "VOCÊ É O ÚLTIMO A SABER",
    "fala": [
     "Seu time tá escondendo um problema de você agora. E pode ser por sua causa.",
-    "O cliente reclamou na terça, a pessoa tenta resolver sozinha, e você só sabe na sexta, quando ele já cancelou.",
-    "É que você só chama alguém pra conversar quando deu errado. Aí ninguém quer ser quem traz a notícia.",
-    "Quando alguém te trouxer problema, a primeira coisa que você fala é \"obrigado por me contar\".",
+    "O cliente reclama no WhatsApp na terça. Quem atende tenta resolver sozinho pra não te incomodar. Você só fica sabendo na sexta, quando ele já cancelou.",
+    "Aí você pergunta: por que ninguém me falou antes? E a resposta tá na última vez que alguém te trouxe um problema.",
+    "Você só chama alguém pra conversar quando deu errado. Então, pra equipe, trazer problema virou sinônimo de bronca. E ninguém quer ser quem traz a notícia.",
+    "Quando alguém te trouxer problema, a primeira coisa que você fala é 'obrigado por me contar'. Depois: 'o que você já tentou?'",
     "Se contar problema não der bronca, você fica sabendo na terça.",
     "Manda pra quem lidera a equipe com você."
    ],
    "tipo": "seguidor",
-   "gravacao": "Gravar os 3 ganchos. Confirmar que 'vejo muito isso' é verdade antes de gravar (condição do revisor)."
+   "gravacao": "Gravar os 3 ganchos. 130 palavras (~41 s). PARA O OTÁVIO (sobe para 9): um caso real com o João ou o André — alguém trouxe um problema tarde, ou cedo, e o que você mudou. Se tiver, ele entra no lugar da fala 3."
   },
   "edicao": {
    "gancho_tipo": "acusação gentil"
@@ -1417,14 +1418,25 @@
   "assinatura": "reel",
   "notas": {
    "potencia": 8.08,
-   "copy": 8.53,
+   "copy": {
+    "rodadas": [
+     8.53,
+     5
+    ],
+    "final": 5,
+    "com_D1_D5": 8,
+    "com_caso_real": 9
+   },
    "qualidade": null
   },
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12: data movida de 2026-12-03 para 2026-12-11 (semana organizada pelo ouro)."
+  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12 rodada 3 (régua do ouro): 5; D1 a D5 aplicados (cena no WhatsApp, tensão, porquê e passo completo) — o revisor escreveu que assim vai a 8.",
+  "ouro": "6. Treinar quem atende e vende (lista 2: G, H)",
+  "andar": "topo",
+  "molde": "controle"
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
@@ -2281,17 +2293,18 @@
    "tela": "VIROU GERENTE. A EQUIPE CAIU.",
    "fala": [
     "Promover o seu melhor vendedor pode deixar a sua equipe vendendo menos.",
-    "Ele bate toda meta, você promove. Na outra semana ele tá apartando briga.",
-    "Uma pesquisa olhou vendedores de 214 empresas.",
+    "Ele bate toda meta, você coloca ele pra cuidar da equipe. Na outra semana ele tá apartando briga, e ninguém mais bate a meta que ele batia.",
+    "Uma pesquisa olhou mais de cinquenta mil vendedores de 214 empresas nos Estados Unidos.",
     "Quanto mais o cara vendia antes da promoção, pior a equipe dele vendia depois.",
     "E os que vendiam menos? A equipe deles melhorou.",
     "Vender e cuidar de gente são trabalhos diferentes.",
-    "Antes de promover, pergunta: quem aqui você já ensinou a vender?",
+    "Antes de promover, repara se ele já ajuda os colegas a fechar venda. Na pesquisa, quem tinha esse histórico virava gerente melhor.",
     "Se ninguém, aumenta a comissão e deixa ele vendendo.",
+    "Gerente bom é quem já faz o colega vender mais.",
     "Manda pro seu sócio antes da próxima promoção."
    ],
    "tipo": "seguidor",
-   "gravacao": "Gravar os 3 ganchos. Mostrar na tela '214 empresas · NBER, 2018' nas falas 2 a 4."
+   "gravacao": "Gravar os 3 ganchos. 133 palavras (~42 s). Na tela, nas falas 3 a 5: '214 empresas dos EUA · NBER, 2018'. PARA O OTÁVIO: 'aumenta a comissão e deixa ele vendendo' é o que você faria? Se não for, a frase sai. Um caso do seu time leva a nota a 9."
   },
   "edicao": {
    "gancho_tipo": "afirmação contraintuitiva",
@@ -2300,14 +2313,24 @@
   "assinatura": "reel",
   "notas": {
    "potencia": 8.0,
-   "copy": 7.66,
+   "copy": {
+    "rodadas": [
+     7.66,
+     5
+    ],
+    "final": 5,
+    "com_D1_D4": 8,
+    "com_caso_real": 9
+   },
    "qualidade": null
   },
   "metricool": null,
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12: data movida de 2026-12-07 para 2026-12-10 (semana organizada pelo ouro)."
+  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12 rodada 3 (régua do ouro): 5; D1 a D4 aplicados (pequeno negócio, base certa do estudo, quem ajuda o colega, princípio) — o revisor escreveu que assim vai a 8.",
+  "ouro": "6. Treinar quem atende e vende (lista 2: H)",
+  "andar": "topo"
  },
  {
   "id": "2026-12-04-nome-do-servico",
@@ -2581,10 +2604,10 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "em_espera",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12: data movida de 2026-12-10 para 2026-12-12 (semana organizada pelo ouro)."
+  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor."
  },
  {
   "id": "2026-12-05-reel-menos-horas-equipe",
@@ -2741,7 +2764,7 @@
   "pensamento": "Preciso postar mais pra vender mais.",
   "gancho": "Tem gente pedindo preço no seu WhatsApp e ninguém fechando.",
   "ganchos_reserva": [
-   "Oito em cada dez pequenos negócios que vendem pela internet usam o WhatsApp. E é lá dentro que a venda trava.",
+   "Oito em cada dez pequenos negócios que vendem pela internet usam o WhatsApp.",
    "Quantas pessoas pediram preço no seu WhatsApp esse mês e não fecharam?"
   ],
   "roteiro": {
@@ -2749,10 +2772,10 @@
    "fala": [
     "Tem gente pedindo preço no seu WhatsApp e ninguém fechando.",
     "A pessoa vê o post, chama, pergunta o preço. Você responde de noite, manda o valor, e ela visualiza.",
-    "Aí você acha que o problema é o Instagram e vai postar mais.",
+    "Aí você acha que falta seguidor e passa a semana postando mais, enquanto essas conversas ficam paradas.",
     "Só que quem visualiza e some ainda não te disse o que travou. E ninguém perguntou.",
     "Numa clínica de cirurgia plástica que eu atendo, a gente só voltou em quem pediu preço e não fechou. Deu treze cirurgias vendidas no mês.",
-    "Abre o seu WhatsApp hoje, procura quem pediu preço nos últimos trinta dias e manda assim: 'Oi, fulano, você me pediu um orçamento e acabou não fechando. O que ficou faltando pra você?'",
+    "Abre o WhatsApp hoje, procura quem pediu preço nos últimos trinta dias e manda assim: 'Oi, fulano, você me pediu um orçamento e acabou não fechando. O que ficou faltando pra você?'",
     "Antes de postar mais, pergunta pra quem já te chamou o que travou.",
     "Comenta aqui quantas pessoas você achou."
    ],
@@ -2768,7 +2791,7 @@
    },
    "tipo": "seguidor",
    "cena": "Sentado, celular na mão rolando o WhatsApp (tela sem aparecer). No número das 13 cirurgias, olha firme para a câmera.",
-   "gravacao": "Gravar os 3 ganchos. 135 palavras (~42 s). Na tela, na fala 5: '13 cirurgias no mês'. Opcional: 'Sebrae, 2026: 82% de quem vende online usa WhatsApp'. Não citar o nome da clínica."
+   "gravacao": "Gravar os 3 ganchos. 138 palavras (~43 s). Na tela, na fala 5: '13 cirurgias no mês'. Não usar o 82% na tela (o slide do Sebrae não escreve a base). Não citar o nome da clínica. Só sai se os Testes 02, 03 e 07 não tiverem saído antes com o mesmo argumento — o 02 e o 07 saem em 03 e 04/12 com outros argumentos (quem decide; terminar com pergunta), conferir."
   },
   "edicao": {
    "gancho_tipo": "acusação gentil",
@@ -2780,10 +2803,11 @@
    "copy": {
     "rodadas": [
      5,
-     7
+     7,
+     8
     ],
-    "final": 7,
-    "com_D1": 9
+    "final": 8,
+    "com_D1_D2": 9
    },
    "qualidade": null
   },
@@ -2791,6 +2815,6 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita). O revisor escreveu que, resolvido o D1, vai a 9. Se o Teste 03 (mesmo caso) for publicado antes, este vira a versão de feed dele."
+  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita).  Rodada 3: 8 (passa); D1 e D2 aplicados."
  }
 ]

@@ -3,10 +3,12 @@
  "copy": {
   "rodadas": [
    5,
-   7
+   7,
+   8
   ],
-  "final": 7,
-  "revisor": "subagentes A5 separados, um por rodada, sem o histórico da produção"
+  "final": 8,
+  "com_D1_D2": 9,
+  "revisor": "subagentes A5 separados, um por rodada"
  },
  "qualidade": null
 }
