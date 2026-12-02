@@ -235,6 +235,10 @@ def main():
     dur = float(plano.get("duracao") or json.load(open(os.path.join(P, "03_cortes.json")))["duracao_final"])
     base = os.path.join(P, plano.get("base", "base.mp4"))
     LEG_OPCOES["altura_fixa"] = bool(plano.get("legenda_altura_fixa")); LEG_OPCOES["interrogacao"] = bool(plano.get("legenda_interrogacao"))
+    # revisor 02/12: bloco falado dentro de uma cena com legenda oculta nunca aparece (antes vazava na cena seguinte)
+    _ocultas = [(c["de"], c["ate"]) for c in plano["cenas"] if c.get("legenda") is False]
+    for w in pal:
+        if any(a_ - 0.05 <= w["inicio"] < b_ for a_, b_ in _ocultas): w["oculta"] = True
     leg = grupos_legenda(pal, plano.get("legenda_max_chars", 16), 4, plano.get("legenda_max_juntos", 24))  # revisor 29/11: legenda que encolhe vira dois blocos
     # Pontos de corte (fim de cada trecho) para disfarçar o salto com troca de escala, como um editor faz
     segs = json.load(open(os.path.join(P, "03_cortes.json")))["segmentos"]
@@ -329,7 +333,7 @@ def main():
             return img
         if modo == "dividida":
             meio = int(c.get("meio", H // 2))
-            y0 = int(np.clip(rosto[1] - (H - meio) * c.get("rosto_pos", 0.40), 0, meio))
+            y0 = int(c["y0"]) if "y0" in c else int(np.clip(rosto[1] - (H - meio) * c.get("rosto_pos", 0.40), 0, meio))  # revisor 02/12: recorte fixo, sem ampliar
             fundo[meio:] = f[y0:y0 + (H - meio)]
             return fundo
         return f
