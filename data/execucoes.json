@@ -437,10 +437,25 @@
       "id": "criacao-2026-12-02T06:49",
       "tarefa": "criacao",
       "inicio": "2026-12-02T06:49:29-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-02T07:21:03-03:00",
+      "resumo": "Dia fraco (2 de 6 ideias passaram na potência): story da logo de cabeça (hoje 18h30; copy 8,67, arte 8,39), carrossel do reajuste sem 'infelizmente' (08/12 10h; copy 8,88, arte 8,44) e roteiro do reel do cliente fiel (10/12 18h; copy 8,41) enviados, os 3 como melhor versão depois de 3 rodadas; esperando o ok do Otávio. Refazer dos Testes 02 e 07 pendente: o bruto fica no repositório privado, fora do alcance desta execução. Story do elogio de 01/12 ainda 'atrasado' no painel. 0 comentários, 0 leads, 0 ideias novas.",
+      "etapas": {
+        "ideias": 6,
+        "aprovadas_potencia": 2,
+        "pecas": 1,
+        "stories": 1,
+        "reels": 1,
+        "rascunhos": 2,
+        "roteiros": 1,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "aprovadas_revisores": 0,
+        "refazer_pendentes": 2,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_novas": 0
+      }
     }
   ]
 }
