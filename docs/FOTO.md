@@ -1,5 +1,30 @@
 # Foto nos posts: o que a Walks faz e como a gente usa
 
+## Regra do Otávio (03/12/2026): todo carrossel tem foto ou imagem real, no mínimo na capa
+
+"Tá tudo perfeito, mas falta isso pra melhorar." Carrossel só com tipografia e ilustração chapada não prende no feed. A análise abaixo (29/11) já dizia isso e não foi aplicada nos carrosséis seguintes; agora vira regra com nota:
+
+- **Capa:** foto (módulo X, T19, T20) ou print real reconhecível. Sem isso, o critério Capa do crivo fica no máximo com 6 e a peça não sai.
+- **Dentro:** pelo menos mais 2 elementos que a pessoa reconhece na hora (print, objeto, interface, rosto). É o que gera identificação.
+- **Fontes, em ordem:** (1) foto do Otávio, do banco `fotos/otavio/`; (2) print real da tela dele (busca, WhatsApp borrado, a retrospectiva do Spotify dele); (3) banco licenciado ou imagem gerada, só na plataforma que ele liberar.
+- **Frame de vídeo selfie não serve de capa** (testado em 03/12: rosto grande demais, expressão no meio da fala, cara de amador).
+- **Nunca:** desenhar logo, capa de álbum, personagem ou interface de marca de terceiro. Marca só aparece dentro de um print real enviado pelo Otávio.
+- **Sem foto, segura a peça** e pede ao Otávio (lista abaixo).
+
+### Sessão de fotos (pedido ao Otávio, 03/12)
+20 minutos com o celular na vertical, luz de janela, de preferência alguém fotografando. Sempre deixar espaço vazio em cima ou embaixo para o título.
+1. Retrato meio-corpo olhando para a câmera, sério, parede lisa atrás (capa padrão).
+2. O mesmo, sorrindo de leve.
+3. No notebook, de perfil, concentrado.
+4. Celular na mão, olhando a tela (WhatsApp/Instagram), sem mostrar a tela.
+5. Em reunião com o João ou o André, de costas ou de lado (se eles autorizarem).
+6. Apontando para um quadro, papel ou tela.
+7. Mãos escrevendo num caderno ou post-it.
+8. Escritório à noite (luz da mesa), para os temas de rotina do dono.
+9. De pé, braços cruzados, corpo inteiro (para capa com título grande em cima).
+10. Rua em BH ou aeroporto, de passagem (temas de vida e viagem).
+
+
 Análise pedida pelo Otávio em 29/11/2026. Ele mandou prints de 4 publicações recentes da @walksbr: o vídeo em formato de tweet sobre a Prada, o carrossel "As melhores campanhas de 2026", o carrossel "Sua marca é" e o carrossel "Roube nosso cérebro criativo". Pediu um mapa técnico para a gente também usar foto. Isto é análise de padrão: não copiamos imagem, texto nem layout de ninguém.
 
 ## 1. O que eles fazem, peça por peça

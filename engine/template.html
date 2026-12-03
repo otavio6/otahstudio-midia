@@ -186,7 +186,7 @@ Object.assign(M,{
  MS:(s)=>`<div class="blk" style="top:${s.top??230}px"><div class="h2" style="font-size:${s.tsize??62}px;max-width:900px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.quoteTop??800}px"><div class="h3" style="font-size:${s.qSize??48}px;line-height:1.12;max-width:900px">${rich(s.quote||'')}</div>${s.body?`<div class="bd" style="margin-top:26px;font-size:28px">${richB(s.body)}</div>`:''}</div>`,
  // X · capa com foto cheia
- X:(s)=>`${PH(s.photo,s.phLabel,'inset:0',{ly:'30%'})}${shade('top',.94)}
+ X:(s)=>`${PH(s.photo,s.phLabel,'inset:0',{ly:'30%'})}${shade('top',.94)}<div style="position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(rgba(11,11,12,.62),rgba(11,11,12,0))"></div>
   <div class="blk" style="top:${s.top??820}px"><div class="label" style="margin-bottom:28px;color:var(--inkD);opacity:.75">${esc(s.label||'')}</div><div class="hc" style="max-width:${s.maxw??900}px;color:var(--inkD)">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin-top:28px">${richB(s.body)}</div>`:''}</div>${s.swipe!==false?'<div class="swipe" style="color:var(--inkD)">→</div>':''}`,
  // Y · blocos flutuantes sobre foto
  Y:(s)=>`${PH(s.photo,s.phLabel,'inset:0',{ly:'34%'})}<div style="position:absolute;inset:0;background:linear-gradient(rgba(11,11,12,.88) 0%,rgba(11,11,12,.35) 48%,rgba(11,11,12,.55) 100%)"></div>
