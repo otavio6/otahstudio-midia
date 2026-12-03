@@ -6,7 +6,10 @@
 
 - **Capa:** foto (módulo X, T19, T20) ou print real reconhecível. Sem isso, o critério Capa do crivo fica no máximo com 6 e a peça não sai.
 - **Dentro:** pelo menos mais 2 elementos que a pessoa reconhece na hora (print, objeto, interface, rosto). É o que gera identificação.
-- **Fontes, em ordem:** (1) foto do Otávio, do banco `fotos/otavio/`; (2) print real da tela dele (busca, WhatsApp borrado, a retrospectiva do Spotify dele); (3) banco licenciado ou imagem gerada, só na plataforma que ele liberar.
+- **O que gera rapport é o que a pessoa já conhece (correção do Otávio, 03/12, 12h):** marca famosa, filme, série, gente conhecida, app que todo mundo usa. **Foto genérica de banco não vende** e não entra mais como capa (as 5 escolhidas em 03/12 foram descartadas).
+- **Fontes, em ordem:** (1) print real de coisa conhecida: Google, Pix, Spotify, WhatsApp, iFood, notícia sobre marca famosa (com a fonte na tela); (2) o Otávio com o objeto conhecido na mão (a latinha, o celular com o app aberto); (3) foto do Otávio do banco `fotos/otavio/`; (4) banco licenciado só como fundo de tela interna, nunca como capa.
+- **Caso de marca famosa** entra como comentário: print da matéria ou da campanha com a fonte escrita, como faz a Walks. A gente não recria nem desenha a campanha, a logo ou a pessoa.
+- **Rosto de famoso em post que vende serviço** pode parecer endosso e gerar pedido de direito de imagem. Só como print de notícia, com fonte, e o Otávio decide caso a caso.
 - **Frame de vídeo selfie não serve de capa** (testado em 03/12: rosto grande demais, expressão no meio da fala, cara de amador).
 - **Nunca:** desenhar logo, capa de álbum, personagem ou interface de marca de terceiro. Marca só aparece dentro de um print real enviado pelo Otávio.
 - **Sem foto, segura a peça** e pede ao Otávio (lista abaixo).
