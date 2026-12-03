@@ -1,482 +1,500 @@
 {
-  "tarefas": [
-    {
-      "id": "criacao",
-      "nome": "Criação",
-      "horario": "06:47",
-      "desde": "2026-11-22",
-      "faz": "Pesquisa, cria, passa pelos revisores e manda para a sua aprovação"
-    },
-    {
-      "id": "analise",
-      "nome": "Análise",
-      "horario": "23:17",
-      "desde": "2026-11-21",
-      "faz": "Mede o desempenho, confere o que saiu e atualiza os aprendizados"
-    }
-  ],
-  "execucoes": [
-    {
-      "id": "analise-2026-11-21T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-21T23:18:20-03:00",
-      "status": "ok",
-      "fim": "2026-11-21T23:20:03-03:00",
-      "resumo": "15 dias sem post e alcance zerado na semana (135 seguidores, +1 na semana); 2 peças aprovadas viraram agendado (24 e 26/11, 11h); 1 lead novo (drfelipevillaca), 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 4,
-        "seguidores": 135,
-        "publicados_conferidos": 0,
-        "agendados_conferidos": 2,
-        "leads_novos": 1,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "analise-2026-11-22T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-22T23:18:35-03:00",
-      "status": "ok",
-      "fim": "2026-11-22T23:20:06-03:00",
-      "resumo": "16 dias sem post e alcance da semana em 9 (−92%); 136 seguidores (+1 no dia, +2 na semana); 2 peças seguem programadas (24 e 26/11, 11h); 0 leads novos e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 3,
-        "seguidores": 136,
-        "publicados_conferidos": 0,
-        "agendados_conferidos": 2,
-        "leads_novos": 0,
-        "leads_status_novo": 1,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-23T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-23T06:48:07-03:00",
-      "status": "parcial",
-      "fim": "2026-11-23T07:18:23-03:00",
-      "resumo": "1 carrossel (WhatsApp programado, 25/11 18h) e 1 story (24/11 9h) enviados como melhor versão, abaixo da régua de qualidade (7,88 e 7,94 após 3 revisões), e 2 roteiros de reel; esperando o ok do Otávio. 0 comentários, 0 leads novos.",
-      "etapas": {
-        "ideias": 10,
-        "aprovadas_potencia": 4,
-        "pecas": 1,
-        "stories": 1,
-        "reels": 2,
-        "rascunhos": 2,
-        "reprovadas_qualidade": 2,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0
-      }
-    },
-    {
-      "id": "analise-2026-11-23T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-23T23:18:22-03:00",
-      "status": "ok",
-      "fim": "2026-11-23T23:20:24-03:00",
-      "resumo": "Story da Black saiu (alcance 26) e tirou o dia do zero (alcance 32), mas foi ao ar em 23/11 dizendo 'hoje no feed 11h'; 136 seguidores (0 no dia, +2 na semana); 3 posts programados (24, 25 e 26/11); painel sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 4,
-        "seguidores": 136,
-        "publicados_conferidos": 1,
-        "agendados_conferidos": 3,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-24T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-24T06:48:30-03:00",
-      "status": "ok",
-      "fim": "2026-11-24T07:17:33-03:00",
-      "resumo": "2 peças de feed (carrossel 'qual o valor?' 27/11 10h; estático de avaliação 01/12 10h) e 1 roteiro de reel aprovados pelos revisores; story de hoje 17h30 com qualidade 8,44 (sombra corrigida depois, projeção 8,50); esperando o ok do Otávio. 0 comentários, 0 leads novos, 0 ideias no painel; reel da Black v4 marcado como agendado.",
-      "etapas": {
-        "ideias": 9,
-        "aprovadas_potencia": 3,
-        "pecas": 2,
-        "stories": 1,
-        "reels": 1,
-        "rascunhos": 3,
-        "rodadas_copy": 3,
-        "rodadas_qualidade": 3,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_painel": 0,
-        "agendados_conferidos": 5
-      }
-    },
-    {
-      "id": "analise-2026-11-24T23:17",
-      "tarefa": "analise",
-      "inicio": "2026-11-24T23:17:50-03:00",
-      "status": "ok",
-      "fim": "2026-11-24T23:20:26-03:00",
-      "resumo": "Carrossel da Black e o story dele saíram no horário (alcance 11 e 20; 0 salvamentos, comentários e seguidores); 136 seguidores (0 no dia, +1 na semana); 5 peças programadas, reel da Black amanhã 12h; painel sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 6,
-        "seguidores": 136,
-        "publicados_conferidos": 2,
-        "agendados_conferidos": 5,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-25T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-25T06:48:13-03:00",
-      "status": "parcial",
-      "fim": "2026-11-25T07:26:09-03:00",
-      "resumo": "Dia fraco: 1 carrossel (atendente/WhatsApp, 03/12 10h; copy 8,25 reprovada, qualidade 8,50) e o story de hoje 18h30 (copy 8,27, qualidade 8,17), os dois abaixo da régua depois do máximo de rodadas; estático e reel descartados; esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel.",
-      "etapas": {
-        "ideias": 8,
-        "aprovadas_potencia": 4,
-        "pecas": 1,
-        "stories": 1,
-        "reels": 0,
-        "rascunhos": 2,
-        "descartadas": 2,
-        "rodadas_copy": 3,
-        "rodadas_qualidade": 3,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_painel": 0,
-        "agendados_conferidos": 5
-      }
-    },
-    {
-      "id": "analise-2026-11-25T23:19",
-      "tarefa": "analise",
-      "inicio": "2026-11-25T23:19:01-03:00",
-      "status": "ok",
-      "fim": "2026-11-25T23:22:08-03:00",
-      "resumo": "Reel da Black, carrossel do WhatsApp e story do orçamento saíram no horário; reel com 41 de alcance em 11 h (3,4× o carrossel da Black, mas tempo médio caiu para 9,6 s); 136 seguidores (0 no dia, +1 na semana); alcance diário subiu para 45; sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 9,
-        "seguidores": 136,
-        "publicados_conferidos": 3,
-        "agendados_conferidos": 4,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-26T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-26T06:48:21-03:00",
-      "status": "parcial",
-      "fim": "2026-11-26T07:21:56-03:00",
-      "resumo": "Dia de ideias medianas (potência 7,50–7,67): estático da Nivea (28/11 18h) e roteiro de reel aprovados pelos revisores; carrossel das 3 opções (02/12 10h, qualidade 8,44) e story de hoje 18h (copy 8,42) enviados como melhor versão; esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel; 9 roteiros esperando gravação.",
-      "etapas": {
-        "ideias": 9,
-        "aprovadas_potencia": 3,
-        "pecas": 2,
-        "stories": 1,
-        "reels": 1,
-        "rascunhos": 3,
-        "rodadas_copy": 3,
-        "rodadas_qualidade": 3,
-        "abaixo_da_regua": 2,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_painel": 0,
-        "agendados_conferidos": 4
-      }
-    },
-    {
-      "id": "analise-2026-11-26T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-26T23:18:19-03:00",
-      "status": "ok",
-      "fim": "2026-11-26T23:21:22-03:00",
-      "resumo": "Estático do preço (11h) e story \"achou caro?\" (19h) saíram no horário aprovado, os dois com 10 de alcance e 0 respostas/salvamentos; 137 seguidores (+1 no dia, +2 na semana); alcance do dia caiu para 24 no 1º dia sem reel novo; reel da Black parou em 48 com pulo de 72,9%; 2 peças passaram a agendadas; sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 11,
-        "seguidores": 137,
-        "publicados_conferidos": 2,
-        "agendados_conferidos": 5,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-27T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-27T06:48:54-03:00",
-      "status": "parcial",
-      "fim": "2026-11-27T07:25:50-03:00",
-      "resumo": "Dia fraco (potência 7,83 nas 2 ideias que passaram): story de hoje 18h, estático da indicação (29/11 10h) e carrossel do novato (30/11 18h) enviados como melhor versão após 3 rodadas, todos abaixo de 8,5 (copy 8,04–8,46; arte 7,67–7,94); sem reel novo (10 roteiros esperando gravação); esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel.",
-      "etapas": {
-        "ideias": 8,
-        "aprovadas_potencia": 2,
-        "pecas": 2,
-        "stories": 1,
-        "reels": 0,
-        "rascunhos": 3,
-        "rodadas_copy": 3,
-        "rodadas_qualidade": 3,
-        "abaixo_da_regua": 3,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_painel": 0,
-        "agendados_conferidos": 5
-      }
-    },
-    {
-      "id": "analise-2026-11-27T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-27T23:18:06-03:00",
-      "status": "ok",
-      "fim": "2026-11-27T23:20:58-03:00",
-      "resumo": "Carrossel \"qual o valor?\" (10h, 11 de alcance) e story das 18h (9, 0 respostas) saíram no horário aprovado; 137 seguidores (0 no dia, +2 na semana, faltam 863); alcance diário caiu de 47 para 20 em 2 dias sem reel; 4 reels gravados hoje esperando edição; sem leads e 0 comentários pendentes; placar da semana enviado.",
-      "etapas": {
-        "posts_medidos": 13,
-        "seguidores": 137,
-        "ganho_semana": 2,
-        "publicados_conferidos": 2,
-        "agendados_conferidos": 6,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-28T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-28T06:48:25-03:00",
-      "status": "parcial",
-      "fim": "2026-11-28T07:20:41-03:00",
-      "resumo": "Dia mediano (potência 7,67–7,92): roteiro do reel da IA aprovado pelos revisores (copy 8,50); story de hoje 19h (copy 8,46, arte 8,17), carrossel da reunião (07/12 10h; copy 8,38, arte 8,44) e roteiro do reel da Coca-Cola (04/12, copy 8,46) enviados como melhor versão após 3 rodadas; estático da Natura descartado (fato não sustentava a ponte); esperando o ok do Otávio. Reels de hoje 10h e 14h ainda sem aprovação. 0 comentários, 0 leads, 0 ideias no painel.",
-      "etapas": {
-        "ideias": 9,
-        "aprovadas_potencia": 4,
-        "pecas": 1,
-        "stories": 1,
-        "reels": 2,
-        "rascunhos": 2,
-        "roteiros": 2,
-        "descartadas": 1,
-        "rodadas_copy": 3,
-        "rodadas_qualidade": 3,
-        "abaixo_da_regua": 3,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_painel": 0,
-        "agendados_conferidos": 6
-      }
-    },
-    {
-      "id": "analise-2026-11-28T23:18",
-      "tarefa": "analise",
-      "inicio": "2026-11-28T23:18:39-03:00",
-      "status": "ok",
-      "fim": "2026-11-28T23:22:33-03:00",
-      "resumo": "Reels do orçamento (10h, 42 de alcance) e de fevereiro (14h, 46) e estático da Nivea (18h, 7) saíram no horário, mas o story das 19h aprovado no painel não saiu (segue \"programado\"); alcance do dia 67, o maior desde 07/11; 138 seguidores (+1 no dia, +3 na semana, faltam 862); reels de 01/12 e 03/12 vazios; sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 11,
-        "seguidores": 138,
-        "ganho_dia": 1,
-        "ganho_semana": 3,
-        "publicados_conferidos": 3,
-        "agendados_conferidos": 7,
-        "falhas_publicacao": 1,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0,
-        "dias_sem_reel_7d": 2
-      }
-    },
-    {
-      "id": "criacao-2026-11-29T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-11-29T06:48:50-03:00",
-      "status": "parcial",
-      "fim": "2026-11-29T07:18:42-03:00",
-      "resumo": "Story de hoje 17h30 (copy 8,46, arte 8,33) e carrossel do Pix (05/12 10h; copy 8,75, arte 8,38) enviados como melhor versão após 3 rodadas; roteiros dos reels de 01/12 (copy 8,60) e 03/12 (copy 8,53) aprovados pelos revisores; esperando o ok do Otávio. Reel de hoje 18h (concorrente) gravado e sem edição: não sai. 0 comentários, 0 leads, sem decisões novas no painel.",
-      "etapas": {
-        "ideias": 7,
-        "aprovadas_potencia": 4,
-        "pecas": 2,
-        "reels": 2,
-        "stories": 1,
-        "rascunhos": 2,
-        "roteiros": 2,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0
-      }
-    },
-    {
-      "id": "analise-2026-11-29T23:19",
-      "tarefa": "analise",
-      "inicio": "2026-11-29T23:19:32-03:00",
-      "status": "ok",
-      "fim": "2026-11-29T23:23:44-03:00",
-      "resumo": "Estático \"alguém bom em\" (10h, 8 de alcance, o pior do período), story das 17h30 (saiu 18h18, 48 min atrasado; o de ontem saiu 23h27) e reel do concorrente (18h20, 49 em 5 h, o início mais rápido da esteira) publicados; alcance do dia 62; 138 seguidores (0 no dia, +3 na semana, faltam 862); reels de 30/11 a 06/12 cobertos (só 30/11 aprovado); sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 11,
-        "stories_medidos": 2,
-        "seguidores": 138,
-        "ganho_dia": 0,
-        "ganho_semana": 3,
-        "publicados_conferidos": 3,
-        "agendados_conferidos": 7,
-        "atrasos_publicacao": 2,
-        "falhas_publicacao": 0,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0,
-        "dias_sem_reel_7d": 0
-      }
-    },
-    {
-      "id": "criacao-2026-11-30T06:49",
-      "tarefa": "criacao",
-      "inicio": "2026-11-30T06:49:17-03:00",
-      "status": "parcial",
-      "fim": "2026-11-30T07:15:09-03:00",
-      "resumo": "Dia fraco (1 de 7 ideias passou na potência, 8,0): story de hoje 17h (copy 8,15, arte 7,17) e roteiro do reel de 07/12 sobre promover o melhor vendedor (copy 7,66) enviados como melhor versão após 3 rodadas; nenhuma peça de feed nova; 08/12 sem reel; esperando o ok do Otávio. 0 comentários, 0 leads, sem decisões novas no painel.",
-      "etapas": {
-        "ideias": 7,
-        "aprovadas_potencia": 1,
-        "pecas": 0,
-        "stories": 1,
-        "reels": 1,
-        "rascunhos": 1,
-        "aprovadas_copy": 0,
-        "aprovadas_qualidade": 0,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0
-      }
-    },
-    {
-      "id": "analise-2026-11-30T23:19",
-      "tarefa": "analise",
-      "inicio": "2026-11-30T23:19:18-03:00",
-      "status": "ok",
-      "fim": "2026-11-30T23:24:24-03:00",
-      "resumo": "Reel da agenda de maio (10:02, 19 de alcance em 14 h, o mais fraco da conta), carrossel do novato (18:01) e story \"ela comprou em maio\" (saiu 19:10, 2h10 atrasado, 3º story seguido fora do horário) publicados; reel do concorrente vira o melhor da esteira (79, +30 em 24 h); alcance do dia 44 (75 ontem); 138 seguidores (0 no dia, +2 na semana, faltam 862); Teste 03 aprovado para 01/12 11h e Teste 01 voltou para refazer; sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 13,
-        "stories_medidos": 1,
-        "seguidores": 138,
-        "ganho_dia": 0,
-        "ganho_semana": 2,
-        "publicados_conferidos": 3,
-        "agendados_conferidos": 7,
-        "atrasos_publicacao": 1,
-        "falhas_publicacao": 0,
-        "refazer": 1,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0,
-        "dias_sem_reel_7d": 0
-      }
-    },
-    {
-      "id": "criacao-2026-12-01T06:48",
-      "tarefa": "criacao",
-      "inicio": "2026-12-01T06:48:56-03:00",
-      "status": "parcial",
-      "fim": "2026-12-01T07:28:30-03:00",
-      "resumo": "Dia fraco (3 de 9 ideias passaram na potência): story de hoje 17h (copy 8,58, arte 7,94), carrossel do nome do serviço (04/12 15h; copy 8,00, arte 8,06), carrossel da retrospectiva (06/12 18h; copy 8,33, arte 7,88) e roteiro do reel da farofa Yoki (08/12 18h; copy 8,15) enviados como melhor versão após 3 rodadas; esperando o ok do Otávio. Legenda do Teste 03 gravada como o painel ('Comenta aí!!'); refazer do Teste 01 já atendido na v2. 0 comentários, 0 leads, 0 ideias novas.",
-      "etapas": {
-        "ideias": 9,
-        "aprovadas_potencia": 3,
-        "pecas": 2,
-        "stories": 1,
-        "reels": 1,
-        "rascunhos": 3,
-        "rodadas_copy": 3,
-        "rodadas_arte": 3,
-        "aprovadas_revisores": 0,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0
-      }
-    },
-    {
-      "id": "analise-2026-12-01T23:19",
-      "tarefa": "analise",
-      "inicio": "2026-12-01T23:19:39-03:00",
-      "status": "ok",
-      "fim": "2026-12-01T23:24:25-03:00",
-      "resumo": "Só o estático da avaliação saiu (10h; 14 de alcance e 5 curtidas em 14 h); Teste 03 e Teste 01 (Reels de Teste) deram erro de permissão da Meta (code 10/2207081) e não saíram, então o dia ficou sem reel; story do elogio segurado pelo servidor até o registro marcar o post como publicado (liberado ~23:30); alcance do dia 25 (46 ontem); 137 seguidores (−1 no dia, +1 na semana, faltam 863); Teste 02 e Teste 07 voltaram para refazer; sem leads e 0 comentários pendentes.",
-      "etapas": {
-        "posts_medidos": 14,
-        "stories_medidos": 0,
-        "seguidores": 137,
-        "ganho_dia": -1,
-        "ganho_semana": 1,
-        "publicados_conferidos": 1,
-        "agendados_conferidos": 7,
-        "atrasos_publicacao": 1,
-        "falhas_publicacao": 2,
-        "refazer": 2,
-        "leads_novos": 0,
-        "leads_status_novo": 0,
-        "comentarios_12h": 0,
-        "sugestoes_resposta": 0,
-        "dias_sem_reel_7d": 0
-      }
-    },
-    {
-      "id": "criacao-2026-12-02T06:49",
-      "tarefa": "criacao",
-      "inicio": "2026-12-02T06:49:29-03:00",
-      "status": "parcial",
-      "fim": "2026-12-02T07:21:03-03:00",
-      "resumo": "Dia fraco (2 de 6 ideias passaram na potência): story da logo de cabeça (hoje 18h30; copy 8,67, arte 8,39), carrossel do reajuste sem 'infelizmente' (08/12 10h; copy 8,88, arte 8,44) e roteiro do reel do cliente fiel (10/12 18h; copy 8,41) enviados, os 3 como melhor versão depois de 3 rodadas; esperando o ok do Otávio. Refazer dos Testes 02 e 07 pendente: o bruto fica no repositório privado, fora do alcance desta execução. Story do elogio de 01/12 ainda 'atrasado' no painel. 0 comentários, 0 leads, 0 ideias novas.",
-      "etapas": {
-        "ideias": 6,
-        "aprovadas_potencia": 2,
-        "pecas": 1,
-        "stories": 1,
-        "reels": 1,
-        "rascunhos": 2,
-        "roteiros": 1,
-        "rodadas_copy": 3,
-        "rodadas_arte": 3,
-        "aprovadas_revisores": 0,
-        "refazer_pendentes": 2,
-        "comentarios_pendentes": 0,
-        "leads_novos": 0,
-        "ideias_novas": 0
-      }
-    },
-    {
-      "id": "analise-2026-12-02T23:22",
-      "tarefa": "analise",
-      "inicio": "2026-12-02T23:22:11-03:00",
-      "status": "parcial",
-      "fim": "2026-12-02T23:29:30-03:00",
-      "resumo": "Só o carrossel do orçamento em 3 opções saiu (10h, 9 de alcance em 13 h); 2º dia sem reel e sem story (story do elogio de 01/12 segue segurado no servidor; o da logo não foi aprovado e foi remarcado para 03/12 20h); alcance do dia 12; 136 seguidores (−1 no dia, 0 na semana, faltam 64 para 200); decisoes.md reescrito (story sem 'chama' e com 1 dia de antecedência, E7 do reajuste para 05/12, reagendamentos) e E8 (reserva de reels) aberto; Teste 02 e 07 esperando o Otávio para 03 e 04/12; sem leads e 0 comentários. Lista de seguidores não comparada: repositório otahstudio-brutos não liberado para esta tarefa.",
-      "etapas": {
-        "posts_medidos": 15,
-        "stories_medidos": 8,
-        "seguidores": 136,
-        "publicados_conferidos": 1,
-        "nao_saiu": 1,
-        "sem_aprovacao": 1,
-        "leads": 0,
-        "comentarios_pendentes": 0,
-        "experimentos_abertos": 1,
-        "moldes_mudaram": 0,
-        "fonte": "conector Instagram OTAHSTUDIO + Metricool (reserva)"
-      }
-    }
-  ]
+ "tarefas": [
+  {
+   "id": "criacao",
+   "nome": "Criação",
+   "horario": "06:47",
+   "desde": "2026-11-22",
+   "faz": "Pesquisa, cria, passa pelos revisores e manda para a sua aprovação"
+  },
+  {
+   "id": "analise",
+   "nome": "Análise",
+   "horario": "23:17",
+   "desde": "2026-11-21",
+   "faz": "Mede o desempenho, confere o que saiu e atualiza os aprendizados"
+  },
+  {
+   "id": "olheiro-2026-12-03T05:45",
+   "tarefa": "olheiro",
+   "inicio": "2026-12-03T05:45:00-03:00",
+   "status": "ok",
+   "fim": "2026-12-03T06:35:00-03:00",
+   "resumo": "10 estouros listados (maior: @thiagoreis imposto, 8,3); 7 vídeos desmontados em 2 pares de controle limpo (mesmo vídeo/mesmo tema); molde novo M8 (o 'você' dentro da cena no quadro 0); 4 roteiros adaptados; 8 contas novas testadas: 1 candidata (@danmartell), 4 recusadas, 3 não consultáveis; nenhum reel com molde no ar para validar.",
+   "etapas": {
+    "contas_consultadas": 20,
+    "estouros": 10,
+    "desmontados": 7,
+    "moldes_novos": 1,
+    "roteiros_adaptados": 4,
+    "candidatas_novas": 1,
+    "promovidas": 0,
+    "validados": 0
+   }
+  }
+ ],
+ "execucoes": [
+  {
+   "id": "analise-2026-11-21T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-21T23:18:20-03:00",
+   "status": "ok",
+   "fim": "2026-11-21T23:20:03-03:00",
+   "resumo": "15 dias sem post e alcance zerado na semana (135 seguidores, +1 na semana); 2 peças aprovadas viraram agendado (24 e 26/11, 11h); 1 lead novo (drfelipevillaca), 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 4,
+    "seguidores": 135,
+    "publicados_conferidos": 0,
+    "agendados_conferidos": 2,
+    "leads_novos": 1,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "analise-2026-11-22T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-22T23:18:35-03:00",
+   "status": "ok",
+   "fim": "2026-11-22T23:20:06-03:00",
+   "resumo": "16 dias sem post e alcance da semana em 9 (−92%); 136 seguidores (+1 no dia, +2 na semana); 2 peças seguem programadas (24 e 26/11, 11h); 0 leads novos e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 3,
+    "seguidores": 136,
+    "publicados_conferidos": 0,
+    "agendados_conferidos": 2,
+    "leads_novos": 0,
+    "leads_status_novo": 1,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-23T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-23T06:48:07-03:00",
+   "status": "parcial",
+   "fim": "2026-11-23T07:18:23-03:00",
+   "resumo": "1 carrossel (WhatsApp programado, 25/11 18h) e 1 story (24/11 9h) enviados como melhor versão, abaixo da régua de qualidade (7,88 e 7,94 após 3 revisões), e 2 roteiros de reel; esperando o ok do Otávio. 0 comentários, 0 leads novos.",
+   "etapas": {
+    "ideias": 10,
+    "aprovadas_potencia": 4,
+    "pecas": 1,
+    "stories": 1,
+    "reels": 2,
+    "rascunhos": 2,
+    "reprovadas_qualidade": 2,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0
+   }
+  },
+  {
+   "id": "analise-2026-11-23T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-23T23:18:22-03:00",
+   "status": "ok",
+   "fim": "2026-11-23T23:20:24-03:00",
+   "resumo": "Story da Black saiu (alcance 26) e tirou o dia do zero (alcance 32), mas foi ao ar em 23/11 dizendo 'hoje no feed 11h'; 136 seguidores (0 no dia, +2 na semana); 3 posts programados (24, 25 e 26/11); painel sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 4,
+    "seguidores": 136,
+    "publicados_conferidos": 1,
+    "agendados_conferidos": 3,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-24T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-24T06:48:30-03:00",
+   "status": "ok",
+   "fim": "2026-11-24T07:17:33-03:00",
+   "resumo": "2 peças de feed (carrossel 'qual o valor?' 27/11 10h; estático de avaliação 01/12 10h) e 1 roteiro de reel aprovados pelos revisores; story de hoje 17h30 com qualidade 8,44 (sombra corrigida depois, projeção 8,50); esperando o ok do Otávio. 0 comentários, 0 leads novos, 0 ideias no painel; reel da Black v4 marcado como agendado.",
+   "etapas": {
+    "ideias": 9,
+    "aprovadas_potencia": 3,
+    "pecas": 2,
+    "stories": 1,
+    "reels": 1,
+    "rascunhos": 3,
+    "rodadas_copy": 3,
+    "rodadas_qualidade": 3,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_painel": 0,
+    "agendados_conferidos": 5
+   }
+  },
+  {
+   "id": "analise-2026-11-24T23:17",
+   "tarefa": "analise",
+   "inicio": "2026-11-24T23:17:50-03:00",
+   "status": "ok",
+   "fim": "2026-11-24T23:20:26-03:00",
+   "resumo": "Carrossel da Black e o story dele saíram no horário (alcance 11 e 20; 0 salvamentos, comentários e seguidores); 136 seguidores (0 no dia, +1 na semana); 5 peças programadas, reel da Black amanhã 12h; painel sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 6,
+    "seguidores": 136,
+    "publicados_conferidos": 2,
+    "agendados_conferidos": 5,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-25T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-25T06:48:13-03:00",
+   "status": "parcial",
+   "fim": "2026-11-25T07:26:09-03:00",
+   "resumo": "Dia fraco: 1 carrossel (atendente/WhatsApp, 03/12 10h; copy 8,25 reprovada, qualidade 8,50) e o story de hoje 18h30 (copy 8,27, qualidade 8,17), os dois abaixo da régua depois do máximo de rodadas; estático e reel descartados; esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel.",
+   "etapas": {
+    "ideias": 8,
+    "aprovadas_potencia": 4,
+    "pecas": 1,
+    "stories": 1,
+    "reels": 0,
+    "rascunhos": 2,
+    "descartadas": 2,
+    "rodadas_copy": 3,
+    "rodadas_qualidade": 3,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_painel": 0,
+    "agendados_conferidos": 5
+   }
+  },
+  {
+   "id": "analise-2026-11-25T23:19",
+   "tarefa": "analise",
+   "inicio": "2026-11-25T23:19:01-03:00",
+   "status": "ok",
+   "fim": "2026-11-25T23:22:08-03:00",
+   "resumo": "Reel da Black, carrossel do WhatsApp e story do orçamento saíram no horário; reel com 41 de alcance em 11 h (3,4× o carrossel da Black, mas tempo médio caiu para 9,6 s); 136 seguidores (0 no dia, +1 na semana); alcance diário subiu para 45; sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 9,
+    "seguidores": 136,
+    "publicados_conferidos": 3,
+    "agendados_conferidos": 4,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-26T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-26T06:48:21-03:00",
+   "status": "parcial",
+   "fim": "2026-11-26T07:21:56-03:00",
+   "resumo": "Dia de ideias medianas (potência 7,50–7,67): estático da Nivea (28/11 18h) e roteiro de reel aprovados pelos revisores; carrossel das 3 opções (02/12 10h, qualidade 8,44) e story de hoje 18h (copy 8,42) enviados como melhor versão; esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel; 9 roteiros esperando gravação.",
+   "etapas": {
+    "ideias": 9,
+    "aprovadas_potencia": 3,
+    "pecas": 2,
+    "stories": 1,
+    "reels": 1,
+    "rascunhos": 3,
+    "rodadas_copy": 3,
+    "rodadas_qualidade": 3,
+    "abaixo_da_regua": 2,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_painel": 0,
+    "agendados_conferidos": 4
+   }
+  },
+  {
+   "id": "analise-2026-11-26T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-26T23:18:19-03:00",
+   "status": "ok",
+   "fim": "2026-11-26T23:21:22-03:00",
+   "resumo": "Estático do preço (11h) e story \"achou caro?\" (19h) saíram no horário aprovado, os dois com 10 de alcance e 0 respostas/salvamentos; 137 seguidores (+1 no dia, +2 na semana); alcance do dia caiu para 24 no 1º dia sem reel novo; reel da Black parou em 48 com pulo de 72,9%; 2 peças passaram a agendadas; sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 11,
+    "seguidores": 137,
+    "publicados_conferidos": 2,
+    "agendados_conferidos": 5,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-27T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-27T06:48:54-03:00",
+   "status": "parcial",
+   "fim": "2026-11-27T07:25:50-03:00",
+   "resumo": "Dia fraco (potência 7,83 nas 2 ideias que passaram): story de hoje 18h, estático da indicação (29/11 10h) e carrossel do novato (30/11 18h) enviados como melhor versão após 3 rodadas, todos abaixo de 8,5 (copy 8,04–8,46; arte 7,67–7,94); sem reel novo (10 roteiros esperando gravação); esperando o ok do Otávio. 0 comentários, 0 leads, 0 ideias no painel.",
+   "etapas": {
+    "ideias": 8,
+    "aprovadas_potencia": 2,
+    "pecas": 2,
+    "stories": 1,
+    "reels": 0,
+    "rascunhos": 3,
+    "rodadas_copy": 3,
+    "rodadas_qualidade": 3,
+    "abaixo_da_regua": 3,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_painel": 0,
+    "agendados_conferidos": 5
+   }
+  },
+  {
+   "id": "analise-2026-11-27T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-27T23:18:06-03:00",
+   "status": "ok",
+   "fim": "2026-11-27T23:20:58-03:00",
+   "resumo": "Carrossel \"qual o valor?\" (10h, 11 de alcance) e story das 18h (9, 0 respostas) saíram no horário aprovado; 137 seguidores (0 no dia, +2 na semana, faltam 863); alcance diário caiu de 47 para 20 em 2 dias sem reel; 4 reels gravados hoje esperando edição; sem leads e 0 comentários pendentes; placar da semana enviado.",
+   "etapas": {
+    "posts_medidos": 13,
+    "seguidores": 137,
+    "ganho_semana": 2,
+    "publicados_conferidos": 2,
+    "agendados_conferidos": 6,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-28T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-28T06:48:25-03:00",
+   "status": "parcial",
+   "fim": "2026-11-28T07:20:41-03:00",
+   "resumo": "Dia mediano (potência 7,67–7,92): roteiro do reel da IA aprovado pelos revisores (copy 8,50); story de hoje 19h (copy 8,46, arte 8,17), carrossel da reunião (07/12 10h; copy 8,38, arte 8,44) e roteiro do reel da Coca-Cola (04/12, copy 8,46) enviados como melhor versão após 3 rodadas; estático da Natura descartado (fato não sustentava a ponte); esperando o ok do Otávio. Reels de hoje 10h e 14h ainda sem aprovação. 0 comentários, 0 leads, 0 ideias no painel.",
+   "etapas": {
+    "ideias": 9,
+    "aprovadas_potencia": 4,
+    "pecas": 1,
+    "stories": 1,
+    "reels": 2,
+    "rascunhos": 2,
+    "roteiros": 2,
+    "descartadas": 1,
+    "rodadas_copy": 3,
+    "rodadas_qualidade": 3,
+    "abaixo_da_regua": 3,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_painel": 0,
+    "agendados_conferidos": 6
+   }
+  },
+  {
+   "id": "analise-2026-11-28T23:18",
+   "tarefa": "analise",
+   "inicio": "2026-11-28T23:18:39-03:00",
+   "status": "ok",
+   "fim": "2026-11-28T23:22:33-03:00",
+   "resumo": "Reels do orçamento (10h, 42 de alcance) e de fevereiro (14h, 46) e estático da Nivea (18h, 7) saíram no horário, mas o story das 19h aprovado no painel não saiu (segue \"programado\"); alcance do dia 67, o maior desde 07/11; 138 seguidores (+1 no dia, +3 na semana, faltam 862); reels de 01/12 e 03/12 vazios; sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 11,
+    "seguidores": 138,
+    "ganho_dia": 1,
+    "ganho_semana": 3,
+    "publicados_conferidos": 3,
+    "agendados_conferidos": 7,
+    "falhas_publicacao": 1,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0,
+    "dias_sem_reel_7d": 2
+   }
+  },
+  {
+   "id": "criacao-2026-11-29T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-11-29T06:48:50-03:00",
+   "status": "parcial",
+   "fim": "2026-11-29T07:18:42-03:00",
+   "resumo": "Story de hoje 17h30 (copy 8,46, arte 8,33) e carrossel do Pix (05/12 10h; copy 8,75, arte 8,38) enviados como melhor versão após 3 rodadas; roteiros dos reels de 01/12 (copy 8,60) e 03/12 (copy 8,53) aprovados pelos revisores; esperando o ok do Otávio. Reel de hoje 18h (concorrente) gravado e sem edição: não sai. 0 comentários, 0 leads, sem decisões novas no painel.",
+   "etapas": {
+    "ideias": 7,
+    "aprovadas_potencia": 4,
+    "pecas": 2,
+    "reels": 2,
+    "stories": 1,
+    "rascunhos": 2,
+    "roteiros": 2,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0
+   }
+  },
+  {
+   "id": "analise-2026-11-29T23:19",
+   "tarefa": "analise",
+   "inicio": "2026-11-29T23:19:32-03:00",
+   "status": "ok",
+   "fim": "2026-11-29T23:23:44-03:00",
+   "resumo": "Estático \"alguém bom em\" (10h, 8 de alcance, o pior do período), story das 17h30 (saiu 18h18, 48 min atrasado; o de ontem saiu 23h27) e reel do concorrente (18h20, 49 em 5 h, o início mais rápido da esteira) publicados; alcance do dia 62; 138 seguidores (0 no dia, +3 na semana, faltam 862); reels de 30/11 a 06/12 cobertos (só 30/11 aprovado); sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 11,
+    "stories_medidos": 2,
+    "seguidores": 138,
+    "ganho_dia": 0,
+    "ganho_semana": 3,
+    "publicados_conferidos": 3,
+    "agendados_conferidos": 7,
+    "atrasos_publicacao": 2,
+    "falhas_publicacao": 0,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0,
+    "dias_sem_reel_7d": 0
+   }
+  },
+  {
+   "id": "criacao-2026-11-30T06:49",
+   "tarefa": "criacao",
+   "inicio": "2026-11-30T06:49:17-03:00",
+   "status": "parcial",
+   "fim": "2026-11-30T07:15:09-03:00",
+   "resumo": "Dia fraco (1 de 7 ideias passou na potência, 8,0): story de hoje 17h (copy 8,15, arte 7,17) e roteiro do reel de 07/12 sobre promover o melhor vendedor (copy 7,66) enviados como melhor versão após 3 rodadas; nenhuma peça de feed nova; 08/12 sem reel; esperando o ok do Otávio. 0 comentários, 0 leads, sem decisões novas no painel.",
+   "etapas": {
+    "ideias": 7,
+    "aprovadas_potencia": 1,
+    "pecas": 0,
+    "stories": 1,
+    "reels": 1,
+    "rascunhos": 1,
+    "aprovadas_copy": 0,
+    "aprovadas_qualidade": 0,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0
+   }
+  },
+  {
+   "id": "analise-2026-11-30T23:19",
+   "tarefa": "analise",
+   "inicio": "2026-11-30T23:19:18-03:00",
+   "status": "ok",
+   "fim": "2026-11-30T23:24:24-03:00",
+   "resumo": "Reel da agenda de maio (10:02, 19 de alcance em 14 h, o mais fraco da conta), carrossel do novato (18:01) e story \"ela comprou em maio\" (saiu 19:10, 2h10 atrasado, 3º story seguido fora do horário) publicados; reel do concorrente vira o melhor da esteira (79, +30 em 24 h); alcance do dia 44 (75 ontem); 138 seguidores (0 no dia, +2 na semana, faltam 862); Teste 03 aprovado para 01/12 11h e Teste 01 voltou para refazer; sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 13,
+    "stories_medidos": 1,
+    "seguidores": 138,
+    "ganho_dia": 0,
+    "ganho_semana": 2,
+    "publicados_conferidos": 3,
+    "agendados_conferidos": 7,
+    "atrasos_publicacao": 1,
+    "falhas_publicacao": 0,
+    "refazer": 1,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0,
+    "dias_sem_reel_7d": 0
+   }
+  },
+  {
+   "id": "criacao-2026-12-01T06:48",
+   "tarefa": "criacao",
+   "inicio": "2026-12-01T06:48:56-03:00",
+   "status": "parcial",
+   "fim": "2026-12-01T07:28:30-03:00",
+   "resumo": "Dia fraco (3 de 9 ideias passaram na potência): story de hoje 17h (copy 8,58, arte 7,94), carrossel do nome do serviço (04/12 15h; copy 8,00, arte 8,06), carrossel da retrospectiva (06/12 18h; copy 8,33, arte 7,88) e roteiro do reel da farofa Yoki (08/12 18h; copy 8,15) enviados como melhor versão após 3 rodadas; esperando o ok do Otávio. Legenda do Teste 03 gravada como o painel ('Comenta aí!!'); refazer do Teste 01 já atendido na v2. 0 comentários, 0 leads, 0 ideias novas.",
+   "etapas": {
+    "ideias": 9,
+    "aprovadas_potencia": 3,
+    "pecas": 2,
+    "stories": 1,
+    "reels": 1,
+    "rascunhos": 3,
+    "rodadas_copy": 3,
+    "rodadas_arte": 3,
+    "aprovadas_revisores": 0,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0
+   }
+  },
+  {
+   "id": "analise-2026-12-01T23:19",
+   "tarefa": "analise",
+   "inicio": "2026-12-01T23:19:39-03:00",
+   "status": "ok",
+   "fim": "2026-12-01T23:24:25-03:00",
+   "resumo": "Só o estático da avaliação saiu (10h; 14 de alcance e 5 curtidas em 14 h); Teste 03 e Teste 01 (Reels de Teste) deram erro de permissão da Meta (code 10/2207081) e não saíram, então o dia ficou sem reel; story do elogio segurado pelo servidor até o registro marcar o post como publicado (liberado ~23:30); alcance do dia 25 (46 ontem); 137 seguidores (−1 no dia, +1 na semana, faltam 863); Teste 02 e Teste 07 voltaram para refazer; sem leads e 0 comentários pendentes.",
+   "etapas": {
+    "posts_medidos": 14,
+    "stories_medidos": 0,
+    "seguidores": 137,
+    "ganho_dia": -1,
+    "ganho_semana": 1,
+    "publicados_conferidos": 1,
+    "agendados_conferidos": 7,
+    "atrasos_publicacao": 1,
+    "falhas_publicacao": 2,
+    "refazer": 2,
+    "leads_novos": 0,
+    "leads_status_novo": 0,
+    "comentarios_12h": 0,
+    "sugestoes_resposta": 0,
+    "dias_sem_reel_7d": 0
+   }
+  },
+  {
+   "id": "criacao-2026-12-02T06:49",
+   "tarefa": "criacao",
+   "inicio": "2026-12-02T06:49:29-03:00",
+   "status": "parcial",
+   "fim": "2026-12-02T07:21:03-03:00",
+   "resumo": "Dia fraco (2 de 6 ideias passaram na potência): story da logo de cabeça (hoje 18h30; copy 8,67, arte 8,39), carrossel do reajuste sem 'infelizmente' (08/12 10h; copy 8,88, arte 8,44) e roteiro do reel do cliente fiel (10/12 18h; copy 8,41) enviados, os 3 como melhor versão depois de 3 rodadas; esperando o ok do Otávio. Refazer dos Testes 02 e 07 pendente: o bruto fica no repositório privado, fora do alcance desta execução. Story do elogio de 01/12 ainda 'atrasado' no painel. 0 comentários, 0 leads, 0 ideias novas.",
+   "etapas": {
+    "ideias": 6,
+    "aprovadas_potencia": 2,
+    "pecas": 1,
+    "stories": 1,
+    "reels": 1,
+    "rascunhos": 2,
+    "roteiros": 1,
+    "rodadas_copy": 3,
+    "rodadas_arte": 3,
+    "aprovadas_revisores": 0,
+    "refazer_pendentes": 2,
+    "comentarios_pendentes": 0,
+    "leads_novos": 0,
+    "ideias_novas": 0
+   }
+  },
+  {
+   "id": "analise-2026-12-02T23:22",
+   "tarefa": "analise",
+   "inicio": "2026-12-02T23:22:11-03:00",
+   "status": "parcial",
+   "fim": "2026-12-02T23:29:30-03:00",
+   "resumo": "Só o carrossel do orçamento em 3 opções saiu (10h, 9 de alcance em 13 h); 2º dia sem reel e sem story (story do elogio de 01/12 segue segurado no servidor; o da logo não foi aprovado e foi remarcado para 03/12 20h); alcance do dia 12; 136 seguidores (−1 no dia, 0 na semana, faltam 64 para 200); decisoes.md reescrito (story sem 'chama' e com 1 dia de antecedência, E7 do reajuste para 05/12, reagendamentos) e E8 (reserva de reels) aberto; Teste 02 e 07 esperando o Otávio para 03 e 04/12; sem leads e 0 comentários. Lista de seguidores não comparada: repositório otahstudio-brutos não liberado para esta tarefa.",
+   "etapas": {
+    "posts_medidos": 15,
+    "stories_medidos": 8,
+    "seguidores": 136,
+    "publicados_conferidos": 1,
+    "nao_saiu": 1,
+    "sem_aprovacao": 1,
+    "leads": 0,
+    "comentarios_pendentes": 0,
+    "experimentos_abertos": 1,
+    "moldes_mudaram": 0,
+    "fonte": "conector Instagram OTAHSTUDIO + Metricool (reserva)"
+   }
+  }
+ ]
 }

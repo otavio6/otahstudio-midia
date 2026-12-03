@@ -18,6 +18,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Conferência de @ em 29/11 (olheiro):** joaoadibe, icarodecarvalho e walterlongo deram "Invalid user id" (o @ não existe ou não é Business/Creator). thediaryofaceo é outra pessoa (1.051 seguidores). Funcionaram: hormozi, leilahormozi, garyvee, simonsinek, profgalloway, danielpriestley, jasminestar, alfredosoares, rafaelkiso, leandroladeiran, handshakesnhugz. Ainda não consultadas: falajoaobranco, Donald Miller.
 
+**Olheiro 03/12:** @profgalloway, na amostra de 30 posts (05/11 a 02/12), só tem política e governo (caso Jensen Huang, eleição, Casa Branca). Desde a 1ª leitura, em 29/11, não trouxe nenhum padrão aproveitável. Se seguir assim, sai pela regra das 4 semanas (prazo: 27/12). @handshakesnhugz entra no crédito do M8 (junto com @thiagoreis) se o molde for testado.
+
 **Crédito por molde (análise de 02/12):** nenhum molde vindo das referências foi ao ar ainda, então nenhuma conta tem crédito medido. Primeiros candidatos: @thiagoreis e @thechrisdo (M4, Testes 02 e 07, se saírem em 03 e 04/12) e @falajoaobranco (M6, reel de 08/12).
 
 ## Branding (12)
