@@ -1,5 +1,6 @@
 Revisão automática · 2026 · OH/061
 
-Texto e margens: nada a corrigir.
+Pontos a corrigir:
+- slide 01: viúva: "palavra." sozinha na última linha de "Reajuste em janeiro? Começa tirando essa palavra"
 
 Fotos: nenhuma faltando.

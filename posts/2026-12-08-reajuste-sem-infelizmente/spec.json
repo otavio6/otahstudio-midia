@@ -9,14 +9,14 @@
    "grid": false,
    "top": 250,
    "label": "Preço · Reajuste",
-   "title": "Vai aumentar o preço em janeiro? ||Começa tirando *essa* palavra.",
-   "tsize": 95,
+   "title": "Reajuste em janeiro? ||Começa tirando *essa* palavra.",
+   "tsize": 112,
    "maxw": 435,
    "imgSrc": "gfx/noticia_netflix.png",
    "imgX": 562,
-   "imgY": 200,
+   "imgY": 190,
    "imgW": 458,
-   "imgH": 959,
+   "imgH": 978,
    "glue": false
   },
   {
