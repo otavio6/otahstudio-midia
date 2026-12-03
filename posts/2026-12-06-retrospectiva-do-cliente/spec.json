@@ -7,16 +7,17 @@
    "m": "A",
    "theme": "dark",
    "grid": false,
-   "top": 300,
+   "top": 330,
    "label": "Marca · Fim de ano",
-   "title": "Lembra de alguma arte de “Boas festas” ||que uma empresa te mandou ano passado?",
-   "tsize": 78,
-   "maxw": 430,
+   "title": "Lembra de algum “Boas festas” ||que uma empresa te mandou?",
+   "tsize": 90,
+   "maxw": 435,
    "imgSrc": "gfx/spotify_wrapped.png",
    "imgX": 562,
    "imgY": 200,
    "imgW": 458,
-   "imgH": 959
+   "imgH": 959,
+   "glue": false
   },
   {
    "m": "B",

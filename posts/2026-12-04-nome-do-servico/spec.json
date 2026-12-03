@@ -9,14 +9,15 @@
    "grid": false,
    "top": 250,
    "label": "Branding · Nome do serviço",
-   "title": "No seu perfil está escrito “Protocolo Glow”.\n||O cliente digitou “tirar mancha do rosto”.",
-   "tsize": 66,
-   "maxw": 430,
+   "title": "No seu perfil está escrito “Protocolo Glow”.\n||O cliente digitou “tirar mancha do rosto”.",
+   "tsize": 92,
+   "maxw": 435,
    "imgSrc": "gfx/busca_real.png",
    "imgX": 562,
    "imgY": 200,
    "imgW": 458,
-   "imgH": 956
+   "imgH": 888,
+   "glue": false
   },
   {
    "m": "B",

@@ -7,16 +7,17 @@
    "m": "A",
    "theme": "light",
    "grid": false,
-   "top": 320,
+   "top": 250,
    "label": "Preço · Reajuste",
    "title": "Vai aumentar o preço em janeiro? ||Começa tirando *essa* palavra.",
-   "tsize": 84,
-   "maxw": 440,
+   "tsize": 95,
+   "maxw": 435,
    "imgSrc": "gfx/noticia_netflix.png",
    "imgX": 562,
-   "imgY": 305,
+   "imgY": 200,
    "imgW": 458,
-   "imgH": 710
+   "imgH": 959,
+   "glue": false
   },
   {
    "m": "B",
