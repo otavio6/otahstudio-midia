@@ -500,10 +500,26 @@
       "id": "criacao-2026-12-03T06:52",
       "tarefa": "criacao",
       "inicio": "2026-12-03T06:52:22-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-03T07:38:28-03:00",
+      "resumo": "Story de 04/12 20h (últimos 10 clientes; copy 8,41, arte 7,6) e 1º reel do E7 (reajuste, 05/12 15h; copy 8,46, vídeo 7,0) enviados como melhor versão depois de 3 rodadas, abaixo do mínimo; nenhuma peça de feed nova (ordem até 13/12); proposta de perfil pronta (nome, bio TAC, fixados, capas de destaque); mensagem abriu pedindo a aprovação dos Testes 02 (hoje 18h) e 07 (04/12 18h); 0 comentários, 0 leads, 0 ideias novas, nenhum refazer novo; esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 6,
+        "aprovadas_potencia": 1,
+        "pecas": 0,
+        "stories": 1,
+        "reels": 1,
+        "rascunhos": 2,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "rodadas_video": 3,
+        "aprovadas_revisores": 0,
+        "refazer_pendentes": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_novas": 0,
+        "proposta_perfil": 1
+      }
     }
   ]
 }
