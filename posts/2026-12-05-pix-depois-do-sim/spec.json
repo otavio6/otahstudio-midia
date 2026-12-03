@@ -7,16 +7,16 @@
    "m": "A",
    "theme": "dark",
    "grid": false,
-   "top": 300,
+   "top": 380,
    "label": "Depois do sim · Pagamento",
    "title": "Ela pediu a chave do Pix às 19h.\n||Você mandou às 21h.",
-   "tsize": 60,
-   "maxw": 470,
-   "imgSrc": "gfx/noticia_pix.png",
+   "tsize": 92,
+   "maxw": 440,
+   "imgSrc": "gfx/pix_bcb.png",
    "imgX": 562,
-   "imgY": 336,
+   "imgY": 423,
    "imgW": 458,
-   "imgH": 608
+   "imgH": 474
   },
   {
    "m": "B",

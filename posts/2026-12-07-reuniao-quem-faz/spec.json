@@ -7,7 +7,7 @@
    "m": "F0",
    "theme": "dark",
    "label": "Reunião",
-   "tsize": 60,
+   "tsize": 70,
    "title": "Uma hora, seis pessoas na sala: seis horas da sua empresa.\n||Quem vai fazer o quê?",
    "fTop": 1010,
    "fSize": 58,
@@ -34,7 +34,8 @@
    "imgY": 215,
    "imgW": 458,
    "imgH": 585,
-   "maxw": 470
+   "maxw": 440,
+   "top": 230
   },
   {
    "m": "B",
