@@ -13,6 +13,7 @@
 - **Frame de vídeo selfie não serve de capa** (testado em 03/12: rosto grande demais, expressão no meio da fala, cara de amador).
 - **Nunca:** desenhar logo, capa de álbum, personagem ou interface de marca de terceiro. Marca só aparece dentro de um print real enviado pelo Otávio.
 - **Sem foto, segura a peça** e pede ao Otávio (lista abaixo).
+- **Como a esteira faz o print sem o Otávio (03/12):** abre a página no navegador do app do Otávio com a tela de celular emulada (375×812), tira o print, borra avatar e dado pessoal e monta o celular com `engine/ferramentas/celular.py` (moldura escura, 458 px de largura, à direita da capa, título na coluna da esquerda com `maxw` 470). Fonte = o próprio site no topo do print. Site que pede justificativa (ex.: Forbes) fica de fora: procura outra fonte.
 
 ### Sessão de fotos (pedido ao Otávio, 03/12)
 20 minutos com o celular na vertical, luz de janela, de preferência alguém fotografando. Sempre deixar espaço vazio em cima ou embaixo para o título.
