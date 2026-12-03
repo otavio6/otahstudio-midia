@@ -1,0 +1,28 @@
+{
+ "potencia": {
+  "nota": 7.6,
+  "revisor": "herdada do carrossel 2026-12-08-reajuste-sem-infelizmente"
+ },
+ "copy": {
+  "rodadas": [
+   8.5,
+   8.29,
+   8.46
+  ],
+  "final": 8.46,
+  "aprovada": false,
+  "revisor": "subagente A5 novo a cada rodada"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.3,
+   7.41,
+   7.0
+  ],
+  "final": 7.0,
+  "menor_criterio_r3": 6,
+  "aprovada": false,
+  "revisor": "subagente revisor de vídeo novo a cada rodada (docs/REVISOR.md)"
+ },
+ "obs": "Limite de 3 rodadas atingido. Corrigidos depois da r3, sem nova nota: D20 (lógica da mensagem), D17 (matriz bt709), D21 parcial (cartela 0,55/0,55/0,65/1,8 s), D23 (balão fora da coluna de botões), D24 (fade no fim), D18 parcial (graves -5 dB). Abertos: D22 (entradas da cartela secas), D25 (dissolve claro↔escuro passa por cinza), D26 (risco já entra pronto), D27 (cartões #FFFFFF, subtexto pequeno)."
+}

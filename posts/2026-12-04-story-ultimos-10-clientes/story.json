@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-04-story-ultimos-10-clientes",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 76,
+   "title": "Vai pagar anúncio em 2027?\n||Antes, me fala: de onde\nvieram os seus últimos\n*10 clientes*?",
+   "pics": [
+    {
+     "src": "gfx/rostos.png",
+     "x": 40,
+     "y": 930,
+     "w": 1000,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/063"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 72,
+   "title": "Abre a primeira\nmensagem de cada um\n||e anota de onde veio.",
+   "pics": [
+    {
+     "src": "gfx/mensagens.png",
+     "x": 40,
+     "y": 720,
+     "w": 1000,
+     "h": 780
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/063"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 60,
+   "title": "O que mais aparecer recebe\na sua primeira hora e o seu\nprimeiro real de 2027.\n||Muito “não sei”? Então nem\no anúncio você vai conseguir medir.",
+   "pics": [
+    {
+     "src": "gfx/placar.png",
+     "x": 40,
+     "y": 830,
+     "w": 1000,
+     "h": 640
+    }
+   ],
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/063"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 76,
+   "title": "Com a lista na mão:",
+   "pics": [
+    {
+     "src": "gfx/depois.png",
+     "x": 40,
+     "y": 540,
+     "w": 1000,
+     "h": 760
+    }
+   ],
+   "cta": "Me responde aqui com o seu placar:\n||quantos vieram de indicação?",
+   "ctaTop": 1250,
+   "ctaSize": 40,
+   "foot": [
+    "Branding & posicionamento",
+    "2026 · OH/063"
+   ],
+   "footTop": 1495
+  }
+ ]
+}

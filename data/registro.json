@@ -2865,5 +2865,84 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita).  Rodada 3: 8 (passa); D1 e D2 aplicados."
+ },
+ {
+  "id": "2026-12-04-story-ultimos-10-clientes",
+  "data": "2026-12-04",
+  "horario": "20:00",
+  "formato": "story",
+  "slides": 4,
+  "versao": 1,
+  "andar": "meio",
+  "titulo": "Story: de onde vieram os seus últimos 10 clientes?",
+  "tema": "Antes de pagar anúncio em 2027, contar de onde vieram os últimos 10 clientes (primeira mensagem de cada um); o canal que mais aparece recebe a primeira hora e o primeiro real; 'não sei' demais = nem o anúncio vai dar para medir; o que fazer com cada resultado",
+  "fonte": "atemporal/sazonal (sem fonte externa; placar marcado como exemplo)",
+  "angulo": "controle",
+  "metodo": "teste prático (pergunta + método + regra + ação)",
+  "pensamento": "Ano que vem eu vou investir em anúncio.",
+  "gancho": "Vai pagar anúncio em 2027? Antes, me fala: de onde vieram os seus últimos 10 clientes?",
+  "ganchos_reserva": [
+   "De onde vieram os seus últimos 10 clientes? Sem chutar.",
+   "Muito 'não sei'? Então nem o anúncio você vai conseguir medir."
+  ],
+  "assinatura": "story: titulo-pergunta+grade-10-avatares-neutros-escuro | 3-primeiras-mensagens-com-origem+etiqueta-mono-claro | placar-tracinhos-lima+contagem-mono-escuro | 3-cards-indice-mono+cta-placar-claro",
+  "notas": {
+   "potencia": 8.2,
+   "copy": 8.41,
+   "qualidade": 7.6
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Sem 'chama' (decisoes.md 02/12) e entregue com 1 dia de antecedência. Sem figurinha: 'me responde aqui' funciona por resposta ao story. Melhor versão depois de 3 rodadas: copy 8,5 → 8,32 → 8,41 e arte 6,9 → 7,2 → 7,6, todas abaixo do mínimo. Depois da 3ª nota, sem nova revisão: tela 3 trocou 'o anúncio vem depois' pela virada do 'não sei' e a tela 4 ficou com 1 linha por card e CTA do placar."
+ },
+ {
+  "id": "2026-12-05-reel-reajuste-e7",
+  "data": "2026-12-05",
+  "horario": "15:00",
+  "formato": "reel",
+  "slides": null,
+  "versao": 1,
+  "andar": "topo",
+  "titulo": "Reel E7: reajuste sem 'infelizmente'",
+  "tema": "E7 (reel feito de carrossel): o carrossel do reajuste (rascunho, 08/12) em 13 s sem fala: tirar o 'infelizmente' do aviso, o cliente que pensa em desconto, a mensagem pronta (completa na legenda) e o checklist para salvar",
+  "fonte": "posts/2026-12-08-reajuste-sem-infelizmente (carrossel em rascunho)",
+  "experimento": "E7",
+  "molde": "E7 carrossel→reel (fora dos moldes M1–M7)",
+  "historia": "sem história (peça de slides)",
+  "angulo": "preço e valor / bolso",
+  "metodo": "PAS",
+  "pensamento": "Vou ter que aumentar o preço em janeiro e morro de medo de perder cliente.",
+  "gancho": "Reajuste em janeiro? Tira o infelizmente.",
+  "ganchos_reserva": [
+   "Vai aumentar o preço em janeiro? Começa tirando essa palavra.",
+   "Seu aviso de reajuste vai chegar no meio dos boletos de janeiro?"
+  ],
+  "assinatura": "reel-slides: titulo-6-palavras+aviso-riscado-vermelho-claro | balao-cliente-desconto-escuro | caixa-mensagem-variaveis-acendendo+pilula-legenda-claro | checklist-item-a-item+salvar-lima-escuro",
+  "video": "video.mp4",
+  "capa": "capa.jpg",
+  "trial": false,
+  "edicao": {
+   "gancho_tipo": "afirmação/comando curto no quadro 0 (6 palavras) + objeto riscado",
+   "duracao_s": 13.1,
+   "trilha": "instrumental própria sintetizada (pad + arpejo + pulso, 84 bpm), efeitos nas entradas, -14,5 LUFS",
+   "batidas": [
+    "gancho 0–2,2 s",
+    "tensão 2,2–4,6 s",
+    "prova/mensagem 4,6–9,8 s",
+    "princípio/checklist + salvar 9,8–13,1 s"
+   ]
+  },
+  "notas": {
+   "potencia": 7.6,
+   "copy": 8.46,
+   "qualidade": 7.0
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "1º reel do E7 (decisoes.md 02/12: 05/12 15h; o reel das 18h de 05/12 segue sem gravação). Potência herdada do carrossel. Melhor versão depois de 3 rodadas: copy 8,5 → 8,29 → 8,46; vídeo 6,3 → 7,41 → 7,0. Depois da 3ª nota, sem nova revisão, corrigidos: mensagem com erro de lógica ('garanto até 20/12' → 'confirmando até 20/12, você fica no valor de hoje'), item 3 do checklist, matriz de cor bt709, graves -5 dB e fade no fim, cartela mais lenta, balão fora da coluna de botões. Mesmo tema do carrossel de 08/12 (rascunho): o Otávio decide se o carrossel fica, muda de foco ou sai."
  }
 ]

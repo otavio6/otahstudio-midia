@@ -1,0 +1,27 @@
+{
+ "potencia": {
+  "nota": 8.2,
+  "revisor": "subagente A2 separado"
+ },
+ "copy": {
+  "rodadas": [
+   8.5,
+   8.32,
+   8.41
+  ],
+  "final": 8.41,
+  "aprovada": false,
+  "revisor": "subagente A5 novo a cada rodada, sem o histórico da produção"
+ },
+ "qualidade": {
+  "rodadas": [
+   6.9,
+   7.2,
+   7.6
+  ],
+  "final": 7.6,
+  "aprovada": false,
+  "revisor": "subagente A7 novo a cada rodada"
+ },
+ "obs": "Melhor versão após 3 rodadas. Ajustes feitos depois da 3ª nota, sem nova revisão: tela 3 (virada do 'não sei'), tela 4 (1 linha por card, CTA do placar), placar realinhado."
+}
