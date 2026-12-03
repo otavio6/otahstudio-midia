@@ -2379,7 +2379,7 @@
   "horario": "15:00",
   "formato": "carrossel",
   "slides": 6,
-  "versao": 1,
+  "versao": 2,
   "titulo": "Nome do serviço × palavra do cliente",
   "tema": "Branding: o nome que o negócio dá ao serviço (pacote, termo técnico) não é a palavra que o cliente digita para procurar; trocar no nome do perfil e na bio",
   "fonte": "opinião (sem número)",
@@ -2402,10 +2402,10 @@
    "uuid": "",
    "horario": "2026-12-04T15:00:00"
   },
-  "status": "agendado",
+  "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h. | 03/12: capa trocada por print real da busca no Google (regra do Otávio: carrossel com imagem que a pessoa reconhece). Precisa de nova aprovação.",
   "observacao": "Aprovado no painel em 01/12 para 15:00."
  },
  {
