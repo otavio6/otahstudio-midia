@@ -1271,7 +1271,7 @@
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 7,
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reunião: quem faz o quê até quando",
   "tema": "Gestão de time: reunião que termina sem nome, tarefa e prazo (custo em horas)",
   "fonte": "opinião (sem fonte externa; conta: 1 h × 6 pessoas = 6 h)",
@@ -1294,9 +1294,10 @@
    "uuid": "",
    "horario": "2026-12-07T10:00:00"
   },
-  "status": "agendado",
+  "status": "rascunho",
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação."
  },
  {
   "id": "2026-11-29-story-uma-coisa-so",
@@ -1445,7 +1446,7 @@
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 6,
-  "versao": 1,
+  "versao": 2,
   "titulo": "Pix: a venda que morre depois do sim",
   "tema": "Pix passou o cartão na abertura da Black Week (Nuvemshop); onde a venda morre depois do sim + mensagem-modelo + teste do relógio",
   "fonte": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/28/pix-ultrapassa-cartao-credito-black-friday",
@@ -1468,10 +1469,10 @@
    "uuid": "",
    "horario": "2026-12-05T10:00:00"
   },
-  "status": "agendado",
+  "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota."
+  "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota. | 03/12: capa com print real da matéria da Band (Pix lidera pagamentos, Banco Central) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação."
  },
  {
   "id": "2026-12-01-teste-02-mandou-so-o-preco-no-direct",
@@ -2414,7 +2415,7 @@
   "horario": "18:00",
   "formato": "carrossel",
   "slides": 5,
-  "versao": 1,
+  "versao": 2,
   "titulo": "Retrospectiva do cliente em dezembro",
   "tema": "Relacionamento/marca: em vez da arte genérica de boas festas, mandar a cada cliente a retrospectiva do ano dele com você (contraste com a retrospectiva do Spotify)",
   "fonte": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/",
@@ -2437,10 +2438,10 @@
    "uuid": "",
    "horario": "2026-12-06T18:00:00"
   },
-  "status": "agendado",
+  "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h. | 03/12: capa com print real da página oficial do Spotify Wrapped (newsroom.spotify.com) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação.",
   "observacao": "Aprovado no painel em 01/12 para 18:00."
  },
  {
@@ -2580,7 +2581,7 @@
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 7,
-  "versao": 1,
+  "versao": 2,
   "titulo": "Carrossel: reajuste sem 'infelizmente'",
   "tema": "Preço: como avisar o reajuste de janeiro (em dezembro, com data, sem pedir desculpa, valor de hoje garantido para quem já é cliente) + mensagem pronta + resposta ao 'nossa, subiu?'",
   "fonte": "atemporal/sazonal (sem fonte externa; nenhum número citado)",
@@ -2602,7 +2603,7 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia."
+  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação."
  },
  {
   "id": "2026-12-10-reel-cliente-fiel-paga-mais",

@@ -298,7 +298,7 @@ Object.assign(V,{
 });
 Object.assign(M,{
  // F0 · capa com fórmula de lacunas
- F0:(s)=>`${V.glow({x:90,y:90,a:.18})}<div class="blk" style="top:230px"><div class="label" style="margin-bottom:34px">${esc(s.label||'')}</div><div class="hc" style="max-width:900px">${rich(s.title)}</div></div>
+ F0:(s)=>`${V.glow({x:90,y:90,a:.18})}<div class="blk" style="top:230px"><div class="label" style="margin-bottom:34px">${esc(s.label||'')}</div><div class="hc" style="max-width:${s.maxw??900}px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.fTop??760}px">${formula(s.formula,{size:s.fSize??60,bw:s.bw??5.5})}</div><div class="swipe">→</div>`,
  // F1 · uma lacuna explicada
  F1:(s)=>`${s.grid?gridlines():''}<div class="blk" style="top:230px"><div class="label">${esc(s.label||'')}</div></div>
