@@ -18,6 +18,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Conferência de @ em 29/11 (olheiro):** joaoadibe, icarodecarvalho e walterlongo deram "Invalid user id" (o @ não existe ou não é Business/Creator). thediaryofaceo é outra pessoa (1.051 seguidores). Funcionaram: hormozi, leilahormozi, garyvee, simonsinek, profgalloway, danielpriestley, jasminestar, alfredosoares, rafaelkiso, leandroladeiran, handshakesnhugz. Ainda não consultadas: falajoaobranco, Donald Miller.
 
+**Crédito por molde (análise de 02/12):** nenhum molde vindo das referências foi ao ar ainda, então nenhuma conta tem crédito medido. Primeiros candidatos: @thiagoreis e @thechrisdo (M4, Testes 02 e 07, se saírem em 03 e 04/12) e @falajoaobranco (M6, reel de 08/12).
+
 ## Branding (12)
 
 | # | @ | Por quê | Padrão a estudar | Idioma |

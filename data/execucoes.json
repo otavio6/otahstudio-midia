@@ -461,10 +461,22 @@
       "id": "analise-2026-12-02T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-02T23:22:11-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-02T23:29:30-03:00",
+      "resumo": "Só o carrossel do orçamento em 3 opções saiu (10h, 9 de alcance em 13 h); 2º dia sem reel e sem story (story do elogio de 01/12 segue segurado no servidor; o da logo não foi aprovado e foi remarcado para 03/12 20h); alcance do dia 12; 136 seguidores (−1 no dia, 0 na semana, faltam 64 para 200); decisoes.md reescrito (story sem 'chama' e com 1 dia de antecedência, E7 do reajuste para 05/12, reagendamentos) e E8 (reserva de reels) aberto; Teste 02 e 07 esperando o Otávio para 03 e 04/12; sem leads e 0 comentários. Lista de seguidores não comparada: repositório otahstudio-brutos não liberado para esta tarefa.",
+      "etapas": {
+        "posts_medidos": 15,
+        "stories_medidos": 8,
+        "seguidores": 136,
+        "publicados_conferidos": 1,
+        "nao_saiu": 1,
+        "sem_aprovacao": 1,
+        "leads": 0,
+        "comentarios_pendentes": 0,
+        "experimentos_abertos": 1,
+        "moldes_mudaram": 0,
+        "fonte": "conector Instagram OTAHSTUDIO + Metricool (reserva)"
+      }
     }
   ]
 }
