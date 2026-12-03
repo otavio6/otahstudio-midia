@@ -40,6 +40,10 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 **Olheiro**
 - Priorizar estouros com estrutura curta (15 a 25 s) que caibam na reserva do E8, e alimentar M5 e M6, os moldes da semana de 07/12.
 
+**Correção do Guardião (03/12, 04h50)** — motivo: o painel às 04h45 mostra o Teste 02 v6 e o Teste 07 v5 **sem aprovação** (a última decisão dos dois ainda é o "refazer" de 01/12); sem isso, 03/12 é o 3º dia seguido sem reel.
+- **Criação (hoje):** a mensagem do dia ao Otávio **abre** com o pedido de aprovação do reel de hoje 18h (Teste 02 v6) e do de amanhã 18h (Teste 07 v5), com o dado: dias com reel 60,3 de alcance contra 25,7 sem, e −1 seguidor em cada um dos 2 dias sem reel. Só depois vêm as peças do dia.
+- **Roteirista (hoje):** os roteiros de Reel de Teste que seguem com status "roteiro" e data vencida de 01/12 (teste-04 escada do post, teste-08 nome do perfil, teste-09 link do WhatsApp, teste-10 posta quando sobra tempo) vão para "em_espera" com a linha em `revisoes[]` "bloqueado até 200 seguidores (erro 2207081)"; não contam como reel do dia. E o **M5** está liberado para 07–13/12 e não tem nenhum roteiro no registro: escolher 1 roteiro da semana para ele ou registrar em `revisoes[]` por que fica para depois.
+
 ## Moldes
 - **Liberados nesta semana (até 06/12):** **M4** (Testes 02 e 07, 03 e 04/12). Medir em 48 h contra a mediana dos nossos reels: alcance 53, pulo 67,9%, tempo médio 9,5 s, assistido 18,2%.
 - **Liberados na semana de 07 a 13/12 (no máximo 2):** **M6** (vendedor-gerente, 08/12) e **M5** (frase de preço + o que você faz sem perceber + regra).
