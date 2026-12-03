@@ -456,6 +456,15 @@
         "leads_novos": 0,
         "ideias_novas": 0
       }
+    },
+    {
+      "id": "analise-2026-12-02T23:22",
+      "tarefa": "analise",
+      "inicio": "2026-12-02T23:22:11-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
