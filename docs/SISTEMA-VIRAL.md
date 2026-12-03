@@ -96,6 +96,7 @@ Pedido do Otávio (02/12): um agente que vê se o sistema está rodando certo, s
 3. **As contas da análise:** refaz com código, a partir da API (conector Instagram OTAHSTUDIO), os números principais da última análise (seguidores, alcance dos reels, campeão e pior) e compara com o que foi gravado em `data/performance/` e `data/aprendizados.md`. Diferença relevante: corrige o arquivo e registra.
 4. **A estratégia:** olha a tendência (seguidores, alcance de quem não segue, seguidores por peça) dos últimos 7 e 14 dias. Se a meta não está andando no ritmo necessário, diz com franqueza "essa estratégia não está dando certo" e muda: abre experimento novo, troca o mix ou os moldes em `decisoes.md`, e explica o porquê.
 5. **Fidelidade ao Otávio:** as correções dele viraram regra (`visoes-do-otavio.md`)? Alguma etapa está fazendo o que ele já disse para não fazer?
+6. **Foto nos carrosséis (regra de 03/12):** todo carrossel dos próximos 7 dias tem foto ou print real na capa (`docs/FOTO.md`)? O que não tiver vai para o relatório e o pedido de foto vai para o Otávio.
 
 **O que ele pode fazer sozinho:**
 - corrigir documentos e arquivos de dados (com data e motivo);
