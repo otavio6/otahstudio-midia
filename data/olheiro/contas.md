@@ -6,7 +6,7 @@ Contas de marketing, marca e negócio, em português e em inglês. A conta preci
 
 ## Qual vídeo desmontar (regra do Otávio, 04/12)
 
-Só vale engenharia reversa de vídeo que **foi muito compartilhado em relação às visualizações**: compartilhamentos ÷ visualizações **acima de 2%**, em vídeo grande (na casa de **1 milhão de visualizações**; se faltar material, o Otávio decide se baixa o piso). Exemplo: 1 milhão de visualizações pede mais de 20 mil compartilhamentos. Compartilhamento é o sinal de que o vídeo ajudou alguém a ponto de a pessoa mandar para outra.
+Só vale engenharia reversa de vídeo que **foi muito compartilhado em relação às visualizações**: pelo menos **3 compartilhamentos a cada 10 mil visualizações (0,03%)**, em vídeo grande (na casa de **1 milhão de visualizações**; se faltar material, o Otávio decide se baixa o piso). Conta do Otávio: corta os dois últimos algarismos das visualizações, divide por 100 e multiplica por 3. Exemplo: 1 milhão de visualizações pede 300 compartilhamentos ou mais. Compartilhamento é o sinal de que o vídeo ajudou alguém a ponto de a pessoa mandar para outra.
 
 **Limite técnico:** a API oficial (olheiro_conta) só traz curtidas e comentários de contas de terceiros; visualizações e compartilhamentos só aparecem no próprio Instagram, com login. Enquanto não houver login no navegador do app (feito pelo Otávio), o fator de estouro por curtidas só pré-seleciona; o vídeo só entra na fila de desmontagem depois de conferir a taxa de compartilhamento.
 
