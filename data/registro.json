@@ -33,7 +33,8 @@
   "permalink": null,
   "fonte": null,
   "versao": 2,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Descartado em 27/11: o Otávio desistiu de vender a Black."
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Descartado em 27/11: o Otávio desistiu de vender a Black.",
+  "andar": "topo"
  },
  {
   "id": "2026-11-23-post-de-clinica",
@@ -61,7 +62,8 @@
   "permalink": null,
   "motivo": "Revisão independente 21/11: tema batido, sem prova própria, gancho sem tensão, sem CTA de seguir, vazios sem imagem, grid cruzando texto.",
   "titulo": "Detalhes de design que fazem post de clínica parecer amador",
-  "slides": 6
+  "slides": 6,
+  "andar": "fundo"
  },
  {
   "id": "2026-11-23-reel-black-friday",
@@ -155,7 +157,8 @@
    "edicao": {
     "audio": "v7: emenda de takes refeita (\"isso aqui\" inteiro); corte respeita consoante surda e s final; retranscrição + checagem acústica sem problema em nenhum corte"
    }
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-11-24-black-friday-clinica",
@@ -190,7 +193,8 @@
   "pensamento": "\"Será que eu faço Black Friday na clínica?\"",
   "nota_ajuste": "Slides 4, 5 e 7 e legenda ajustados em 21/11: sem antítese e sem \"siga @\" (docs/COPY.md).",
   "agendado_para": "2026-11-24T11:00-03:00",
-  "publicado_em": "2026-11-24T11:00-03:00"
+  "publicado_em": "2026-11-24T11:00-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-24-reel-concorrente",
@@ -261,7 +265,8 @@
     "variavel_testada": "formato curto (33 s de fala) com virada como único pico"
    }
   },
-  "publicado_em": "2026-11-29T21:20:24Z"
+  "publicado_em": "2026-11-29T21:20:24Z",
+  "andar": "topo"
  },
  {
   "id": "2026-11-25-efeito-halo",
@@ -289,7 +294,8 @@
   "permalink": null,
   "motivo": "Revisão independente 21/11: tema batido, sem prova própria, gancho sem tensão, sem CTA de seguir, vazios sem imagem, grid cruzando texto.",
   "titulo": "Efeito halo: o perfil decide antes da consulta",
-  "slides": 6
+  "slides": 6,
+  "andar": "fundo"
  },
  {
   "id": "2026-11-25-reel-perfil-10-segundos",
@@ -331,7 +337,8 @@
     "por": "guardiao",
     "o_que": "data 02/12 (vencida) → 11/12 18h · ordem da análise de 03/12; roteirista sem rastro. Peça não aprovada."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-11-26-preco-explicacao",
@@ -363,7 +370,8 @@
   "pensamento": "\"Se eu baixar o preço, a agenda enche?\"",
   "nota_ajuste": "Texto refeito em 21/11 a pedido do Otávio: sem antítese, voz humana (docs/COPY.md).",
   "agendado_para": "2026-11-26T11:00-03:00",
-  "publicado_em": "2026-11-26T11:00-03:00"
+  "publicado_em": "2026-11-26T11:00-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-26-reel-paciente-nao-sabe",
@@ -407,7 +415,8 @@
     "por": "guardiao",
     "o_que": "data 05/12 → 12/12 18h · ordem da análise de 03/12 (05/12 já tem o E7 às 15h e outro roteiro às 18h, nada gravado); roteirista sem rastro. Peça não aprovada."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-11-27-copiar-concorrente",
@@ -435,7 +444,8 @@
   "permalink": null,
   "motivo": "Revisão independente 21/11: tema batido, sem prova própria, gancho sem tensão, sem CTA de seguir, vazios sem imagem, grid cruzando texto.",
   "titulo": "Quem copia o concorrente vira mais um",
-  "slides": 6
+  "slides": 6,
+  "andar": "fundo"
  },
  {
   "id": "2026-11-27-reel-fevereiro",
@@ -501,7 +511,8 @@
     "som": "voz mono -14 LUFS, efeitos baixos, ambiente da gravação na cartela",
     "cta": "Manda pra quem deu desconto na Black"
    }
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-11-24-story-black-11h",
@@ -529,7 +540,8 @@
   "instagram_media_id": "17920501413537715",
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4036894770513376779",
   "publicado_em": "2026-11-23T14:36-03:00",
-  "chama": "2026-11-24-black-friday-clinica"
+  "chama": "2026-11-24-black-friday-clinica",
+  "andar": "meio"
  },
  {
   "id": "2026-11-25-whatsapp-agendar",
@@ -560,7 +572,8 @@
   "instagram_media_id": "18122142773085790",
   "permalink": "https://www.instagram.com/p/DgLcpiRoWoH/",
   "slides": 7,
-  "agendado_para": "2026-11-25T18:00-03:00"
+  "agendado_para": "2026-11-25T18:00-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-28-reel-orcamento-parado",
@@ -631,7 +644,8 @@
     "som": "voz mono -14 LUFS, efeitos baixos, ambiente da gravação na cartela",
     "cta": "Me segue que eu mostro onde mais tem venda parada"
    }
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-11-30-reel-agenda-maio",
@@ -707,7 +721,8 @@
     "variavel_testada": "formato curto (35 s de fala) com virada como único pico"
    }
   },
-  "publicado_em": "2026-11-30T10:02:10-03:00"
+  "publicado_em": "2026-11-30T10:02:10-03:00",
+  "andar": "topo"
  },
  {
   "id": "2026-11-24-story-carrossel-black",
@@ -735,7 +750,8 @@
   "instagram_media_id": "18122933729004523",
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4037707311703687911",
   "publicado_em": "2026-11-24T17:30-03:00",
-  "chama": "2026-11-24-black-friday-clinica"
+  "chama": "2026-11-24-black-friday-clinica",
+  "andar": "meio"
  },
  {
   "id": "2026-11-27-qual-o-valor",
@@ -764,7 +780,8 @@
   "metricool": null,
   "status": "publicado",
   "instagram_media_id": "18213501922318174",
-  "permalink": "https://www.instagram.com/p/DgPvQkXEjhO/"
+  "permalink": "https://www.instagram.com/p/DgPvQkXEjhO/",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-01-avaliacao-paciente",
@@ -793,7 +810,8 @@
   "metricool": null,
   "status": "publicado",
   "instagram_media_id": "18137195089739012",
-  "permalink": "https://www.instagram.com/p/DgaCXmyHe04/"
+  "permalink": "https://www.instagram.com/p/DgaCXmyHe04/",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-04-reel-conta-da-black",
@@ -834,7 +852,8 @@
   "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 6); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Cortado pelo Otávio em 27/11 (revisor: repete o reel do WhatsApp e quase não fala de marca)."
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 6); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Cortado pelo Otávio em 27/11 (revisor: repete o reel do WhatsApp e quase não fala de marca).",
+  "andar": "topo"
  },
  {
   "id": "2026-11-25-story-orcamento-sumiu",
@@ -861,7 +880,8 @@
   "status": "publicado",
   "instagram_media_id": "18018006728979164",
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4038462565881410440",
-  "chama": "2026-11-25-whatsapp-agendar"
+  "chama": "2026-11-25-whatsapp-agendar",
+  "andar": "meio"
  },
  {
   "id": "2026-12-03-atendente-sair",
@@ -891,7 +911,8 @@
   "metricool": null,
   "status": "publicado",
   "instagram_media_id": "18159697885532461",
-  "permalink": "https://www.instagram.com/p/DgfMGA9FINq/"
+  "permalink": "https://www.instagram.com/p/DgfMGA9FINq/",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-26-story-achou-caro",
@@ -920,7 +941,8 @@
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4039202057521999575",
   "publicado_em": "2026-11-26T19:00-03:00",
   "obs_postagem": "Aprovado às 18:42 para 19:00 (registro previa 18:00); saiu 19:00.",
-  "chama": "2026-11-26-preco-explicacao"
+  "chama": "2026-11-26-preco-explicacao",
+  "andar": "meio"
  },
  {
   "id": "2026-11-28-nivea-cliente-escreveu",
@@ -951,7 +973,8 @@
   "status": "publicado",
   "instagram_media_id": "17979891099156672",
   "permalink": "https://www.instagram.com/p/DgTK9kXmA2_/",
-  "agendado_para": "2026-11-28T18:00-03:00"
+  "agendado_para": "2026-11-28T18:00-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-02-orcamento-tres-opcoes",
@@ -983,7 +1006,8 @@
   "instagram_media_id": "18119366690037971",
   "permalink": "https://www.instagram.com/p/DgcnQpuDY9C/",
   "agendado_para": "2026-12-02T10:00-03:00",
-  "publicado_em": "2026-12-02T10:01-03:00"
+  "publicado_em": "2026-12-02T10:01-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-09-reel-ferias-dono",
@@ -1084,7 +1108,8 @@
   "horario": "18:00",
   "titulo": "Story: visto às 14:31",
   "slides": 3,
-  "chama": "2026-11-27-qual-o-valor"
+  "chama": "2026-11-27-qual-o-valor",
+  "andar": "meio"
  },
  {
   "id": "2026-11-29-alguem-bom-em",
@@ -1118,7 +1143,8 @@
   "horario": "10:00",
   "titulo": "Conhece alguém bom em ___?",
   "slides": 1,
-  "publicado_em": "2026-11-29T10:00:28-03:00"
+  "publicado_em": "2026-11-29T10:00:28-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-30-novato-copia",
@@ -1152,7 +1178,8 @@
   "horario": "18:00",
   "titulo": "Novato copia o colega",
   "slides": 6,
-  "publicado_em": "2026-11-30T18:01:40-03:00"
+  "publicado_em": "2026-11-30T18:01:40-03:00",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-28-story-pergunta-direct",
@@ -1189,7 +1216,8 @@
   "chama": "2026-11-28-nivea-cliente-escreveu",
   "obs_postagem": "Aprovado para 28/11 19:00; às 23:18 o painel ainda mostrava 'programado' e a cota de 24 h só registrava 3 publicações (2 reels + Nivea). Não saiu no horário.",
   "publicado_em": "2026-11-28T23:27:09-03:00",
-  "observacao": "Programado para 19:00, saiu às 23:27 (4h27 de atraso, sem aviso). Pedido 4, item 6."
+  "observacao": "Programado para 19:00, saiu às 23:27 (4h27 de atraso, sem aviso). Pedido 4, item 6.",
+  "andar": "meio"
  },
  {
   "id": "2026-12-04-reel-quem-odeia-natal",
@@ -1233,7 +1261,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Notícia de 11/11: o revisor pediu que vá ao ar até 04/12. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12: descartado na revisão pelo ouro: fora do ouro (campanha da Coca-Cola; meio de funil de marketing) e depende de marca de terceiro.",
-  "objeto_gancho": "Gravar o gancho segurando uma Coca-Cola da edição de Natal (lata ou garrafa comprada no mercado), visível no quadro 0. Na tela, depois: print da matéria (Marcas pelo Mundo) com a fonte. Não usar trecho do filme da campanha (risco de bloqueio por direito autoral da marca)."
+  "objeto_gancho": "Gravar o gancho segurando uma Coca-Cola da edição de Natal (lata ou garrafa comprada no mercado), visível no quadro 0. Na tela, depois: print da matéria (Marcas pelo Mundo) com a fonte. Não usar trecho do filme da campanha (risco de bloqueio por direito autoral da marca).",
+  "andar": "topo"
  },
  {
   "id": "2026-12-06-reel-pergunta-pra-ia",
@@ -1277,7 +1306,8 @@
   "status": "em_espera",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado."
+  "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-07-reuniao-quem-faz",
@@ -1311,7 +1341,8 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia."
+  "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
+  "andar": "fundo"
  },
  {
   "id": "2026-11-29-story-uma-coisa-so",
@@ -1348,7 +1379,8 @@
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4041355031454689966",
   "obs": "Copy e arte enviadas como melhor versão após 3 rodadas (copy 8,46; arte 8,33). Depois da 3ª rodada de arte, corrigido o fragmento de hora cortado na tela 4, sem nova nota.",
   "publicado_em": "2026-11-29T18:18:12-03:00",
-  "observacao": "Aprovado para 17:30; saiu às 18:18 (48 min de atraso)."
+  "observacao": "Aprovado para 17:30; saiu às 18:18 (48 min de atraso).",
+  "andar": "meio"
  },
  {
   "id": "2026-12-01-reel-ele-pagou",
@@ -1395,7 +1427,8 @@
   "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12: descartado na revisão pelo ouro: não gravado; gancho preso à Black Friday, que passou."
+  "obs": " | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12: descartado na revisão pelo ouro: não gravado; gancho preso à Black Friday, que passou.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-03-reel-ultimo-a-saber",
@@ -1486,7 +1519,8 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota. | 03/12: capa com print real da matéria da Band (Pix lidera pagamentos, Banco Central) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 12h: capa com print da página oficial do Pix no Banco Central (logo do Pix), a pedido do Otávio. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia."
+  "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota. | 03/12: capa com print real da matéria da Band (Pix lidera pagamentos, Banco Central) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 12h: capa com print da página oficial do Pix no Banco Central (logo do Pix), a pedido do Otávio. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-01-teste-02-mandou-so-o-preco-no-direct",
@@ -1521,7 +1555,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-05-te-indicariam-pra-que",
@@ -1556,7 +1591,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-06-ja-foi-cliente-da-sua-empresa",
@@ -1590,7 +1626,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-08-pediu-desconto-e-voce-deu",
@@ -1625,7 +1662,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-10-nao-sabe-o-que-postar",
@@ -1660,7 +1698,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 2,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-03-orcamento-no-visualizado",
@@ -1695,7 +1734,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-09-foto-de-banco-no-perfil",
@@ -1730,7 +1770,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 4,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-01-sem-tempo-pra-gravar",
@@ -1765,7 +1806,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 5,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-07-sexta-18h-orcamento-sem-resposta",
@@ -1800,7 +1842,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 5,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-04-cliente-que-sumiu-ha-6-meses",
@@ -1835,7 +1878,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "versao": 7,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. Descartado em 30/11: o Otávio achou o lote raso; refeito com olheiro e o método do curso.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
@@ -1949,7 +1993,8 @@
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
@@ -2008,7 +2053,8 @@
    "quando": "01/12 11:00",
    "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
    "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2050,7 +2096,8 @@
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
@@ -2110,7 +2157,8 @@
    "quando": "01/12 10:19 (aprovado para sair na hora)",
    "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
    "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
@@ -2161,7 +2209,8 @@
      "rodada": 8
     }
    }
-  }
+  },
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2203,7 +2252,8 @@
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-08-nome-do-perfil-na-busca",
@@ -2245,11 +2295,12 @@
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
    }
-  ]
+  ],
+  "andar": "topo"
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
-  "data": "2026-12-03",
+  "data": "2026-12-06",
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -2316,6 +2367,11 @@
     "em": "2026-12-02T23:30-03:00",
     "por": "analise",
     "o_que": "andar, molde e fonte preenchidos para a medição do M4; peça e horário não mudaram"
+   },
+   {
+    "em": "2026-12-04",
+    "por": "criacao",
+    "nota": "03/12 · remarcado pela análise · não aprovado a tempo para 03/12 → 06/12 18h"
    }
   ]
  },
@@ -2354,7 +2410,8 @@
   "permalink": "https://www.instagram.com/stories/otaviohenriqve/4042106247398832363",
   "obs": "Melhor versão após 3 rodadas de copy (7,46 → 8,42 → 8,15) e 3 de arte (7,56 → 7,61 → 7,17; novidade do layout 4). 'Meu último reel' só vale se o reel das 10h sair.",
   "publicado_em": "2026-11-30T19:10:46-03:00",
-  "observacao": "Aprovado para 17:00; saiu às 19:10 (2h10 de atraso)."
+  "observacao": "Aprovado para 17:00; saiu às 19:10 (2h10 de atraso).",
+  "andar": "meio"
  },
  {
   "id": "2026-12-07-reel-vendedor-gerente",
@@ -2457,7 +2514,15 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h. | 03/12: capa trocada por print real da busca no Google (regra do Otávio: carrossel com imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
-  "observacao": "Aprovado no painel em 01/12 para 15:00."
+  "observacao": "Aprovado no painel em 01/12 para 15:00.",
+  "andar": "fundo",
+  "revisoes": [
+   {
+    "em": "2026-12-04",
+    "por": "criacao",
+    "nota": "capa v2 recortada: saiu o bloco 'Produtos Patrocinados' (frascos de marcas de terceiros) e o logo do Google do print; só a busca e a resposta ficaram. Versão segue 2, precisa de nova aprovação (a aprovada é a v1)"
+   }
+  ]
  },
  {
   "id": "2026-12-06-retrospectiva-do-cliente",
@@ -2492,7 +2557,8 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h. | 03/12: capa com print real da página oficial do Spotify Wrapped (newsroom.spotify.com) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
-  "observacao": "Aprovado no painel em 01/12 para 18:00."
+  "observacao": "Aprovado no painel em 01/12 para 18:00.",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-01-story-elogio-no-whatsapp",
@@ -2529,7 +2595,8 @@
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora. | 03/12 (análise): painel ainda \"atrasado/segurado\" 54 h depois; considerado perdido. Não reapresentar: o texto fala de um post de 01/12.",
   "observacao": "Aprovado no painel 01/12 10:21 para 17:00; servidor segurou (post das 10h ainda não estava como publicado no registro). Liberado pela análise de 01/12 ~23:30.",
-  "erro_publicacao": "Análise 02/12 23h25: painel ainda mostra 'atrasado' (segurado) 30 h depois do horário, com o post das 10h já como publicado no registro desde 01/12 ~23:30. Não saiu. Status mantido (peça aprovada pelo Otávio; só ele cancela)."
+  "erro_publicacao": "Análise 02/12 23h25: painel ainda mostra 'atrasado' (segurado) 30 h depois do horário, com o post das 10h já como publicado no registro desde 01/12 ~23:30. Não saiu. Status mantido (peça aprovada pelo Otávio; só ele cancela).",
+  "andar": "meio"
  },
  {
   "id": "2026-12-08-reel-farofa-que-voce-nao-fez",
@@ -2586,11 +2653,12 @@
   "status": "descartado",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente. | 02/12: descartado na revisão pelo ouro: fora do ouro (campanha da Yoki); vaga dada ao roteiro de presença que não vira venda."
+  "obs": "Melhor versão após 3 rodadas de copy (6,81 → 7,75 → 8,15; conversa 7,5 na 3ª). Depois da 3ª, sem nova nota: cortado para ~92 palavras e texto da tela alinhado ao gancho A. Mesmo formato (campanha de Natal) do reel da Coca de 04/12, argumento diferente. | 02/12: descartado na revisão pelo ouro: fora do ouro (campanha da Yoki); vaga dada ao roteiro de presença que não vira venda.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-02-story-logo-de-cabeca",
-  "data": "2026-12-03",
+  "data": null,
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -2613,7 +2681,7 @@
    "qualidade": 8.39
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "em_espera",
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Sem 'chama' de propósito: story que chama post fica segurado pelo servidor até a análise da noite atualizar o registro. Sem figurinha; 'me manda no direct' funciona por resposta ao story. Arte: melhor versão após 3 rodadas (8,39). | 03/12 (análise): 2ª data sem aprovação (02/12 e 03/12). Sai da fila do dia; fica como story de reserva, sem data, até o Otávio aprovar.",
@@ -2622,8 +2690,14 @@
     "em": "2026-12-02T23:30-03:00",
     "por": "analise",
     "o_que": "remarcado de 02/12 18h30 para 03/12 20h: não foi aprovado no dia e o texto não fala de tempo (decisoes.md de 02/12)"
+   },
+   {
+    "em": "2026-12-04",
+    "por": "criacao",
+    "nota": "fora da fila (decisoes.md 03/12): 2 datas sem aprovação; fica como reserva, sem data"
    }
-  ]
+  ],
+  "andar": "meio"
  },
  {
   "id": "2026-12-08-reajuste-sem-infelizmente",
@@ -2653,7 +2727,8 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia."
+  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
+  "andar": "fundo"
  },
  {
   "id": "2026-12-10-reel-cliente-fiel-paga-mais",
@@ -2707,7 +2782,8 @@
   "status": "em_espera",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor."
+  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor.",
+  "andar": "topo"
  },
  {
   "id": "2026-12-05-reel-menos-horas-equipe",
@@ -2995,5 +3071,36 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "1º reel do E7 (decisoes.md 02/12: 05/12 15h; o reel das 18h de 05/12 segue sem gravação). Potência herdada do carrossel. Melhor versão depois de 3 rodadas: copy 8,5 → 8,29 → 8,46; vídeo 6,3 → 7,41 → 7,0. Depois da 3ª nota, sem nova revisão, corrigidos: mensagem com erro de lógica ('garanto até 20/12' → 'confirmando até 20/12, você fica no valor de hoje'), item 3 do checklist, matriz de cor bt709, graves -5 dB e fade no fim, cartela mais lenta, balão fora da coluna de botões. Mesmo tema do carrossel de 08/12 (rascunho): o Otávio decide se o carrossel fica, muda de foco ou sai."
+ },
+ {
+  "id": "2026-12-05-story-recesso",
+  "data": "2026-12-05",
+  "horario": "20:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "andar": "meio",
+  "titulo": "Story: o cliente que chama no recesso",
+  "tema": "Recesso de fim de ano: o cliente que chama e não recebe nada acha que a empresa fechou e chama outro; ligar a mensagem de ausência programada do WhatsApp Business (caminho do menu) e um modelo com 3 partes: quando volta, o que fazer se for urgente e o que ele precisa",
+  "fonte": "https://zenvia.com/blog/mensagem-de-ausencia/ (caminho do menu e opções de programação; atualizado em 22/10/2026)",
+  "angulo": "medo de perder",
+  "metodo": "cena + perda + ação (PAS curto)",
+  "pensamento": "Vou fechar uns dias no fim do ano, depois eu respondo todo mundo.",
+  "gancho": "28/12, 15h. Um cliente te chama no WhatsApp. Recesso. O que ele recebe?",
+  "ganchos_reserva": [
+   "Vai fechar no fim do ano? O cliente que chama no recesso não espera janeiro.",
+   "Nada. Ele acha que você fechou e chama outro."
+  ],
+  "assinatura": "story: titulo-cena+conversa-cliente-2-baloes-sem-resposta-escuro | breadcrumb-mono+tela-de-ajuste-chave-lima-claro | balao-modelo-com-3-etiquetas-mono-fio+cta-print-escuro",
+  "notas": {
+   "potencia": 8.2,
+   "copy": 8.5,
+   "qualidade": 7.78
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px."
  }
 ]

@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-05-story-recesso",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 72,
+   "title": "28/12, 15h. Um cliente\nte chama no WhatsApp.\n||Recesso. O que ele recebe?",
+   "pics": [
+    {
+     "src": "gfx/chat.png",
+     "x": 40,
+     "y": 720,
+     "w": 1000,
+     "h": 700
+    }
+   ],
+   "foot": [
+    "Vendas & atendimento",
+    "2026 · OH/064"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 66,
+   "title": "Nada. Ele acha que você\nfechou e chama outro.\n||Antes do recesso, liga isso:",
+   "pics": [
+    {
+     "src": "gfx/ajuste.png",
+     "x": 40,
+     "y": 690,
+     "w": 1000,
+     "h": 800
+    }
+   ],
+   "foot": [
+    "Vendas & atendimento",
+    "2026 · OH/064"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 76,
+   "title": "Usa essa:",
+   "pics": [
+    {
+     "src": "gfx/modelo.png",
+     "x": 40,
+     "y": 620,
+     "w": 1000,
+     "h": 560
+    }
+   ],
+   "cta": "Tira print e liga a sua\n||antes de fechar.",
+   "ctaTop": 1110,
+   "ctaSize": 52,
+   "foot": [
+    "Vendas & atendimento",
+    "2026 · OH/064"
+   ],
+   "footTop": 1495
+  }
+ ]
+}

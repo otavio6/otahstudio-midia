@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>
+html,body{width:1000px;height:560px}
+.path{position:absolute;left:40px;top:6px;width:920px;font:400 22px 'DejaVu Sans Mono';letter-spacing:0;color:#8C8F94;text-transform:uppercase}
+.path b{font-weight:400;color:#F4F4F1}
+.b{position:absolute;left:310px;top:20px;width:650px;background:#F4F4F1;border-radius:30px;padding:30px 36px 20px;font:400 35px/1.36 Inter;color:#111214}
+.p{position:relative;padding:14px 0}
+.p+.p{border-top:1.5px dashed rgba(17,18,20,.14)}
+.p b{font-weight:600}
+.tm{font:400 22px Inter;color:#6B6E74;text-align:right;margin-top:4px}
+.lb{position:absolute;left:40px;width:250px;display:flex;align-items:center;gap:14px}
+.lb .n{font:400 24px 'DejaVu Sans Mono';color:#A0A0A0}
+.lb .t{font:400 24px/1.25 'DejaVu Sans Mono';letter-spacing:.04em;text-transform:uppercase;color:#C9CCD1}
+.lb.h .n,.lb.h .t{color:#D4FF3A}
+.ln{position:absolute;left:250px;height:1.5px;width:110px;background:rgba(255,255,255,.28)}
+.lb.h+.ln{background:#D4FF3A}
+</style></head><body>
+<div class="b"><div class="p" id="p1">Oi! Tô de recesso, volto dia <b>05/01</b>.</div><div class="p" id="p2">Se for urgente, escreve <b>URGENTE</b> que eu vejo 1x por dia.</div><div class="p" id="p3">Se não for, me conta o que precisa que eu respondo na volta.</div><div class="tm">✓✓</div></div>
+<div class="lb" id="l1"><span class="n">01</span><span class="t">Quando<br>você volta</span></div><div class="ln" id="n1"></div>
+<div class="lb" id="l2"><span class="n">02</span><span class="t">Urgente</span></div><div class="ln" id="n2"></div>
+<div class="lb h" id="l3"><span class="n">03</span><span class="t">O que ele<br>precisa</span></div><div class="ln" id="n3"></div>
+<script>
+for(const i of [1,2,3]){const p=document.getElementById('p'+i).getBoundingClientRect();const c=p.top+p.height/2;
+const l=document.getElementById('l'+i);l.style.top=(c-l.offsetHeight/2)+'px';const n=document.getElementById('n'+i);n.style.top=c+'px';
+const t=l.querySelector('.t').getBoundingClientRect();n.style.left=(t.right+16)+'px';n.style.width=(310-t.right-16)+'px';}
+</script></body></html>

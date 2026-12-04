@@ -1,0 +1,6 @@
+{
+ "potencia": {"nota": 8.2, "revisor": "subagente A2 (5 ideias; só esta passou)"},
+ "copy": {"rodadas": [8.0, 8.25, 8.04, 8.5], "final": 8.5, "aprovada": false, "motivo": "clareza 7 e impacto de mercado 7,5 (mínimo 8 por critério)", "revisor": "subagentes A5 independentes (1 por rodada)"},
+ "qualidade": {"rodadas": [7.11, 7.89, 7.78], "final": 7.78, "aprovada": false, "revisor": "subagentes A7 independentes (1 por rodada)"},
+ "obs": "Melhor versão depois de 3 rodadas de arte. A 4ª nota de copy é só o registro da versão final (sem reescrita depois dela). Ajuste sem nota depois da última revisão de arte: ponta do balão removida e balão alinhado à margem."
+}
