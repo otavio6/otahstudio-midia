@@ -55,6 +55,15 @@ Regras do mix: 1 reel por dia (2 só com material, 4 h entre eles); story 1 por 
 - Conferir por que o Roteirista disparou em 03/12 08h13 e não deixou rastro (sem status no `list_triggers`, sem commit, sem `revisoes[]`). 2º dia sem rastro.
 - Conferir o que o agendador fez às 15h com o carrossel de 04/12 (aprovação v1, arquivos v2) e registrar.
 
+## Correção do Guardião (04/12, 04h50)
+Motivo: o Roteirista **nunca deixou rastro** desde que existe (nenhum commit dele nos últimos 400 commits; `list_triggers` sem registro de execução em 30/11 e 03/12). As ordens mecânicas de 02 e 03/12 ficaram paradas, então o Guardião fez as que são só arrumação de registro (peças não aprovadas):
+- 4 Reels de Teste vencidos de 01/12 (teste-04, 08, 09, 10): `roteiro` → `em_espera` (bloqueados até 200).
+- "Perfil reprova em 10 segundos": 02/12 → **11/12 18h**. "Paciente não sabe": 05/12 → **12/12 18h**.
+- "Vendedor-gerente" (08/12): `molde` vazio → **M6**.
+- Cada uma com linha em `revisoes[]` (por: guardiao).
+**Continua com o Roteirista (se rodar hoje às 08h13):** itens 3 a 7 da lista acima (revisoes[] em todos os pendentes, 3 roteiros de reserva do E8, roteiro do M5, chamada alternada do E3). **10/12 está sem reel** (só "cliente fiel paga mais", em espera): o roteirista preenche.
+**Criação (04/12):** o Teste 02 continua com data 03/12 no registro; a remarcação para 06/12 18h (item 2 da Criação) segue com ela.
+
 ## Moldes
 - **Liberados até 06/12:** **M4** (Teste 07 em 04/12, Teste 02 em 06/12). Medir em 48 h contra as medianas novas: alcance 55, pulo 66,3%, tempo médio 9,6 s, assistido 19,1%.
 - **Liberados de 07 a 13/12 (no máximo 2):** **M6** (vendedor-gerente, 08/12) e **M5**.

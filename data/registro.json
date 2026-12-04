@@ -293,7 +293,7 @@
  },
  {
   "id": "2026-11-25-reel-perfil-10-segundos",
-  "data": "2026-12-02",
+  "data": "2026-12-11",
   "horario": "18:00",
   "formato": "reel",
   "tema": "Seguidor · clareza da bio (marca)",
@@ -324,7 +324,14 @@
   "permalink": null,
   "fonte": null,
   "versao": 4,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas; revisor independente deu 8."
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas; revisor independente deu 8.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "data 02/12 (vencida) → 11/12 18h · ordem da análise de 03/12; roteirista sem rastro. Peça não aprovada."
+   }
+  ]
  },
  {
   "id": "2026-11-26-preco-explicacao",
@@ -360,7 +367,7 @@
  },
  {
   "id": "2026-11-26-reel-paciente-nao-sabe",
-  "data": "2026-12-05",
+  "data": "2026-12-12",
   "horario": "18:00",
   "formato": "reel",
   "tema": "Seguidor · Trial Reel",
@@ -393,7 +400,14 @@
   "permalink": null,
   "fonte": null,
   "versao": 4,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas."
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "data 05/12 → 12/12 18h · ordem da análise de 03/12 (05/12 já tem o E7 às 15h e outro roteiro às 18h, nada gravado); roteirista sem rastro. Peça não aprovada."
+   }
+  ]
  },
  {
   "id": "2026-11-27-copiar-concorrente",
@@ -1923,12 +1937,19 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 1,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   }
+  ]
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
@@ -2017,12 +2038,19 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 1,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   }
+  ]
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
@@ -2163,12 +2191,19 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 1,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   }
+  ]
  },
  {
   "id": "2026-12-01-teste-08-nome-do-perfil-na-busca",
@@ -2198,12 +2233,19 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 1,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato."
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   }
+  ]
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
@@ -2372,7 +2414,15 @@
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12 rodada 3 (régua do ouro): 5; D1 a D4 aplicados (pequeno negócio, base certa do estudo, quem ajuda o colega, princípio) — o revisor escreveu que assim vai a 8.",
   "ouro": "6. Treinar quem atende e vende (lista 2: H)",
-  "andar": "topo"
+  "andar": "topo",
+  "molde": "M6",
+  "revisoes": [
+   {
+    "em": "2026-12-04T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "campo molde vazio → M6 (já estava em edicao.molde) · ordem da análise de 03/12, para a medição do molde."
+   }
+  ]
  },
  {
   "id": "2026-12-04-nome-do-servico",
