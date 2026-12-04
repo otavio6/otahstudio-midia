@@ -547,10 +547,28 @@
       "id": "criacao-2026-12-04T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-04T06:51:07-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-04T07:10:24-03:00",
+      "resumo": "Story de 05/12 20h (recesso, meio; copy 8,50 e arte 7,78 depois de 3 rodadas, abaixo do mínimo) enviado como melhor versão; mensagem abriu com o bloco de aprovação do E9 (Teste 07 hoje 18h, E7 05/12 15h, Teste 02 remarcado para 06/12 18h, story de hoje 20h, capas v2 de 04 a 07/12); capa v2 de 04/12 recortada sem 'Produtos Patrocinados' nem logo do Google; nenhuma peça de feed nova (congelado até 13/12); proposta do perfil reenviada; 'andar' preenchido em 59 itens do registro; 0 comentários, 0 leads, 0 ideias novas, nenhum refazer válido; add_repo não disponível (usado o clone da sessão); esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 5,
+        "aprovadas_potencia": 1,
+        "pecas": 0,
+        "stories": 1,
+        "reels": 0,
+        "rascunhos": 1,
+        "rodadas_copy": 4,
+        "rodadas_arte": 3,
+        "aprovadas_revisores": 0,
+        "pedidos_aprovacao_em_bloco": 5,
+        "capas_corrigidas": 1,
+        "andar_preenchido": 59,
+        "refazer_pendentes": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_novas": 0,
+        "proposta_perfil": 1
+      }
     }
   ]
 }
