@@ -525,10 +525,23 @@
       "id": "analise-2026-12-03T23:21",
       "tarefa": "analise",
       "inicio": "2026-12-03T23:21:15-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-03T23:29:34-03:00",
+      "resumo": "3º dia sem reel e sem story: só o carrossel da atendente saiu (10h, 10 de alcance em 14 h); 137 seguidores (+1 no dia, 0 na semana, faltam 63); gargalo é a aprovação dos reels (feed aprovado com 94,6 h de antecedência, reel com 5,1 h; 3 reels prontos sem decisão desde 02–03/12), daí o E9 e o Teste 02 remarcado para 06/12; carrosséis de 04 a 07/12 aprovados na v1 com capa v2 pedindo nova aprovação; roteirista sem rastro pelo 2º dia; sem leads e 0 comentários. Lista de seguidores não comparada: repositório otahstudio-brutos não liberado para esta tarefa.",
+      "etapas": {
+        "posts_medidos": 16,
+        "stories_medidos": 8,
+        "seguidores": 137,
+        "publicados_conferidos": 1,
+        "nao_saiu": 1,
+        "sem_aprovacao": 2,
+        "versao_divergente": 4,
+        "leads": 0,
+        "comentarios_pendentes": 0,
+        "experimentos_abertos": 1,
+        "moldes_mudaram": 0,
+        "fonte": "conector Instagram OTAHSTUDIO + Metricool (reserva)"
+      }
     }
   ]
 }

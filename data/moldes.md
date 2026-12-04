@@ -2,6 +2,8 @@
 
 Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
 
+**Análise 03/12:** nenhum reel com molde foi ao ar (Teste 02 e Teste 07, M4, prontos no painel e sem decisão do Otávio; o de 03/12 18h não saiu). Nenhum molde venceu ou caiu. Medianas novas para comparar (6 reels da conta, leitura de 03/12): alcance 55 (5 da esteira), pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%, compartilhamentos e salvamentos 0 por 1.000.
+
 **Olheiro 03/12:** nenhum reel com molde no ar há mais de 48 h (Testes 02 e 07, M4, em rascunho): nada a validar. Molde novo: M8.
 
 **Situação em 02/12 (análise):** nenhum reel com molde foi ao ar até hoje; nenhum molde venceu ou caiu. Os 5 reels da esteira são controle (pré-sistema). Mediana dos nossos reels para comparar: alcance 53, pulo 67,9%, tempo médio 9,5 s, % assistido 18,2%, compartilhamentos e salvamentos 0 por 1.000 (alcance de quem não segue: a API não entrega).

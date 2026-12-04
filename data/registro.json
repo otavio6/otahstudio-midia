@@ -875,9 +875,9 @@
   },
   "obs": "Copy reprovou nas 3 rodadas (8,50 → 8,29 → 8,25); versão final com as trocas pedidas, sem nota nova. Serve a qualquer negócio.",
   "metricool": null,
-  "status": "agendado",
-  "instagram_media_id": null,
-  "permalink": null
+  "status": "publicado",
+  "instagram_media_id": "18159697885532461",
+  "permalink": "https://www.instagram.com/p/DgfMGA9FINq/"
  },
  {
   "id": "2026-11-26-story-achou-caro",
@@ -2477,7 +2477,7 @@
   "chama": "2026-12-01-avaliacao-paciente",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora. | 03/12 (análise): painel ainda \"atrasado/segurado\" 54 h depois; considerado perdido. Não reapresentar: o texto fala de um post de 01/12.",
   "observacao": "Aprovado no painel 01/12 10:21 para 17:00; servidor segurou (post das 10h ainda não estava como publicado no registro). Liberado pela análise de 01/12 ~23:30.",
   "erro_publicacao": "Análise 02/12 23h25: painel ainda mostra 'atrasado' (segurado) 30 h depois do horário, com o post das 10h já como publicado no registro desde 01/12 ~23:30. Não saiu. Status mantido (peça aprovada pelo Otávio; só ele cancela)."
  },
@@ -2566,7 +2566,7 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Sem 'chama' de propósito: story que chama post fica segurado pelo servidor até a análise da noite atualizar o registro. Sem figurinha; 'me manda no direct' funciona por resposta ao story. Arte: melhor versão após 3 rodadas (8,39).",
+  "obs": "Sem 'chama' de propósito: story que chama post fica segurado pelo servidor até a análise da noite atualizar o registro. Sem figurinha; 'me manda no direct' funciona por resposta ao story. Arte: melhor versão após 3 rodadas (8,39). | 03/12 (análise): 2ª data sem aprovação (02/12 e 03/12). Sai da fila do dia; fica como story de reserva, sem data, até o Otávio aprovar.",
   "revisoes": [
    {
     "em": "2026-12-02T23:30-03:00",

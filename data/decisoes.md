@@ -2,65 +2,78 @@
 
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.
 
-**Atualizado em 02/12/2026 23h30 pela análise** (base: `data/performance/2026-12-02.json`, `data/aprendizados.md` de hoje, painel e auditoria do Guardião de 02/12). Vale para quinta, 03/12, e segue valendo até a próxima análise.
+**Atualizado em 03/12/2026 23h50 pela análise** (base: `data/performance/2026-12-03.json`, `data/aprendizados.md` de hoje, painel às 23h21 e auditoria do Guardião de 03/12). Vale para sexta, 04/12, e segue valendo até a próxima análise.
 
 ## Meta e placar
-- Meta 1: **200 seguidores** (libera Reels de Teste). Hoje: **136** (−1 no dia, 0 na semana, +2 desde 13/11). Faltam **64**.
-- 01 e 02/12: sem reel e sem story, alcance 26 e 12, −1 seguidor em cada dia. A estratégia atual não traz seguidor (Guardião, 02/12) e o motivo segue o mesmo: **o reel não sai**.
-- O que já se sabe (dados de hoje): reel novo faz a conta alcançar 2,3× mais (60,3 contra 25,7, em 10 dias); reel alcança 3,9× o feed (53,8 contra 13,8); reel à tarde, 1,9× o das 10h (66,0 contra 35,5, n=5).
+- Meta 1: **200 seguidores** (libera Reels de Teste). Hoje: **137** (+1 no dia, 0 na semana, +3 desde 13/11). Faltam **63**.
+- 01, 02 e 03/12: **3 dias seguidos sem reel e sem story**. Alcance 26, 13 e 17. Dias com reel novo: média 60,2; dias sem: 24,6 (**2,4×**, 11 dias).
+- **O gargalo mudou de lugar: não é produção, é decisão.** Há 3 reels prontos no painel sem decisão do Otávio (Teste 02 v6 e Teste 07 v5 desde 02/12; E7 do reajuste desde 03/12). A aprovação do feed vem com mediana de **94,6 h** de antecedência (14 de 14 saíram no horário); a do reel, com **5,1 h**. Última decisão do Otávio no painel: 01/12 13h44. Resposta do sistema: **E9** (abaixo).
+- Hoje, com 1 carrossel só, houve **14 visitas ao perfil** com alcance 17, e os 16 posts da grade subiram de 0 a 3 cada: quem chega olha o perfil. O checklist do perfil (fim deste arquivo) passa a ser prioridade.
 
-## Mix de amanhã (quinta, 03/12) e dos próximos dias
-| Formato | Quantos | Horário | Andar | Peça | Por quê (dado) |
-|---|---|---|---|---|---|
-| Reel | 1 por dia (2 só se houver material, 4 h entre eles) | **18h** (14h para o 2º) | topo | 03/12: **Teste 02 "vou pensar" v6** (M4); 04/12: **Teste 07 "termina com uma data" v5** (M4). Os dois estão no painel, com nota 8 do revisor, **esperando o Otávio** | dias com reel 60,3 de alcance contra 25,7 sem; reel da tarde 66,0 contra 35,5 das 10h |
-| Carrossel ou estático | só os já aprovados (03, 04, 05, 06 e 07/12) | como aprovado | fundo (case, método, prova, sem oferta) | 03/12 10h: atendente | 9 peças, alcance 9 a 18, 0 seguidores. A de hoje fez 9 em 13 h, a pior largada da esteira |
-| Story | 1 por dia | **20h** | meio | 03/12: reapresentar o **story da logo de cabeça** (não foi aprovado hoje; o texto não fala de tempo) | 0 stories em 01 e 02/12; o meio do funil está parado |
+## Mix de amanhã (sexta, 04/12) e dos próximos dias
+| Data | Formato | Horário | Andar | Peça | Situação | Por quê (dado) |
+|---|---|---|---|---|---|---|
+| 04/12 | Reel | **18h** | topo | **Teste 07 "termina com uma data" v5** (M4) | pronto, **sem aprovação** | reel da tarde 68,0 contra 38,5 das 10h (n=5) |
+| 04/12 | Carrossel | 15h | fundo | nome do serviço | aprovado na **v1**; capa nova (v2) de 03/12 **precisa de nova aprovação** | — |
+| 04/12 | Story | **20h** | meio | últimos 10 clientes | pronto, sem aprovação | 0 stories de 01 a 03/12 |
+| 05/12 | Reel | **15h** | topo | **E7 do reajuste** (carrossel → reel) | pronto, sem aprovação | 1ª medida do E7 |
+| 05/12 | Carrossel | 10h | fundo | Pix depois do sim | aprovado v1, capa v2 precisa de nova aprovação | — |
+| 06/12 | Reel | **18h** | topo | **Teste 02 "vou pensar" v6** (M4), remarcado de 03/12 (não aprovado a tempo) | pronto, sem aprovação | material pronto vale mais que roteiro não gravado |
+| 06/12 | Carrossel | 18h | fundo | retrospectiva do cliente | aprovado v1, capa v2 precisa de nova aprovação | — |
+| 07/12 | Carrossel | 10h | fundo | reunião, quem faz | aprovado v1, capa v2 precisa de nova aprovação | — |
+| 07/12 em diante | Reel | 18h (14h para o 2º) | topo | só roteiros, **nenhum gravado** | — | — |
+
+Regras do mix: 1 reel por dia (2 só com material, 4 h entre eles); story 1 por dia às 20h, sem `chama`; feed só o que já está aprovado, nenhuma peça nova até 13/12 (fora o reajuste de 08/12), porque 10 peças de feed fizeram 10 a 20 de alcance e 0 seguidores.
 
 ## Ordens por etapa
 
-**Criação**
-1. **Story sem `chama`** até o servidor soltar story dependente de post: o do elogio (01/12) está segurado há 30 h, mesmo com o post de 01/12 marcado como publicado no registro desde 01/12 ~23h30.
-2. **Story com 1 dia de antecedência:** a criação entrega o story de **amanhã**, não o de hoje (hoje o story do dia ficou sem aprovação e não saiu). O de 03/12 é o da logo, remarcado para 20h.
-3. **Nenhuma peça de feed nova até 13/12**, fora o reajuste de 08/12 (Guardião, 02/12: 7 peças de feed aprovadas na semana de 30/11 a 06/12, contra o limite de 3).
-4. **E7 (reel feito de carrossel):** montar o 1º a partir do **carrossel do reajuste** (rascunho, 08/12), de 7 a 15 s, e pôr no painel para **05/12 15h**. Se o Otávio gravar o reel de 05/12, o E7 vai para o primeiro dia sem reel. Por quê: o feed tem mediana 15 de alcance; o reel da esteira, 53.
+**Criação (04/12)**
+1. **A mensagem do dia abre com um bloco só de aprovação (E9),** antes das peças novas, nesta ordem, com prévia e uma linha cada: Teste 07 (hoje 18h), E7 do reajuste (05/12 15h), Teste 02 (06/12 18h), story dos últimos 10 clientes (hoje 20h) e as **capas v2 dos carrosséis de 04, 05, 06 e 07/12** ("aprova a capa nova ou mantém a antiga?"). Dado na abertura, 1 linha: "3 dias sem reel; dia com reel 60 de alcance, sem reel 25". Pergunta de fecho do bloco: "aprova, muda ou descarta?".
+2. **Atualize no registro a data do Teste 02 para 06/12 18h**, com a linha em `revisoes[]` "03/12 · remarcado pela análise · não aprovado a tempo para 03/12" (peça não aprovada: o sistema pode mover).
+3. **Story com 1 dia de antecedência:** entregar o story de **05/12** (20h), sem `chama` e sem texto de tempo. O story da logo de cabeça (2 datas sem aprovação) sai da fila do dia e fica como reserva, sem data.
+4. **Nenhuma peça de feed nova até 13/12**, fora o reajuste de 08/12.
+5. **Perfil:** reenviar a proposta de `posts/perfil-proposta/PROPOSTA.md` (nome, bio TAC, fixados, capas de destaque) no fim da mensagem, com o dado de hoje: 14 visitas ao perfil num dia de alcance 17.
+6. Nenhuma peça de reel nova vai ao painel com menos de **72 h** do horário (E9). Exceção: reel da reserva (E8) num dia que já ficou sem reel.
 
-**Roteirista**
-1. **Reagendar** o roteiro vencido "perfil reprova em 10 segundos" (era 02/12, não gravado) para **11/12 18h**, com o motivo em `revisoes[]`.
-2. **05/12 tem 2 reels às 18h** ("menos horas da equipe" e "cliente não sabe se você é bom"), e nenhum está gravado: passar o segundo para **12/12 18h**.
-3. "Pergunta pra IA" (06/12, em espera): se voltar, sai às **14h**, não às 10h (06/12 já tem reel às 18h).
-4. **Todo roteiro pendente** (05 a 13/12) ganha `andar`, `molde`, `fonte`, `historia` e uma linha em `revisoes[]`. Hoje **nenhum** tem `revisoes[]` e 3 dos 9 estão sem `andar` ("cliente não sabe se você é bom", "pergunta pra IA" e "cliente fiel paga mais").
-5. **E8:** separar **3 roteiros de reserva** (15 a 25 s, falados para a câmera, assunto atemporal de topo) e pedir ao Otávio uma gravação de cerca de 15 min. Por quê: de 26/11 a 02/12, 4 de 7 dias ficaram sem reel.
-6. **3º teste da afirmação contraintuitiva de preço** (fevereiro 63 e concorrente 82, média 1,8× os outros): o roteiro "o cliente mais fiel paga mais caro" (10/12, em espera) é o candidato. Pedir a gravação dele antes dos outros de 10/12 em diante.
+**Roteirista (04/12)** — as ordens de 03/12 **não foram cumpridas** (a tarefa disparou às 08h13 de 03/12 e não deixou commit nem `revisoes[]`). Ficam repetidas:
+1. **Vencidos:** "perfil reprova em 10 segundos" (era 02/12) → **11/12 18h**; os Reels de Teste ainda em "roteiro" com data de 01/12 (teste-04 escada do post, teste-08 nome do perfil, teste-09 link do WhatsApp, teste-10 posta quando sobra tempo) → `em_espera` com "bloqueado até 200 seguidores (erro 2207081)" em `revisoes[]`. Não contam como reel do dia.
+2. **05/12 tem 2 roteiros às 18h e nenhum gravado** ("menos horas da equipe" e "paciente não sabe"): o reel de 05/12 passa a ser o E7 das 15h. "Menos horas da equipe" só sai em 05/12 18h se for gravado até 05/12 12h; senão vai para o 1º dia livre. "Paciente não sabe" → **12/12 18h**.
+3. **06/12:** o reel das 18h é o Teste 02 (pronto). "O último a saber" vai para o 1º dia livre; "pergunta pra IA" segue em espera (se voltar, 14h).
+4. **Todo roteiro pendente (05 a 13/12)** ganha `andar`, `molde`, `fonte`, `historia` e 1 linha em `revisoes[]`. Hoje nenhum tem `revisoes[]`; "vendedor-gerente" (08/12) está com `molde` vazio no registro, embora seja o reel do M6: preencher **M6**.
+5. **E8:** separar **3 roteiros de reserva** (15 a 25 s, falados para a câmera, topo atemporal) e pedir ao Otávio **1 gravação de ~15 min**, junto com o **"cliente fiel paga mais"** (10/12, em espera), que é o 3º teste da afirmação contraintuitiva de preço (fevereiro 65 e concorrente 84, média 74,5, 1,7× os outros reels).
+6. **M5** (liberado para 07–13/12) não tem roteiro: escrever 1 ou registrar em `revisoes[]` por que fica para depois.
 7. Chamada final dos reels de topo: alternar seguir com motivo e comentar (E3).
 
 **Edição**
 - A ideia completa fica: corta erro, repetição e respiro, nunca a explicação (Otávio, 01/12). `checar.py` antes do revisor.
-- Reserva do E8: os 3 reels prontos no painel com "reserva" no título.
+- Reserva do E8: os 3 reels prontos no painel com "reserva" no título, assim que gravados.
 
 **Olheiro**
-- Priorizar estouros com estrutura curta (15 a 25 s) que caibam na reserva do E8, e alimentar M5 e M6, os moldes da semana de 07/12.
+- Priorizar estouros curtos (15 a 25 s) que caibam na reserva do E8 e alimentar M5 e M6, os moldes da semana de 07/12.
 
-**Correção do Guardião (03/12, 04h50)** — motivo: o painel às 04h45 mostra o Teste 02 v6 e o Teste 07 v5 **sem aprovação** (a última decisão dos dois ainda é o "refazer" de 01/12); sem isso, 03/12 é o 3º dia seguido sem reel.
-- **Criação (hoje):** a mensagem do dia ao Otávio **abre** com o pedido de aprovação do reel de hoje 18h (Teste 02 v6) e do de amanhã 18h (Teste 07 v5), com o dado: dias com reel 60,3 de alcance contra 25,7 sem, e −1 seguidor em cada um dos 2 dias sem reel. Só depois vêm as peças do dia.
-- **Roteirista (hoje):** os roteiros de Reel de Teste que seguem com status "roteiro" e data vencida de 01/12 (teste-04 escada do post, teste-08 nome do perfil, teste-09 link do WhatsApp, teste-10 posta quando sobra tempo) vão para "em_espera" com a linha em `revisoes[]` "bloqueado até 200 seguidores (erro 2207081)"; não contam como reel do dia. E o **M5** está liberado para 07–13/12 e não tem nenhum roteiro no registro: escolher 1 roteiro da semana para ele ou registrar em `revisoes[]` por que fica para depois.
+**Para o Guardião (04/12, 04h37)**
+- Conferir por que o Roteirista disparou em 03/12 08h13 e não deixou rastro (sem status no `list_triggers`, sem commit, sem `revisoes[]`). 2º dia sem rastro.
+- Conferir o que o agendador fez às 15h com o carrossel de 04/12 (aprovação v1, arquivos v2) e registrar.
 
 ## Moldes
-- **Liberados nesta semana (até 06/12):** **M4** (Testes 02 e 07, 03 e 04/12). Medir em 48 h contra a mediana dos nossos reels: alcance 53, pulo 67,9%, tempo médio 9,5 s, assistido 18,2%.
-- **Liberados na semana de 07 a 13/12 (no máximo 2):** **M6** (vendedor-gerente, 08/12) e **M5** (frase de preço + o que você faz sem perceber + regra).
-- **Na fila, sem uso por enquanto:** M1, M2, M3 e o "post do X". **M7** só com fato real da semana do Otávio.
-- **Proibidos:** Reel de Teste (a Meta recusa abaixo de 200: erro 2207081); pergunta escrita no quadro 0 (descartada no banco de ganchos); isca e "comenta PALAVRA" (E4, sem o ok do Otávio). **Evitar** abrir reel com comando ("pega a lista…"): 1 reel, o pior da conta (24 de alcance, 75,9% de pulo). Ainda não é regra, porque saiu às 10h.
-- Nenhum molde venceu ou caiu: nenhum reel com molde foi ao ar até hoje.
+- **Liberados até 06/12:** **M4** (Teste 07 em 04/12, Teste 02 em 06/12). Medir em 48 h contra as medianas novas: alcance 55, pulo 66,3%, tempo médio 9,6 s, assistido 19,1%.
+- **Liberados de 07 a 13/12 (no máximo 2):** **M6** (vendedor-gerente, 08/12) e **M5**.
+- **Na fila:** M1, M2, M3, M8 (olheiro, 03/12) e o "post do X". **M7** só com fato real da semana do Otávio. O M8 entra na semana de 14/12 se o M4 tiver medida até lá.
+- **Proibidos:** Reel de Teste (a Meta recusa abaixo de 200: erro 2207081); pergunta escrita no quadro 0; isca e "comenta PALAVRA" (E4, sem o ok do Otávio). **Evitar** abrir reel com comando: 1 reel, o pior da conta (27 de alcance, 76,7% de pulo); ainda não é regra (saiu às 10h).
+- Nenhum molde venceu ou caiu: nenhum reel com molde foi ao ar.
 
 ## Experimentos ativos (detalhe em `data/experimentos.md`)
-- **E3** (chamada de seguir com motivo × comentar): 0 de 6 medidos.
-- **E5** (reel 18h × 10h): os reels de 03 e 04/12 às 18h são as próximas medidas.
-- **E7** (reel feito de carrossel): 0 de 3. O 1º é o do reajuste, para 05/12.
-- **E8 (novo, proposto):** reserva de 3 reels curtos. Depende de o Otávio gravar.
-- Esperando o Otávio: **E1** (recado à rede, prazo 09/12), **E2** (collab), **E4** (isca). Bloqueado: **E6** (Reels de Teste, 136/200).
+- **E9 (novo, aberto hoje pela análise):** reel no painel com 72 h de antecedência e pedido de aprovação em bloco com o feed. Medida: antecedência da aprovação dos reels (base 5,1 h) e dias sem reel por falta de decisão (base 3 de 3). Prazo 17/12.
+- **E3** (seguir com motivo × comentar): 0 de 6 medidos.
+- **E5** (reel da tarde × 10h): base 68,0 × 38,5; próximas medidas nos reels de 04, 05 e 06/12.
+- **E7** (reel feito de carrossel): 0 de 3; o 1º está pronto para 05/12 15h. Critério: passar de 30 (2× a mediana do feed, 15).
+- **E8** (reserva de 3 reels): roteiros não separados; depende de o Otávio gravar.
+- Esperando o Otávio: **E1** (recado à rede, prazo 09/12), **E2** (collab), **E4** (isca). Bloqueado: **E6** (Reels de Teste, 137/200).
 
 ## Perfil (checklist do curso, ainda não aplicado)
-- Bio no método TAC (transformação, autoridade, chamada), nome com segmento, 2 fixados (apresentação + o reel mais forte, o de 06/11, com 201 de alcance), destaques Quem sou · Resultados · Como funciona. "Seguindo" em 296 (dentro do limite de 400). A criação monta as propostas; o Otávio aplica no app.
+- Proposta pronta em `posts/perfil-proposta/PROPOSTA.md` (criação, 03/12): bio no método TAC, nome com segmento, 2 fixados (apresentação + o reel mais forte, o de 06/11, 201 de alcance), destaques Quem sou · Resultados · Como funciona. "Seguindo" em 296 (limite 400). O Otávio aplica no app. Motivo para agora: 14 visitas ao perfil em 03/12, com alcance 17.
 
 ## O que falta medir (dado que não temos)
 - Alcance de quem não segue e seguidores por reel: a API do conector não entrega.
+- Directs sem palavra-chave: o painel não conta.
 - Quem entrou e quem saiu: o repositório privado `otahstudio-brutos` não está liberado para a tarefa da análise.
