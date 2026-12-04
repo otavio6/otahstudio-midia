@@ -6,6 +6,7 @@ Ideia do Otávio (02/12): fazer duas listas. O que aparece nas duas é o assunto
 
 **Como o sistema usa:**
 - O roteirista tira pelo menos 3 de cada 5 assuntos da tabela "Ouro" e declara a linha no roteiro (`ouro`).
+- **IA tem peso maior (pedido do Otávio, 04/12):** pelo menos 2 de cada 5 reels são da linha 2 (IA trabalhando de verdade num negócio pequeno), e a IA pode aparecer como exemplo dentro das outras linhas. Sempre prática e com bastidor real (o time de agentes dele), deságua em riqueza e em tempo de volta, nunca em promessa de ficar rico com IA. O que é estratégia não lançada (ex.: produto novo com IA para outras agências) só entra com autorização dele.
 - A análise noturna compara alcance e seguidores por linha.
 - A lista 1 só muda com o Otávio.
 - A lista 2 o estrategista revisa uma vez por mês, com pesquisa nova (Sebrae, Serasa, Locomotiva, IBGE e afins).
