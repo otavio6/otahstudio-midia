@@ -6,6 +6,16 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 
 ---
 
+## Para onde a narrativa deságua (regra do Otávio, 04/12)
+
+Todo roteiro termina num dos três desejos que movem compra (Russell Brunson: saúde, riqueza, relacionamentos). Antes de escrever, o roteirista declara o campo `desejo` no registro e o fecho do roteiro tem que entregar esse desejo de forma concreta.
+
+- **Riqueza (principal, o mercado do Otávio):** mais cliente, mais venda, preço que se sustenta, negócio que não depende de uma pessoa só.
+- **Saúde (ponte):** menos sobrecarga, sair do trabalho mais cedo, a cabeça que para de rodar à noite. Base: 46% dos donos citam sobrecarga e 52% tiveram a saúde afetada pela rotina (`data/ouro.md`, linha D).
+- **Relacionamentos (ponte):** tempo com a família, casar e estar presente, não ser o único que segura tudo. Base: 62% querem mais tempo com a família (`data/ouro.md`, linha D).
+
+A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o caminho; o desejo é onde chega. Exemplo: "o cliente que some depois do preço" (assunto) → "venda que não depende de você correr atrás à noite" (riqueza + saúde). Roteiro que termina só na técnica, sem dizer o que muda na vida ou no bolso de quem assiste, volta para reescrever. Meta de mistura: todos tocam riqueza; pelo menos 1 em cada 3 cruza com saúde ou relacionamento.
+
 ## Degrau 1 · Reel todo dia
 
 - **No mínimo 1 reel por dia, todos os dias.** Quando houver material, 2 por dia, com pelo menos 4 h entre os posts. Exemplo: 10h e 18h, ou 10h e 14h.
