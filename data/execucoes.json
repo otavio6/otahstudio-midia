@@ -520,6 +520,15 @@
         "ideias_novas": 0,
         "proposta_perfil": 1
       }
+    },
+    {
+      "id": "analise-2026-12-03T23:21",
+      "tarefa": "analise",
+      "inicio": "2026-12-03T23:21:15-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
