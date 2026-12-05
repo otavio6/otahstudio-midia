@@ -60,6 +60,16 @@ Regras do mix: 1 reel por dia (2 só com material, 4 h entre eles), sempre à ta
 - **Estrategista:** disparou em 04/12 18h07 e não deixou rastro (sem status no `list_triggers`, sem commit). O placar da semana saiu pela análise.
 - Conferir às 10h05 se o carrossel do Pix saiu ou falhou e registrar.
 
+## Correção do Guardião (05/12, 05h) · vale para a Criação de hoje
+Dado: de 08/12 em diante nenhum reel está gravado (sem bruto novo no painel desde 30/11), e havia **3 vídeos já editados parados** só porque foram feitos como Reel de Teste (a Meta recusa o modo Teste abaixo de 200; como reel normal eles podem sair). Dois deles o Otávio já tinha aprovado como conteúdo (Teste 03 na v2 em 30/11, Teste 01 na v2 em 01/12).
+1. **Reserva do E8 montada com o que já existe** (registro, trial false, versão +1, precisa de ok novo):
+   - **08/12 18h · Teste 03 "venda parada no WhatsApp"** (legenda dele: "Comenta aí!!"), reserva do vendedor-gerente;
+   - **09/12 18h · Teste 01 "cada post de um jeito"**, reserva da equipe de IA;
+   - **10/12 18h · Teste 06 "vive de indicação"** (nunca visto por ele), reserva das férias do dono.
+2. **Criação:** ponha os 3 no bloco de aprovação de hoje, depois do item 8, como "(9) reserva 08/12 · (10) reserva 09/12 · (11) reserva 10/12, reel normal, sem modo Teste", com a prévia. Regra do dia: se o roteiro do dia for gravado e aprovado antes, ele fica no horário e a reserva anda para o 1º dia livre; sem gravação até 72 h antes (E9), sai a reserva.
+3. **"Menos horas da equipe"** foi para 16/12 18h (não gravado e a 3 h do E7 das 15h, contra a regra de 4 h).
+4. Testes 01, 03 e 06 não são mais Reel de Teste: não marque `trial: true` neles.
+
 ## Moldes
 - **Liberados:** **M4** (Teste 02 em 06/12 15h e Teste 07 em 07/12 18h). Medir em 48 h contra as medianas: alcance 55, pulo 66,3%, tempo médio 9,6 s, assistido 19,1%.
 - **Semana de 07 a 13/12 (no máximo 2 em teste):** **M4** (Teste 07, 07/12) e **M6** (vendedor-gerente, 08/12). **M5 sai desta semana** (o Teste 07 caiu em 07/12 e ocupa a 2ª vaga) e vai para a semana de 14/12, disputando com o **M8** (4 pares em 3 contas); entra o que tiver roteiro aprovado pelo revisor primeiro.

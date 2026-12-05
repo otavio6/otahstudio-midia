@@ -2017,10 +2017,10 @@
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
-  "data": "2026-12-01",
-  "horario": "11:00",
+  "data": "2026-12-08",
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 03 · Venda parada no WhatsApp",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Quanto de venda você tá perdendo no seu WhatsApp?",
@@ -2047,7 +2047,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 2,
+  "versao": 3,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "video": "video.mp4",
   "bruto": {
@@ -2073,7 +2073,22 @@
    "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
    "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
   },
-  "andar": "topo"
+  "andar": "topo",
+  "revisoes": [
+   {
+    "em": "2026-12-05T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "status rascunho → em_espera · Reel de Teste (trial) bloqueado pela Meta até 200 seguidores (erro 2207081); data de 01/12 vencida. Mesma correção já feita em 04/12 nos testes 04, 08, 09 e 10; estes três tinham ficado de fora. Volta quando a conta passar de 200 (E6)."
+   },
+   {
+    "em": "2026-12-05T05:05-03:00",
+    "por": "guardiao",
+    "o_que": "em_espera, trial True, v2, 2026-12-01 11:00 → rascunho, reel normal (trial false), v3, 2026-12-08 18h como RESERVA (E8) do roteiro 2026-12-07-reel-vendedor-gerente, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (aprovado pelo Otávio na v2 em 30/11 (legenda dele: \"Comenta aí!!\"); só não saiu por ser Reel de Teste). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   }
+  ],
+  "reserva_de": "2026-12-07-reel-vendedor-gerente",
+  "molde": "controle",
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2120,10 +2135,10 @@
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
-  "data": "2026-12-01",
-  "horario": "08:00",
+  "data": "2026-12-09",
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 01 · Cada post de um jeito",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Se cada post seu tem uma cor e uma fonte, o cliente não te reconhece no feed.",
@@ -2150,7 +2165,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 2,
+  "versao": 3,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "video": "video.mp4",
   "bruto": {
@@ -2177,14 +2192,29 @@
    "erro": "Graph API: Application does not have permission for this action (code 10/2207081)",
    "obs": "Reel de Teste (trial) recusado pela Meta: o app do servidor não tem permissão para esta ação. Precisa de nova aprovação depois que o servidor resolver."
   },
-  "andar": "topo"
+  "andar": "topo",
+  "revisoes": [
+   {
+    "em": "2026-12-05T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "status rascunho → em_espera · Reel de Teste (trial) bloqueado pela Meta até 200 seguidores (erro 2207081); data de 01/12 vencida. Mesma correção já feita em 04/12 nos testes 04, 08, 09 e 10; estes três tinham ficado de fora. Volta quando a conta passar de 200 (E6)."
+   },
+   {
+    "em": "2026-12-05T05:05-03:00",
+    "por": "guardiao",
+    "o_que": "em_espera, trial True, v2, 2026-12-01 08:00 → rascunho, reel normal (trial false), v3, 2026-12-09 18h como RESERVA (E8) do roteiro 2026-12-07-reel-equipe-de-ia, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (refazer do Otávio (30/11) aplicado na v2 e aprovado por ele em 01/12; só não saiu por ser Reel de Teste). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   }
+  ],
+  "reserva_de": "2026-12-07-reel-equipe-de-ia",
+  "molde": "controle",
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
-  "data": "2026-12-01",
-  "horario": "15:30",
+  "data": "2026-12-10",
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 06 · Vive de indicação",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Vive de indicação? Então você depende da memória do cliente.",
@@ -2211,7 +2241,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 2,
+  "versao": 3,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "video": "video.mp4",
   "bruto": {
@@ -2229,7 +2259,22 @@
     }
    }
   },
-  "andar": "topo"
+  "andar": "topo",
+  "revisoes": [
+   {
+    "em": "2026-12-05T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "status rascunho → em_espera · Reel de Teste (trial) bloqueado pela Meta até 200 seguidores (erro 2207081); data de 01/12 vencida. Mesma correção já feita em 04/12 nos testes 04, 08, 09 e 10; estes três tinham ficado de fora. Volta quando a conta passar de 200 (E6)."
+   },
+   {
+    "em": "2026-12-05T05:05-03:00",
+    "por": "guardiao",
+    "o_que": "em_espera, trial True, v2, 2026-12-01 15:30 → rascunho, reel normal (trial false), v3, 2026-12-10 18h como RESERVA (E8) do roteiro 2026-12-09-reel-ferias-dono, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (editado, nunca decidido pelo Otávio). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   }
+  ],
+  "reserva_de": "2026-12-09-reel-ferias-dono",
+  "molde": "controle",
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2816,7 +2861,7 @@
  },
  {
   "id": "2026-12-05-reel-menos-horas-equipe",
-  "data": "2026-12-05",
+  "data": "2026-12-16",
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -2882,7 +2927,14 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12. | 02/12 rodada 2 do revisor de copy: 8 (passa); D1 aplicado. Vai a 9 com um caso real de resposta pronta do Otávio."
+  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12. | 02/12 rodada 2 do revisor de copy: 8 (passa); D1 aplicado. Vai a 9 com um caso real de resposta pronta do Otávio.",
+  "revisoes": [
+   {
+    "em": "2026-12-05T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "05/12 18h → 16/12 18h · não gravado às 4h55 de 05/12 (sem bruto no registro) e estava a 3 h do reel E7 das 15h, contra a regra de 4 h entre reels de decisoes.md. A própria decisão de 04/12 (Roteirista, item 4) já mandava para 16/12 se não fosse gravado até 12h; o fato é de 15/12 (jornada de 44 para 42 h), então 16/12 ainda é atual."
+   }
+  ]
  },
  {
   "id": "2026-12-07-reel-equipe-de-ia",
