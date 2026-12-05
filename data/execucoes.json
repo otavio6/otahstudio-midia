@@ -574,10 +574,24 @@
       "id": "analise-2026-12-04T23:21",
       "tarefa": "analise",
       "inicio": "2026-12-04T23:21:35-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-04T23:28:33-03:00",
+      "resumo": "Nada saiu em 04/12 (alcance 6, o menor desde 22/11): o carrossel aprovado das 15h foi recusado pelo servidor porque a capa v2 mudou a peça depois da aprovação, e 05, 06 e 07/12 estão na mesma situação; reel e story sem aprovação (4º dia sem reel), embora o Otávio tenha falado no chat 3 vezes; 138 seguidores (+1, faltam 62); análise remarcou 7 peças não aprovadas, abriu o E10 (troca em peça aprovada com prazo de reaprovação) e ajustou o E9 (pedido no chat, numerado); Estrategista sem rastro, placar da semana na mensagem; lista de seguidores não comparada (otahstudio-brutos sem acesso, 403); Metricool não usado (conector respondeu tudo).",
+      "etapas": {
+        "posts_medidos": 16,
+        "seguidores": 138,
+        "publicados_conferidos": 0,
+        "nao_saiu": 1,
+        "sem_aprovacao": 2,
+        "vao_falhar_sem_reaprovacao": 3,
+        "remarcadas": 7,
+        "leads": 0,
+        "comentarios_pendentes": 0,
+        "experimentos_abertos": 1,
+        "experimentos_ajustados": 1,
+        "moldes_mudaram": 0,
+        "fonte": "conector Instagram OTAHSTUDIO"
+      }
     }
   ]
 }

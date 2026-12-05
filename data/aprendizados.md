@@ -1,86 +1,86 @@
-# Aprendizados · atualizado em 2026-12-03 23:45 (-03:00)
+# Aprendizados · atualizado em 2026-12-04 23:50 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (posts, reels, conta, seguidores, painel) + Metricool (seguidores e alcance diário até 02/12; taxa de pulo dos reels, leitura de 03/12). Contas feitas em código; dados em `data/performance/2026-12-03.json`.
+Fonte: conector Instagram OTAHSTUDIO (16 posts e reels, conta do dia, seguidores, painel, leads, comentários), leitura das 23h22 às 23h30. Metricool não foi consultado hoje (o conector respondeu tudo; sem reel novo, a taxa de pulo fica a leitura de 03/12). Contas feitas em código; dados em `data/performance/2026-12-04.json`.
 
-## Placar (quinta) · meta atual: 200
-- Seguidores: **137**. Faltam **63** para 200 (e 863 para 1.000).
-- Ganho do dia: **+1** (136→137). Semana (26/11→03/12): **0** (137→137). Desde 13/11: **+3** (134→137). 30 dias (04/11–03/12): **+3** (6 ganhos, 3 perdas).
-- Ritmo: 3 seguidores líquidos em 20 dias. No ritmo de novembro, 200 fica para muito depois do ano; a estratégia como está não chega lá.
-- Qual peça trouxe seguidor: **nenhuma rastreável**. `follows` = 0 nas 10 peças de feed (inclusive a de hoje); a API não dá follows por reel. O +1 caiu num dia só com carrossel (10 de alcance, 0 follows) e **14 visitas ao perfil** (alcance do dia 17): correlação, não atribuição.
-- Alcance do dia: **17** (janela da API, 02/12 21h → 03/12 21h). Sequência: 47 (25/11) → 27 → 21 → 73 → 75 → 46 → 26 → 13 → **17**. O Metricool fechou 02/12 em 13 (o conector tinha dado 12).
-- Soma do alcance diário 27/11–03/12: **271** (143 em 20–26/11).
-- Hoje saiu só o **carrossel da atendente** (10:01, no horário): **10 de alcance em 14 h**, 1 curtida, 2 visitas ao perfil. Mesmo ritmo do carrossel de ontem (9 em 13 h).
-- **3º dia seguido sem reel e sem story.** Não saíram por falta de aprovação: Teste 02 "vou pensar" v6 (18h) e o story da logo de cabeça (20h, 2ª data sem aprovação). Story do elogio (01/12) segue segurado no servidor há 54 h: dado como perdido.
-- **Gargalo é a aprovação dos reels, não a produção.** Antecedência da aprovação no painel: feed com mediana de **94,6 h** (14 peças; 14 de 14 saíram no horário), reel com mediana de **5,1 h** (7 peças). Os 3 reels prontos hoje (Teste 02 v6, Teste 07 v5, E7 do reajuste) estão sem decisão; a última decisão do Otávio no painel foi em 01/12 13h44.
-- **Versão divergente:** os carrosséis de 04, 05, 06 e 07/12 estão aprovados na v1, mas ganharam capa nova com print real em 03/12 (v2, "precisa de nova aprovação"). O de amanhã sai às 15h.
-- Painel: nenhuma decisão nova hoje (nenhum refazer, nenhuma legenda editada).
-- Leads: painel **vazio** (varredura às 23h21, sem erro). Comentários pendentes: **0**; nenhum comentário novo hoje.
-- Lista de seguidores (quem entrou e quem saiu): **não comparada**; o repositório privado `otahstudio-brutos` não está liberado para esta tarefa agendada.
+## Placar (sexta) · meta atual: 200
+- Seguidores: **138**. Faltam **62** para 200 (e 862 para 1.000).
+- Ganho do dia: **+1** (137→138). Semana (27/11→04/12): **+1**. Desde 13/11: **+4** (134→138). 30 dias (05/11–04/12): **+4** líquidos.
+- Ritmo: 4 seguidores em 21 dias (0,19 por dia). Nesse ritmo, 200 fica para daqui a mais de 300 dias. A estratégia como está não chega lá.
+- Qual peça trouxe seguidor: **nenhuma rastreável**. `follows` = 0 nas 10 peças de feed; a API não dá follows por reel. O +1 de hoje caiu num dia **sem nenhuma publicação**, com alcance 6 e 1 visita ao perfil: correlação nenhuma com peça.
+- Alcance do dia: **6** (janela da API 03/12 21h → 04/12 21h), o menor desde 22/11, antes de a esteira começar a postar. Sequência: 73 (28/11) → 75 → 46 → 26 → 13 → 17 → **6**.
+- Alcance somado 28/11–04/12: **256** (164 em 21–27/11). A semana ainda ganha por causa dos reels de 28 a 30/11; os 4 dias sem reel somaram 62.
+- **Hoje não saiu nada.** 1º dia sem nenhuma publicação desde 22/11:
+  - **Carrossel do nome do serviço (15h): o servidor recusou** ("A peça mudou depois da aprovação. Aprove de novo."). Aprovado na v1 em 01/12; a capa v2 (print real, pedida pelo Otávio no chat em 03/12) cancelou a aprovação. Remarcado pela análise para 09/12 10h, esperando nova aprovação.
+  - Reel Teste 07 (18h) e story dos últimos 10 clientes (20h): sem aprovação. **4º dia seguido sem reel**, 5º sem story (o último foi 30/11).
+- **Amanhã (05/12 10h) o carrossel do Pix vai falhar do mesmo jeito**, e depois o de 06/12 18h e o de 07/12 10h: os três estão programados na v1 e o registro está na v2 (capa nova). Só saem se o Otávio aprovar de novo.
+- Painel: nenhuma decisão nova desde 01/12 13h44. **Em 04/12 o Otávio esteve no chat** (3 regras novas gravadas entre 11h46 e 16h02: piso de compartilhamento, os três desejos, IA em 2 de cada 5 reels) e não decidiu nada no painel. O gargalo não é a disponibilidade dele, é o caminho da aprovação.
+- Leads: painel **vazio** (varredura às 23h22, sem erro). Comentários pendentes: **0**.
+- Lista de seguidores (quem entrou e quem saiu): **não comparada**; o repositório privado `otahstudio-brutos` não está liberado para esta tarefa agendada (GitHub respondeu 403).
 
 ## Por andar (funil por formato de `data/decisoes.md`)
 | Andar | Formato | Peças | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
-| Topo | reel | 5 da esteira | alcance de quem não segue, seguidores | alcance médio **56,2** (mediana 55); 0 salvamentos, 0 compartilhamentos; **0 reels novos de 01 a 03/12** | alcance de não seguidores e follows por reel (a API do conector não entrega) |
-| Meio | story | 8 (23–30/11) | respostas e toques | 120 de alcance somado, **0 respostas**, 140 toques. **0 stories de 01 a 03/12** | — |
-| Fundo | carrossel/estático | 10 | directs e conversas | alcance médio **14,5** (mediana 15), 0 seguidores, 6 visitas ao perfil, 0 comentários, 0 leads | directs sem palavra-chave (o painel não conta) |
+| Topo | reel | 5 da esteira | alcance de quem não segue, seguidores | alcance médio **57,0** (mediana 55); 0 salvamentos, 0 compartilhamentos; **0 reels novos de 01 a 04/12** | alcance de não seguidores e follows por reel (a API do conector não entrega) |
+| Meio | story | 8 (23–30/11) | respostas e toques | 120 de alcance somado, **0 respostas**, 140 toques. **0 stories de 01 a 04/12** | — |
+| Fundo | carrossel/estático | 10 | directs e conversas | alcance médio **15,1** (mediana 15), 0 seguidores, 6 visitas ao perfil, 0 comentários, 0 leads; **nenhum novo hoje (recusado)** | directs sem palavra-chave (o painel não conta) |
 
 - **Por molde:** nenhum reel publicado com molde (M1–M8). Nada mudou de status.
 - **Por fonte:** nenhum reel publicado tem fonte de referência. Nenhum crédito a dar às contas.
 
 ## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
-Janela 04/11–03/12. "Ontem" = leitura de 02/12.
+Janela 05/11–04/12. Entre parênteses, a leitura de 03/12.
 
-| Peça | Formato | Data/hora | Tempo no ar | Alcance (ontem) | Views | Salv. | Compart. | Interações | Pulo | Ângulo · método |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Reel 06/11 | reel | 06/11 12:40 | 27 dias | **201** (201) | 295 | 0 | 1 | 37 | 56,1% | – |
-| Reel do concorrente | reel | 29/11 18:20 | 101 h | **84** (82) | 123 | 0 | 0 | 8 | 69,0% | afirmação contraintuitiva de preço |
-| Reel "fevereiro vai ser pior" | reel | 28/11 14:02 | 130 h | 65 (63) | 101 | 0 | 0 | 10 | 64,6% | afirmação contraintuitiva de preço |
-| Reel da Black (v5) | reel | 25/11 12:02 | 204 h | 55 (53) | 95 | 0 | 0 | 9 | 67,9% | – |
-| Reel "antes do anúncio, o WhatsApp" | reel | 28/11 10:01 | 134 h | 50 (47) | 89 | 0 | 0 | 11 | 58,0% | bastidor + bolso · HSL |
-| Reel da agenda de maio | reel | 30/11 10:02 | 86 h | 27 (24) | 69 | 0 | 0 | 2 | 76,7% | controle · PAS |
-| Estático da avaliação | estático | 01/12 10:00 | 62 h | **20** (18) | 65 | 0 | 0 | 5 | – | emocional · cena + dado + ação |
-| WhatsApp: 3 mensagens | carrossel | 25/11 18:01 | 198 h | 17 (16) | 59 | 0 | 0 | 4 | – | bolso · AIDA |
-| Carrossel do novato | carrossel | 30/11 18:01 | 78 h | 16 (15) | 64 | 0 | 0 | 1 | – | crença errada · PAS |
-| Estático "achei caro" | estático | 26/11 11:00 | 181 h | 16 (15) | 33 | 0 | 0 | 2 | – | bolso · contraste |
-| Black Friday em clínica | carrossel | 24/11 11:00 | 229 h | 16 (16) | 53 | 0 | 0 | 3 | – | crença errada + dado · PAS |
-| Carrossel "qual o valor?" | carrossel | 27/11 10:00 | 158 h | 14 (13) | 56 | 0 | 0 | 2 | – | bastidor · PAS |
-| Estático "alguém bom em" | estático | 29/11 10:00 | 110 h | 13 (11) | 26 | 0 | 0 | 0 | – | identidade · PAS |
-| Estático da Nivea | estático | 28/11 18:00 | 126 h | 12 (11) | 44 | 0 | 0 | 2 | – | bastidor de marca · HSL |
-| Carrossel orçamento em 3 opções | carrossel | 02/12 10:01 | 38 h | 11 (9) | 38 | 0 | 0 | 0 | – | racional · PAS |
-| **Carrossel da atendente** | carrossel | 03/12 10:01 | 14 h | **10** (–) | 40 | 0 | 0 | 1 | – | bolso + dado (Sebrae) · PAS |
+| Peça | Formato | Data/hora | No ar | Alcance (ontem) | Views | Views por conta | Salv. | Compart. | Interações |
+|---|---|---|---|---|---|---|---|---|---|
+| Reel 06/11 | reel | 06/11 12:40 | 28 dias | **201** (201) | 295 | 1,5 | 0 | 1 | 37 |
+| Reel do concorrente | reel | 29/11 18:20 | 125 h | **85** (84) | 125 | 1,5 | 0 | 0 | 8 |
+| Reel "fevereiro vai ser pior" | reel | 28/11 14:02 | 154 h | 66 (65) | 102 | 1,5 | 0 | 0 | 10 |
+| Reel da Black (v5) | reel | 25/11 12:02 | 228 h | 55 (55) | 95 | 1,7 | 0 | 0 | 9 |
+| Reel "antes do anúncio, o WhatsApp" | reel | 28/11 10:01 | 158 h | 51 (50) | 90 | 1,8 | 0 | 0 | 11 |
+| Reel da agenda de maio | reel | 30/11 10:02 | 110 h | 28 (27) | 74 | 2,6 | 0 | 0 | 2 |
+| Estático da avaliação | estático | 01/12 10:00 | 86 h | **22** (20) | 67 | 3,0 | 0 | 0 | 5 |
+| Carrossel do novato | carrossel | 30/11 18:01 | 102 h | 17 (16) | 66 | 3,9 | 0 | 0 | 1 |
+| WhatsApp: 3 mensagens | carrossel | 25/11 18:01 | 222 h | 17 (17) | 59 | 3,5 | 0 | 0 | 4 |
+| Estático "achei caro" | estático | 26/11 11:00 | 204 h | 16 (16) | 33 | 2,1 | 0 | 0 | 2 |
+| Black Friday em clínica | carrossel | 24/11 11:00 | 252 h | 16 (16) | 53 | 3,3 | 0 | 0 | 3 |
+| Estático "alguém bom em" | estático | 29/11 10:00 | 134 h | 14 (13) | 27 | 1,9 | 0 | 0 | 0 |
+| Carrossel "qual o valor?" | carrossel | 27/11 10:00 | 182 h | 14 (14) | 56 | 4,0 | 0 | 0 | 2 |
+| Carrossel orçamento em 3 opções | carrossel | 02/12 10:01 | 62 h | 12 (11) | 43 | 3,6 | 0 | 0 | 0 |
+| Estático da Nivea | estático | 28/11 18:00 | 150 h | 12 (12) | 44 | 3,7 | 0 | 0 | 2 |
+| Carrossel da atendente | carrossel | 03/12 10:01 | 38 h | 11 (10) | 46 | 4,2 | 0 | 0 | 1 |
 
 Stories (8, expirados, última medição): Black 23/11 26, carrossel da Black 20, orçamento sumiu 18, "pergunta do direct" 15, "ela comprou em maio" 12, achou caro 10, "uma coisa só" 10, "às 14:31" 9. Soma 120, 0 respostas.
 
-- **Campeão do dia:** reel do orçamento e reel da agenda de maio, +3 cada sem post novo; no feed, avaliação e "alguém bom em", +2. **Pior do dia:** carrossel da atendente, 10 em 14 h.
-- **Top 5 por alcance:** os 5 primeiros reels (201, 84, 65, 55, 50). **Bottom 5:** atendente (10), orçamento em 3 opções (11), Nivea (12), alguém bom em (13), qual o valor (14). Todos carrossel/estático.
+- **Campeão do dia:** estático da avaliação, +2 sem post novo. **Pior do dia:** os que não subiram (Nivea, "qual o valor?", WhatsApp, "achei caro", Black, reel da Black e reel de 06/11, +0). A grade toda subiu só **+10** hoje (ontem, com 14 visitas ao perfil, os 16 subiram 0 a 3).
+- **Top 5 por alcance:** os 5 primeiros reels (201, 85, 66, 55, 51). **Bottom 5:** atendente (11), Nivea (12), orçamento em 3 opções (12), "qual o valor?" (14), "alguém bom em" (14). Todos carrossel/estático.
 - **Compartilhamento, salvamento e seguidores:** não dá para ranquear. Salvamentos = 0 nas 16 peças; compartilhamentos = 1 (reel 06/11); `follows` = 0 nos 10 carrosséis/estáticos.
-- **Médias de alcance:** reels da esteira (5) **56,2**; carrossel/estático (10) **14,5**: **3,9×**.
-- **Todos os 16 posts subiram hoje** (0 a 3 cada) com só 1 post novo e 14 visitas ao perfil: a grade é vista por quem visita o perfil. O perfil (bio, fixados, destaques) passa a pesar mais (checklist pendente em `decisoes.md`).
-- **Horário:** reels das 10h 50 e 27 (média 38,5); das 12h às 18h20, 55, 65 e 84 (média 68,0, **1,8×**). Feed às 10–11h e às 18h sem diferença.
+- **Médias de alcance:** reels da esteira (5) **57,0**; carrossel/estático (10) **15,1**: **3,8×**.
+- **O carrossel para de crescer em 1 dia:** atendente 10 com 14 h e 11 com 38 h; orçamento em 3 opções 9 → 11 → 12.
+- **Horário:** reels das 10h 51 e 28 (média 39,5); das 12h às 18h20, 55, 66 e 85 (média 68,7, **1,7×**). Feed às 10–11h e às 18h sem diferença.
 
 ## O que funciona (com dados)
-1. **Reel é o único formato que sai da bolha.** Os 6 reels são os 6 primeiros (27 a 201) e passam todos os 10 carrosséis/estáticos (10 a 20).
-2. **Reel novo puxa o alcance da conta.** Dias com reel novo (25, 28, 29 e 30/11): média **60,2**. Dias sem (23, 24, 26, 27/11, 01, 02 e 03/12): média **24,6**. **2,4×** em 11 dias.
-3. **Afirmação contraintuitiva sobre preço no 1º segundo:** fevereiro (65) e concorrente (84), média 74,5, **1,7×** os outros 3 reels da esteira (média 44,0). Falta 1 reel para virar regra.
-4. **Reel à tarde:** 68,0 contra 38,5 dos reels das 10h (n=5).
-5. **Aprovar com antecedência funciona:** 14 de 14 peças de feed aprovadas com 47 a 217 h de antecedência saíram no horário. Os reels, aprovados no próprio dia, são os que falham.
-6. **Carrossel e estático prendem quem chega:** 2,0 a 4,0 views por conta (atendente 4,0; orçamento em 3 opções 3,5), contra 1,5 a 2,6 do reel. O gargalo é chegar gente.
+1. **Reel é o único formato que sai da bolha.** Os 6 reels são os 6 primeiros (28 a 201) e passam todos os 10 carrosséis/estáticos (11 a 22).
+2. **Reel novo puxa o alcance da conta.** Dias com reel novo (25, 28, 29 e 30/11): média **60,2**. Dias sem (23, 24, 26, 27/11 e 01 a 04/12): média **22,2**. **2,7×** em 12 dias.
+3. **Afirmação contraintuitiva sobre preço no 1º segundo:** fevereiro (66) e concorrente (85), média 75,5, **1,7×** os outros 3 reels da esteira (média 44,7). Falta 1 reel para virar regra.
+4. **Reel à tarde:** 68,7 contra 39,5 dos reels das 10h (n=5).
+5. **Aprovar com antecedência funciona:** as 14 peças de feed aprovadas com 47 a 217 h de antecedência e sem mudança depois saíram no horário.
+6. **Carrossel e estático prendem quem chega:** 3,0 a 4,2 views por conta, contra 1,5 a 2,6 do reel. O gargalo é chegar gente.
 
 ## O que não funciona (com dados)
-1. **Carrossel e estático não crescem a conta:** 10 peças, alcance 10 a 20, 0 salvamentos, 0 comentários, 0 compartilhamentos, 0 seguidores.
-2. **Dia sem reel derruba a conta:** 01/12 (26), 02/12 (13) e 03/12 (17).
-3. **Reel que depende de aprovação no dia:** 3 dias seguidos sem reel com 2 a 3 reels prontos no painel.
-4. **Reel das 10h:** 50 e 27 contra 55 a 84 dos reels da tarde (n=5).
-5. **Gancho de comando ("pega a lista de quem comprou…"):** agenda de maio, 27 de alcance e 76,7% de pulo, o pior reel nas duas medidas.
-6. **Pergunta escrita no story não gera resposta:** 8 stories, 0 respostas.
-7. **Story dependente de post não sai:** o do elogio, segurado há 54 h. Nenhum story saiu de 01 a 03/12.
+1. **Carrossel e estático não crescem a conta:** 10 peças, alcance 11 a 22, 0 salvamentos, 0 comentários, 0 compartilhamentos, 0 seguidores.
+2. **Dia sem reel derruba a conta:** 01/12 (26), 02/12 (13), 03/12 (17), 04/12 (**6**).
+3. **Reel que depende de aprovação no dia:** 4 dias seguidos sem reel com 3 reels prontos no painel.
+4. **Mudar peça já aprovada:** o servidor recusa na hora de postar. Custou o post de 04/12 e ameaça os de 05, 06 e 07/12. A troca de capa foi pedida pelo Otávio, mas ninguém avisou que ela cancelava a aprovação e até quando ele precisava reaprovar.
+5. **Reel das 10h:** 51 e 28 contra 55 a 85 dos reels da tarde (n=5).
+6. **Gancho de comando ("pega a lista de quem comprou…"):** agenda de maio, 28 de alcance e 76,7% de pulo, o pior reel nas duas medidas.
+7. **Pergunta escrita no story não gera resposta:** 8 stories, 0 respostas.
 8. **Pedir comentário ou compartilhamento sem audiência não gera nada:** 0 comentários nos 10 carrosséis/estáticos; 0 compartilhamentos nos 5 reels da esteira.
 9. **Reel de Teste não sai:** erro de permissão da Meta (code 10/2207081) até a conta passar de 200 (E6).
 
 ## O que testar a seguir (até 3)
-1. **E9 (novo): reel no painel com 72 h de antecedência, pedido junto com o feed.** Meta: nenhum dia sem reel aprovado por falta de decisão; medir antecedência da aprovação dos reels (hoje 5,1 h de mediana).
-2. **M4 nos reels Teste 02 e Teste 07**, quando o Otávio aprovar (alcance contra 55; pulo contra 66,3%; tempo médio contra 9,6 s), em 48 h.
-3. **E7: reel curto feito de carrossel** (o 1º, do reajuste, está pronto para 05/12 15h). Meta: passar de 30 de alcance (2× a mediana do feed, 15) em 2 de 3.
+1. **E9 ajustado: pedido de aprovação no chat, numerado, aceitando "ok 1 2 3".** O Otávio responde no chat e não abre o painel há 3 dias. Meta: nenhum dia sem reel por falta de decisão.
+2. **M4 nos reels Teste 02 e Teste 07**, quando aprovados (06 e 07/12): alcance contra 55; pulo contra 66,3%; tempo médio contra 9,6 s, em 48 h.
+3. **E7: reel curto feito de carrossel** (o do reajuste, pronto para 05/12 15h). Meta: passar de 30 de alcance (2× a mediana do feed, 15) em 2 de 3.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
 Notas de copy entre 6,1 e 6,3 e de visual entre 6,4 e 7,1. Os problemas se repetiram nos três:
@@ -130,7 +130,7 @@ Nota mínima aceitável 8 em todo critério, meta 10. Vale para arte e vídeo. O
 - **Formato curto (≤ 37,5 s)**: concorrente 16,6% e agenda de maio 21,6% assistidos; os de 52 a 71 s ficam entre 18,2% e 19,6%. Com a leitura nova da agenda, fica **1 a favor, 1 contra** (regra só com 3).
 - **Placar das variáveis (regra só com 3+ reels):** afirmação contraintuitiva falada no 1º segundo (fevereiro, concorrente): **2 a favor em alcance** (63 e 82), pulo pior que a base nos 2. Gancho visual de tema + pergunta-condição (Black): **0 a favor, 1 contra**. "A primeira coisa que você deve fazer" (orçamento): **1 reel**, menor pulo, alcance médio (47). Comando/tarefa (agenda de maio): **1 reel contra** (menor alcance e maior pulo). Formato curto: **1 a favor, 1 contra** no % assistido. Nenhuma regra ainda.
 - Compartilhamento: 0 nos 5 reels da esteira. Só a agenda de maio passou de 20% assistido.
-- Fila (03/12): Teste 03 e Teste 01 (Reels de Teste) com erro de permissão, parados até 200 seguidores. **Teste 02 (v6) e Teste 07 (v5)** (reel normal com a explicação completa, nota 8 do revisor) seguem no painel **sem decisão do Otávio**; o de 03/12 não saiu. Reel E7 do reajuste (05/12 15h, vídeo 7,0) também espera. De 05 a 10/12, só roteiros, nenhum gravado.
+- Fila (04/12): Teste 03 e Teste 01 (Reels de Teste) com erro de permissão, parados até 200 seguidores. **Teste 02 (v6, agora 06/12 18h) e Teste 07 (v5, agora 07/12 18h)** seguem no painel **sem decisão do Otávio**; o Teste 07 não saiu em 04/12. Reel E7 do reajuste (05/12 15h, vídeo 7,0) também espera. De 08/12 em diante, só roteiros, nenhum gravado.
 - Leitura de 03/12 (conector + Metricool IGRE30): agenda de maio 27 de alcance, pulo 76,7%, tempo médio 7,6 s; concorrente 84, pulo 69,0%, 7,6 s; fevereiro 65, 64,6%, 13,5 s; orçamento 50, 58,0%, 9,2 s; Black 55, 67,9%, 10,0 s. Todos subiram 2 a 3 de alcance hoje, sem reel novo (gente navegando no perfil: 14 visitas). Medianas para moldes (6 reels): pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%; alcance (5 da esteira) 55.
 
 - 2026-11-23 · **Fala de gente, não de relatório** (Otávio): "o consumidor percebeu" soa como IA e ninguém se identifica. Escrever como conversa, com cena e emoção ("não adianta tentar enganar o cliente, ele percebe: está namorando aquele produto faz tempo, dá um Google e acha o preço de antes"). Nunca "consumidor". Para empresário: "até você é cliente de alguma coisa". Regra em docs/COPY.md §6.

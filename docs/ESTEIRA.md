@@ -33,6 +33,7 @@ Sobre o que a esteira lê e grava:
 - Texto que fala de tempo ("hoje", "amanhã", "às 11h", "já está no feed", "até domingo") só vale na data e hora do registro. Se a peça mudar de dia, o texto muda junto, antes de ir para o painel.
 - A cada execução (não só à noite), a esteira lê `painel_decisoes` e atualiza `status`, `instagram_media_id` e `permalink` no registro.
 - O servidor tem a trava correspondente no pedido 4 de `docs/SERVIDOR-carrossel-video.md`.
+- **Peça aprovada que muda perde a aprovação** (análise, 04/12): o servidor recusa na hora de postar ("A peça mudou depois da aprovação. Aprove de novo."). Foi assim que o carrossel de 04/12 15h não saiu. Quem subir a `versao` de uma peça já aprovada (mesmo a pedido do Otávio) avisa na mesma mensagem: "isso cancela a aprovação; aprova a nova até DD/MM HHh (24 h antes) ou eu mantenho a aprovada". Sem resposta até esse prazo, a peça é remarcada no registro, em vez de ficar para falhar no horário (experimento E10).
 
 ## Diário de execução (vale para a Parte A e a Parte B)
 

@@ -2,6 +2,8 @@
 
 Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
 
+**Análise 04/12:** nenhum reel com molde foi ao ar pelo 4º dia (o Teste 07, M4, não foi aprovado a tempo para 04/12 18h e foi remarcado para **07/12 18h**; o Teste 02, M4, segue em 06/12 18h). Nenhum molde venceu ou caiu. Medianas para comparar sem mudança (nenhum reel novo): alcance 55, pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%, compartilhamentos e salvamentos 0 por 1.000. Com M4 em 06 e 07/12, a 1ª medida de molde da casa sai em 08 e 09/12 (48 h), se o Otávio aprovar.
+
 **Análise 03/12:** nenhum reel com molde foi ao ar (Teste 02 e Teste 07, M4, prontos no painel e sem decisão do Otávio; o de 03/12 18h não saiu). Nenhum molde venceu ou caiu. Medianas novas para comparar (6 reels da conta, leitura de 03/12): alcance 55 (5 da esteira), pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%, compartilhamentos e salvamentos 0 por 1.000.
 
 **Olheiro 04/12:** nenhum reel com molde no ar há mais de 48 h (Testes 02 e 07, M4, e o E7 em rascunho; M6 em roteiro): nada a validar. Nenhum molde novo: o desmonte de hoje (3 estouros × 4 controles do mesmo formato) **reforçou o M8** com 2 pares novos (@handshakesnhugz DgZLLqfs20j e @rafaelkiso Dgf3K39BMNQ). O M8 agora tem 4 pares limpos em 3 contas. `data/olheiro/2026-12-04.md`

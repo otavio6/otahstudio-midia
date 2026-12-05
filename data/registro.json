@@ -1011,7 +1011,7 @@
  },
  {
   "id": "2026-12-09-reel-ferias-dono",
-  "data": "2026-12-09",
+  "data": "2026-12-10",
   "horario": "18:00",
   "formato": "reel",
   "versao": 3,
@@ -1074,7 +1074,14 @@
   "ouro": "1. O dono que faz tudo sozinho (lista 2: D, E)",
   "andar": "topo",
   "molde": "controle",
-  "historia": "real: a rotina do Otávio (chega 9h-9h30, sai às 22h), contada por ele em 02/12. Substitui 'muito dono que eu conheço…', que não tinha confirmação."
+  "historia": "real: a rotina do Otávio (chega 9h-9h30, sai às 22h), contada por ele em 02/12. Substitui 'muito dono que eu conheço…', que não tinha confirmação.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · 09/12 ficou com o reel de IA; 10/12 estava sem reel (só o cliente fiel, em espera). Não gravado (2026-12-09 18:00 → 2026-12-10 18:00)"
+   }
+  ]
  },
  {
   "id": "2026-11-27-story-black-visto",
@@ -1432,7 +1439,7 @@
  },
  {
   "id": "2026-12-03-reel-ultimo-a-saber",
-  "data": "2026-12-06",
+  "data": "2026-12-14",
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -1485,7 +1492,14 @@
   "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12 rodada 3 (régua do ouro): 5; D1 a D5 aplicados (cena no WhatsApp, tensão, porquê e passo completo) — o revisor escreveu que assim vai a 8.",
   "ouro": "6. Treinar quem atende e vende (lista 2: G, H)",
   "andar": "topo",
-  "molde": "controle"
+  "molde": "controle",
+  "revisoes": [
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · 06/12 18h é o Teste 02 (pronto); 1º dia livre é 14/12. Não gravado (2026-12-06 18:00 → 2026-12-14 18:00)"
+   }
+  ]
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
@@ -1883,7 +1897,7 @@
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
-  "data": "2026-12-04",
+  "data": "2026-12-07",
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -1950,6 +1964,11 @@
     "em": "2026-12-02T23:30-03:00",
     "por": "analise",
     "o_que": "andar, molde e fonte preenchidos para a medição do M4; peça e horário não mudaram"
+   },
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 18h (4º dia sem reel); 07/12 é o 1º dia sem reel pronto (2026-12-04 18:00 → 2026-12-07 18:00)"
    }
   ]
  },
@@ -2301,7 +2320,7 @@
  {
   "id": "2026-12-01-teste-02-vou-pensar",
   "data": "2026-12-06",
-  "horario": "18:00",
+  "horario": "15:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 02 · Vou pensar",
@@ -2372,6 +2391,11 @@
     "em": "2026-12-04",
     "por": "criacao",
     "nota": "03/12 · remarcado pela análise · não aprovado a tempo para 03/12 → 06/12 18h"
+   },
+   {
+    "em": "2026-12-04T23:55-03:00",
+    "por": "analise",
+    "nota": "04/12 · horário mudado pela análise · 06/12 18h → 06/12 15h para não bater com o carrossel aprovado das 18h; 15h segue na janela da tarde (reels 55, 66 e 85). Peça sem aprovação"
    }
   ]
  },
@@ -2483,8 +2507,8 @@
  },
  {
   "id": "2026-12-04-nome-do-servico",
-  "data": "2026-12-04",
-  "horario": "15:00",
+  "data": "2026-12-09",
+  "horario": "10:00",
   "formato": "carrossel",
   "slides": 6,
   "versao": 2,
@@ -2521,6 +2545,11 @@
     "em": "2026-12-04",
     "por": "criacao",
     "nota": "capa v2 recortada: saiu o bloco 'Produtos Patrocinados' (frascos de marcas de terceiros) e o logo do Google do print; só a busca e a resposta ficaram. Versão segue 2, precisa de nova aprovação (a aprovada é a v1)"
+   },
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · o servidor recusou às 15h (\"A peça mudou depois da aprovação. Aprove de novo.\"): aprovação da v1, capa v2. Sem data aprovada válida; 09/12 é o 1º dia sem feed. Precisa de nova aprovação do Otávio (2026-12-04 15:00 → 2026-12-09 10:00)"
    }
   ]
  },
@@ -2857,7 +2886,7 @@
  },
  {
   "id": "2026-12-07-reel-equipe-de-ia",
-  "data": "2026-12-07",
+  "data": "2026-12-09",
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -2921,7 +2950,14 @@
   "status": "roteiro",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados."
+  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · 07/12 ficou com o Teste 07 (pronto); vai para 09/12 para pôr IA nos próximos 5 reels (regra do Otávio de 04/12: 2 de cada 5 sobre IA). Não gravado (2026-12-07 18:00 → 2026-12-09 18:00)"
+   }
+  ]
  },
  {
   "id": "2026-12-08-reel-presenca-sem-venda",
@@ -2995,7 +3031,7 @@
  },
  {
   "id": "2026-12-04-story-ultimos-10-clientes",
-  "data": "2026-12-04",
+  "data": "2026-12-06",
   "horario": "20:00",
   "formato": "story",
   "slides": 4,
@@ -3022,7 +3058,14 @@
   "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Sem 'chama' (decisoes.md 02/12) e entregue com 1 dia de antecedência. Sem figurinha: 'me responde aqui' funciona por resposta ao story. Melhor versão depois de 3 rodadas: copy 8,5 → 8,32 → 8,41 e arte 6,9 → 7,2 → 7,6, todas abaixo do mínimo. Depois da 3ª nota, sem nova revisão: tela 3 trocou 'o anúncio vem depois' pela virada do 'não sei' e a tela 4 ficou com 1 linha por card e CTA do placar."
+  "obs": "Sem 'chama' (decisoes.md 02/12) e entregue com 1 dia de antecedência. Sem figurinha: 'me responde aqui' funciona por resposta ao story. Melhor versão depois de 3 rodadas: copy 8,5 → 8,32 → 8,41 e arte 6,9 → 7,2 → 7,6, todas abaixo do mínimo. Depois da 3ª nota, sem nova revisão: tela 3 trocou 'o anúncio vem depois' pela virada do 'não sei' e a tela 4 ficou com 1 linha por card e CTA do placar.",
+  "revisoes": [
+   {
+    "em": "2026-12-04T23:45-03:00",
+    "por": "analise",
+    "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 20h; 05/12 já tem o story do recesso. Sem chama e sem texto de tempo (2026-12-04 20:00 → 2026-12-06 20:00)"
+   }
+  ]
  },
  {
   "id": "2026-12-05-reel-reajuste-e7",
