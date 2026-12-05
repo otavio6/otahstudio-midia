@@ -1,6 +1,8 @@
 # Materiais das palavras-chave · dezembro 2026 (plano Muse)
 
 > Ajustado em 05/12 a pedido do Otávio: sem diagnóstico gratuito por ora. Quem manda a DM é a equipe ou o Otávio, à mão; o sistema não manda DM nem responde comentário.
+>
+> **Os PDFs prontos para mandar na DM estão em `docs/materiais/`** (13 materiais, 1 por palavra; versão de 05/12 sem o rodapé do diagnóstico, que virou "Siga @otaviohenriqve para mais materiais como este"). O de DIAGNÓSTICO saiu.
 **Para:** Otavio — @otaviohenriqve | Equipe de interação
 **Preparado em:** 5 dez 2026, para acompanhar o plano de viralização de dezembro (branding geral, não clínica).
 **Status:** rascunho, nada enviado ou publicado. É só copiar, trocar os [colchetes] e usar.
