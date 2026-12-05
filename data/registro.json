@@ -299,7 +299,7 @@
  },
  {
   "id": "2026-11-25-reel-perfil-10-segundos",
-  "data": "2026-12-11",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "tema": "Seguidor · clareza da bio (marca)",
@@ -339,7 +339,8 @@
    }
   ],
   "andar": "topo",
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-11"
  },
  {
   "id": "2026-11-26-preco-explicacao",
@@ -376,7 +377,7 @@
  },
  {
   "id": "2026-11-26-reel-paciente-nao-sabe",
-  "data": "2026-12-12",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "tema": "Seguidor · Trial Reel",
@@ -418,7 +419,8 @@
    }
   ],
   "andar": "topo",
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-12"
  },
  {
   "id": "2026-11-27-copiar-concorrente",
@@ -1013,7 +1015,7 @@
  },
  {
   "id": "2026-12-09-reel-ferias-dono",
-  "data": "2026-12-10",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 3,
@@ -1084,7 +1086,8 @@
     "nota": "04/12 · remarcado pela análise · 09/12 ficou com o reel de IA; 10/12 estava sem reel (só o cliente fiel, em espera). Não gravado (2026-12-09 18:00 → 2026-12-10 18:00)"
    }
   ],
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-10"
  },
  {
   "id": "2026-11-27-story-black-visto",
@@ -1276,7 +1279,7 @@
  },
  {
   "id": "2026-12-06-reel-pergunta-pra-ia",
-  "data": "2026-12-06",
+  "data": null,
   "horario": "10:00",
   "formato": "reel",
   "versao": 1,
@@ -1318,11 +1321,12 @@
   "permalink": null,
   "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "andar": "topo",
-  "status_anterior": "em_espera"
+  "status_anterior": "em_espera",
+  "data_anterior": "2026-12-06"
  },
  {
   "id": "2026-12-07-reuniao-quem-faz",
-  "data": "2026-12-07",
+  "data": null,
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 7,
@@ -1354,7 +1358,8 @@
   "permalink": null,
   "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "andar": "fundo",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-07"
  },
  {
   "id": "2026-11-29-story-uma-coisa-so",
@@ -1444,7 +1449,7 @@
  },
  {
   "id": "2026-12-03-reel-ultimo-a-saber",
-  "data": "2026-12-14",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -1505,7 +1510,8 @@
     "nota": "04/12 · remarcado pela análise · 06/12 18h é o Teste 02 (pronto); 1º dia livre é 14/12. Não gravado (2026-12-06 18:00 → 2026-12-14 18:00)"
    }
   ],
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-14"
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
@@ -1903,7 +1909,7 @@
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
-  "data": "2026-12-07",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -1977,7 +1983,8 @@
     "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 18h (4º dia sem reel); 07/12 é o 1º dia sem reel pronto (2026-12-04 18:00 → 2026-12-07 18:00)"
    }
   ],
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-07"
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -2024,7 +2031,7 @@
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
-  "data": "2026-12-08",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -2096,7 +2103,8 @@
   "reserva_de": "2026-12-07-reel-vendedor-gerente",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-08"
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2143,7 +2151,7 @@
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
-  "data": "2026-12-09",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -2216,11 +2224,12 @@
   "reserva_de": "2026-12-07-reel-equipe-de-ia",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-09"
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
-  "data": "2026-12-10",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -2284,7 +2293,8 @@
   "reserva_de": "2026-12-09-reel-ferias-dono",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-10"
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2374,7 +2384,7 @@
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
-  "data": "2026-12-06",
+  "data": null,
   "horario": "15:00",
   "formato": "reel",
   "trial": false,
@@ -2453,7 +2463,8 @@
     "nota": "04/12 · horário mudado pela análise · 06/12 18h → 06/12 15h para não bater com o carrossel aprovado das 18h; 15h segue na janela da tarde (reels 55, 66 e 85). Peça sem aprovação"
    }
   ],
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-06"
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -2495,7 +2506,7 @@
  },
  {
   "id": "2026-12-07-reel-vendedor-gerente",
-  "data": "2026-12-08",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -2560,11 +2571,12 @@
     "o_que": "campo molde vazio → M6 (já estava em edicao.molde) · ordem da análise de 03/12, para a medição do molde."
    }
   ],
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-08"
  },
  {
   "id": "2026-12-04-nome-do-servico",
-  "data": "2026-12-09",
+  "data": null,
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 6,
@@ -2609,11 +2621,12 @@
     "nota": "04/12 · remarcado pela análise · o servidor recusou às 15h (\"A peça mudou depois da aprovação. Aprove de novo.\"): aprovação da v1, capa v2. Sem data aprovada válida; 09/12 é o 1º dia sem feed. Precisa de nova aprovação do Otávio (2026-12-04 15:00 → 2026-12-09 10:00)"
    }
   ],
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-09"
  },
  {
   "id": "2026-12-06-retrospectiva-do-cliente",
-  "data": "2026-12-06",
+  "data": null,
   "horario": "18:00",
   "formato": "carrossel",
   "slides": 5,
@@ -2646,7 +2659,8 @@
   "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h. | 03/12: capa com print real da página oficial do Spotify Wrapped (newsroom.spotify.com) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "observacao": "Aprovado no painel em 01/12 para 18:00.",
   "andar": "fundo",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-06"
  },
  {
   "id": "2026-12-01-story-elogio-no-whatsapp",
@@ -2789,7 +2803,7 @@
  },
  {
   "id": "2026-12-08-reajuste-sem-infelizmente",
-  "data": "2026-12-08",
+  "data": null,
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 7,
@@ -2817,11 +2831,12 @@
   "permalink": null,
   "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "andar": "fundo",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-08"
  },
  {
   "id": "2026-12-10-reel-cliente-fiel-paga-mais",
-  "data": "2026-12-10",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -2873,11 +2888,12 @@
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "andar": "topo",
-  "status_anterior": "em_espera"
+  "status_anterior": "em_espera",
+  "data_anterior": "2026-12-10"
  },
  {
   "id": "2026-12-05-reel-menos-horas-equipe",
-  "data": "2026-12-16",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -2951,11 +2967,12 @@
     "o_que": "05/12 18h → 16/12 18h · não gravado às 4h55 de 05/12 (sem bruto no registro) e estava a 3 h do reel E7 das 15h, contra a regra de 4 h entre reels de decisoes.md. A própria decisão de 04/12 (Roteirista, item 4) já mandava para 16/12 se não fosse gravado até 12h; o fato é de 15/12 (jornada de 44 para 42 h), então 16/12 ainda é atual."
    }
   ],
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-16"
  },
  {
   "id": "2026-12-07-reel-equipe-de-ia",
-  "data": "2026-12-09",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -3027,11 +3044,12 @@
     "nota": "04/12 · remarcado pela análise · 07/12 ficou com o Teste 07 (pronto); vai para 09/12 para pôr IA nos próximos 5 reels (regra do Otávio de 04/12: 2 de cada 5 sobre IA). Não gravado (2026-12-07 18:00 → 2026-12-09 18:00)"
    }
   ],
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-09"
  },
  {
   "id": "2026-12-08-reel-presenca-sem-venda",
-  "data": "2026-12-13",
+  "data": null,
   "horario": "18:00",
   "formato": "reel",
   "versao": 1,
@@ -3098,11 +3116,12 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita).  Rodada 3: 8 (passa); D1 e D2 aplicados. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
-  "status_anterior": "roteiro"
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-13"
  },
  {
   "id": "2026-12-04-story-ultimos-10-clientes",
-  "data": "2026-12-06",
+  "data": null,
   "horario": "20:00",
   "formato": "story",
   "slides": 4,
@@ -3137,7 +3156,8 @@
     "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 20h; 05/12 já tem o story do recesso. Sem chama e sem texto de tempo (2026-12-04 20:00 → 2026-12-06 20:00)"
    }
   ],
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-06"
  },
  {
   "id": "2026-12-05-reel-reajuste-e7",
@@ -3220,7 +3240,7 @@
  },
  {
   "id": "2026-12-07-story-ia-promete",
-  "data": "2026-12-07",
+  "data": null,
   "horario": "20:00",
   "formato": "story",
   "slides": 4,
@@ -3250,6 +3270,766 @@
   "origem": "sistema",
   "ia": true,
   "obs": "Story de 07/12 pedido por decisoes.md (meio, sem 'chama', sem texto de tempo, sem pergunta escrita). Sem figurinha. Entregue como melhor versão: copy 7,8 e arte 7,4 depois de 3 rodadas cada, abaixo do mínimo (8,5). Marca de terceiro só no texto, com fonte; nenhum logo desenhado. Chamada: mandar pra alguém (sem figurinha). | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
-  "status_anterior": "rascunho"
+  "status_anterior": "rascunho",
+  "data_anterior": "2026-12-07"
+ },
+ {
+  "id": "2026-12-06-muse-R10",
+  "data": "2026-12-06",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Eu sou o Otávio (apresentação, fixar)",
+  "plano": "muse-dezembro",
+  "codigo": "R10",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "EU SOU O OTÁVIO. · POSICIONAMENTO · PREÇO · REPUTAÇÃO",
+   "fala": [
+    "Eu sou o Otávio, e eu ajudo marcas a serem lembradas antes do concorrente. E a cobrarem mais por isso.",
+    "Cliente não escolhe só o produto. Ele escolhe em quem confia para resolver o problema dele. E marca genérica vira guerra de preço.",
+    "O que eu faço: posicionamento, preço e reputação, com sistema e sem improviso. É o que a gente faz na Accellera, com IA, CRM e automação.",
+    "Se você quer construir marca e ser lembrado, segue o perfil. Hoje à noite eu mostro o teste de 10 segundos."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-06-muse-R1",
+  "data": "2026-12-06",
+  "horario": "19:00",
+  "formato": "reel",
+  "titulo": "Sua marca seria lembrada sem o logo?",
+  "plano": "muse-dezembro",
+  "codigo": "R1",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "SERIA LEMBRADA SEM O LOGO? · TESTE DE 10 SEGUNDOS",
+   "fala": [
+    "Sua marca seria lembrada se tirassem o logo dela?",
+    "Se a resposta é não, você tem um desenho bonito, mas ainda não tem marca. Marca é o que fica na cabeça do cliente quando o logo some.",
+    "Faz o teste: mostra o seu Instagram para alguém por 10 segundos, tira da tela e pergunta o que ela lembra. Se lembrar do preço, você vende preço. Se lembrar de você, você tem marca.",
+    "Comenta MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-07-muse-R2",
+  "data": "2026-12-07",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Por que um logo custa R$ 300 para um e R$ 30 mil para outro?",
+  "plano": "muse-dezembro",
+  "codigo": "R2",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "R$ 300 OU R$ 30 MIL? · PESQUISA · POSICIONAMENTO · SISTEMA",
+   "fala": [
+    "Por que um logo custa R$ 300 para um e R$ 30 mil para outro?",
+    "A diferença está no que vem dentro do preço: pesquisa, posicionamento, sistema, aplicação. Um entrega um arquivo. O outro entrega uma marca que vende.",
+    "Quando o cliente diz \"achei caro\", ele está comparando arquivo com marca. E ninguém explicou a diferença para ele.",
+    "Comenta PREÇO que eu te mando o modelo de mensagem com 2 opções, pronto para o WhatsApp."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-07-muse-C1",
+  "data": "2026-12-07",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "10 verdades duras sobre marca",
+  "plano": "muse-dezembro",
+  "codigo": "C1",
+  "cta_palavra": "VERDADES",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-08-muse-R3",
+  "data": "2026-12-08",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Branding em uma frase (frase-mãe)",
+  "plano": "muse-dezembro",
+  "codigo": "R3",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "LEMBRADO PRIMEIRO · PAGO A MAIS · NOME CLARO · PROMESSA · REPETIÇÃO",
+   "fala": [
+    "Branding, numa frase: é fazer o cliente lembrar de você antes do concorrente. E pagar mais por isso.",
+    "Faz um teste: quando alguém da sua cidade precisa do que você vende, qual nome vem primeiro na cabeça dele? Se não é o seu, você vai disputar no preço.",
+    "Ser lembrado primeiro vem de três coisas: um nome claro para o que você faz, uma promessa que só você cumpre e repetição até cansar.",
+    "Comenta MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca é lembrada."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-08-muse-R4",
+  "data": "2026-12-08",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "Eu postava às 10h. Meu público entra às 18h.",
+  "plano": "muse-dezembro",
+  "codigo": "R4",
+  "cta_palavra": "HORA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "EU POSTAVA ÀS 10H · print real dos horários mais ativos · A HORA É DO SEU CLIENTE",
+   "fala": [
+    "Eu postava às 10 da manhã. Meu público entra no Instagram às 6 da tarde.",
+    "Tá aqui no meu painel: quem me segue fica mais ativo entre 18h e 21h. Às 10h ele está trabalhando, não está rolando o feed.",
+    "Não existe hora mágica. Existe a rotina do seu cliente. Abre os seus Insights, vê a hora em que o seu público está no celular e posta um pouco antes.",
+    "Comenta HORA que eu te mando o teste de 2 horários para fazer por 4 semanas."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-09-muse-R5",
+  "data": "2026-12-09",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "A Caixa gastou R$ 3,5 milhões e manteve o X",
+  "plano": "muse-dezembro",
+  "codigo": "R5",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "R$ 3,5 MILHÕES. MANTEVE O X. · 50+ MARCAS · 24,6 MIL PONTOS · ATÉ 2030",
+   "fala": [
+    "A Caixa gastou R$ 3,5 milhões na marca nova. E manteve o X.",
+    "Parece pouca mudança pelo preço. Só que o projeto organiza mais de 50 marcas do banco num sistema só e vai ser trocado em 24,6 mil pontos de atendimento até 2030.",
+    "Um banco de 165 anos, presente em quase todas as cidades do país, não pode virar outro da noite pro dia. Manter o X foi a decisão mais cara de proteger.",
+    "Na sua empresa vale o mesmo: antes de trocar tudo, decide o que o cliente já reconhece e não pode sumir. Comenta CASO que eu te mando o checklist de 3 perguntas para julgar qualquer rebrand."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+ },
+ {
+  "id": "2026-12-09-muse-C2",
+  "data": "2026-12-09",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "Preço de internet vs. preço real: o que está dentro do preço",
+  "plano": "muse-dezembro",
+  "codigo": "C2",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-10-muse-R6",
+  "data": "2026-12-10",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Designer não é rico? Reação: marketing é só postar?",
+  "plano": "muse-dezembro",
+  "codigo": "R6",
+  "cta_palavra": "DOR",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"'MARKETING É SÓ POSTAR'\" | 11–18s \"POSTAR ≠ CONSTRUIR MARCA\".",
+   "fala": [
+    "Com todo respeito, quem diz que marketing é só postar no Instagram nunca vendeu nada.",
+    "Dói ouvir isso, porque a gente faz posicionamento, preço, reputação, funil — e a empresa vê só 'quem faz post bonitinho'.",
+    "O problema não é talento. É percepção: se você se vende como quem posta, te pagam como quem posta. Se você se vende como quem constrói marca, te pagam como quem constrói marca.",
+    "Comenta DOR que eu te mando o diagnóstico gratuito de marca — e a gente reposiciona isso junto."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Marketing não é só postar no Instagram. Quem se vende como quem posta, é pago como quem posta. Quem se vende como quem constrói marca, é pago como quem constrói marca. Comente DOR que eu te mando o diagnóstico gratuito de marca. #marketing #branding #posicionamento",
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: parte da tese de um reel do André Lona e fala com quem trabalha com marketing, não com o dono de negócio (regra de originalidade)."
+ },
+ {
+  "id": "2026-12-10-muse-R7",
+  "data": "2026-12-10",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "3 perguntas para saber se sua marca tem posicionamento",
+  "plano": "muse-dezembro",
+  "codigo": "R7",
+  "cta_palavra": "POSICIONAMENTO",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "\"1 · SEM O LOGO?\" / \"2 · POR QUE PAGAR MAIS?\" / \"3 · O QUE NÃO COPIAM?\".",
+   "fala": [
+    "3 perguntas para saber se sua marca tem posicionamento.",
+    "Um: se eu tirar o seu logo, alguém lembra de você?",
+    "Dois: por que o cliente pagaria mais por você do que pelo concorrente?",
+    "Três: o que você faz que o concorrente não consegue copiar em uma semana? Se você travou em alguma, não é logo que falta — é posicionamento. Comenta POSICIONAMENTO que eu te mando o checklist completo."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Posicionamento: 3 perguntas para saber se sua marca tem posicionamento. Se você travou em alguma, não é logo que falta — é posicionamento. Comente POSICIONAMENTO que eu te mando o checklist completo. #branding #posicionamento #marketing",
+  "obs": "Roteiro da Muse, ainda sem revisão."
+ },
+ {
+  "id": "2026-12-11-muse-R8",
+  "data": "2026-12-11",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "A paciente mais feliz nunca avaliou você",
+  "plano": "muse-dezembro",
+  "codigo": "R8",
+  "cta_palavra": "AVALIAÇÃO",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"CONTOU PARA O AMIGO. NÃO AVALIOU VOCÊ.\" | 10–18s \"PEDE NA HORA CERTA · LINK PRONTO · RESPONDE EM 24H\".",
+   "fala": [
+    "Seu cliente mais feliz contou para um amigo… e nunca escreveu uma linha sobre você na internet.",
+    "Indicação boca a boca é ótima — só que ela só chega em quem conhece o amigo. Quem procura você no Google não vê o amigo — vê zero avaliações.",
+    "Peça na hora certa: logo após a entrega, com o link pronto e a frase pronta. Não peça para qualquer um — peça para quem saiu feliz.",
+    "E responda toda avaliação em 24 horas. Avaliação sem resposta é vitrine apagada. Comenta AVALIAÇÃO que eu te mando o modelo de mensagem."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Reputação de marca: seu cliente mais feliz já indicou você — só não deixou isso registrado onde o próximo cliente procura. Peça na hora certa, com link pronto, e responda em 24h. Comente AVALIAÇÃO que eu te mando o modelo de mensagem. #branding #reputacao #marketing",
+  "obs": "Roteiro da Muse, ainda sem revisão."
+ },
+ {
+  "id": "2026-12-11-muse-C3",
+  "data": "2026-12-11",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "Antes/depois de preço: R$ 300 → R$ 18,5 mil — o que mudou não foi o logo",
+  "plano": "muse-dezembro",
+  "codigo": "C3",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-12-muse-R9",
+  "data": "2026-12-12",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Abri meus números pequenos: o que 138 seguidores geram",
+  "plano": "muse-dezembro",
+  "codigo": "R9",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"138 SEGUIDORES. NÚMEROS REAIS.\" | 11–18s \"VIEWS · INTERAÇÕES · VISITAS\".",
+   "fala": [
+    "Abri meus números pequenos. Eu tenho 138 seguidores — e vou te mostrar o que isso gera de verdade.",
+    "Nos últimos 28 dias: 2.568 views, 117 interações, 131 visitas ao perfil. Pouco? Para quem está começando, é o mapa — não é o troféu.",
+    "O que eu aprendi: Reels trazem quem não me segue, carrossel segura quem já segue, e Story é onde a relação acontece.",
+    "Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Branding na prática: abri meus números pequenos — 138 seguidores, 2.568 views em 28 dias, 117 interações. Transparência com número pequeno é mais rara que com número grande. Vou documentar dezembro inteiro. Comente DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca. #branding #marketing #bastidores",
+  "obs": "Roteiro da Muse, ainda sem revisão."
+ },
+ {
+  "id": "2026-12-12-muse-R11",
+  "data": "2026-12-12",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "Hack de 30 segundos: crie uma pasta com 10 marcas que você admira",
+  "plano": "muse-dezembro",
+  "codigo": "R11",
+  "cta_palavra": "HACK",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"HACK DE 30 SEGUNDOS\" | 10–18s \"O QUE ELAS TÊM EM COMUM?\".",
+   "fala": [
+    "Hack de 30 segundos para entender posicionamento.",
+    "Cria uma pasta e salva 10 marcas que você admira. Depois responde: o que elas têm em comum?",
+    "Não é o logo. É a promessa, o tom e o público. Se as suas 10 marcas não têm nada em comum, você também não tem posicionamento.",
+    "Comenta HACK que eu te mando o modelo da pasta pronto."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Posicionamento em 30 segundos: salva 10 marcas que você admira e pergunta o que elas têm em comum. Se não têm nada em comum, você também não tem posicionamento. Comente HACK que eu te mando o modelo da pasta pronto. #branding #posicionamento #marketing",
+  "obs": "Roteiro da Muse, ainda sem revisão."
+ },
+ {
+  "id": "2026-12-13-muse-R12",
+  "data": "2026-12-13",
+  "horario": "19:00",
+  "formato": "reel",
+  "titulo": "Postar vida pessoal é estratégia ou armadilha?",
+  "plano": "muse-dezembro",
+  "codigo": "R12",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"VIDA PESSOAL: ESTRATÉGIA OU ARMADILHA?\" | 10–18s \"RECORTE, NÃO REALITY SHOW\".",
+   "fala": [
+    "Postar vida pessoal é estratégia ou armadilha?",
+    "Rede social é sobre conexão, não reality show. Não poste o café bonito — poste o que o café te ensinou sobre marca.",
+    "A regra é recorte, não exposição: mostre bastidor de trabalho, reunião, análise de marca, leitura — o que inspira, ensina ou reforça seu posicionamento.",
+    "O resto fica fora. Comenta MARCA que eu te mando o meu filtro de 3 perguntas para decidir o que postar da sua vida."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Marca pessoal: postar vida pessoal é estratégia ou armadilha? Depende do recorte. Mostre o que inspira, ensina ou reforça seu posicionamento — o resto fica fora. Comente MARCA que eu te mando meu filtro de 3 perguntas. #branding #marcapessoal #marketing",
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Rafael Kiso (regra de originalidade)."
+ },
+ {
+  "id": "2026-12-14-muse-R13",
+  "data": "2026-12-14",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "O superpoder de quem constrói marca é ouvir, não falar",
+  "plano": "muse-dezembro",
+  "codigo": "R13",
+  "cta_palavra": "DOR",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"OUVIR, NÃO FALAR\" | 11–18s \"SER LEMBRADO QUANDO VOCÊ NÃO ESTÁ NA SALA\".",
+   "fala": [
+    "O superpoder de quem constrói marca é ouvir, não falar.",
+    "Numa reunião, o cliente falou por 20 minutos e eu só ouvi. No final, ele disse: 'é exatamente isso que eu preciso'. Eu não tinha vendido nada — eu tinha ouvido.",
+    "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa saber o que o cliente realmente quer ouvir.",
+    "Comenta DOR que eu te mando o diagnóstico gratuito de marca."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa ouvir antes de falar. Comente DOR que eu te mando o diagnóstico gratuito de marca. #branding #marketing #posicionamento",
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Ícaro de Carvalho e conta uma reunião que precisa ter acontecido de verdade (regra de originalidade)."
+ },
+ {
+  "id": "2026-12-14-muse-C4",
+  "data": "2026-12-14",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "5 coisas que um carrossel te ensina sobre quem te segue",
+  "plano": "muse-dezembro",
+  "codigo": "C4",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-15-muse-R14",
+  "data": "2026-12-15",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Por que eu faço carrossel se Reels entrega mais?",
+  "plano": "muse-dezembro",
+  "codigo": "R14",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "roteiro": {
+   "tela": "0–3s \"POR QUE CARROSSEL?\" | 10–18s \"REELS DESCOBRE · CARROSSEL FILTRA\".",
+   "fala": [
+    "Por que eu faço carrossel se Reels entrega mais?",
+    "Reels é visibilidade ampla e interação rápida. Carrossel exige leitura de vários slides — e quem chega ao fim é mais interessado e qualificado.",
+    "Reels descobre, carrossel filtra. Eu preciso dos dois: um para ser achado, outro para ser levado a sério.",
+    "Comenta MARCA que eu te mando o meu carrossel-modelo de 7 slides."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "Reels descobre, carrossel filtra. Quem chega ao fim de um carrossel de 10 slides é mais interessado — e é com ele que eu quero conversar. Comente MARCA que eu te mando meu carrossel-modelo de 7 slides. #branding #conteudo #marketing",
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel da Camila Vidal (regra de originalidade)."
+ },
+ {
+  "id": "2026-12-15-muse-R15",
+  "data": "2026-12-15",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "variação do vencedor da semana 1",
+  "plano": "muse-dezembro",
+  "codigo": "R15",
+  "cta_palavra": "mesma palavra do original",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-16-muse-R16",
+  "data": "2026-12-16",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "julgamento de caso 2: marca local que todo mundo conhece",
+  "plano": "muse-dezembro",
+  "codigo": "R16",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-16-muse-C5",
+  "data": "2026-12-16",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "10 verdades duras sobre preço",
+  "plano": "muse-dezembro",
+  "codigo": "C5",
+  "cta_palavra": "VERDADES",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-17-muse-R17",
+  "data": "2026-12-17",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Seu Instagram parece medíocre, mesmo com um trabalho excelente?",
+  "plano": "muse-dezembro",
+  "codigo": "R17",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-17-muse-R18",
+  "data": "2026-12-17",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "2 mil seguidores podem faturar mais que 200 mil. O que muda é o lead.",
+  "plano": "muse-dezembro",
+  "codigo": "R18",
+  "cta_palavra": "MARGEM",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-18-muse-R19",
+  "data": "2026-12-18",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "O que eu mostro da minha vida e o que eu nunca mostro — e por quê",
+  "plano": "muse-dezembro",
+  "codigo": "R19",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-18-muse-C6",
+  "data": "2026-12-18",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "Captação x follow-up: onde a marca perde cliente sem perceber",
+  "plano": "muse-dezembro",
+  "codigo": "C6",
+  "cta_palavra": "FOLLOW-UP",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-19-muse-R20",
+  "data": "2026-12-19",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "3 ideias de campanha para a sua marca ainda este mês",
+  "plano": "muse-dezembro",
+  "codigo": "R20",
+  "cta_palavra": "CAMPANHA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-19-muse-R21",
+  "data": "2026-12-19",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "O gancho que mais dá alcance é a pergunta — e eu provo",
+  "plano": "muse-dezembro",
+  "codigo": "R21",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-20-muse-R22",
+  "data": "2026-12-20",
+  "horario": "19:00",
+  "formato": "reel",
+  "titulo": "Melhor de dezembro: o que mais foi enviado",
+  "plano": "muse-dezembro",
+  "codigo": "R22",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-21-muse-R23",
+  "data": "2026-12-21",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "julgamento de caso 3: marca nacional polêmica",
+  "plano": "muse-dezembro",
+  "codigo": "R23",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-21-muse-C7",
+  "data": "2026-12-21",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "O teste de 2 minutos: outra pessoa acha o preço do seu serviço?",
+  "plano": "muse-dezembro",
+  "codigo": "C7",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-22-muse-R24",
+  "data": "2026-12-22",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Você vende muito e não vê dinheiro? Faz essa conta comigo",
+  "plano": "muse-dezembro",
+  "codigo": "R24",
+  "cta_palavra": "MARGEM",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-22-muse-R25",
+  "data": "2026-12-22",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "Vou pensar — follow-up em 2 passos",
+  "plano": "muse-dezembro",
+  "codigo": "R25",
+  "cta_palavra": "PENSAR",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-23-muse-R26",
+  "data": "2026-12-23",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Criatividade vale mais que verba: 1 case low-budget por semana",
+  "plano": "muse-dezembro",
+  "codigo": "R26",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-23-muse-C8",
+  "data": "2026-12-23",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "Antes de postar 'agenda aberta', poste isso",
+  "plano": "muse-dezembro",
+  "codigo": "C8",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-24-muse-R27",
+  "data": "2026-12-24",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "O que 2026 me ensinou sobre marca (em 30 segundos)",
+  "plano": "muse-dezembro",
+  "codigo": "R27",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-25-muse-C9",
+  "data": "2026-12-25",
+  "horario": "12:00",
+  "formato": "carrossel",
+  "titulo": "As 10 frases de branding que mais foram enviadas em dezembro",
+  "plano": "muse-dezembro",
+  "codigo": "C9",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-26-muse-R28",
+  "data": "2026-12-26",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Sua marca em 2027: 3 decisões de posicionamento",
+  "plano": "muse-dezembro",
+  "codigo": "R28",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-26-muse-R29",
+  "data": "2026-12-26",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "O erro nº 1 de quem quer ser referência",
+  "plano": "muse-dezembro",
+  "codigo": "R29",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-27-muse-R30",
+  "data": "2026-12-27",
+  "horario": "19:00",
+  "formato": "reel",
+  "titulo": "Trial Reel ou Reel-teste com o melhor gancho do mês",
+  "plano": "muse-dezembro",
+  "codigo": "R30",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-28-muse-R31",
+  "data": "2026-12-28",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "julgamento de caso 4: rebrand do ano",
+  "plano": "muse-dezembro",
+  "codigo": "R31",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-28-muse-C10",
+  "data": "2026-12-28",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "Checklist: sua marca está pronta para 2027?",
+  "plano": "muse-dezembro",
+  "codigo": "C10",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-29-muse-R32",
+  "data": "2026-12-29",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "Abri meus números de dezembro: o que funcionou",
+  "plano": "muse-dezembro",
+  "codigo": "R32",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-29-muse-R33",
+  "data": "2026-12-29",
+  "horario": "18:00",
+  "formato": "reel",
+  "titulo": "Se eu começasse do zero hoje, faria exatamente isso",
+  "plano": "muse-dezembro",
+  "codigo": "R33",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-30-muse-R34",
+  "data": "2026-12-30",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "3 marcas que vão dominar 2027 — e por quê",
+  "plano": "muse-dezembro",
+  "codigo": "R34",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-30-muse-C11",
+  "data": "2026-12-30",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "10 verdades duras sobre marca, parte 2",
+  "plano": "muse-dezembro",
+  "codigo": "C11",
+  "cta_palavra": "VERDADES",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-31-muse-R35",
+  "data": "2026-12-31",
+  "horario": "12:00",
+  "formato": "reel",
+  "titulo": "138 → [número real do dia]: o que dezembro me ensinou",
+  "plano": "muse-dezembro",
+  "codigo": "R35",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+ },
+ {
+  "id": "2026-12-31-muse-C12",
+  "data": "2026-12-31",
+  "horario": "18:00",
+  "formato": "carrossel",
+  "titulo": "O plano de janeiro: o que eu vou dobrar e o que eu vou cortar",
+  "plano": "muse-dezembro",
+  "codigo": "C12",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "meio",
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
  }
 ]
