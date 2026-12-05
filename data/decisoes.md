@@ -1,5 +1,8 @@
 # Decisões para o próximo dia (ordem, não sugestão)
 
+> **PLANO DE DEZEMBRO EM VIGOR (decisão do Otávio, 05/12): `docs/PLANO-DEZEMBRO.md` manda no calendário, nos formatos, nos horários (12h e 18h–19h), nos temas e nas palavras-comentário de 06/12 a 31/12.** A análise da noite continua medindo e pode cortar ou dobrar dentro das regras de teste do próprio plano (seção 6.4), mas não troca o plano por outro. Não apague este bloco ao reescrever o arquivo.
+
+
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.
 
 **Atualizado em 04/12/2026 23h55 pela análise** (base: `data/performance/2026-12-04.json`, `data/aprendizados.md` de hoje, painel às 23h22). Vale para sábado, 05/12, e segue valendo até a próxima análise.

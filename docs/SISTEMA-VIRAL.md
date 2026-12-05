@@ -1,5 +1,8 @@
 # Sistema viral · o ciclo que roda sozinho todo dia
 
+> **PLANO DE DEZEMBRO EM VIGOR (decisão do Otávio, 05/12): `docs/PLANO-DEZEMBRO.md` manda no calendário, nos formatos, nos horários (12h e 18h–19h), nos temas e nas palavras-comentário de 06/12 a 31/12.** Olheiro, roteirista, criação e análise seguem o plano: o roteirista escreve os roteiros R15 a R35 a partir dos temas da seção 7 do plano (não do ouro), originais e com fonte; a criação faz os carrosséis C1 a C12 do plano; a análise continua medindo e pode cortar ou dobrar dentro das regras de teste do próprio plano (seção 6.4), mas não troca o plano por outro. Não apague este bloco ao reescrever o arquivo.
+
+
 Pedido do Otávio (02/12/2026): "não é só um painel, é um sistema viral". Todo dia o sistema vê o que viralizou lá fora (inclusive em perfis que ninguém mandou olhar), faz a engenharia reversa completa, adapta para o nosso assunto, revisa todos os roteiros pendentes, mede o que funcionou aqui e corrige as próprias regras. **Ele age como o assessor da marca: propõe estratégia, testa e conta o resultado sem esperar o Otávio pedir.**
 
 Assunto: construção de marca que vende (branding, marketing e vendas), com os exemplos que o Otávio vive (Acelera, grupo de saúde, clínicas, pequenos negócios). Público: quem tem ou quer ter negócio e pode um dia comprar dele. Objetivo agora: **topo de funil, autoridade e seguidores qualificados. Meta 1: 200 seguidores (libera Reels de Teste). Meta 2: 1.000.** Cliente é consequência.

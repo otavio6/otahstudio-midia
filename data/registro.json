@@ -324,13 +324,13 @@
    "copy": null,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "fonte": null,
   "versao": 4,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas; revisor independente deu 8.",
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Reescrito no tom de conversa (regra 5b da esteira, 24/11). Chamada de fundo (DIAGNÓSTICO) trocada por seguir em 27/11: foco em topo e meio. Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas; revisor independente deu 8. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "revisoes": [
    {
     "em": "2026-12-04T04:50-03:00",
@@ -338,7 +338,8 @@
     "o_que": "data 02/12 (vencida) → 11/12 18h · ordem da análise de 03/12; roteirista sem rastro. Peça não aprovada."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-11-26-preco-explicacao",
@@ -402,13 +403,13 @@
    "copy": null,
    "qualidade": null
   },
-  "status": "roteiro",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "fonte": null,
   "versao": 4,
-  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas.",
+  "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 8); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele). Reescrito em 27/11 com a sugestão do revisor independente (v1 nota 5); aguarda nova revisão. | 30/11: v4 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "revisoes": [
    {
     "em": "2026-12-04T04:50-03:00",
@@ -416,7 +417,8 @@
     "o_que": "data 05/12 → 12/12 18h · ordem da análise de 03/12 (05/12 já tem o E7 às 15h e outro roteiro às 18h, nada gravado); roteirista sem rastro. Peça não aprovada."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-11-27-copiar-concorrente",
@@ -1066,9 +1068,9 @@
    },
    "qualidade": null
   },
-  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy. | 02/12 rodada 2: 8 (passa); D1 aplicado (passo virou limite de decisão, para não repetir o de 05/12). Vai a 9 com o fato real do Otávio.",
+  "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy. | 02/12 rodada 2: 8 (passa); D1 aplicado (passo virou limite de decisão, para não repetir o de 05/12). Vai a 9 com o fato real do Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
   "ouro": "1. O dono que faz tudo sozinho (lista 2: D, E)",
@@ -1081,7 +1083,8 @@
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · 09/12 ficou com o reel de IA; 10/12 estava sem reel (só o cliente fiel, em espera). Não gravado (2026-12-09 18:00 → 2026-12-10 18:00)"
    }
-  ]
+  ],
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-11-27-story-black-visto",
@@ -1310,11 +1313,12 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "em_espera",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado.",
-  "andar": "topo"
+  "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "andar": "topo",
+  "status_anterior": "em_espera"
  },
  {
   "id": "2026-12-07-reuniao-quem-faz",
@@ -1345,11 +1349,12 @@
    "uuid": "",
    "horario": "2026-12-07T10:00:00"
   },
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
-  "andar": "fundo"
+  "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "andar": "fundo",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-11-29-story-uma-coisa-so",
@@ -1486,10 +1491,10 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12 rodada 3 (régua do ouro): 5; D1 a D5 aplicados (cena no WhatsApp, tensão, porquê e passo completo) — o revisor escreveu que assim vai a 8.",
+  "obs": "Legenda: revisor deu 8,56 com prova 7; a troca que ele propôs (linha de autoridade) foi aplicada, sem nova nota. | 30/11: v2 com as regras novas (começo/meio/fim, maldade comercial, até 35 s); revisor independente deu 8. Batidas antigas removidas: o editor refaz pelas falas novas. | 02/12 rodada 3 (régua do ouro): 5; D1 a D5 aplicados (cena no WhatsApp, tensão, porquê e passo completo) — o revisor escreveu que assim vai a 8. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "ouro": "6. Treinar quem atende e vende (lista 2: G, H)",
   "andar": "topo",
   "molde": "controle",
@@ -1499,7 +1504,8 @@
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · 06/12 18h é o Teste 02 (pronto); 1º dia livre é 14/12. Não gravado (2026-12-06 18:00 → 2026-12-14 18:00)"
    }
-  ]
+  ],
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
@@ -1923,12 +1929,12 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 4,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento. | 02/12 v5: rodada 3 do revisor deu 8; D1 a D3 aplicados; lista aberta para o Otávio.",
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento. | 02/12 v5: rodada 3 do revisor deu 8; D1 a D3 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3usry64a7e9f",
@@ -1970,7 +1976,8 @@
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 18h (4º dia sem reel); 07/12 é o 1º dia sem reel pronto (2026-12-04 18:00 → 2026-12-07 18:00)"
    }
-  ]
+  ],
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -2043,12 +2050,12 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3kbm6o573abb",
@@ -2088,7 +2095,8 @@
   ],
   "reserva_de": "2026-12-07-reel-vendedor-gerente",
   "molde": "controle",
-  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2161,12 +2169,12 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3jj3j4a77575",
@@ -2207,7 +2215,8 @@
   ],
   "reserva_de": "2026-12-07-reel-equipe-de-ia",
   "molde": "controle",
-  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
@@ -2237,12 +2246,12 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 3,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3kgz6h72dc58",
@@ -2274,7 +2283,8 @@
   ],
   "reserva_de": "2026-12-09-reel-ferias-dono",
   "molde": "controle",
-  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)"
+  "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2390,12 +2400,12 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "rascunho",
+  "status": "reserva",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
   "versao": 4,
-  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes. | 02/12 v6: rodada 3 do revisor de vídeo deu 7; D1 a D5 aplicados; lista aberta para o Otávio.",
+  "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes. | 02/12 v6: rodada 3 do revisor de vídeo deu 7; D1 a D5 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
    "id": "mx3jlzdu31e5c2",
@@ -2442,7 +2452,8 @@
     "por": "analise",
     "nota": "04/12 · horário mudado pela análise · 06/12 18h → 06/12 15h para não bater com o carrossel aprovado das 18h; 15h segue na janela da tarde (reels 55, 66 e 85). Peça sem aprovação"
    }
-  ]
+  ],
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -2535,10 +2546,10 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12 rodada 3 (régua do ouro): 5; D1 a D4 aplicados (pequeno negócio, base certa do estudo, quem ajuda o colega, princípio) — o revisor escreveu que assim vai a 8.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,69 → 7,62 → 7,66); história 6 e conversa 7 na última. Mesmo dia do carrossel de reuniões (10h), os dois de gestão; trocar de dia se preferir. | 30/11: v2 com as regras novas; revisor independente deu 8. | 02/12 rodada 3 (régua do ouro): 5; D1 a D4 aplicados (pequeno negócio, base certa do estudo, quem ajuda o colega, princípio) — o revisor escreveu que assim vai a 8. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "ouro": "6. Treinar quem atende e vende (lista 2: H)",
   "andar": "topo",
   "molde": "M6",
@@ -2548,7 +2559,8 @@
     "por": "guardiao",
     "o_que": "campo molde vazio → M6 (já estava em edicao.molde) · ordem da análise de 03/12, para a medição do molde."
    }
-  ]
+  ],
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-12-04-nome-do-servico",
@@ -2579,10 +2591,10 @@
    "uuid": "",
    "horario": "2026-12-04T15:00:00"
   },
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h. | 03/12: capa trocada por print real da busca no Google (regra do Otávio: carrossel com imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,83 → 8,25 → 8,00) e 3 de arte (6,50 → 7,75 → 8,06); nenhuma passou na régua 8,5. Horário: Metricool (sexta 15h ≈ 4.500) e 5 h depois do reel das 10h. | 03/12: capa trocada por print real da busca no Google (regra do Otávio: carrossel com imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "observacao": "Aprovado no painel em 01/12 para 15:00.",
   "andar": "fundo",
   "revisoes": [
@@ -2596,7 +2608,8 @@
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · o servidor recusou às 15h (\"A peça mudou depois da aprovação. Aprove de novo.\"): aprovação da v1, capa v2. Sem data aprovada válida; 09/12 é o 1º dia sem feed. Precisa de nova aprovação do Otávio (2026-12-04 15:00 → 2026-12-09 10:00)"
    }
-  ]
+  ],
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-06-retrospectiva-do-cliente",
@@ -2627,12 +2640,13 @@
    "uuid": "",
    "horario": "2026-12-06T18:00:00"
   },
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h. | 03/12: capa com print real da página oficial do Spotify Wrapped (newsroom.spotify.com) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
+  "obs": "Melhor versão após 3 rodadas de copy (7,25 → 8,17 → 8,33) e 3 de arte (6,50 → 7,00 → 7,88; novidade 6). Conferir antes de 06/12 se o Wrapped 2026 já saiu. Horário: Metricool (domingo 18h ≈ 2.250) e 8 h depois do reel das 10h. | 03/12: capa com print real da página oficial do Spotify Wrapped (newsroom.spotify.com) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "observacao": "Aprovado no painel em 01/12 para 18:00.",
-  "andar": "fundo"
+  "andar": "fundo",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-01-story-elogio-no-whatsapp",
@@ -2798,11 +2812,12 @@
    "qualidade": 8.44
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
-  "andar": "fundo"
+  "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "andar": "fundo",
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-10-reel-cliente-fiel-paga-mais",
@@ -2853,11 +2868,12 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "em_espera",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor.",
-  "andar": "topo"
+  "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "andar": "topo",
+  "status_anterior": "em_espera"
  },
  {
   "id": "2026-12-05-reel-menos-horas-equipe",
@@ -2924,17 +2940,18 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12. | 02/12 rodada 2 do revisor de copy: 8 (passa); D1 aplicado. Vai a 9 com um caso real de resposta pronta do Otávio.",
+  "obs": "Criado em 02/12 a partir do ouro (pedido do Otávio: roteiros de topo construídos no ouro, para fazer o outro crescer). Tem data: precisa sair antes de 15/12. | 02/12 rodada 2 do revisor de copy: 8 (passa); D1 aplicado. Vai a 9 com um caso real de resposta pronta do Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "revisoes": [
    {
     "em": "2026-12-05T04:55-03:00",
     "por": "guardiao",
     "o_que": "05/12 18h → 16/12 18h · não gravado às 4h55 de 05/12 (sem bruto no registro) e estava a 3 h do reel E7 das 15h, contra a regra de 4 h entre reels de decisoes.md. A própria decisão de 04/12 (Roteirista, item 4) já mandava para 16/12 se não fosse gravado até 12h; o fato é de 15/12 (jornada de 44 para 42 h), então 16/12 ainda é atual."
    }
-  ]
+  ],
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-12-07-reel-equipe-de-ia",
@@ -2999,17 +3016,18 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados.",
+  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "revisoes": [
    {
     "em": "2026-12-04T23:45-03:00",
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · 07/12 ficou com o Teste 07 (pronto); vai para 09/12 para pôr IA nos próximos 5 reels (regra do Otávio de 04/12: 2 de cada 5 sobre IA). Não gravado (2026-12-07 18:00 → 2026-12-09 18:00)"
    }
-  ]
+  ],
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-12-08-reel-presenca-sem-venda",
@@ -3076,10 +3094,11 @@
    "qualidade": null
   },
   "metricool": null,
-  "status": "roteiro",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita).  Rodada 3: 8 (passa); D1 e D2 aplicados."
+  "obs": "Criado em 02/12 a partir do ouro. Revisor de copy (02/12): o argumento repete o reel de 28/11 (orçamento parado), por isso foi para 13/12, fora da janela de 14 dias. | 02/12 rodada 2: 7 (a virada repetia o reel de 30/11); D1 aplicado (virada pela objeção que não foi dita).  Rodada 3: 8 (passa); D1 e D2 aplicados. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "status_anterior": "roteiro"
  },
  {
   "id": "2026-12-04-story-ultimos-10-clientes",
@@ -3107,17 +3126,18 @@
    "qualidade": 7.6
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Sem 'chama' (decisoes.md 02/12) e entregue com 1 dia de antecedência. Sem figurinha: 'me responde aqui' funciona por resposta ao story. Melhor versão depois de 3 rodadas: copy 8,5 → 8,32 → 8,41 e arte 6,9 → 7,2 → 7,6, todas abaixo do mínimo. Depois da 3ª nota, sem nova revisão: tela 3 trocou 'o anúncio vem depois' pela virada do 'não sei' e a tela 4 ficou com 1 linha por card e CTA do placar.",
+  "obs": "Sem 'chama' (decisoes.md 02/12) e entregue com 1 dia de antecedência. Sem figurinha: 'me responde aqui' funciona por resposta ao story. Melhor versão depois de 3 rodadas: copy 8,5 → 8,32 → 8,41 e arte 6,9 → 7,2 → 7,6, todas abaixo do mínimo. Depois da 3ª nota, sem nova revisão: tela 3 trocou 'o anúncio vem depois' pela virada do 'não sei' e a tela 4 ficou com 1 linha por card e CTA do placar. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "revisoes": [
    {
     "em": "2026-12-04T23:45-03:00",
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 20h; 05/12 já tem o story do recesso. Sem chama e sem texto de tempo (2026-12-04 20:00 → 2026-12-06 20:00)"
    }
-  ]
+  ],
+  "status_anterior": "rascunho"
  },
  {
   "id": "2026-12-05-reel-reajuste-e7",
@@ -3224,11 +3244,12 @@
    "qualidade": 7.4
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
   "origem": "sistema",
   "ia": true,
-  "obs": "Story de 07/12 pedido por decisoes.md (meio, sem 'chama', sem texto de tempo, sem pergunta escrita). Sem figurinha. Entregue como melhor versão: copy 7,8 e arte 7,4 depois de 3 rodadas cada, abaixo do mínimo (8,5). Marca de terceiro só no texto, com fonte; nenhum logo desenhado. Chamada: mandar pra alguém (sem figurinha)."
+  "obs": "Story de 07/12 pedido por decisoes.md (meio, sem 'chama', sem texto de tempo, sem pergunta escrita). Sem figurinha. Entregue como melhor versão: copy 7,8 e arte 7,4 depois de 3 rodadas cada, abaixo do mínimo (8,5). Marca de terceiro só no texto, com fonte; nenhum logo desenhado. Chamada: mandar pra alguém (sem figurinha). | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "status_anterior": "rascunho"
  }
 ]
