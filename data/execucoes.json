@@ -592,6 +592,15 @@
         "moldes_mudaram": 0,
         "fonte": "conector Instagram OTAHSTUDIO"
       }
+    },
+    {
+      "id": "criacao-2026-12-05T06:49",
+      "tarefa": "criacao",
+      "inicio": "2026-12-05T06:49:31-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
