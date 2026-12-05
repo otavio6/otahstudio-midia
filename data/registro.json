@@ -3197,5 +3197,38 @@
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px."
+ },
+ {
+  "id": "2026-12-07-story-ia-promete",
+  "data": "2026-12-07",
+  "horario": "20:00",
+  "formato": "story",
+  "slides": 4,
+  "versao": 1,
+  "andar": "meio",
+  "titulo": "Story: o que a sua IA promete, você cumpre",
+  "tema": "IA no atendimento: o chatbot da Air Canada prometeu um desconto que não valia, a empresa culpou o robô e o tribunal mandou pagar CA$ 812; quem usa IA no WhatsApp deixa escrito nas instruções o limite de prazo, desconto e exceção",
+  "fonte": "https://amp.cbc.ca/lite/story/1.7116416 (CBC News, 15/02/2024: Moffatt × Air Canada, Civil Resolution Tribunal da Colúmbia Britânica, CA$ 812)",
+  "angulo": "bolso",
+  "metodo": "Hook-Story-Lesson (caso conhecido + virada + ação)",
+  "pensamento": "Vou colocar uma IA pra responder o WhatsApp e resolver o atendimento.",
+  "gancho": "A IA da Air Canada respondeu isso:",
+  "ganchos_reserva": [
+   "Cliente perguntou o prazo. A IA disse sim.",
+   "Quem decide o que a sua IA promete pro cliente?"
+  ],
+  "assinatura": "story: titulo-2-cores+janela-chat-assistente+selo-errado-vermelho-escuro | numero-gigante-azul-solto+card-citacao-tribunal-claro | titulo-com-destaque+conversa-whatsapp-cliente×ia-desconto-escuro | editor-instrucoes-mono-3-regras+cursor-azul+cta-1-linha-claro",
+  "notas": {
+   "potencia": 8.0,
+   "copy": 7.8,
+   "qualidade": 7.4
+  },
+  "metricool": null,
+  "status": "rascunho",
+  "instagram_media_id": null,
+  "permalink": null,
+  "origem": "sistema",
+  "ia": true,
+  "obs": "Story de 07/12 pedido por decisoes.md (meio, sem 'chama', sem texto de tempo, sem pergunta escrita). Sem figurinha. Entregue como melhor versão: copy 7,8 e arte 7,4 depois de 3 rodadas cada, abaixo do mínimo (8,5). Marca de terceiro só no texto, com fonte; nenhum logo desenhado. Chamada: mandar pra alguém (sem figurinha)."
  }
 ]

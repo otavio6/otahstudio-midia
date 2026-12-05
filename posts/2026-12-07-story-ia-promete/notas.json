@@ -1,0 +1,7 @@
+{
+ "potencia": {"nota": 8.0, "revisor": "subagente A2 (6 ideias; só esta passou, 7,5 de corte)"},
+ "copy": {"rodadas": [7.27, 7.2, 7.8], "final": 7.8, "aprovada": false, "motivo": "gancho 7,5, retenção 7,5, clareza 7,5, impacto de mercado 7 (caso Air Canada já muito usado), conformidade 7 (leitura de 3 s) e público 7,5; mínimo 8 por critério", "revisor": "subagentes A5 independentes (1 por rodada)"},
+ "qualidade": {"rodadas": [7.67, 7.89, 7.4], "final": 7.4, "aprovada": false, "motivo": "novidade do layout 6 (mesmo esqueleto dos stories de 04 e 05/12), leitura de 3 s 7, acabamento 7", "revisor": "subagentes A7 independentes (1 por rodada)"},
+ "obs": "Melhor versão depois de 3 rodadas de copy e 3 de arte (o manual permite 2 reescritas). Ajustes sem nota depois da última revisão de copy: balão com 'de luto ... da compra', tela 2 sem 'e o caso virou notícia', tela 3 sem a linha do caixa (a conversa mostra o desconto), CTA em uma linha. Ajustes sem nota depois da última revisão de arte: sombra dos cards brancos sem corte, etiqueta da tela 2 em português, selo 'Errado' afastado do balão, rótulos da tela 4 mais escuros.",
+ "fonte": "https://amp.cbc.ca/lite/story/1.7116416"
+}

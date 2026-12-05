@@ -1,0 +1,93 @@
+{
+ "id": "2026-12-07-story-ia-promete",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 430,
+   "size": 80,
+   "title": "A IA da Air Canada\n||respondeu isso:",
+   "pics": [
+    {
+     "src": "gfx/chat.png",
+     "x": 40,
+     "y": 690,
+     "w": 1000,
+     "h": 640
+    }
+   ],
+   "foot": [
+    "IA & atendimento",
+    "2026 · OH/065"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 430,
+   "size": 76,
+   "title": "A empresa culpou o robô.\n||O tribunal mandou pagar:",
+   "foot": [
+    "IA & atendimento",
+    "2026 · OH/065"
+   ],
+   "footTop": 1495,
+   "big": "CA$ 812",
+   "bigTop": 720,
+   "bigSize": 236,
+   "source": "Fonte: CBC News, 15/02/2024",
+   "srcTop": 1350,
+   "pics": [
+    {
+     "src": "gfx/decisao.png",
+     "x": 80,
+     "y": 1040,
+     "w": 920,
+     "h": 300
+    }
+   ]
+  },
+  {
+   "theme": "dark",
+   "top": 430,
+   "size": 84,
+   "title": "Se a sua IA prometer,\nquem cumpre é *você*.",
+   "pics": [
+    {
+     "src": "gfx/sua-ia.png",
+     "x": 80,
+     "y": 740,
+     "w": 920,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "IA & atendimento",
+    "2026 · OH/065"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 430,
+   "size": 76,
+   "title": "Deixa escrito nas\n||instruções dela:",
+   "pics": [
+    {
+     "src": "gfx/instrucoes.png",
+     "x": 80,
+     "y": 650,
+     "w": 920,
+     "h": 480
+    }
+   ],
+   "cta": "Manda pra quem usa IA no atendimento.",
+   "ctaTop": 1190,
+   "ctaSize": 46,
+   "foot": [
+    "IA & atendimento",
+    "2026 · OH/065"
+   ],
+   "footTop": 1495
+  }
+ ]
+}
