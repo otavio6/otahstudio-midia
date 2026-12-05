@@ -597,10 +597,23 @@
       "id": "criacao-2026-12-05T06:49",
       "tarefa": "criacao",
       "inicio": "2026-12-05T06:49:31-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-05T07:08:49-03:00",
+      "resumo": "Story de 07/12 20h (IA promete, meio; caso Air Canada com fonte CBC) enviado como melhor versão: potência 8,0, copy 7,8 e arte 7,4 depois de 3 rodadas de cada, abaixo do mínimo; mensagem abriu com o bloco de aprovação de 12 itens (E9), avisou que Pix 10h, retrospectiva e reunião perderam a aprovação com prazos do E10 (Pix sem ok até 10h vai para 10/12 10h); nenhuma peça de feed nova (congelado até 13/12); painel_* ok: 0 comentários, 0 leads, 0 ideias, nenhum refazer novo; add_repo indisponível, usado o clone da sessão; proposta do perfil reenviada em 1 linha.",
+      "etapas": {
+        "ideias": 6,
+        "aprovadas_potencia": 1,
+        "pecas": 1,
+        "stories": 1,
+        "reels": 0,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "comentarios": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "refazer": 0,
+        "itens_bloco_aprovacao": 12
+      }
     }
   ]
 }
