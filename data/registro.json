@@ -1515,7 +1515,7 @@
  },
  {
   "id": "2026-12-05-pix-depois-do-sim",
-  "data": "2026-12-05",
+  "data": null,
   "horario": "10:00",
   "formato": "carrossel",
   "slides": 6,
@@ -1542,11 +1542,20 @@
    "uuid": "",
    "horario": "2026-12-05T10:00:00"
   },
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Arte enviada como melhor versão após 3 rodadas (6,81 → 8,31 → 8,38). O defeito da 3ª rodada (contorno da pílula '? min' cortado no slide 6) foi corrigido depois, sem nova nota. | 03/12: capa com print real da matéria da Band (Pix lidera pagamentos, Banco Central) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 12h: capa com print da página oficial do Pix no Banco Central (logo do Pix), a pedido do Otávio. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia.",
-  "andar": "fundo"
+  "andar": "fundo",
+  "data_anterior": "2026-12-05",
+  "erro_publicacao": "05/12 10h: servidor recusou (\"A peça mudou depois da aprovação. Aprove de novo.\"); aprovada a v1 em 29/11, registro na v2",
+  "revisoes": [
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "não saiu em 05/12 10h (versão divergente); rascunho → reserva, fora do calendário do plano de dezembro. Para voltar, precisa de nova aprovação da v2 num horário de carrossel livre."
+   }
+  ]
  },
  {
   "id": "2026-12-01-teste-02-mandou-so-o-preco-no-direct",
@@ -1909,8 +1918,8 @@
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
-  "data": null,
-  "horario": "18:00",
+  "data": "2026-12-08",
+  "horario": "12:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 07 · Termina a conversa com uma data",
@@ -1981,10 +1990,17 @@
     "em": "2026-12-04T23:45-03:00",
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · não aprovado a tempo para 04/12 18h (4º dia sem reel); 07/12 é o 1º dia sem reel pronto (2026-12-04 18:00 → 2026-12-07 18:00)"
+   },
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva posta em 08/12 12:00 no lugar de 2026-12-08-muse-R3 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra PENSAR. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
    }
   ],
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-07"
+  "data_anterior": "2026-12-07",
+  "reserva_de": "2026-12-08-muse-R3",
+  "cta_palavra": "PENSAR"
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -2031,8 +2047,8 @@
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
-  "data": null,
-  "horario": "18:00",
+  "data": "2026-12-07",
+  "horario": "12:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 03 · Venda parada no WhatsApp",
@@ -2098,13 +2114,19 @@
     "em": "2026-12-05T05:05-03:00",
     "por": "guardiao",
     "o_que": "em_espera, trial True, v2, 2026-12-01 11:00 → rascunho, reel normal (trial false), v3, 2026-12-08 18h como RESERVA (E8) do roteiro 2026-12-07-reel-vendedor-gerente, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (aprovado pelo Otávio na v2 em 30/11 (legenda dele: \"Comenta aí!!\"); só não saiu por ser Reel de Teste). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   },
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva posta em 07/12 12:00 no lugar de 2026-12-07-muse-R2 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra FOLLOW-UP. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
    }
   ],
-  "reserva_de": "2026-12-07-reel-vendedor-gerente",
+  "reserva_de": "2026-12-07-muse-R2",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-08"
+  "data_anterior": "2026-12-08",
+  "cta_palavra": "FOLLOW-UP"
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2151,7 +2173,7 @@
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
-  "data": null,
+  "data": "2026-12-08",
   "horario": "18:00",
   "formato": "reel",
   "trial": false,
@@ -2219,18 +2241,24 @@
     "em": "2026-12-05T05:05-03:00",
     "por": "guardiao",
     "o_que": "em_espera, trial True, v2, 2026-12-01 08:00 → rascunho, reel normal (trial false), v3, 2026-12-09 18h como RESERVA (E8) do roteiro 2026-12-07-reel-equipe-de-ia, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (refazer do Otávio (30/11) aplicado na v2 e aprovado por ele em 01/12; só não saiu por ser Reel de Teste). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   },
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva posta em 08/12 18:00 no lugar de 2026-12-08-muse-R4 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra MARCA. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
    }
   ],
-  "reserva_de": "2026-12-07-reel-equipe-de-ia",
+  "reserva_de": "2026-12-08-muse-R4",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-09"
+  "data_anterior": "2026-12-09",
+  "cta_palavra": "MARCA"
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
-  "data": null,
-  "horario": "18:00",
+  "data": "2026-12-09",
+  "horario": "12:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 06 · Vive de indicação",
@@ -2288,13 +2316,19 @@
     "em": "2026-12-05T05:05-03:00",
     "por": "guardiao",
     "o_que": "em_espera, trial True, v2, 2026-12-01 15:30 → rascunho, reel normal (trial false), v3, 2026-12-10 18h como RESERVA (E8) do roteiro 2026-12-09-reel-ferias-dono, que não está gravado. Motivo: de 08/12 em diante nenhum reel está gravado (decisoes.md 04/12) e este vídeo já está editado (editado, nunca decidido pelo Otávio). A Meta só recusa o modo Teste (erro 2207081); como reel normal pode sair. Versão subiu para nenhuma aprovação antiga valer com o modo trocado: precisa de ok novo do Otávio. Se o roteiro do dia for gravado e aprovado antes, a reserva anda para o 1º dia livre."
+   },
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva posta em 09/12 12:00 no lugar de 2026-12-09-muse-R5 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra MARCA. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
    }
   ],
-  "reserva_de": "2026-12-09-reel-ferias-dono",
+  "reserva_de": "2026-12-09-muse-R5",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-10"
+  "data_anterior": "2026-12-10",
+  "cta_palavra": "MARCA"
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2384,8 +2418,8 @@
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
-  "data": null,
-  "horario": "15:00",
+  "data": "2026-12-06",
+  "horario": "12:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 02 · Vou pensar",
@@ -2461,10 +2495,17 @@
     "em": "2026-12-04T23:55-03:00",
     "por": "analise",
     "nota": "04/12 · horário mudado pela análise · 06/12 18h → 06/12 15h para não bater com o carrossel aprovado das 18h; 15h segue na janela da tarde (reels 55, 66 e 85). Peça sem aprovação"
+   },
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva posta em 06/12 12:00 no lugar de 2026-12-06-muse-R10 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra PENSAR. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
    }
   ],
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-06"
+  "data_anterior": "2026-12-06",
+  "reserva_de": "2026-12-06-muse-R10",
+  "cta_palavra": "PENSAR"
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -2691,14 +2732,21 @@
    "uuid": "",
    "horario": "2026-12-01T17:00:00"
   },
-  "status": "agendado",
+  "status": "descartado",
   "chama": "2026-12-01-avaliacao-paciente",
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Melhor versão após 3 rodadas de copy (7,75 → 8,17 → 8,58; prova e impacto 7,5) e 3 de arte (6,56 → 7,39 → 7,94; novidade 6,5). 7 h depois do post (stories vêm saindo atrasados); o texto não cita hora. | 03/12 (análise): painel ainda \"atrasado/segurado\" 54 h depois; considerado perdido. Não reapresentar: o texto fala de um post de 01/12.",
   "observacao": "Aprovado no painel 01/12 10:21 para 17:00; servidor segurou (post das 10h ainda não estava como publicado no registro). Liberado pela análise de 01/12 ~23:30.",
   "erro_publicacao": "Análise 02/12 23h25: painel ainda mostra 'atrasado' (segurado) 30 h depois do horário, com o post das 10h já como publicado no registro desde 01/12 ~23:30. Não saiu. Status mantido (peça aprovada pelo Otávio; só ele cancela).",
-  "andar": "meio"
+  "andar": "meio",
+  "revisoes": [
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "agendado → descartado: segurado em 01/12 (chamava um post) e nunca saiu; o horário venceu há 4 dias."
+   }
+  ]
  },
  {
   "id": "2026-12-08-reel-farofa-que-voce-nao-fez",
@@ -3161,7 +3209,7 @@
  },
  {
   "id": "2026-12-05-reel-reajuste-e7",
-  "data": "2026-12-05",
+  "data": null,
   "horario": "15:00",
   "formato": "reel",
   "slides": null,
@@ -3202,14 +3250,22 @@
    "qualidade": 7.0
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "1º reel do E7 (decisoes.md 02/12: 05/12 15h; o reel das 18h de 05/12 segue sem gravação). Potência herdada do carrossel. Melhor versão depois de 3 rodadas: copy 8,5 → 8,29 → 8,46; vídeo 6,3 → 7,41 → 7,0. Depois da 3ª nota, sem nova revisão, corrigidos: mensagem com erro de lógica ('garanto até 20/12' → 'confirmando até 20/12, você fica no valor de hoje'), item 3 do checklist, matriz de cor bt709, graves -5 dB e fade no fim, cartela mais lenta, balão fora da coluna de botões. Mesmo tema do carrossel de 08/12 (rascunho): o Otávio decide se o carrossel fica, muda de foco ou sai."
+  "obs": "1º reel do E7 (decisoes.md 02/12: 05/12 15h; o reel das 18h de 05/12 segue sem gravação). Potência herdada do carrossel. Melhor versão depois de 3 rodadas: copy 8,5 → 8,29 → 8,46; vídeo 6,3 → 7,41 → 7,0. Depois da 3ª nota, sem nova revisão, corrigidos: mensagem com erro de lógica ('garanto até 20/12' → 'confirmando até 20/12, você fica no valor de hoje'), item 3 do checklist, matriz de cor bt709, graves -5 dB e fade no fim, cartela mais lenta, balão fora da coluna de botões. Mesmo tema do carrossel de 08/12 (rascunho): o Otávio decide se o carrossel fica, muda de foco ou sai.",
+  "data_anterior": "2026-12-05",
+  "revisoes": [
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "sem aprovação, não saiu em 05/12 15h. Rascunho → reserva. Não entra como reserva de reel do plano: é feito de slides (majoritariamente texto na tela), e o plano de dezembro (seção 6.5) proíbe reel assim. E7 suspenso."
+   }
+  ]
  },
  {
   "id": "2026-12-05-story-recesso",
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -3233,10 +3289,18 @@
    "qualidade": 7.78
   },
   "metricool": null,
-  "status": "rascunho",
+  "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px."
+  "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px.",
+  "data_anterior": "2026-12-05",
+  "revisoes": [
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "sem aprovação em 05/12 20h; remarcado para 06/12 20h (o story do plano para 06/12 era o bastidor da gravação G1, que não aconteceu). Vale até 20/12 (fala do recesso de fim de ano). Precisa do ok."
+   }
+  ]
  },
  {
   "id": "2026-12-07-story-ia-promete",
@@ -3264,14 +3328,21 @@
    "qualidade": 7.4
   },
   "metricool": null,
-  "status": "reserva",
+  "status": "em_espera",
   "instagram_media_id": null,
   "permalink": null,
   "origem": "sistema",
   "ia": true,
   "obs": "Story de 07/12 pedido por decisoes.md (meio, sem 'chama', sem texto de tempo, sem pergunta escrita). Sem figurinha. Entregue como melhor versão: copy 7,8 e arte 7,4 depois de 3 rodadas cada, abaixo do mínimo (8,5). Marca de terceiro só no texto, com fonte; nenhum logo desenhado. Chamada: mandar pra alguém (sem figurinha). | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-07"
+  "data_anterior": "2026-12-07",
+  "revisoes": [
+   {
+    "em": "2026-12-05T23:45-03:00",
+    "por": "analise",
+    "o_que": "reserva → em_espera até janeiro: sem pilar de IA em dezembro (decisão do Otávio, 05/12, docs/PLANO-DEZEMBRO.md)."
+   }
+  ]
  },
  {
   "id": "2026-12-06-muse-R10",

@@ -30,6 +30,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Olheiro 03/12:** @profgalloway, na amostra de 30 posts (05/11 a 02/12), só tem política e governo (caso Jensen Huang, eleição, Casa Branca). Desde a 1ª leitura, em 29/11, não trouxe nenhum padrão aproveitável. Se seguir assim, sai pela regra das 4 semanas (prazo: 27/12). @handshakesnhugz entra no crédito do M8 (junto com @thiagoreis) se o molde for testado.
 
+**Crédito por molde (análise de 05/12):** sem mudança. Nenhum molde das referências foi ao ar (nada saiu em 04 e 05/12). Se o Teste 02 (06/12 12h) e o Teste 07 (08/12 12h) saírem, o crédito do M4 vai para @thiagoreis (DgSmwfBJRg3) e @thechrisdo.
+
 **Crédito por molde (análise de 04/12):** sem mudança. Nenhum molde das referências foi ao ar (M4 de @thiagoreis e @thechrisdo segue sem aprovação; Teste 07 remarcado para 07/12 e Teste 02 para 06/12). Nenhuma conta tem crédito medido. Quando os dois M4 saírem, o crédito vai para @thiagoreis (DgSmwfBJRg3) e @thechrisdo.
 
 **Crédito por molde (análise de 03/12):** sem mudança. Nenhum molde das referências foi ao ar (M4 de @thiagoreis e @thechrisdo segue parado no painel, sem aprovação); nenhuma conta tem crédito medido.

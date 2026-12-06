@@ -2,6 +2,8 @@
 
 Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
 
+**Análise 05/12:** nenhum reel com molde foi ao ar pelo 5º dia (nada saiu em 04 e 05/12). Nenhum molde venceu ou caiu. Medianas sem mudança de alcance (55) e pulo (66,3%); tempo médio 9,2 s e % assistido 18,8% na leitura de hoje do conector (5 reels da esteira). Os M4 (Testes 02 e 07) agora são reservas do plano de dezembro: Teste 02 em 06/12 12h e Teste 07 em 08/12 12h, se o Otávio aprovar; 1ª medida de molde em 08/12 (48 h). Os roteiros R do plano não declaram molde: quando forem gravados, a análise classifica pelo que estiver no vídeo.
+
 **Análise 04/12:** nenhum reel com molde foi ao ar pelo 4º dia (o Teste 07, M4, não foi aprovado a tempo para 04/12 18h e foi remarcado para **07/12 18h**; o Teste 02, M4, segue em 06/12 18h). Nenhum molde venceu ou caiu. Medianas para comparar sem mudança (nenhum reel novo): alcance 55, pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%, compartilhamentos e salvamentos 0 por 1.000. Com M4 em 06 e 07/12, a 1ª medida de molde da casa sai em 08 e 09/12 (48 h), se o Otávio aprovar.
 
 **Análise 03/12:** nenhum reel com molde foi ao ar (Teste 02 e Teste 07, M4, prontos no painel e sem decisão do Otávio; o de 03/12 18h não saiu). Nenhum molde venceu ou caiu. Medianas novas para comparar (6 reels da conta, leitura de 03/12): alcance 55 (5 da esteira), pulo 66,3%, tempo médio 9,6 s, % assistido 19,1%, compartilhamentos e salvamentos 0 por 1.000.
