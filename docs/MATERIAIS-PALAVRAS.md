@@ -294,3 +294,21 @@
 - Nada de tema de clínica como posicionamento — os materiais são de branding geral.
 - Responda comentários e DMs nas primeiras horas — resposta gera conversa, e conversa é sinal para o algoritmo.
 - Registre por post: quantos comentaram a palavra, quantos receberam o material na DM.
+
+## SINAIS — 10 sinais de que a sua marca é invisível
+**Usado em:** T1 · **PDF:** `docs/materiais/15-SINAIS_10_sinais_de_marca_invisivel.pdf`
+
+**Resposta pública no comentário:**
+> Te mandei na DM, [nome]! É a lista dos 10 sinais.
+
+**DM:**
+> Oi, [nome]! Aqui está a lista dos 10 sinais de que a marca está invisível. Marca os que acontecem com você e me conta aqui quantos deu. Se foram 3 ou mais, escolhe o que mais pesa e começa por ele.
+
+## BIO — Teste de bio em 10 segundos
+**Usado em:** T17 · **PDF:** `docs/materiais/16-BIO_teste_de_bio_em_10_segundos.pdf`
+
+**Resposta pública no comentário:**
+> Te mandei na DM, [nome]! É a folha do teste de bio.
+
+**DM:**
+> Oi, [nome]! Aqui está a folha do teste de bio em 10 segundos. Lê a sua bio como um estranho leria, responde as 3 perguntas e reescreve. Se quiser, me manda a bio nova aqui que eu dou uma olhada.

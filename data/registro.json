@@ -3774,16 +3774,18 @@
  },
  {
   "id": "2026-12-20-muse-R22",
-  "data": "2026-12-20",
+  "data": null,
   "horario": "19:00",
   "formato": "reel",
   "titulo": "Melhor de dezembro: o que mais foi enviado",
   "plano": "muse-dezembro",
   "codigo": "R22",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "reserva",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação. | 05/12: trocado pelo T4 (sem Trial Reel até 200 seguidores).",
+  "status_anterior": "roteiro",
+  "data_anterior": "2026-12-20"
  },
  {
   "id": "2026-12-21-muse-R23",
@@ -4031,5 +4033,592 @@
   "status": "roteiro",
   "andar": "meio",
   "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+ },
+ {
+  "id": "2026-12-muse-topo-T1",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "10 sinais de que sua marca é invisível",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T1",
+  "cta_palavra": "SINAIS",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "80–90s",
+  "roteiro": {
+   "tela": "0–3s \"10 SINAIS DE MARCA INVISÍVEL\" | depois, um por vez: \"1. PEDEM PREÇO ANTES DE PERGUNTAR QUEM VOCÊ É\" / \"2. TE CHAMAM DE 'QUEM FAZ POST'\" / \"3. SEU INSTAGRAM PARECE O DO CONCORRENTE\" / \"4. NINGUÉM LEMBRA SEM O LOGO\" / \"5. VOCÊ VIVE DANDO DESCONTO\" / \"6. CLIENTE SOME DEPOIS DO PREÇO\" / \"7. VOCÊ POSTA E NINGUÉM COMENTA\" / \"8. TE INDICAM, MAS NINGUÉM TE PROCURA\" / \"9. O PREÇO É SEMPRE NEGOCIADO\" / \"10. SE SUMIR 30 DIAS, NINGUÉM SENTE FALTA\" | final: \"MARCOU 3? COMENTA SINAIS\".",
+   "fala": [
+    "10 sinais de que sua marca é invisível. Se você marcar 3, não é falta de cliente — é falta de marca.",
+    "Um: pedem preço antes de perguntar quem você é.",
+    "Dois: te chamam de 'quem faz post'.",
+    "Três: seu Instagram parece o do concorrente.",
+    "Quatro: ninguém lembra de você sem o logo.",
+    "Cinco: você vive dando desconto para fechar.",
+    "Seis: cliente some depois de pedir preço.",
+    "Sete: você posta e ninguém comenta.",
+    "Oito: te indicam, mas ninguém te procura no Google.",
+    "Nove: você vende, mas o preço é sempre negociado.",
+    "Dez: se você sumir 30 dias, ninguém sente falta.",
+    "Marcou 3 ou mais? Comenta SINAIS e segue o perfil, que eu te mando a lista para marcar os seus."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 10 sinais de que sua marca é invisível. Se você marcou 3, o problema não é cliente — é marca. Comente SINAIS que eu te mando a lista para marcar os seus. #branding #posicionamento #marketing",
+  "material": "15-SINAIS_10_sinais_de_marca_invisivel.pdf",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T2",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "3 marcas que todo mundo conhece e ninguém lembra o logo",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T2",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "35–45s",
+  "roteiro": {
+   "tela": "0–3s \"TODO MUNDO CONHECE. NINGUÉM LEMBRA O LOGO.\" | \"1. PELA COR\" / \"2. PELO SOM\" / \"3. PELA FRASE\" | final: \"MARCA NÃO É DESENHO. COMENTA MARCA\".",
+   "fala": [
+    "3 marcas que todo mundo conhece — e ninguém lembra o logo.",
+    "Um: você reconhece pela cor. Dois: você reconhece pelo som. Três: você reconhece pela frase.",
+    "Se você lembrou das 3 sem ver o logo, entendeu branding: marca não é desenho, é o que fica na cabeça quando o logo some.",
+    "Agora faz o teste com a sua: tira o logo e pergunta para alguém o que ela lembra. Comenta MARCA e segue o perfil, que eu te mando o checklist de 5 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 3 marcas que todo mundo conhece e ninguém lembra o logo. Você reconhece pela cor, pelo som e pela frase — não pelo desenho. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T3",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "R$ 50 ou R$ 5 mil: o que muda não é o trabalho, é a marca",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T3",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "30–40s",
+  "roteiro": {
+   "tela": "0–3s \"R$ 50 OU R$ 5 MIL?\" | 12–26s \"O TRABALHO É O MESMO. A MARCA MUDA.\" | final: \"COMENTA PREÇO\".",
+   "fala": [
+    "R$ 50 ou R$ 5 mil — pelo mesmo trabalho.",
+    "Não é o trabalho que muda. É a marca que assina. Um entrega o arquivo, o outro entrega confiança, reputação e a certeza de que vai dar certo.",
+    "Quando o cliente diz 'achei caro', ele não está comparando trabalho com trabalho. Ele está comparando preço com marca — e ninguém explicou a diferença para ele.",
+    "Comenta PREÇO e segue o perfil, que eu te mando o modelo de mensagem com as 2 opções."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Preço: R$ 50 ou R$ 5 mil pelo mesmo trabalho? O que muda não é o trabalho — é a marca que assina. Comente PREÇO que eu te mando o modelo de mensagem com as 2 opções. #branding #precificacao #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T4",
+  "data": "2026-12-20",
+  "horario": "19:00",
+  "formato": "reel",
+  "titulo": "Postar todo dia não constrói marca",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T4",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "25–30s",
+  "roteiro": {
+   "tela": "0–3s \"POSTAR TODO DIA NÃO CONSTRÓI MARCA\" | 11–22s \"TESE REPETIDA = REFERÊNCIA\" | final: \"COMENTA MARCA\".",
+   "fala": [
+    "Postar todo dia não constrói marca.",
+    "Postar todo dia constrói cansaço. Marca se constrói com posicionamento repetido — a mesma tese, o mesmo público, a mesma promessa, todo dia, em formato diferente.",
+    "Quem posta qualquer coisa todo dia vira ruído. Quem repete a tese certa vira referência.",
+    "Comenta MARCA e segue o perfil, que eu te mando o checklist de posicionamento."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: postar todo dia não constrói marca. Marca se constrói com posicionamento repetido — a mesma tese, o mesmo público, a mesma promessa. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #marketing #conteudo",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). Agendado no domingo 20/12, 19h, no lugar do R22."
+ },
+ {
+  "id": "2026-12-muse-topo-T5",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "5 erros que fazem você parecer amador em 5 segundos",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T5",
+  "cta_palavra": "DOR",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "40–50s",
+  "roteiro": {
+   "tela": "0–3s \"5 ERROS EM 5 SEGUNDOS\" | um por vez: \"1. BIO NÃO DIZ O QUE VOCÊ FAZ\" / \"2. FOTO QUE NINGUÉM RECONHECE\" / \"3. FEED DE 5 PESSOAS DIFERENTES\" / \"4. PREÇO SEM VALOR\" / \"5. POSTAR SÓ QUANDO LEMBRA\" | final: \"COMENTA DOR\".",
+   "fala": [
+    "5 erros que fazem você parecer amador em 5 segundos.",
+    "Um: bio que não diz o que você faz.",
+    "Dois: foto de perfil que ninguém reconhece.",
+    "Três: feed que parece 5 pessoas diferentes.",
+    "Quatro: preço na bio, sem explicar o valor.",
+    "Cinco: postar só quando lembra.",
+    "Corrigir 1 já muda a primeira impressão. Comenta DOR e segue o perfil, que eu te mando os 3 sinais de que você está sendo pago como quem posta."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 5 erros que fazem você parecer amador em 5 segundos. Corrigir 1 já muda a primeira impressão. Comente DOR que eu te mando os 3 sinais. #branding #marketing #posicionamento",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T6",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Se você cobra barato, não é humildade, é medo",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T6",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G3",
+  "gravar_em": "2026-12-12",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"COBRAR BARATO NÃO É HUMILDADE. É MEDO.\" | 12–26s \"PREÇO BAIXO = GUERRA DE PREÇO\" | final: \"COMENTA PREÇO\".",
+   "fala": [
+    "Se você cobra barato, não é humildade. É medo.",
+    "Medo de perder o cliente, medo de ouvir 'caro', medo de não ser escolhido. Só que preço baixo não protege você — ele te coloca na guerra de preço, onde sempre tem alguém mais barato.",
+    "Humildade é cobrar o preço certo e entregar mais do que prometeu. Medo é cobrar pouco e torcer para ninguém perceber.",
+    "Comenta PREÇO e segue o perfil, que eu te mando o modelo com as 2 opções."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Preço: se você cobra barato, não é humildade — é medo. Preço baixo não protege, te coloca na guerra de preço. Comente PREÇO que eu te mando o modelo com as 2 opções. #branding #precificacao #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T7",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Teste de 10 segundos: mostra seu perfil para um estranho",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T7",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "25–30s",
+  "roteiro": {
+   "tela": "0–3s \"TESTE DE 10 SEGUNDOS\" | 12–22s \"LEMBROU DO PREÇO OU DE VOCÊ?\" | final: \"COMENTA MARCA\".",
+   "fala": [
+    "Teste de 10 segundos: mostra seu perfil para um estranho.",
+    "Mostra por 10 segundos, tira da tela e pergunta: o que você lembra? Se ele lembrar do preço, você vende preço. Se ele lembrar de você, você tem marca.",
+    "Se ele não lembrar de nada, não é o estranho que está errado — é o seu perfil.",
+    "Comenta MARCA e segue o perfil, que eu te mando o checklist de 5 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: teste de 10 segundos. Mostra seu perfil para um estranho por 10 segundos e pergunta o que ele lembra. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T8",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Julgamento: a barbearia / academia da sua cidade tem marca ou só tem endereço?",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T8",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "35–45s",
+  "roteiro": {
+   "tela": "0–3s \"TEM MARCA OU SÓ TEM ENDEREÇO?\" | \"1. QUANTO CUSTOU?\" / \"2. O QUE MUDOU?\" / \"3. O QUE FALTOU?\" | final: \"COMENTA CASO\".",
+   "fala": [
+    "A barbearia da sua cidade tem marca — ou só tem endereço?",
+    "Pergunta 1: quanto custou para abrir? Pergunta 2: o que mudou de verdade? Pergunta 3: o que faltou de estratégia?",
+    "Se a resposta é 'só o visual', não é marca — é maquiagem. Maquiagem não segura preço, não segura cliente e não segura lembrança.",
+    "Comenta CASO e segue o perfil, que eu te mando o checklist para julgar qualquer rebrand em 3 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: a barbearia da sua cidade tem marca ou só tem endereço? Julgue em 3 perguntas: quanto custou, o que mudou, o que faltou de estratégia. Comente CASO que eu te mando o checklist. #branding #marketing #posicionamento",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T9",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "3 frases que matam uma venda antes dela começar",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T9",
+  "cta_palavra": "PENSAR",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"3 FRASES QUE MATAM UMA VENDA\" | um por vez: \"1. 'QUALQUER COISA ME CHAMA'\" / \"2. 'O PREÇO É X, MAS A GENTE NEGOCIA'\" / \"3. 'DEPOIS EU TE MANDO A PROPOSTA'\" | final: \"COMENTA PENSAR\".",
+   "fala": [
+    "3 frases que matam uma venda antes dela começar.",
+    "Um: 'qualquer coisa me chama'.",
+    "Dois: 'o preço é X, mas a gente negocia'.",
+    "Três: 'depois eu te mando a proposta'.",
+    "Nenhuma delas vende. As 3 dizem a mesma coisa: eu não sei o que estou vendendo. Comenta PENSAR e segue o perfil, que eu te mando as 3 perguntas para descobrir a objeção."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Vendas: 3 frases que matam uma venda antes dela começar. Nenhuma delas vende — as 3 dizem 'eu não sei o que estou vendendo'. Comente PENSAR que eu te mando as 3 perguntas para descobrir a objeção. #branding #vendas #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T10",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "10 coisas que uma marca forte nunca faz",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T10",
+  "cta_palavra": "VERDADES",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "80–90s",
+  "roteiro": {
+   "tela": "0–3s \"10 COISAS QUE UMA MARCA FORTE NUNCA FAZ\" | um por vez: \"1. NUNCA COMPETE POR PREÇO\" / \"2. NUNCA COPIA O CONCORRENTE\" / \"3. NUNCA SOME POR 30 DIAS\" / \"4. NUNCA PROMETE O QUE NÃO ENTREGA\" / \"5. NUNCA DEIXA O CLIENTE SEM RESPOSTA\" / \"6. NUNCA MUDA DE TOM A CADA POST\" / \"7. NUNCA VENDE DESCONTO COMO VALOR\" / \"8. NUNCA ESCONDE QUEM ESTÁ POR TRÁS\" / \"9. NUNCA TRATA SEGUIDOR COMO NÚMERO\" / \"10. NUNCA DEIXA A LEMBRANÇA POR CONTA DO ACASO\" | final: \"COMENTA VERDADES\".",
+   "fala": [
+    "10 coisas que uma marca forte nunca faz.",
+    "Um: nunca compete por preço.",
+    "Dois: nunca copia o concorrente.",
+    "Três: nunca some por 30 dias.",
+    "Quatro: nunca promete o que não entrega.",
+    "Cinco: nunca deixa o cliente sem resposta.",
+    "Seis: nunca muda de tom a cada post.",
+    "Sete: nunca vende desconto como se fosse valor.",
+    "Oito: nunca esconde quem está por trás.",
+    "Nove: nunca trata seguidor como número.",
+    "Dez: nunca deixa a lembrança por conta do acaso.",
+    "Quantas você já fez? Comenta VERDADES e segue o perfil, que eu te mando as 10 verdades duras no PDF."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 10 coisas que uma marca forte nunca faz. Quantas você já fez? Comente VERDADES que eu te mando as 10 verdades duras no PDF. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T11",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Seguidor não é cliente",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T11",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "25–30s",
+  "roteiro": {
+   "tela": "0–3s \"SEGUIDOR NÃO É CLIENTE\" | 11–22s \"AUDIÊNCIA ≠ LEMBRANÇA\" | final: \"COMENTA MARCA\".",
+   "fala": [
+    "Seguidor não é cliente.",
+    "Seguidor é audiência. Cliente é quem lembra de você, confia em você e paga mais por você. Tem perfil com 200 mil seguidores e zero lembrança — e perfil com 2 mil seguidores que vende todo dia.",
+    "A diferença não é o número. É a marca.",
+    "Comenta MARCA e segue o perfil, que eu te mando o checklist de posicionamento."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: seguidor não é cliente. Tem perfil com 200 mil seguidores e zero lembrança — e perfil com 2 mil que vende todo dia. A diferença é a marca. Comente MARCA que eu te mando o checklist. #branding #marketing #posicionamento",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T12",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Por que dar desconto é o atalho mais caro",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T12",
+  "cta_palavra": "MARGEM",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G4",
+  "gravar_em": "2026-12-15",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"DESCONTO É O ATALHO MAIS CARO\" | 12–24s \"FECHA HOJE · DESTRÓI O PREÇO AMANHÃ\" | final: \"COMENTA MARGEM\".",
+   "fala": [
+    "Dar desconto é o atalho mais caro que existe.",
+    "Você fecha a venda hoje e destrói o preço amanhã. O cliente volta esperando desconto — e o próximo cliente já chega pedindo o mesmo.",
+    "Quem compete por preço sempre perde para alguém mais barato. Quem compete por marca, cobra mais e o cliente paga.",
+    "Comenta MARGEM e segue o perfil, que eu te mando a conta da margem para copiar."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Preço: dar desconto é o atalho mais caro que existe. Você fecha hoje e destrói o preço amanhã. Comente MARGEM que eu te mando a conta da margem. #branding #precificacao #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T13",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Se você sumir 30 dias, alguém sente falta da sua marca?",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T13",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"SE SUMIR 30 DIAS, ALGUÉM SENTE FALTA?\" | 12–24s \"MARCA É O QUE FAZ FALTA QUANDO SOME\" | final: \"COMENTA MARCA\".",
+   "fala": [
+    "Se você sumir 30 dias, alguém sente falta da sua marca?",
+    "Não do seu post — da sua marca. Se a resposta é não, você não tem marca. Você tem um perfil que posta.",
+    "Marca é o que faz falta quando some. É o que o cliente procura quando precisa — não o que ele encontra por acaso.",
+    "Comenta MARCA e segue o perfil, que eu te mando o checklist de 5 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: se você sumir 30 dias, alguém sente falta da sua marca? Marca é o que faz falta quando some. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T14",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "5 sinais de que você é lembrado pelo preço, não pela marca",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T14",
+  "cta_palavra": "PREÇO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "40–50s",
+  "roteiro": {
+   "tela": "0–3s \"LEMBRADO PELO PREÇO, NÃO PELA MARCA\" | um por vez: \"1. A PRIMEIRA PERGUNTA É SEMPRE O PREÇO\" / \"2. TE COMPARAM COM O MAIS BARATO\" / \"3. VOCÊ EXPLICA O PREÇO TODA VEZ\" / \"4. O CLIENTE SOME SEM DESCONTO\" / \"5. NINGUÉM INDICA PELO NOME\" | final: \"COMENTA PREÇO\".",
+   "fala": [
+    "5 sinais de que você é lembrado pelo preço, não pela marca.",
+    "Um: a primeira pergunta é sempre o preço.",
+    "Dois: te comparam com o mais barato.",
+    "Três: você precisa explicar o preço toda vez.",
+    "Quatro: o cliente some quando você não dá desconto.",
+    "Cinco: ninguém indica você pelo nome — indicam pelo preço.",
+    "Se marcou 3, não é o cliente que está errado. É a marca que não está fazendo o trabalho dela. Comenta PREÇO e segue o perfil, que eu te mando o modelo com as 2 opções."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Preço: 5 sinais de que você é lembrado pelo preço, não pela marca. Se marcou 3, não é o cliente que está errado. Comente PREÇO que eu te mando o modelo com as 2 opções. #branding #precificacao #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T15",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "3 marcas que você conhece pelo som, pela cor e pela frase",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T15",
+  "cta_palavra": "CASO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "35–45s",
+  "roteiro": {
+   "tela": "0–3s \"VOCÊ CONHECE PELO SOM, PELA COR E PELA FRASE\" | \"1. DE OLHOS FECHADOS\" / \"2. DE LONGE, SÓ PELA COR\" / \"3. VOCÊ COMPLETA A FRASE\" | final: \"COMENTA CASO\".",
+   "fala": [
+    "3 marcas que você conhece pelo som, pela cor e pela frase.",
+    "Uma você reconhece de olhos fechados. A outra, de longe, só pela cor. A terceira, você completa a frase antes dela terminar.",
+    "Nenhuma delas precisou do logo para você lembrar. Isso é branding: a marca mora na cabeça do cliente, não no arquivo do designer.",
+    "Comenta CASO e segue o perfil, que eu te mando o checklist para julgar qualquer marca em 3 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 3 marcas que você conhece pelo som, pela cor e pela frase — sem ver o logo. A marca mora na cabeça do cliente, não no arquivo do designer. Comente CASO que eu te mando o checklist. #branding #marketing #posicionamento",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T16",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "O erro de copiar o concorrente e virar cópia barata",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T16",
+  "cta_palavra": "POSICIONAMENTO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"COPIAR NÃO TE DEIXA IGUAL. TE DEIXA CÓPIA BARATA.\" | 12–24s \"POSICIONAMENTO É O CONTRÁRIO DE CÓPIA\" | final: \"COMENTA POSICIONAMENTO\".",
+   "fala": [
+    "Copiar o concorrente não te deixa igual a ele. Te deixa uma cópia barata dele.",
+    "O cliente compara os dois e escolhe o original — ou o mais barato. Você perde nos dois.",
+    "Posicionamento é o contrário de cópia: é o que só você faz, do jeito que só você faz, para quem só você atende.",
+    "Comenta POSICIONAMENTO e segue o perfil, que eu te mando o checklist das 3 perguntas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Posicionamento: copiar o concorrente não te deixa igual a ele — te deixa uma cópia barata dele. Comente POSICIONAMENTO que eu te mando o checklist das 3 perguntas. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T17",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Em 10 segundos, o que a sua bio diz sobre você?",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T17",
+  "cta_palavra": "BIO",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "25–30s",
+  "roteiro": {
+   "tela": "0–3s \"O QUE A SUA BIO DIZ EM 10 SEGUNDOS?\" | 12–22s \"O QUE VOCÊ FAZ · PARA QUEM · O QUE GANHA\" | final: \"COMENTA BIO\".",
+   "fala": [
+    "Em 10 segundos, o que a sua bio diz sobre você?",
+    "Se ela não diz o que você faz, para quem você faz e o que a pessoa ganha seguindo você, ela não está vendendo — ela está ocupando espaço.",
+    "Bio não é frase bonita. É a primeira venda do seu perfil.",
+    "Comenta BIO e segue o perfil, que eu te mando a folha do teste para preencher."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: em 10 segundos, o que a sua bio diz sobre você? Se ela não diz o que você faz, para quem e o que a pessoa ganha, ela está ocupando espaço. Comente BIO que eu te mando a folha do teste. #branding #posicionamento #marketing",
+  "material": "16-BIO_teste_de_bio_em_10_segundos.pdf",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T18",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "3 perguntas que o seu cliente faz antes de comprar — e você não responde",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T18",
+  "cta_palavra": "PENSAR",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G5",
+  "gravar_em": "2026-12-19",
+  "duracao": "30–35s",
+  "roteiro": {
+   "tela": "0–3s \"3 PERGUNTAS QUE O CLIENTE FAZ E VOCÊ NÃO RESPONDE\" | um por vez: \"1. POR QUE VOCÊ, E NÃO O CONCORRENTE?\" / \"2. O QUE ESTÁ DENTRO DO PREÇO?\" / \"3. E SE DER ERRADO?\" | final: \"COMENTA PENSAR\".",
+   "fala": [
+    "3 perguntas que o seu cliente faz antes de comprar — e você não responde.",
+    "Um: por que você, e não o concorrente?",
+    "Dois: o que está dentro do preço?",
+    "Três: e se der errado, o que acontece?",
+    "Se o seu perfil não responde as 3, o cliente responde sozinho — e a resposta dele é 'vou pensar'. Comenta PENSAR e segue o perfil, que eu te mando as 3 perguntas para descobrir a objeção."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Vendas: 3 perguntas que o seu cliente faz antes de comprar — e você não responde. Se o perfil não responde, o cliente responde 'vou pensar'. Comente PENSAR que eu te mando as 3 perguntas para descobrir a objeção. #branding #vendas #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T19",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "Você não precisa de mais seguidores, precisa de mais lembrança",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T19",
+  "cta_palavra": "MARCA",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G6",
+  "gravar_em": "2026-12-22",
+  "duracao": "25–30s",
+  "roteiro": {
+   "tela": "0–3s \"VOCÊ NÃO PRECISA DE MAIS SEGUIDORES\" | 11–22s \"PRECISA DE MAIS LEMBRANÇA\" | final: \"COMENTA MARCA\".",
+   "fala": [
+    "Você não precisa de mais seguidores. Precisa de mais lembrança.",
+    "Seguidor que não lembra de você não compra, não indica e não volta. Lembrança é o que faz o cliente procurar você quando precisa — não o que ele encontra por acaso.",
+    "Branding é isso: fazer o cliente lembrar de você antes do concorrente — e pagar mais por isso.",
+    "Comenta MARCA e segue o perfil, que eu te mando o checklist de posicionamento."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: você não precisa de mais seguidores — precisa de mais lembrança. Lembrança é o que faz o cliente procurar você quando precisa. Comente MARCA que eu te mando o checklist. #branding #posicionamento #marketing",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12)."
+ },
+ {
+  "id": "2026-12-muse-topo-T20",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "titulo": "5 verdades sobre quem está começando do zero",
+  "plano": "muse-topo-de-funil",
+  "codigo": "T20",
+  "cta_palavra": "DOR",
+  "status": "roteiro",
+  "andar": "topo",
+  "lote": "G6",
+  "gravar_em": "2026-12-22",
+  "duracao": "40–50s",
+  "roteiro": {
+   "tela": "0–3s \"5 VERDADES SOBRE QUEM ESTÁ COMEÇANDO DO ZERO\" | um por vez: \"1. NÃO PRECISA DE 10 MIL PARA COBRAR COMO PROFISSIONAL\" / \"2. QUEM RI DO SEU COMEÇO NÃO PAGARIA SEU PREÇO\" / \"3. O PRIMEIRO CLIENTE VEM DA LEMBRANÇA\" / \"4. POUCO COM TESE VENCE MUITO SEM TESE\" / \"5. MARCA SE CONSTRÓI UM DIA DE CADA VEZ\" | final: \"COMENTA DOR\".",
+   "fala": [
+    "5 verdades sobre quem está começando do zero.",
+    "Um: você não precisa de 10 mil seguidores para cobrar como profissional.",
+    "Dois: quem ri do seu começo não pagaria o seu preço.",
+    "Três: o primeiro cliente não vem do algoritmo — vem da lembrança.",
+    "Quatro: postar pouco e com tese vence postar muito sem tese.",
+    "Cinco: marca não se constrói em um dia — se constrói em um dia de cada vez.",
+    "Se você está começando, comenta DOR e segue o perfil. A gente constrói isso junto."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": "Branding: 5 verdades sobre quem está começando do zero. Você não precisa de 10 mil seguidores para cobrar como profissional. Comente DOR e segue o perfil — a gente constrói isso junto. #branding #marketing #posicionamento",
+  "material": "",
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12)."
  }
 ]

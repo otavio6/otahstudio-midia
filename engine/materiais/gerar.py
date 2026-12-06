@@ -1,4 +1,6 @@
-import html, json, asyncio
+import html, json, asyncio, os, sys
+OUT=os.path.abspath(sys.argv[1] if len(sys.argv)>1 else 'docs/materiais')
+SO=sys.argv[2:]  # opcional: gerar só estes números (ex.: 15 16)
 E=html.escape
 L=lambda n=1: '<div class="ln"></div>'*n
 M=[
@@ -57,6 +59,13 @@ dict(n='14-FOLLOW-UP_follow-up_de_5_dias',kw='FOLLOW-UP',t='Follow-up de *5 dias
  ('day','Dia 1','Lembrete curto','Oi! Conseguiu ver a proposta que te passei?'),('day','Dia 2','Novidade, não cobrança','Oi! Chegou um horário novo nesta semana: ______ às ______. Quer que eu reserve para você?'),
  ('day','Dia 3','Pausa','Não envie nada neste dia.'),('day','Dia 4','Pergunta, não desconto','Oi! Só para te ajudar a decidir: o que ficou em dúvida, o preço ou o prazo?'),
  ('day','Dia 5','Encerramento com porta aberta','Oi! Vou fechar sua proposta por aqui. Se quiser retomar, é só chamar. Estamos à disposição.')]),
+dict(n='15-SINAIS_10_sinais_de_marca_invisivel',kw='SINAIS',t='10 sinais de que a sua marca é *invisível*',intro='Marque cada sinal que acontece com você hoje. Se marcou 3 ou mais, não é falta de cliente: é falta de marca.',
+ b=[('check',['Pedem preço antes de perguntar quem você é.','Te chamam de “quem faz post”.','Seu Instagram parece o do concorrente.','Ninguém lembra de você sem o logo.','Você vive dando desconto para fechar.','O cliente some depois de pedir preço.','Você posta e ninguém comenta.','Te indicam, mas ninguém te procura no Google.','Você vende, mas o preço é sempre negociado.','Se você sumir 30 dias, ninguém sente falta.']),
+ ('fields',[('Quantos você marcou? (de 10)','')]),('box','<b>Por onde começar:</b> escolha o sinal que mais pesa no seu dia a dia e resolva só ele neste mês. Marca se constrói um sinal de cada vez.'),
+ ('fields',[('O sinal que eu vou atacar primeiro','')])]),
+dict(n='16-BIO_teste_de_bio_em_10_segundos',kw='BIO',t='Teste de bio em *10 segundos*',intro='Leia a sua bio por 10 segundos, como um estranho leria. Depois responda as 3 perguntas. Se alguma ficar em branco, a sua bio está ocupando espaço em vez de vender.',
+ b=[('q','O que você faz?',None,2),('q','Para quem você faz?',None,2),('q','O que a pessoa ganha seguindo você?',None,2),
+ ('h','Agora reescreva a sua bio · até 150 caracteres'),('nlines',3),('box','Bio não é frase bonita. É a primeira venda do seu perfil.')]),
 ]
 def hl(t): 
     import re; return re.sub(r'\*(.+?)\*',r'<span class="hl">\1</span>',t)
@@ -73,6 +82,7 @@ def blk(b,qn):
     if k=='box': return f'<div class="box">{b[1]}</div>'
     if k=='nlines': return ''.join(f'<div class="nl"><span class="num">{i+1:02d}</span><div class="ln"></div></div>' for i in range(b[1]))
     if k=='ol': return '<ol>'+''.join(f'<li><span class="num">{i+1:02d}</span><span>{x}</span></li>' for i,x in enumerate(b[1]))+'</ol>'
+    if k=='check': return '<ul class="chk">'+''.join(f'<li><span class="sq"></span><span>{x}</span></li>' for x in b[1])+'</ul>'
     if k=='ul': return '<ul>'+''.join(f'<li><span class="dot"></span><span>{x}</span></li>' for x in b[1])+'</ul>'
     if k=='fields': return ''.join(f'<div class="field"><span>{a}</span><div class="ln">{v}</div></div>' for a,v in b[1])
     if k=='card':
@@ -108,7 +118,7 @@ p{margin:4px 0}
 .nl{display:flex;gap:10px;align-items:flex-end;margin:4px 0}
 .box{border-left:3px solid #D4FF3A;background:#16171A;padding:10px 14px;margin:12px 0;border-radius:0 6px 6px 0}
 ol,ul{list-style:none;margin:6px 0}li{display:flex;gap:10px;padding:5px 0;border-bottom:1px solid #1E1F22}
-.dot{width:6px;height:6px;border-radius:50%;background:#D4FF3A;margin-top:7px;flex:none}
+.sq{width:14px;height:14px;border:1.5px solid #D4FF3A;border-radius:3px;margin-top:3px;flex:none}.dot{width:6px;height:6px;border-radius:50%;background:#D4FF3A;margin-top:7px;flex:none}
 .field{display:flex;gap:10px;align-items:flex-end;margin:8px 0}.field>span{white-space:nowrap;color:#B9BBBE;font-size:9.5pt}
 .card{background:#16171A;border:1px solid #26272B;border-radius:8px;padding:10px 14px;margin:6px 0}
 .card .msg,.day .msg{color:#F4F4F1;margin-top:6px;font-size:10.5pt}
@@ -132,13 +142,14 @@ async def main():
     async with async_playwright() as p:
         br=await p.chromium.launch(); pg=await br.new_page()
         for m in M:
-            open(f'docs/materiais/{m["n"]}.html','w').write(page(m))
-            await pg.goto(f'file://docs/materiais/{m["n"]}.html'); await pg.evaluate('document.fonts.ready.then(()=>1)'); await pg.wait_for_timeout(300)
+            if SO and m['n'][:2] not in SO: continue
+            h=os.path.join(OUT,m['n']+'.html'); open(h,'w').write(page(m))
+            await pg.goto('file://'+h); await pg.evaluate('document.fonts.ready.then(()=>1)'); await pg.wait_for_timeout(300)
             ov=await pg.evaluate('''(()=>{const b=document.querySelector('.body'),i=b.querySelector('.inner');
               const av=b.clientHeight; let s=1.42;
               while(s>0.6){ i.style.width=(100/s)+'%'; i.style.transform='scale('+s+')'; if(i.scrollHeight*s<=av*0.98) break; s-=0.02; }
               return Math.round(s*100)})()''')
-            await pg.pdf(path=f'docs/materiais/{m["n"]}.pdf',format='A4',print_background=True,margin=dict(top='0',bottom='0',left='0',right='0'))
-            print(m['n'][:12],'escala',ov)
+            await pg.pdf(path=os.path.join(OUT,m['n']+'.pdf'),format='A4',print_background=True,margin=dict(top='0',bottom='0',left='0',right='0'))
+            os.remove(h); print(m['n'][:12],'escala',ov)
         await br.close()
 asyncio.run(main())

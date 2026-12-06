@@ -290,3 +290,12 @@ Toda segunda, a equipe responde em 1 linha cada:
 
 O que venceu na pergunta 1–4 é repetido na semana seguinte, outro ângulo. O que morreu na pergunta 5 não volta por 2 semanas.
 
+
+## Pacote de topo de funil da Muse · T1 a T20 (05/12)
+
+Original na pasta privada `otahstudio-brutos/planos/2026-12-05-muse-topo-de-funil-T1-T20.md`. Os 20 reels estão no registro (`plano: muse-topo-de-funil`), com fala, texto na tela, legenda, palavra e lote de gravação. Não somam volume: entram no lugar de um roteiro fraco do mesmo pilar (seção "Substituições" do original) ou num domingo de teste.
+
+- **Lotes de gravação:** G3 sáb 12/12 (T1 a T6, os 5 prioritários primeiro), G4 ter 15/12 (T7 a T12), G5 sáb 19/12 (T13 a T18), G6 ter 22/12 (T19, T20 e variações dos vencedores).
+- **Já no calendário:** T4 no domingo 20/12, 19h, no lugar do R22 (Trial Reel depende de 200 seguidores). T11 ou T19 no domingo 27/12 se decide na revisão de 21/12.
+- **Ajustes (sem diagnóstico):** T1 usa a palavra SINAIS (material 15), T13 usa MARCA, T17 usa BIO (material 16).
+- **Não fazer:** T1 e T10 na mesma semana (duas listas de 10); 3 feeds no mesmo dia.
