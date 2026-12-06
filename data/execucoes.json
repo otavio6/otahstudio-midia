@@ -645,10 +645,23 @@
       "id": "criacao-2026-12-06T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-06T06:48:13-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-06T07:15:05-03:00",
+      "resumo": "C1 '10 verdades duras sobre marca' (07/12 18h, 12 slides, VERDADES; potência 7,83, copy 8,50, arte 6,56: capa sem foto, pedida ao Otávio até 07/12 12h), story 20h que chama o C1 (arte 6,89) e story 09h com enquete como roteiro para o app (potência 6,58, arte 6,56) entregues como melhor versão depois de 3 rodadas; story 15h descartado (potência máx. 6,8); legendas das 5 reservas no padrão do plano (versão +1, copy 8,17 a 8,75); PDF VERDADES refeito igual ao carrossel; mensagem abriu com o bloco de 8 aprovações (E9); painel_* ok: 0 comentários, 0 leads, 0 ideias, nenhum refazer; esperando o ok do Otávio",
+      "etapas": {
+        "ideias": 4,
+        "aprovadas_potencia": 2,
+        "pecas": 3,
+        "carrosseis": 1,
+        "stories": 2,
+        "stories_app": 1,
+        "descartadas": 1,
+        "legendas_reescritas": 5,
+        "rodadas_revisao": 3,
+        "rascunhos": 2,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0
+      }
     }
   ]
 }
