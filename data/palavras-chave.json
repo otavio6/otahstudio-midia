@@ -1,0 +1,176 @@
+{
+ "atualizado": "2026-12-05",
+ "regra": "Uma palavra = um material. Só dispara quando o comentário ou a mensagem traz a palavra (sem diferença de maiúscula, acento ou pontuação). Uma entrega por pessoa e por palavra.",
+ "palavras": [
+  {
+   "palavra": "MARCA",
+   "aceita": [
+    "MARCA"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/01-MARCA_checklist_de_5_perguntas.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/01-MARCA_checklist_de_5_perguntas.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o checklist de 5 perguntas.",
+   "dm": "Oi, {nome}! Aqui está o checklist de 5 perguntas para saber se a sua marca tem posicionamento. Responde com sinceridade, uma por uma. Se travar em alguma, me conta aqui qual foi que eu te digo por onde começar.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "PREÇO",
+   "aceita": [
+    "PRECO",
+    "PREÇO"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o modelo com as 2 opções.",
+   "dm": "Oi, {nome}! Aqui está o modelo de mensagem com 2 opções. Nunca mande preço único: troca os campos pelo seu caso e manda para o próximo cliente que pedir preço.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "POSICIONAMENTO",
+   "aceita": [
+    "POSICIONAMENTO"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/03-POSICIONAMENTO_checklist_das_3_perguntas.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/03-POSICIONAMENTO_checklist_das_3_perguntas.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o checklist das 3 perguntas.",
+   "dm": "Oi, {nome}! Aqui está o checklist completo de posicionamento. Responde as 3 perguntas e anota a resposta de cada uma. Travou em alguma? Me diz qual que eu te digo o próximo passo.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "CASO",
+   "aceita": [
+    "CASO"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/04-CASO_checklist_para_julgar_qualquer_rebrand.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/04-CASO_checklist_para_julgar_qualquer_rebrand.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o checklist para julgar qualquer rebrand.",
+   "dm": "Oi, {nome}! Aqui está o checklist de 3 perguntas para julgar qualquer rebrand. Aplica numa marca que você conhece e me conta o resultado aqui.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "VERDADES",
+   "aceita": [
+    "VERDADES",
+    "VERDADE"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É as 10 verdades.",
+   "dm": "Oi, {nome}! Aqui estão as 10 verdades duras sobre marca, para você salvar e mandar para o sócio. Qual delas doeu mais aí?\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "HACK",
+   "aceita": [
+    "HACK"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/07-HACK_modelo_da_pasta_das_10_marcas.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/07-HACK_modelo_da_pasta_das_10_marcas.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o modelo da pasta.",
+   "dm": "Oi, {nome}! Aqui está o modelo da pasta das 10 marcas. Faz a sua e me conta aqui o que você descobriu.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "DOR",
+   "aceita": [
+    "DOR"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/08-DOR_3_sinais_de_que_voce_esta_sendo_pago_como_quem_posta.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/08-DOR_3_sinais_de_que_voce_esta_sendo_pago_como_quem_posta.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É os 3 sinais.",
+   "dm": "Oi, {nome}! Aqui estão os 3 sinais de que você está sendo pago como quem posta. Vê se você se reconhece e me conta: o que você vende e onde mais perde, no preço, na reputação ou na presença?\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "MARGEM",
+   "aceita": [
+    "MARGEM"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/09-MARGEM_a_conta_da_margem.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/09-MARGEM_a_conta_da_margem.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É a conta da margem.",
+   "dm": "Oi, {nome}! Aqui está a conta da margem para copiar. Troca pelos seus números reais e me conta o resultado aqui.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "HORA",
+   "aceita": [
+    "HORA"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/10-HORA_teste_de_2_janelas_por_4_semanas.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/10-HORA_teste_de_2_janelas_por_4_semanas.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o teste de 2 janelas.",
+   "dm": "Oi, {nome}! Aqui está o teste de 2 janelas por 4 semanas. Testa, não adivinha, e compara o tempo médio de exibição.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "AVALIAÇÃO",
+   "aceita": [
+    "AVALIACAO",
+    "AVALIAÇÃO"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/11-AVALIACAO_modelo_para_pedir_avaliacao.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/11-AVALIACAO_modelo_para_pedir_avaliacao.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o modelo para pedir avaliação.",
+   "dm": "Oi, {nome}! Aqui está o modelo para pedir avaliação, na hora certa, para quem saiu feliz. Tem também a resposta pronta para quando a avaliação chegar.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "PENSAR",
+   "aceita": [
+    "PENSAR"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/12-PENSAR_3_perguntas_para_descobrir_a_objecao.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/12-PENSAR_3_perguntas_para_descobrir_a_objecao.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É as 3 perguntas.",
+   "dm": "Oi, {nome}! Aqui estão as 3 perguntas para quando o cliente disser \"vou pensar\". Depois, chama no dia e na hora combinados.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "CAMPANHA",
+   "aceita": [
+    "CAMPANHA"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/13-CAMPANHA_3_ideias_de_campanha.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/13-CAMPANHA_3_ideias_de_campanha.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É as 3 ideias.",
+   "dm": "Oi, {nome}! Aqui estão as 3 ideias de campanha para a sua marca ainda este mês. Escolhe uma, executa e me conta como foi.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "FOLLOW-UP",
+   "aceita": [
+    "FOLLOW-UP",
+    "FOLLOWUP",
+    "FOLLOW UP"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/14-FOLLOW-UP_follow-up_de_5_dias.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/14-FOLLOW-UP_follow-up_de_5_dias.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É o follow-up de 5 dias.",
+   "dm": "Oi, {nome}! Aqui está o follow-up de 5 dias, para quem pediu preço e sumiu. Sem outro preço e sem desconto.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "SINAIS",
+   "aceita": [
+    "SINAIS"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/15-SINAIS_10_sinais_de_marca_invisivel.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/15-SINAIS_10_sinais_de_marca_invisivel.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É a lista dos 10 sinais.",
+   "dm": "Oi, {nome}! Aqui está a lista dos 10 sinais de que a marca está invisível. Marca os que acontecem com você e me conta quantos deu.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "BIO",
+   "aceita": [
+    "BIO"
+   ],
+   "ativo": true,
+   "material": "docs/materiais/16-BIO_teste_de_bio_em_10_segundos.pdf",
+   "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/16-BIO_teste_de_bio_em_10_segundos.pdf",
+   "resposta_publica": "Te mandei na DM, {nome}! É a folha do teste de bio.",
+   "dm": "Oi, {nome}! Aqui está a folha do teste de bio em 10 segundos. Lê a sua bio como um estranho leria, responde as 3 perguntas e reescreve. Se quiser, me manda a bio nova aqui.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  }
+ ]
+}

@@ -332,7 +332,7 @@ O Otávio conectou um servidor MCP próprio, que aparece como as ferramentas `In
 - **Painel e agendador:** `painel_decisoes` (o que ele aprovou, o que foi postado, o que pediu para refazer e as legendas que editou), `painel_aprovar` (só depois do "ok" dele no chat) e `painel_cancelar`. O agendamento é sempre por aqui, nunca pelo Metricool.
 - **Social:** `painel_comentarios` (comentários sem resposta), `painel_leads` (leads com status e histórico), `painel_ideias` e `painel_marcar_ideia`. A esteira só escreve sugestões. Quem responde comentário e direct é o Otávio, pelo painel.
 - **Publicação direta** (`publish_carousel`, `publish_image`, `publish_reel`, `publish_story`): a esteira **não usa**. Só em pedido explícito do Otávio no chat para postar algo na hora, como um story.
-- **Responder comentários** (`reply_comment`): a esteira não usa. As respostas saem pelo painel, com o clique do Otávio.
+- **Responder comentários** (`reply_comment`): a esteira não usa. As respostas saem pelo painel, com o clique do Otávio. **Exceção (05/12):** palavra-comentário dos posts é respondida pelo servidor, sozinho, com o material de `data/palavras-chave.json` (ver `docs/SERVIDOR-palavras-chave.md`). Toda palavra nova de um roteiro precisa entrar nesse arquivo, com o PDF pronto, antes do post sair.
 - **Segurança:** nunca repita tokens ou links com `access_token` em mensagens, arquivos ou commits.
 
 ---
