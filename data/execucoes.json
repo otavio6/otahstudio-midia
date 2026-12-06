@@ -614,6 +614,15 @@
         "refazer": 0,
         "itens_bloco_aprovacao": 12
       }
+    },
+    {
+      "id": "analise-2026-12-05T23:18",
+      "tarefa": "analise",
+      "inicio": "2026-12-05T23:18:16-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
