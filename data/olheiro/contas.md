@@ -24,6 +24,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Conferência de @ em 29/11 (olheiro):** joaoadibe, icarodecarvalho e walterlongo deram "Invalid user id" (o @ não existe ou não é Business/Creator). thediaryofaceo é outra pessoa (1.051 seguidores). Funcionaram: hormozi, leilahormozi, garyvee, simonsinek, profgalloway, danielpriestley, jasminestar, alfredosoares, rafaelkiso, leandroladeiran, handshakesnhugz. Ainda não consultadas: falajoaobranco, Donald Miller.
 
+**Olheiro 06/12:** consultadas 14 referências (de fora: @profgalloway, @simonsinek, @denerlippert, @handshakesnhugz). **@donaldmiller conferido** (✔): mindset no topo (8.496, 10,4), reels de mensagem de marca entre 59 e 178, sem vídeo baixável; 1ª leitura sem padrão. @paulocuenca: 3ª leitura só com vida pessoal (sai em 26/12 se seguir assim). @thechrisdo: nada estourou em 30 dias. @jasminestar: nenhum vídeo baixável. @alfredosoares: quase só feed, base com mediana 0. Crédito por molde: **M11 (novo)** vem de @thiagoreis, @falajoaobranco e @hormozi.
+
 **Olheiro 05/12:** consultadas 13 referências (fora por limite: @danielpriestley, @jasminestar, @alfredosoares, @paulocuenca). @profgalloway: 2ª leitura seguida só com política (prazo 27/12). @simonsinek: 1ª leitura com dado, relações, vida e liderança em frase, nenhum reel de marca ou vendas, nenhum vídeo baixável (prazo 26/12 se seguir assim). @denerlippert: reels de marca e vendas toda semana, nenhum estoura (máx. 2,5 em novembro). @thechrisdo, @simonsinek e os maiores de @garyvee vêm sem `media_url` (não dá para assistir). Crédito por molde: M9 e M10 (novos) vêm de @hormozi, @leilahormozi e @leandroladeiran; M7 reforçado por @leilahormozi e @leandroladeiran.
 
 **Olheiro 04/12:** @paulocuenca, na amostra de 30 posts (de 26/04 a 10/11), só tem posts pessoais (família, viagem, fotografia); último reel em 15/10. Sem padrão aproveitável desde que entrou (28/11): sai em 26/12 pela regra das 4 semanas se seguir assim. @rafaelkiso e @handshakesnhugz entram no crédito do M8 (com @thiagoreis), se o molde for testado. Não consultadas hoje por limite de 20: @garyvee, @simonsinek, @profgalloway.
@@ -48,7 +50,7 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 | 4 | Walter Longo (a confirmar) | marca e comportamento do consumidor para empresário | tendência traduzida para o dono | pt |
 | 5 | thechrisdo ✔ | posicionamento, preço e valor (o tema do reel do concorrente) | pergunta que dói, discussão de preço | en |
 | 6 | profgalloway (a confirmar) | marca e estratégia com opinião forte e dados | afirmação contraintuitiva com número de fonte | en |
-| 7 | Donald Miller / StoryBrand (a confirmar) | o cliente é o herói, a marca é o guia | estrutura de história aplicada a marca | en |
+| 7 | donaldmiller ✔ (Donald Miller / StoryBrand; conferido em 06/12) | o cliente é o herói, a marca é o guia | estrutura de história aplicada a marca | en |
 | 8 | thediaryofaceo (a confirmar) | cortes de conversa sobre marca (ex.: Rory Sutherland) que passam de 1 milhão | edição de corte: legenda, gancho no quadro 0, pausa antes da virada | en |
 | 9 | danielpriestley (a confirmar) | marca pessoal e autoridade para dono de negócio | princípio dito numa frase salvável | en |
 | 10 | simonsinek (a confirmar) | propósito e o porquê da marca | virada calma e frase final forte | en |
