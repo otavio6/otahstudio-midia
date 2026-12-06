@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-07-story-09h-logo-tapado",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 520,
+   "size": 88,
+   "label": "Teste rápido · 10 segundos",
+   "title": "Abre o seu último post\ne tapa o logo *com o dedo*.",
+   "big": "10s",
+   "bigTop": 1000,
+   "bigSize": 380,
+   "foot": [
+    "Marca · Posicionamento",
+    "2026 · OH/067"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 84,
+   "title": "Sem o logo,\no seu cliente saberia\nque é *seu*?",
+   "foot": [
+    "Marca · Posicionamento",
+    "2026 · OH/067"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "dark",
+   "top": 520,
+   "size": 76,
+   "title": "Marcou “não saberia”?\nComeça por aqui:",
+   "cta": "Escolhe duas cores\ne uma fonte, fala de\num assunto só e repete\npor *30 dias*.",
+   "ctaTop": 800,
+   "ctaSize": 62,
+   "foot": [
+    "Marca · Posicionamento",
+    "2026 · OH/067"
+   ],
+   "footTop": 1495
+  }
+ ]
+}

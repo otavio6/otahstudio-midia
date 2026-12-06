@@ -1,0 +1,132 @@
+{
+  "id": "C1",
+  "series": "2026 · OH/066",
+  "template": "10 verdades duras sobre marca (plano Muse, C1)",
+  "allowCaps": [
+    "VERDADES"
+  ],
+  "slides": [
+    {
+      "m": "I0",
+      "theme": "dark",
+      "num": "10",
+      "label": "Marca · Verdades duras",
+      "title": "10 verdades duras sobre marca ||pra quem já pagou designer e ainda briga por preço.",
+      "tsize": 92,
+      "maxw": 880,
+      "listTop": 740,
+      "numSize": 560,
+      "numTop": 660
+    },
+    {
+      "m": "I",
+      "theme": "light",
+      "grid": false,
+      "idx": "01",
+      "of": 10,
+      "title": "Marca sem posicionamento acaba brigando por *preço*.",
+      "body": "Se ninguém sabe por que escolher você, sobra comparar o valor."
+    },
+    {
+      "m": "I",
+      "theme": "dark",
+      "grid": false,
+      "idx": "02",
+      "of": 10,
+      "title": "Ninguém lembra de quem é só mais um.",
+      "body": "Tapa o logo do seu último post. O cliente ainda saberia que é seu?"
+    },
+    {
+      "m": "I",
+      "theme": "light",
+      "grid": false,
+      "idx": "03",
+      "of": 10,
+      "title": "Antes de pagar um logo novo, responde: pra quem é o seu negócio e por que alguém te *escolhe*?",
+      "body": "Sem essa resposta, o logo novo fica bonito e não muda nada.",
+      "tsize": 70
+    },
+    {
+      "m": "I",
+      "theme": "dark",
+      "grid": false,
+      "idx": "04",
+      "of": 10,
+      "title": "Se a marca não ajuda a vender, ela vira *enfeite*.",
+      "body": "Toda peça precisa responder uma pergunta: isso ajuda a vender?"
+    },
+    {
+      "m": "I",
+      "theme": "light",
+      "grid": false,
+      "idx": "05",
+      "of": 10,
+      "title": "A primeira frase do seu post fala de você ou do *problema* do cliente?",
+      "body": "Abre pelo que pesa pra ele hoje: o orçamento que não fecha, a agenda vazia na terça. O que você faz entra depois, como a saída.",
+      "tsize": 70
+    },
+    {
+      "m": "I",
+      "theme": "dark",
+      "grid": false,
+      "idx": "06",
+      "of": 10,
+      "title": "Pergunta pro seu último cliente por que ele te escolheu.",
+      "body": "Se ele não souber dizer, na próxima ele escolhe pelo preço. Coloca essa resposta na bio e na primeira frase dos seus posts."
+    },
+    {
+      "m": "I",
+      "theme": "light",
+      "grid": false,
+      "idx": "07",
+      "of": 10,
+      "title": "Se você some do feed, o cliente *esquece*.",
+      "body": "Na minha conta, em 13 dias, os dias com reel novo alcançaram 3 vezes mais gente que os dias sem."
+    },
+    {
+      "m": "I",
+      "theme": "dark",
+      "grid": false,
+      "idx": "08",
+      "of": 10,
+      "title": "Desconto toda semana ensina o cliente a esperar o *próximo*.",
+      "body": "Se for dar, dá com motivo, data e fim."
+    },
+    {
+      "m": "I",
+      "theme": "light",
+      "grid": false,
+      "idx": "09",
+      "of": 10,
+      "title": "Avaliação velha quase não *conta* mais.",
+      "body": "Numa pesquisa da BrightLocal de 2026 nos EUA, 74% das pessoas disseram que só levam em conta avaliações dos últimos três meses. Pede avaliação pros clientes deste mês."
+    },
+    {
+      "m": "I",
+      "theme": "dark",
+      "grid": false,
+      "idx": "10",
+      "of": 10,
+      "title": "Marca forte cobra mais pelo mesmo *trabalho*.",
+      "body": "Pensa no mecânico que você paga mais caro sem reclamar. Você nem pede orçamento em outro lugar, porque é dele que você lembra primeiro."
+    },
+    {
+      "m": "M2",
+      "theme": "light",
+      "visual": "grid16",
+      "top": 230,
+      "tsize": 70,
+      "title": "Branding é fazer o cliente lembrar de você antes do concorrente, ||e pagar mais por isso.",
+      "cta": "Comenta “VERDADES”",
+      "icon": "arrow",
+      "ctaTop": 1095,
+      "note": "e eu te mando o PDF com as 10.",
+      "imgSrc": "gfx/pdf_verdades.png",
+      "imgX": 80,
+      "imgY": 690,
+      "imgW": 310,
+      "imgH": 368,
+      "body": "Me segue que em dezembro eu\nsó falo de marca e venda."
+    }
+  ]
+}

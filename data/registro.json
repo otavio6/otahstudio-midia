@@ -1942,13 +1942,14 @@
   "notas": {
    "potencia": null,
    "copy": 8,
-   "qualidade": null
+   "qualidade": null,
+   "copy_legenda": 8.58
   },
   "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 4,
+  "versao": 5,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento. | 02/12 v5: rodada 3 do revisor deu 8; D1 a D3 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
@@ -2000,12 +2001,22 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA PENSAR, me segue); versão 5. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.0, 8.29, 8.58] → 8.58."
    }
   ],
   "status_anterior": "reserva",
   "data_anterior": "2026-12-07",
   "reserva_de": "2026-12-08-muse-R3",
-  "cta_palavra": "PENSAR"
+  "cta_palavra": "PENSAR",
+  "rodadas_legenda": [
+   8.0,
+   8.29,
+   8.58
+  ]
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
@@ -2076,13 +2087,14 @@
   "notas": {
    "potencia": null,
    "copy": 8,
-   "qualidade": null
+   "qualidade": null,
+   "copy_legenda": 8.67
   },
   "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 3,
+  "versao": 4,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
@@ -2129,6 +2141,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA FOLLOW-UP, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.4, 8.67, 8.67] → 8.67."
    }
   ],
   "reserva_de": "2026-12-07-muse-R2",
@@ -2136,7 +2153,12 @@
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "reserva",
   "data_anterior": "2026-12-08",
-  "cta_palavra": "FOLLOW-UP"
+  "cta_palavra": "FOLLOW-UP",
+  "rodadas_legenda": [
+   8.4,
+   8.67,
+   8.67
+  ]
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2207,13 +2229,14 @@
   "notas": {
    "potencia": null,
    "copy": 8,
-   "qualidade": null
+   "qualidade": null,
+   "copy_legenda": 8.17
   },
   "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 3,
+  "versao": 4,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
@@ -2261,6 +2284,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA MARCA, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.2, 8.29, 8.17] → 8.17. Depois da 3ª rodada: frase cortada e ponte com o material (sem nova revisão)."
    }
   ],
   "reserva_de": "2026-12-08-muse-R4",
@@ -2268,7 +2296,12 @@
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "reserva",
   "data_anterior": "2026-12-09",
-  "cta_palavra": "MARCA"
+  "cta_palavra": "MARCA",
+  "rodadas_legenda": [
+   8.2,
+   8.29,
+   8.17
+  ]
  },
  {
   "id": "2026-12-01-teste-06-vive-de-indicacao",
@@ -2296,13 +2329,14 @@
   "notas": {
    "potencia": null,
    "copy": 8,
-   "qualidade": null
+   "qualidade": null,
+   "copy_legenda": 8.42
   },
   "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 3,
+  "versao": 4,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
@@ -2341,6 +2375,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA MARCA, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.1, 8.58, 8.42] → 8.42. Depois da 3ª rodada: frase cortada e ponte com o material (sem nova revisão)."
    }
   ],
   "reserva_de": "2026-12-09-muse-R5",
@@ -2348,7 +2387,12 @@
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "reserva",
   "data_anterior": "2026-12-10",
-  "cta_palavra": "MARCA"
+  "cta_palavra": "MARCA",
+  "rodadas_legenda": [
+   8.1,
+   8.58,
+   8.42
+  ]
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
@@ -2462,13 +2506,14 @@
   "notas": {
    "potencia": null,
    "copy": 8,
-   "qualidade": null
+   "qualidade": null,
+   "copy_legenda": 8.75
   },
   "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 4,
+  "versao": 5,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes. | 02/12 v6: rodada 3 do revisor de vídeo deu 7; D1 a D5 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "video": "video.mp4",
   "bruto": {
@@ -2525,12 +2570,22 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA PENSAR, me segue); versão 5. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.0, 8.54, 8.75] → 8.75."
    }
   ],
   "status_anterior": "reserva",
   "data_anterior": "2026-12-06",
   "reserva_de": "2026-12-06-muse-R10",
-  "cta_palavra": "PENSAR"
+  "cta_palavra": "PENSAR",
+  "rodadas_legenda": [
+   8.0,
+   8.54,
+   8.75
+  ]
  },
  {
   "id": "2026-11-30-story-ela-comprou-em-maio",
@@ -3473,21 +3528,62 @@
   "data": "2026-12-07",
   "horario": "18:00",
   "formato": "carrossel",
-  "titulo": "10 verdades duras sobre marca",
+  "titulo": "C1 · 10 verdades duras sobre marca",
   "plano": "muse-dezembro",
   "codigo": "C1",
   "cta_palavra": "VERDADES",
-  "status": "roteiro",
+  "status": "rascunho",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
-  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "obs": "Feito pela criação em 06/12. Arte abaixo do mínimo nas 3 rodadas (uso de imagem 3–4): a capa não tem foto nem print real (regra de 03/12) porque o banco fotos/otavio/ está vazio e esta execução não alcança a web para print. Pedido ao Otávio: foto 1 de docs/FOTO.md (retrato meio-corpo, parede lisa, espaço em cima) até 07/12 12h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Depois da 3ª rodada, sem nova revisão: slide 12 com o celular abaixo do texto, 'slide'→'frase' nos itens 05 e 06, PDF igual ao carrossel. PDF do material VERDADES refeito com as mesmas 10 verdades (engine/materiais/gerar.py).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.brightlocal.com/research/local-consumer-review-survey/ · insights da conta (data/aprendizados.md, 05/12)",
   "revisoes": [
    {
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-06T07:40-03:00",
+    "por": "criacao",
+    "o_que": "roteiro → rascunho v1 (12 slides, palavra VERDADES); material VERDADES reescrito para bater com o carrossel; foto da capa pedida ao Otávio"
    }
-  ]
+  ],
+  "versao": 1,
+  "slides": 12,
+  "tema": "10 verdades duras sobre marca, uma por slide, para quem já pagou designer e ainda briga por preço; provas: dado da própria conta (dias com reel novo alcançaram 3× mais gente, 23/11–05/12) e BrightLocal 2026 (74% só levam em conta avaliações dos últimos 3 meses, EUA)",
+  "angulo": "crença errada",
+  "metodo": "lista com prova (Hook-Lesson)",
+  "pensamento": "Já paguei designer, tenho logo bonito e continuo competindo por preço.",
+  "gancho": "10 verdades duras sobre marca pra quem já pagou designer e ainda briga por preço.",
+  "ganchos_reserva": [
+   "Postei, caprichei no logo e ninguém chamou: 10 motivos que eu vejo toda semana.",
+   "A 7 eu provei na minha própria conta."
+  ],
+  "assinatura": "capa:I0-numero-vazado+lista-fantasma-escura | I x10 alternando indice-gigante-sem-grid | M2 frase-mae+celular-com-PDF-a-esquerda+pilula-claro",
+  "notas": {
+   "potencia": 7.83,
+   "copy": 8.5,
+   "qualidade": 6.56
+  },
+  "rodadas": {
+   "potencia": [
+    7.0,
+    7.4,
+    7.83
+   ],
+   "copy": [
+    7.4,
+    8.21,
+    8.5
+   ],
+   "qualidade": [
+    6.4,
+    6.9,
+    6.56
+   ]
+  },
+  "foto_pendente": true,
+  "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf"
  },
  {
   "id": "2026-12-08-muse-R3",
@@ -4834,5 +4930,96 @@
   "legenda": "Branding: 5 verdades sobre quem está começando do zero. Você não precisa de 10 mil seguidores para cobrar como profissional. Comente DOR e segue o perfil — a gente constrói isso junto. #branding #marketing #posicionamento",
   "material": "",
   "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12)."
+ },
+ {
+  "id": "2026-12-07-story-09h-logo-tapado",
+  "data": "2026-12-07",
+  "horario": "09:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "andar": "meio",
+  "status": "roteiro",
+  "via": "app",
+  "enquete": true,
+  "titulo": "Story 09h (app, enquete): sem o logo, o cliente saberia?",
+  "tema": "Teste de tapar o logo do último post + enquete 'Saberia / Não saberia' + a saída (duas cores, uma fonte, um assunto por 30 dias)",
+  "fonte": "plano Muse (enquete de 07/12) · E11",
+  "angulo": "reconhecimento",
+  "metodo": "teste + enquete + ação",
+  "pensamento": "Meu feed tem a minha cara.",
+  "gancho": "Abre o seu último post e tapa o logo com o dedo.",
+  "assinatura": "story: label-mono+titulo+10s-gigante-lima-escuro | pergunta-grande-com-vazio-para-enquete-claro | titulo+cta-grande-com-30-dias-lima-escuro",
+  "notas": {
+   "potencia": 6.58,
+   "copy": 8.58,
+   "qualidade": 6.56
+  },
+  "rodadas": {
+   "potencia": [
+    6.8,
+    6.8,
+    6.58
+   ],
+   "copy": [
+    8.5,
+    8.38,
+    8.58
+   ],
+   "qualidade": [
+    6.4,
+    7.4,
+    6.56
+   ]
+  },
+  "obs": "Story com figurinha: não vai pela API. O Otávio posta pelo app às 09h com a enquete na tela 2 (posts/2026-12-07-story-09h-logo-tapado/ROTEIRO.txt). Status roteiro para o agendador não postar sem a figurinha. Abaixo do mínimo em potência e arte nas 3 rodadas; entregue como melhor versão porque é a enquete pedida pelo plano e pelo E11. Depois da 3ª rodada: tela 3 abre com 'Marcou “não saberia”?' (clareza 7 no copy).",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null
+ },
+ {
+  "id": "2026-12-07-story-20h-verdades",
+  "data": "2026-12-07",
+  "horario": "20:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "andar": "meio",
+  "status": "rascunho",
+  "chama": "2026-12-07-muse-C1",
+  "titulo": "Story 20h: avaliação velha não conta (chama o C1)",
+  "tema": "A verdade 9 do C1 com o dado da BrightLocal 2026 (EUA), a ação da semana (pedir avaliação aos últimos 5 clientes satisfeitos, com o link pronto) e o CTA VERDADES no post das 18h",
+  "fonte": "https://www.brightlocal.com/research/local-consumer-review-survey/",
+  "angulo": "número que choca",
+  "metodo": "dado + ação + chamada",
+  "pensamento": "Tenho um monte de 5 estrelas, minha reputação tá garantida.",
+  "gancho": "Numa pesquisa nos EUA, quase 3 em cada 4 só levam em conta avaliação dos últimos 3 meses.",
+  "assinatura": "story: label-mono+titulo+74%-gigante-azul+fonte-no-rodape-claro | label-mono+titulo-acao-lima-escuro | titulo+celular-com-PDF+cta-azul-claro",
+  "notas": {
+   "potencia": 7.75,
+   "copy": 8.42,
+   "qualidade": 6.89
+  },
+  "rodadas": {
+   "potencia": [
+    5.3,
+    7.3,
+    7.75
+   ],
+   "copy": [
+    7.5,
+    8.13,
+    8.42
+   ],
+   "qualidade": [
+    6.8,
+    7.6,
+    6.89
+   ]
+  },
+  "obs": "Vai pela API, sem figurinha e sem pedir clique. Só sai depois do C1 publicado (campo chama). Arte abaixo do mínimo nas 3 rodadas (CTA sem pílula: o motor de story não tem; sem imagem real). Depois da 3ª rodada: tela 2 reescrita ('Manda hoje pros últimos 5 clientes…'), tela 1 com 'últimos 3 meses'. Se o C1 mudar de dia, este story muda junto.",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null
  }
 ]

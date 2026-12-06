@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-07-story-20h-verdades",
+ "telas": [
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 70,
+   "label": "Verdade 09 de 10",
+   "title": "Numa pesquisa nos EUA,\nquase 3 em cada 4 só levam\nem conta avaliação dos\n*últimos 3 meses*.",
+   "big": "74%",
+   "bigTop": 950,
+   "bigSize": 360,
+   "foot": [
+    "BrightLocal 2026, EUA",
+    "2026 · OH/069"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "dark",
+   "top": 520,
+   "size": 80,
+   "label": "O que eu faria essa semana",
+   "title": "Manda hoje pros\núltimos 5 clientes que\nsaíram *satisfeitos*.",
+   "body": "Com o link pronto na mensagem. E daqui pra frente, pede logo depois da entrega.",
+   "foot": [
+    "Marca · Posicionamento",
+    "2026 · OH/069"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 420,
+   "size": 76,
+   "title": "Essa é a verdade 9\ndo post das 18h.",
+   "pics": [
+    {
+     "src": "gfx/pdf_verdades.png",
+     "x": 80,
+     "y": 660,
+     "w": 420,
+     "h": 490
+    }
+   ],
+   "cta": "Comenta *VERDADES* lá\nque eu te mando o PDF com as 10.",
+   "ctaTop": 1230,
+   "ctaSize": 54,
+   "foot": [
+    "Marca · Posicionamento",
+    "2026 · OH/069"
+   ],
+   "footTop": 1495
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+Story 07/12, 09h · para o Otávio postar pelo app (tem figurinha, a API não aceita)
+
+Tela 1 (01.png): posta como está.
+Tela 2 (02.png): cola a figurinha de ENQUETE no vazio do meio.
+  Pergunta: "Sem o logo, o seu cliente saberia que é seu?"
+  Opções: "Saberia" / "Não saberia"
+Tela 3 (03.png): posta como está.
+
+Depois, se alguém votar "Não saberia", vale responder no direct com a tela 3.

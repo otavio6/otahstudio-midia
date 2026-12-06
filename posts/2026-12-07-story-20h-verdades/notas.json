@@ -1,0 +1,26 @@
+{
+ "notas": {
+  "potencia": 7.75,
+  "copy": 8.42,
+  "qualidade": 6.89
+ },
+ "rodadas": {
+  "potencia": [
+   5.3,
+   7.3,
+   7.75
+  ],
+  "copy": [
+   7.5,
+   8.13,
+   8.42
+  ],
+  "qualidade": [
+   6.8,
+   7.6,
+   6.89
+  ]
+ },
+ "revisores": "subagentes separados, um por rodada e por critério (potência, copy, qualidade), sem o histórico da produção",
+ "em": "2026-12-06"
+}
