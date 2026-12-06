@@ -59,7 +59,8 @@ Ficam de fora: **reel E7 do reajuste** (feito de slides; o plano, seção 6.5, p
 - Estouros dos 5 pilares do plano (posicionamento, preço e venda, marca pessoal, julgamento de caso, bastidor), nenhum de IA. Prioridade: julgamento de marca em 3 perguntas (R5, R16, R23) e preço (R2, C2, C3).
 
 **Guardião (06/12, 04h37)**
-- Conferir às 12h05 se o Teste 02 saiu (se aprovado) e às 18h05 se a retrospectiva deu o erro esperado.
+- ~~Conferir às 12h05 se o Teste 02 saiu (se aprovado) e às 18h05 se a retrospectiva deu o erro esperado.~~ Correção do Guardião (06/12, 04h50): o Guardião só roda às 04h37; quem confere o Teste 02 (12h) e a retrospectiva (18h) é a análise de hoje, 23h17. O Guardião confere o resultado amanhã, 04h37.
+- **Status das reservas (correção do Guardião, 06/12, 04h50):** as 6 peças desta tabela que esperam ok (Testes 02, 03, 07, 01, 06 e o story do recesso) voltaram de `reserva` para `rascunho`. O `painel_aprovar` só programa peça em `rascunho`; com `reserva`, o ok do Otávio podia ser recusado. **Regra:** peça com data e horário no calendário esperando ok fica em `rascunho`; o papel de reserva vai no campo `reserva_de`. `reserva` sem data é só para o que está fora do calendário (Pix, retrospectiva, reunião, E7…).
 - O pedido 3 ao servidor (entrega da palavra) e a lista do `painel_leads`: confirmar quando as 15 palavras entrarem.
 
 ## Moldes

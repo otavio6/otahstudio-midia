@@ -1944,7 +1944,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "reserva",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -1995,9 +1995,14 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "reserva posta em 08/12 12:00 no lugar de 2026-12-08-muse-R3 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra PENSAR. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
   ],
-  "status_anterior": "rascunho",
+  "status_anterior": "reserva",
   "data_anterior": "2026-12-07",
   "reserva_de": "2026-12-08-muse-R3",
   "cta_palavra": "PENSAR"
@@ -2073,7 +2078,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "reserva",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2119,12 +2124,17 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "reserva posta em 07/12 12:00 no lugar de 2026-12-07-muse-R2 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra FOLLOW-UP. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
   ],
   "reserva_de": "2026-12-07-muse-R2",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho",
+  "status_anterior": "reserva",
   "data_anterior": "2026-12-08",
   "cta_palavra": "FOLLOW-UP"
  },
@@ -2199,7 +2209,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "reserva",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2246,12 +2256,17 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "reserva posta em 08/12 18:00 no lugar de 2026-12-08-muse-R4 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra MARCA. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
   ],
   "reserva_de": "2026-12-08-muse-R4",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho",
+  "status_anterior": "reserva",
   "data_anterior": "2026-12-09",
   "cta_palavra": "MARCA"
  },
@@ -2283,7 +2298,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "reserva",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2321,12 +2336,17 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "reserva posta em 09/12 12:00 no lugar de 2026-12-09-muse-R5 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra MARCA. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
   ],
   "reserva_de": "2026-12-09-muse-R5",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-  "status_anterior": "rascunho",
+  "status_anterior": "reserva",
   "data_anterior": "2026-12-10",
   "cta_palavra": "MARCA"
  },
@@ -2444,7 +2464,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "reserva",
+  "status": "rascunho",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2500,9 +2520,14 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "reserva posta em 06/12 12:00 no lugar de 2026-12-06-muse-R10 (G1 não foi gravado; 0 brutos novos desde 30/11). Palavra PENSAR. Precisa do ok do Otávio. Se o roteiro do horário for gravado e aprovado antes, ele fica e esta reserva anda para o próximo horário de reel sem gravação."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
   ],
-  "status_anterior": "rascunho",
+  "status_anterior": "reserva",
   "data_anterior": "2026-12-06",
   "reserva_de": "2026-12-06-muse-R10",
   "cta_palavra": "PENSAR"
@@ -3289,7 +3314,7 @@
    "qualidade": 7.78
   },
   "metricool": null,
-  "status": "reserva",
+  "status": "rascunho",
   "instagram_media_id": null,
   "permalink": null,
   "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px.",
@@ -3299,8 +3324,14 @@
     "em": "2026-12-05T23:45-03:00",
     "por": "analise",
     "o_que": "sem aprovação em 05/12 20h; remarcado para 06/12 20h (o story do plano para 06/12 era o bastidor da gravação G1, que não aconteceu). Vale até 20/12 (fala do recesso de fim de ano). Precisa do ok."
+   },
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
    }
-  ]
+  ],
+  "status_anterior": "reserva"
  },
  {
   "id": "2026-12-07-story-ia-promete",
@@ -3365,7 +3396,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-06-muse-R1",
@@ -3388,7 +3427,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-07-muse-R2",
@@ -3411,7 +3458,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-07-muse-C1",
@@ -3424,7 +3479,15 @@
   "cta_palavra": "VERDADES",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-08-muse-R3",
@@ -3447,7 +3510,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-08-muse-R4",
@@ -3470,7 +3541,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-09-muse-R5",
@@ -3493,7 +3572,15 @@
    ],
    "tipo": "seguidor"
   },
-  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD."
+  "obs": "Lote G1, gravar em 05/12. Roteiro final no doc https://claude.ai/artifact/Mp8STU832NouLdJqQJJarD.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-09-muse-C2",
@@ -3506,7 +3593,15 @@
   "cta_palavra": "PREÇO",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-10-muse-R6",
@@ -3530,7 +3625,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Marketing não é só postar no Instagram. Quem se vende como quem posta, é pago como quem posta. Quem se vende como quem constrói marca, é pago como quem constrói marca. Comente DOR que eu te mando o diagnóstico gratuito de marca. #marketing #branding #posicionamento",
-  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: parte da tese de um reel do André Lona e fala com quem trabalha com marketing, não com o dono de negócio (regra de originalidade)."
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: parte da tese de um reel do André Lona e fala com quem trabalha com marketing, não com o dono de negócio (regra de originalidade).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-10-muse-R7",
@@ -3554,7 +3657,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Posicionamento: 3 perguntas para saber se sua marca tem posicionamento. Se você travou em alguma, não é logo que falta — é posicionamento. Comente POSICIONAMENTO que eu te mando o checklist completo. #branding #posicionamento #marketing",
-  "obs": "Roteiro da Muse, ainda sem revisão."
+  "obs": "Roteiro da Muse, ainda sem revisão.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-11-muse-R8",
@@ -3578,7 +3689,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Reputação de marca: seu cliente mais feliz já indicou você — só não deixou isso registrado onde o próximo cliente procura. Peça na hora certa, com link pronto, e responda em 24h. Comente AVALIAÇÃO que eu te mando o modelo de mensagem. #branding #reputacao #marketing",
-  "obs": "Roteiro da Muse, ainda sem revisão."
+  "obs": "Roteiro da Muse, ainda sem revisão.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-11-muse-C3",
@@ -3591,7 +3710,15 @@
   "cta_palavra": "PREÇO",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-12-muse-R9",
@@ -3615,7 +3742,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Branding na prática: abri meus números pequenos — 138 seguidores, 2.568 views em 28 dias, 117 interações. Transparência com número pequeno é mais rara que com número grande. Vou documentar dezembro inteiro. Comente DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca. #branding #marketing #bastidores",
-  "obs": "Roteiro da Muse, ainda sem revisão."
+  "obs": "Roteiro da Muse, ainda sem revisão.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-12-muse-R11",
@@ -3639,7 +3774,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Posicionamento em 30 segundos: salva 10 marcas que você admira e pergunta o que elas têm em comum. Se não têm nada em comum, você também não tem posicionamento. Comente HACK que eu te mando o modelo da pasta pronto. #branding #posicionamento #marketing",
-  "obs": "Roteiro da Muse, ainda sem revisão."
+  "obs": "Roteiro da Muse, ainda sem revisão.",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-06T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   }
+  ]
  },
  {
   "id": "2026-12-13-muse-R12",
