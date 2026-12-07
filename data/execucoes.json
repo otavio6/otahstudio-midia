@@ -667,10 +667,25 @@
    "id": "analise-2026-12-06T23:18",
    "tarefa": "analise",
    "inicio": "2026-12-06T23:18:16-03:00",
-   "status": "rodando",
-   "fim": null,
-   "resumo": "",
-   "etapas": {}
+   "status": "parcial",
+   "fim": "2026-12-06T23:24:27-03:00",
+   "resumo": "3º dia sem nada no ar e 6º sem reel (alcance 9, 137 seguidores, 0 no dia; semana −62% de alcance; faltam 63): Teste 02 e story do recesso sem aprovação, retrospectiva aprovada na v1 recusada pelo servidor (3ª falha do E10), 5 dias sem decisão no painel e 0 brutos desde 30/11; a análise remarcou o Teste 02 para 10/12 12h (o dia sem reel) e o story do recesso para 08/12 20h, abriu o E12 (pedido de 1 peça no lugar do bloco, que deu 0 aprovações em 3 dias) e reescreveu as decisões; lista de seguidores não comparada (otahstudio-brutos sem acesso, 403); Metricool não usado (conector respondeu tudo); add_repo indisponível, usado o clone da sessão.",
+   "etapas": {
+    "posts_medidos": 16,
+    "seguidores": 137,
+    "ganho_dia": 0,
+    "ganho_semana": -1,
+    "alcance_dia": 9,
+    "publicados_conferidos": 0,
+    "nao_saiu": 1,
+    "sem_aprovacao": 2,
+    "remarcados": 2,
+    "leads": 0,
+    "comentarios_pendentes": 0,
+    "experimentos_abertos": 1,
+    "moldes_mudaram": 0,
+    "fonte": "conector Instagram OTAHSTUDIO"
+   }
   }
  ]
 }

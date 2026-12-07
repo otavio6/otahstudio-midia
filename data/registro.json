@@ -2482,7 +2482,7 @@
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
-  "data": "2026-12-06",
+  "data": "2026-12-10",
   "horario": "12:00",
   "formato": "reel",
   "trial": false,
@@ -2575,11 +2575,16 @@
     "em": "2026-12-06T07:40-03:00",
     "por": "criacao",
     "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA PENSAR, me segue); versão 5. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.0, 8.54, 8.75] → 8.75."
+   },
+   {
+    "em": "2026-12-06T23:45-03:00",
+    "por": "análise",
+    "o_que": "remarcado de 2026-12-06 12:00 para 2026-12-10 12:00: não saiu (sem aprovação). Peça sem aprovação, versão não muda. Vai para o 1º horário de reel sem gravação nem reserva (10/12 12h, R6), conforme a regra de reserva do plano; assim 10/12 deixa de ficar sem reel."
    }
   ],
   "status_anterior": "reserva",
   "data_anterior": "2026-12-06",
-  "reserva_de": "2026-12-06-muse-R10",
+  "reserva_de": "2026-12-10-muse-R6",
   "cta_palavra": "PENSAR",
   "rodadas_legenda": [
    8.0,
@@ -2781,7 +2786,14 @@
   "observacao": "Aprovado no painel em 01/12 para 18:00.",
   "andar": "fundo",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-06"
+  "data_anterior": "2026-12-06",
+  "revisoes": [
+   {
+    "em": "2026-12-06T23:45-03:00",
+    "por": "análise",
+    "o_que": "06/12 18h: o servidor recusou a aprovação da v1 (\"A peça mudou depois da aprovação\"), como previsto desde 04/12. Segue na reserva."
+   }
+  ]
  },
  {
   "id": "2026-12-01-story-elogio-no-whatsapp",
@@ -3345,7 +3357,7 @@
  },
  {
   "id": "2026-12-05-story-recesso",
-  "data": "2026-12-06",
+  "data": "2026-12-08",
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -3384,6 +3396,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "status reserva → rascunho (data, horário, reserva_de e palavra não mudaram). Motivo: painel_aprovar só programa peça com status rascunho (descrição da ferramenta) e \"reserva\" não é status da esteira (docs/ESTEIRA.md); com \"reserva\", um ok do Otávio podia ser recusado. A função de reserva continua no campo reserva_de."
+   },
+   {
+    "em": "2026-12-06T23:45-03:00",
+    "por": "análise",
+    "o_que": "remarcado de 2026-12-06 20:00 para 2026-12-08 20:00: não saiu (sem aprovação). Peça sem aprovação, versão não muda. 07/12 já tem stories às 09h e 20h; 08/12 20h estava livre. O texto não fala de tempo relativo."
    }
   ],
   "status_anterior": "reserva"
@@ -3458,6 +3475,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-06T23:45-03:00",
+    "por": "análise",
+    "o_que": "horário de 06/12 passou sem gravação. O roteiro continua valendo: entra no 1º horário livre depois de gravado e editado (ordem em data/decisoes.md)."
    }
   ]
  },
@@ -3489,6 +3511,11 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-06T23:45-03:00",
+    "por": "análise",
+    "o_que": "horário de 06/12 passou sem gravação. O roteiro continua valendo: entra no 1º horário livre depois de gravado e editado (ordem em data/decisoes.md)."
    }
   ]
  },
