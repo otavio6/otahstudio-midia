@@ -709,10 +709,22 @@
       "id": "criacao-2026-12-07T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-07T06:48:19-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-07T07:11:38-03:00",
+      "resumo": "C2 'vi mais barato na internet' (09/12 18h, 9 slides, PREÇO; potência 7,42, copy 8,40, arte 8,13 com uso de imagem 5: capa com etiqueta desenhada, foto ou print pedido até 08/12 18h) e story 09/12 20h que chama o C2 (7,25 / 8,30 / 8,22), os dois entregues como melhor versão depois de 3 rodadas de revisores independentes; mensagem abriu com o pedido de 1 toque do Teste 03 (12h) com a escolha de legenda (a do plano ou o 'Comenta aí!!' dele), fila abaixo; painel_* ok: 0 comentários, 0 leads, 0 ideias, nenhum refazer, nenhuma decisão nova; foto do C1 não chegou; reunião 10h segue programada na v1 (vai ser recusada); Metricool não usado (horários fixos do plano); add_repo indisponível, usado o clone da sessão; sem acesso à web pelo terminal (imagem gerada não baixa); esperando o ok do Otávio",
+      "etapas": {
+        "ideias": 2,
+        "aprovadas_potencia": 0,
+        "pecas": 2,
+        "carrosseis": 1,
+        "stories": 1,
+        "rodadas_revisao": 3,
+        "rascunhos": 2,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "refazer": 0
+      }
     }
   ]
 }
