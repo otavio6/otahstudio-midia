@@ -77,7 +77,8 @@ Além da Parte B do `docs/ESTEIRA.md`:
   - os experimentos ativos e o que falta medir;
 - placar contra a meta atual (200; depois 1.000) e qual peça trouxe seguidor;
 - transforma cada correção do Otávio do dia (notas de refazer, legendas editadas) em regra (veja "Como o sistema melhora a si mesmo");
-- avisa o Otávio só quando há algo relevante, sempre com o que **o sistema já fez** a respeito.
+- avisa o Otávio só quando há algo relevante, sempre com o que **o sistema já fez** a respeito;
+- **contingência do roteirista (Guardião, 07/12):** enquanto a tarefa do Roteirista não deixar rastro no repositório (nenhuma execução terminada desde 30/11, 6 disparos), a análise faz na mesma noite, nos roteiros dos próximos 7 dias, os itens 1 e 3 da seção 2 que não exigem escrever roteiro: remarcar roteiro com horário vencido (com o motivo em `revisoes[]`) e preencher `molde` (M4, M8, M11 ou "controle", no máximo 2 em teste na semana) e `historia` (id do banco ou "sem história: pedir ao Otávio X"). Não escreve roteiro novo e não dá nota. Sai quando o Roteirista voltar a gravar no repositório.
 
 ## 5. Estrategista (sexta): o assessor da marca
 

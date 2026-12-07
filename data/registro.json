@@ -3929,7 +3929,15 @@
    "tipo": "seguidor"
   },
   "legenda_muse": "Marca pessoal: postar vida pessoal é estratégia ou armadilha? Depende do recorte. Mostre o que inspira, ensina ou reforça seu posicionamento — o resto fica fora. Comente MARCA que eu te mando meu filtro de 3 perguntas. #branding #marcapessoal #marketing",
-  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Rafael Kiso (regra de originalidade)."
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Rafael Kiso (regra de originalidade).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-07T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros roteiros do plano (decisoes.md). molde e historia ficam com o roteirista (ou com a análise, pela contingência de 07/12)."
+   }
+  ]
  },
  {
   "id": "2026-12-14-muse-R13",

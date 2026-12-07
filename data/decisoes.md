@@ -5,11 +5,11 @@
 
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.
 
-**Atualizado em 06/12/2026 23h55 pela análise** (base: `data/performance/2026-12-06.json`, `data/aprendizados.md` de hoje, painel às 23h18). Vale para segunda, 07/12, e segue valendo até a próxima análise. O calendário é o do plano de dezembro; esta página diz o que fazer enquanto o plano está travado.
+**Atualizado em 06/12/2026 pela análise (commit `817af44`, 23h24; o "23h55" escrito antes não batia com o commit; Guardião, 07/12)** (base: `data/performance/2026-12-06.json`, `data/aprendizados.md` de hoje, painel às 23h18). Vale para segunda, 07/12, e segue valendo até a próxima análise. O calendário é o do plano de dezembro; esta página diz o que fazer enquanto o plano está travado.
 
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Reels de Teste). Hoje: **137** (0 no dia, −1 na semana, +3 desde 13/11). Faltam **63**. Para bater em 31/12: 2,5 por dia; ritmo atual 0,13.
-- **3º dia seguido sem nenhuma publicação; 6º sem reel e sem story.** Alcance da semana 30/11–06/12: **119**, contra 311 na anterior (**−62%**). Dias com reel: alcance médio 60,2; sem reel: 18,9 (**3,2×**, 14 dias).
+- **3º dia seguido sem nenhuma publicação; 6º sem reel e sem story.** Alcance da semana 30/11–06/12 **somado dia a dia: 119**, contra 311 na anterior (**−62%**); em contas únicas da semana a API dá **65** (Guardião, 07/12: o rótulo "somado" faltava aqui). Dias com reel: alcance médio 60,2; sem reel: 18,9 (**3,2×**, 14 dias).
 - **Retrospectiva (06/12 18h) recusada pelo servidor** (versão mudou depois da aprovação): 3ª falha do tipo (04, 05, 06/12). Teste 02 (12h) e story do recesso (20h) ficaram sem aprovação.
 - **Nenhuma decisão no painel desde 01/12 13h44** (5 dias) e **0 brutos desde 30/11**. O bloco de 8 aprovações da criação de hoje não teve resposta.
 - Sinal: 9 visitas ao perfil hoje sem post novo (ontem 1) e +11 de alcance na grade. Origem desconhecida (a API não diz).
@@ -44,6 +44,7 @@ Ficam de fora: reel E7 do reajuste (feito de slides; plano 6.5) e story "IA prom
 
 **Criação (07/12)**
 1. **Pedido de 1 toque no topo da mensagem (E12), no lugar do bloco numerado:** abertura em 1 linha ("6 dias sem reel. Um ok e o vídeo que você já aprovou em 01/12 sai hoje às 12h") + a prévia do **Teste 03** + "posto hoje às 12h? responde ok". Se o Otávio já tiver aprovado o Teste 03 de manhã, o pedido passa a ser o **C1 (18h)**. O resto da fila vai abaixo, em 1 linha por peça, **sem pedir ok**. Pedido sem resposta em 24 h: a próxima peça entra no topo.
+   - **Correção do Guardião (07/12): a legenda do Teste 03 não é a que ele aprovou.** Em 01/12 ele mesmo escreveu "Comenta aí!!" no painel; a criação de 06/12 trocou pela legenda do plano (FOLLOW-UP, v4) sem avisar. Não escreva "o vídeo que você já aprovou" sem dizer isso. O pedido vira: "O vídeo é o que você aprovou em 01/12. A legenda mudou para a do plano (palavra FOLLOW-UP). Posto hoje às 12h? 'ok' sai com a nova; 'ok com a minha' sai com o seu 'Comenta aí!!'". Se ele escolher a dele, grave "Comenta aí!!" no `legenda.txt` e suba a versão antes do `painel_aprovar`. Regra em `docs/ESTEIRA.md` (legendas_editadas).
 2. **C1:** se a foto chegar até 12h, troca a capa (versão 2; peça ainda não aprovada, sem aviso de E10). Sem foto, a capa fica como está e o pedido de foto vai em 1 linha.
 3. **C2 (09/12 18h):** carrossel do plano (7 a 10 slides, prova em pelo menos 2, 1 slide printável, PREÇO no último slide e na legenda), foto ou print real na capa, revisor independente antes do painel.
 4. **Stories de 08/12:** além do recesso (20h), nenhum story novo; se fizer um, com enquete (`enquete: true`, E11) e só para app.
@@ -67,6 +68,10 @@ Ficam de fora: reel E7 do reajuste (feito de slides; plano 6.5) e story "IA prom
 - Conferir se o pedido da criação saiu no formato do E12 (1 peça no topo, sem bloco).
 - Conferir na análise de 07/12 se a reunião (10h) deu o erro esperado e se o Teste 03 (12h) saiu.
 - O pedido 3 ao servidor (entrega da palavra) e a lista do `painel_leads`: seguem na lista antiga (das 15, só PREÇO).
+
+**Análise (07/12, 23h17), além da Parte B · contingência do roteirista (Guardião, 07/12; regra na seção 4 de `docs/SISTEMA-VIRAL.md`)**
+- O Roteirista disparou de novo em 06/12 08h13 e não deixou rastro (6º disparo; nenhuma execução terminada desde 30/11). Os itens 2 e 5 da ordem dele acima (remarcar R10 e R1 de 06/12; `molde` e `historia` dos roteiros do plano de 07 a 13/12) passam a ser feitos pela análise nesta noite, sem escrever roteiro novo e sem nota.
+- Conferir no `painel_decisoes` qual legenda o Otávio escolheu para o Teste 03 (se aprovou).
 
 ## Moldes
 - **Liberados:** M4 (Teste 07 em 08/12, Teste 02 em 10/12, se aprovados). Medir em 48 h contra as medianas: alcance 56, pulo 66,3%, tempo médio 9,2 s, % assistido 18,8%. M9 como regra de edição em todos.
