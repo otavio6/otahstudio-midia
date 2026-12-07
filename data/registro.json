@@ -3710,21 +3710,64 @@
   "data": "2026-12-09",
   "horario": "18:00",
   "formato": "carrossel",
-  "titulo": "Preço de internet vs. preço real: o que está dentro do preço",
+  "titulo": "C2 · Vi mais barato na internet (preço de internet × preço real)",
   "plano": "muse-dezembro",
   "codigo": "C2",
   "cta_palavra": "PREÇO",
-  "status": "roteiro",
+  "status": "rascunho",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
-  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "obs": "Feito pela criação em 07/12, entregue como melhor versão depois de 3 rodadas: arte 8,13 com uso de imagem 5 (capa com etiqueta desenhada, sem foto nem print real: a sessão não alcança a web e fotos/otavio/ está vazio) e copy 8,40 (clareza e impacto 7,5). Pedido ao Otávio: foto de uma etiqueta de preço de verdade na mão dele, ou print real de uma conversa com 'vi mais barato na internet' (dados borrados), até 08/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Ajustes depois da 3ª rodada estão em notas.json. Motor: D2 ganhou footSize (tamanho da fonte do rodapé).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://sebrae.com.br/content/dam/portal-sebrae/na/midias/documentos/pdfs/ebook_precificacao-mei-contrata-brasil.pdf · https://sebraepr.com.br/comunidade/artigo/como-calcular-preco-de-servico-e-fazer-um-orcamento-profissional",
   "revisoes": [
    {
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T08:05-03:00",
+    "por": "criacao",
+    "o_que": "roteiro → rascunho v1 (9 slides, palavra PREÇO, material 02-PRECO já existente); 3 rodadas de revisão independente; foto da capa pedida ao Otávio"
    }
-  ]
+  ],
+  "versao": 1,
+  "slides": 9,
+  "tema": "'Vi mais barato na internet': o cliente compara etiqueta com etiqueta; a resposta palavra por palavra (pedir o link e comparar o que vem em cada um), por que baixar dói (lista de custos do Sebrae/MS 2025; exemplo hipotético da Comunidade Sebrae PR: 10% de desconto num serviço de R$ 800 derruba o resultado de R$ 240 para R$ 164), checklist antes de baixar o preço e a versão básica com menos itens no lugar do desconto",
+  "angulo": "crença errada + bolso",
+  "metodo": "PAS com resposta pronta",
+  "pensamento": "O cliente disse que viu mais barato na internet. Será que eu baixo pra empatar?",
+  "gancho": "“Vi mais barato na internet.” O que responder, palavra por palavra.",
+  "ganchos_reserva": [
+   "O preço da internet é só a etiqueta.",
+   "Dar 10% pra empatar come quase um terço do resultado."
+  ],
+  "assinatura": "capa:A-etiqueta-kraft-desenhada-a-direita+titulo-embaixo-escura | N-nuvem-frases-claro | B-virada+duas-etiquetas-escuro | J-faixas-custos-sangradas-claro | D2-placar-2-barras-escuro | MS-balao-cliente+resposta-claro | V-o-que-ele-achou×o-seu-escuro | G-checklist-printavel-claro | M-cta-centro-escuro",
+  "notas": {
+   "potencia": 7.42,
+   "copy": 8.4,
+   "qualidade": 8.13
+  },
+  "rodadas": {
+   "potencia": [
+    7.25,
+    7.42
+   ],
+   "copy": [
+    7.9,
+    8.46,
+    8.4
+   ],
+   "qualidade": [
+    7.0,
+    7.69,
+    8.13
+   ]
+  },
+  "foto_pendente": true,
+  "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null
  },
  {
   "id": "2026-12-10-muse-R6",
@@ -5056,5 +5099,56 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null
+ },
+ {
+  "id": "2026-12-09-story-20h-preco",
+  "data": "2026-12-09",
+  "horario": "20:00",
+  "formato": "story",
+  "slides": 3,
+  "versao": 1,
+  "andar": "meio",
+  "status": "rascunho",
+  "chama": "2026-12-09-muse-C2",
+  "titulo": "Story 20h: última mensagem de preço (chama o C2)",
+  "tema": "Teste rápido: a última mensagem de preço só tinha o número? Comparação ✕ 'Fica R$ X.' × ✓ com o que está incluso (exemplo de serviço); chama o C2 das 18h com a miniatura da capa",
+  "fonte": "peça própria (sem dado externo)",
+  "angulo": "identificação",
+  "metodo": "teste + antes/depois + chamada",
+  "pensamento": "Mandei o preço e o cliente sumiu ou foi comparar.",
+  "gancho": "Pensa na última mensagem de preço que você mandou.",
+  "assinatura": "story: label-mono+titulo+etiqueta-kraft-escuro | titulo+2-baloes-x-check-claro | titulo+miniatura-do-post-com-contorno+cta-escuro",
+  "notas": {
+   "potencia": 7.25,
+   "copy": 8.3,
+   "qualidade": 8.22
+  },
+  "rodadas": {
+   "potencia": [
+    6.5,
+    7.25
+   ],
+   "copy": [
+    8.3,
+    8.25,
+    8.3
+   ],
+   "qualidade": [
+    7.0,
+    7.39,
+    8.22
+   ]
+  },
+  "obs": "Vai pela API, sem figurinha e sem pedir clique. Só sai depois do C2 publicado (campo chama). 'Hoje às 18h' vale só para 09/12: se o C2 mudar de dia, este story muda junto. Se a capa do C2 trocar, a miniatura (gfx/capa_c2.png) é refeita.",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "revisoes": [
+   {
+    "em": "2026-12-07T08:05-03:00",
+    "por": "criacao",
+    "o_que": "criado (3 telas), 3 rodadas de revisão independente"
+   }
+  ]
  }
 ]

@@ -1,0 +1,30 @@
+{
+ "notas": {
+  "potencia": 7.42,
+  "copy": 8.4,
+  "qualidade": 8.13
+ },
+ "rodadas": {
+  "potencia": [
+   7.25,
+   7.42
+  ],
+  "copy": [
+   7.9,
+   8.46,
+   8.4
+  ],
+  "qualidade": [
+   7.0,
+   7.69,
+   8.13
+  ]
+ },
+ "abaixo_do_minimo": {
+  "copy": "clareza 7,5 e impacto de mercado 7,5 (rodada 3)",
+  "qualidade": "uso de imagem 5: capa sem foto nem print real (regra de 03/12; teto 6)"
+ },
+ "depois_da_3a_rodada": "sem nova revisão: slide 4 virou prova para o dono ('Por que baixar dói'), slide 6 sem rótulo duplo e com 'o link ou o que te passaram', 'item por item' reduzido, fonte do slide 5 como participante da Comunidade Sebrae, 'Entender o pedido', slide 8 item 3 com ação, legenda alinhada; fio da etiqueta longe do header",
+ "revisores": "subagentes separados (ferramenta Agent), um por rodada e por critério (potência, copy, qualidade), sem o histórico da produção",
+ "em": "2026-12-07"
+}

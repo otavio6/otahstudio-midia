@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-09-story-20h-preco",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 470,
+   "size": 84,
+   "label": "Antes do próximo orçamento",
+   "title": "Pensa na última\nmensagem de preço\nque você mandou.",
+   "body": "Tinha alguma coisa ali além do número?",
+   "pics": [
+    {
+     "src": "gfx/etiqueta.png",
+     "x": 580,
+     "y": 920,
+     "w": 420,
+     "h": 497
+    }
+   ],
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/071"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "light",
+   "top": 470,
+   "size": 72,
+   "label": "Compara",
+   "title": "Quando só tem o número,\no cliente compara\n*etiqueta*.",
+   "pics": [
+    {
+     "src": "gfx/msgs.png",
+     "x": 40,
+     "y": 900,
+     "w": 1000,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/071"
+   ],
+   "footTop": 1495
+  },
+  {
+   "theme": "dark",
+   "top": 420,
+   "size": 66,
+   "title": "É aí que vem o\n“vi mais barato\nna internet”.",
+   "pics": [
+    {
+     "src": "gfx/capa_c2.png",
+     "x": 88,
+     "y": 680,
+     "w": 440,
+     "h": 550,
+     "r": 16,
+     "border": true
+    }
+   ],
+   "cta": "Comenta *PREÇO* no post\nde hoje, das 18h. Te mando\no modelo com 2 opções.",
+   "ctaTop": 1290,
+   "ctaSize": 46,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/071"
+   ],
+   "footTop": 1495
+  }
+ ]
+}

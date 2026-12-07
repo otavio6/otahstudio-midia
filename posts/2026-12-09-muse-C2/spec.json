@@ -1,0 +1,205 @@
+{
+  "id": "C2",
+  "series": "2026 · OH/070",
+  "template": "Preço de internet × preço real (plano Muse, C2)",
+  "allowCaps": [
+    "PREÇO"
+  ],
+  "slides": [
+    {
+      "m": "A",
+      "theme": "dark",
+      "grid": false,
+      "label": "Preço · Resposta pronta",
+      "title": "“Vi mais barato na internet.” ||O que responder, palavra por palavra.",
+      "tsize": 84,
+      "maxw": 920,
+      "top": 800,
+      "imgSrc": "gfx/etiqueta.png",
+      "imgX": 540,
+      "imgY": 150,
+      "imgW": 540,
+      "imgH": 640
+    },
+    {
+      "m": "N",
+      "theme": "light",
+      "eyebrow": "Você já ouviu alguma destas:",
+      "pills": [
+        {
+          "t": "Vi por bem menos na internet",
+          "x": 80,
+          "y": 340
+        },
+        {
+          "t": "No outro lugar faz pela metade",
+          "x": 300,
+          "y": 450
+        },
+        {
+          "t": "Achei um parecido mais barato",
+          "x": 110,
+          "y": 560
+        },
+        {
+          "t": "Tem gente fazendo por menos",
+          "x": 420,
+          "y": 670
+        },
+        {
+          "t": "Na loja online tá mais em conta",
+          "x": 160,
+          "y": 780
+        }
+      ],
+      "title": "Todas dizem a mesma coisa: ele está comparando a sua *etiqueta* com a de outro.",
+      "titleTop": 960
+    },
+    {
+      "m": "B",
+      "theme": "dark",
+      "eyebrow": "O que acontece ali:",
+      "title": "Ele só tem dois números na mão. ||O que vem dentro do seu, ninguém mostrou pra ele.",
+      "tsize": 72,
+      "titleTop": 300,
+      "imgSrc": "gfx/duas-etiquetas.png",
+      "imgX": 80,
+      "imgY": 680,
+      "imgW": 920,
+      "imgH": 460
+    },
+    {
+      "m": "J",
+      "theme": "light",
+      "title": "Por que baixar dói: tudo isso já está dentro do seu preço.",
+      "top": 440,
+      "h": 136,
+      "hot": 4,
+      "items": [
+        {
+          "t": "O seu pagamento",
+          "s": "as horas que o serviço leva"
+        },
+        {
+          "t": "Material, ferramenta, transporte",
+          "s": "o que você usa pra entregar"
+        },
+        {
+          "t": "Manter o negócio aberto",
+          "s": "internet, telefone, energia, aluguel, manutenção"
+        },
+        {
+          "t": "Imposto",
+          "s": "a parte de cada venda que vai pro governo"
+        },
+        {
+          "t": "Lucro",
+          "s": "o valor extra que fica pra você"
+        }
+      ],
+      "foot": "Lista de custos do Sebrae/MS, “Precificação: a chave para o sucesso nas vendas com o Contrata+Brasil”, 2025.",
+      "footTop": 1146
+    },
+    {
+      "m": "D2",
+      "theme": "dark",
+      "inline": true,
+      "title": "Num exemplo com margem de 30%, dar 10% de desconto come quase *um terço* do resultado.",
+      "top": 660,
+      "step": 200,
+      "rows": [
+        {
+          "r": "R$ 240",
+          "t": "Sobram num serviço de R$ 800",
+          "w": 100
+        },
+        {
+          "r": "R$ 164",
+          "t": "Sobram com 10% de desconto (R$ 720)",
+          "w": 68,
+          "hot": true
+        }
+      ],
+      "foot": "Exemplo hipotético de um participante da Comunidade Sebrae PR (out/2026): custos de R$ 520 não mudam; encargos de 5% caem de R$ 40 pra R$ 36.",
+      "footTop": 1060,
+      "grid": false,
+      "footSize": 24
+    },
+    {
+      "m": "MS",
+      "theme": "light",
+      "title": "Ele manda isso. Você responde:",
+      "imgSrc": "gfx/conversa.png",
+      "imgX": 40,
+      "imgY": 330,
+      "imgW": 1000,
+      "imgH": 230,
+      "quote": "“Faz sentido comparar. Me manda o link ou o que te passaram, que eu te mostro o que vem no meu e o que vem no dele.”",
+      "qSize": 52,
+      "quoteTop": 640,
+      "body": "Aí compara na frente dele, com calma."
+    },
+    {
+      "m": "V",
+      "theme": "dark",
+      "title": "Aí coloca lado a lado:",
+      "a": "O que ele achou",
+      "b": "O seu",
+      "listTop": 470,
+      "rows": [
+        [
+          "A entrega",
+          "A entrega"
+        ],
+        [
+          "?",
+          "Entender o pedido"
+        ],
+        [
+          "?",
+          "Ajuste ou troca"
+        ],
+        [
+          "?",
+          "Suporte depois"
+        ]
+      ],
+      "foot": "Se o dele tiver tudo isso e ainda for mais barato, oferece a sua versão básica, com menos itens. Sem desconto.",
+      "grid": false
+    },
+    {
+      "m": "G",
+      "theme": "light",
+      "eyebrow": "Pra salvar e usar no próximo orçamento:",
+      "title": "Antes de baixar o preço, confere:",
+      "listTop": 560,
+      "items": [
+        {
+          "t": "Mostrei o que vem dentro do meu?",
+          "s": "Conversa, ajuste, suporte: escrito na mensagem."
+        },
+        {
+          "t": "Pedi o link do que ele achou?",
+          "s": "Pra comparar item por item."
+        },
+        {
+          "t": "O dele tem tudo o que o meu tem?",
+          "s": "Se não tem, mostra o que falta nele."
+        },
+        {
+          "t": "Tenho uma versão *básica*?",
+          "s": "Menos itens e preço menor, sem desconto."
+        }
+      ]
+    },
+    {
+      "m": "M",
+      "theme": "dark",
+      "title": "Quer mandar preço sem cair na briga de etiqueta?",
+      "body": "Montei um modelo de mensagem com 2 opções, a básica e a completa, cada uma dizendo o que vem dentro.",
+      "cta": "Comente “PREÇO”",
+      "note": "e eu te mando no direct. Me segue: essa semana eu falo de preço.",
+      "top": 400
+    }
+  ]
+}

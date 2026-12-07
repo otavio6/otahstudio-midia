@@ -1,0 +1,30 @@
+{
+ "notas": {
+  "potencia": 7.25,
+  "copy": 8.3,
+  "qualidade": 8.22
+ },
+ "rodadas": {
+  "potencia": [
+   6.5,
+   7.25
+  ],
+  "copy": [
+   8.3,
+   8.25,
+   8.3
+  ],
+  "qualidade": [
+   7.0,
+   7.39,
+   8.22
+  ]
+ },
+ "abaixo_do_minimo": {
+  "copy": "prova 7 (R$ X abstrato)",
+  "qualidade": "novidade 7,5 (passa no mínimo 7)"
+ },
+ "depois_da_3a_rodada": "sem nova revisão: tela 1 virou instrução ('Pensa na última mensagem…') com outro rótulo; tela 3 diz 'no post de hoje, das 18h'",
+ "revisores": "subagentes separados (ferramenta Agent), um por rodada e por critério (potência, copy, qualidade), sem o histórico da produção",
+ "em": "2026-12-07"
+}
