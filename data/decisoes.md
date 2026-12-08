@@ -82,6 +82,7 @@ Fila sem data (entra no 1º horário de reel livre depois de gravado e editado):
 **Análise (08/12, 23h17)**
 - Conferir no `painel_decisoes` se o Teste 03 foi aprovado e com qual legenda; se saiu, 1ª medida de 12h (E5) em 24 h.
 - Contingência do roteirista: remarcar o que vencer e preencher `molde`/`historia` de 15/12 em diante.
+- (Guardião, 08/12) Ao trocar um CTA pela regra do plano, troque também a `legenda_muse` do mesmo item: em 07/12 o CTA de R6, R9 e R13 mudou e a legenda guardada continuou oferecendo o diagnóstico gratuito (corrigido pelo Guardião em 08/12). Vale também para os roteiros de 15/12 em diante.
 
 ## Moldes
 - **Em teste na semana de 07 a 13/12 (no máximo 2):** **M4** (Teste 02 e Teste 07, os dois em 10/12; medir em 48 h contra as medianas: alcance 56, pulo 66,3%, tempo médio 9,6 s, % assistido 18,8%) e **M11** (R2 e R5, se gravados). M9 como regra de edição em todos.

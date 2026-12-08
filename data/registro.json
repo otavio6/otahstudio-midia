@@ -3874,7 +3874,7 @@
    ],
    "tipo": "seguidor"
   },
-  "legenda_muse": "Marketing não é só postar no Instagram. Quem se vende como quem posta, é pago como quem posta. Quem se vende como quem constrói marca, é pago como quem constrói marca. Comente DOR que eu te mando o diagnóstico gratuito de marca. #marketing #branding #posicionamento",
+  "legenda_muse": "Marketing não é só postar no Instagram. Quem se vende como quem posta, é pago como quem posta. Quem se vende como quem constrói marca, é pago como quem constrói marca. Comente DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta. #marketing #branding #posicionamento",
   "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: parte da tese de um reel do André Lona e fala com quem trabalha com marketing, não com o dono de negócio (regra de originalidade).",
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
   "revisoes": [
@@ -3892,6 +3892,11 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Comenta DOR que eu te mando o diagnóstico gratuito de marca — e a gente reposiciona isso junto.\" Depois: \"Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\". Só a frase do CTA mudou."
+   },
+   {
+    "em": "2026-12-08T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "legenda_muse ainda oferecia o diagnóstico gratuito que o plano tirou (docs/PLANO-DEZEMBRO.md, ajustes de 05/12); a análise de 07/12 trocou só o CTA do roteiro. Antes: \"Comente DOR que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comente DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\" (igual ao CTA já trocado). Só essa frase mudou."
    }
   ],
   "molde": "controle",
@@ -4017,7 +4022,7 @@
    ],
    "tipo": "seguidor"
   },
-  "legenda_muse": "Branding na prática: abri meus números pequenos — 138 seguidores, 2.568 views em 28 dias, 117 interações. Transparência com número pequeno é mais rara que com número grande. Vou documentar dezembro inteiro. Comente DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca. #branding #marketing #bastidores",
+  "legenda_muse": "Branding na prática: abri meus números pequenos — 138 seguidores, 2.568 views em 28 dias, 117 interações. Transparência com número pequeno é mais rara que com número grande. Vou documentar dezembro inteiro. Comente MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento. #branding #marketing #bastidores",
   "obs": "Roteiro da Muse, ainda sem revisão.",
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
   "revisoes": [
@@ -4035,6 +4040,11 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento.\". Só a palavra e o material mudaram; o resto da frase ficou."
+   },
+   {
+    "em": "2026-12-08T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "legenda_muse ainda oferecia o diagnóstico gratuito que o plano tirou (docs/PLANO-DEZEMBRO.md, ajustes de 05/12); a análise de 07/12 trocou só o CTA do roteiro. Antes: \"Comente DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comente MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento.\" (igual ao CTA já trocado). Só essa frase mudou."
    }
   ],
   "molde": "controle",
@@ -4151,7 +4161,7 @@
    ],
    "tipo": "seguidor"
   },
-  "legenda_muse": "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa ouvir antes de falar. Comente DOR que eu te mando o diagnóstico gratuito de marca. #branding #marketing #posicionamento",
+  "legenda_muse": "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa ouvir antes de falar. Comente DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta. #branding #marketing #posicionamento",
   "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Ícaro de Carvalho e conta uma reunião que precisa ter acontecido de verdade (regra de originalidade).",
   "molde": "controle",
   "historia": "sem história: o roteiro afirma uma reunião real (\"o cliente falou por 20 minutos\"). Pedir ao Otávio para confirmar que aconteceu; sem confirmação, a cena não grava",
@@ -4165,8 +4175,19 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Comenta DOR que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\". Só a frase do CTA mudou."
+   },
+   {
+    "em": "2026-12-08T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "legenda_muse ainda oferecia o diagnóstico gratuito que o plano tirou (docs/PLANO-DEZEMBRO.md, ajustes de 05/12); a análise de 07/12 trocou só o CTA do roteiro. Antes: \"Comente DOR que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comente DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\" (igual ao CTA já trocado). Só essa frase mudou."
+   },
+   {
+    "em": "2026-12-08T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros roteiros do plano."
    }
-  ]
+  ],
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)"
  },
  {
   "id": "2026-12-14-muse-C4",
@@ -4179,7 +4200,15 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+  "revisoes": [
+   {
+    "em": "2026-12-08T04:50-03:00",
+    "por": "guardiao",
+    "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros carrosséis do plano (C1–C3). Capa ainda sem foto: a criação produz com foto ou print real (regra de 03/12)."
+   }
+  ]
  },
  {
   "id": "2026-12-15-muse-R14",
