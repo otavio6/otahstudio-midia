@@ -1359,7 +1359,15 @@
   "obs": " | 03/12: capa com print real da matéria da Band sobre reuniões improdutivas (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "andar": "fundo",
   "status_anterior": "rascunho",
-  "data_anterior": "2026-12-07"
+  "data_anterior": "2026-12-07",
+  "erro_publicacao": "07/12 10h: servidor recusou (\"A peça mudou depois da aprovação. Aprove de novo.\"), aprovação da v1 em 28/11, registro na v2. 4ª falha do E10. Segue na reserva.",
+  "revisoes": [
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "07/12 10h recusada pelo servidor, como previsto desde 04/12 (4ª falha do E10). Fica na reserva; só volta com aprovação nova da v2."
+   }
+  ]
  },
  {
   "id": "2026-11-29-story-uma-coisa-so",
@@ -1918,8 +1926,8 @@
  },
  {
   "id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
-  "data": "2026-12-08",
-  "horario": "12:00",
+  "data": "2026-12-10",
+  "horario": "18:00",
   "formato": "reel",
   "trial": false,
   "titulo": "Teste 07 · Termina a conversa com uma data",
@@ -2006,11 +2014,16 @@
     "em": "2026-12-06T07:40-03:00",
     "por": "criacao",
     "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA PENSAR, me segue); versão 5. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.0, 8.29, 8.58] → 8.58."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Sai de 08/12 12h para o Teste 03 (conteúdo que ele já aprovou, mais chance de ok). Entra em 10/12 18h, horário de reel do R7 sem gravação (regra do plano: reserva anda para o próximo horário de reel sem gravação). Segue M4: 2ª medida do molde junto com o Teste 02 (10/12 12h)."
    }
   ],
   "status_anterior": "reserva",
-  "data_anterior": "2026-12-07",
-  "reserva_de": "2026-12-08-muse-R3",
+  "data_anterior": "2026-12-08 12:00",
+  "reserva_de": "2026-12-10-muse-R7",
   "cta_palavra": "PENSAR",
   "rodadas_legenda": [
    8.0,
@@ -2063,7 +2076,7 @@
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "horario": "12:00",
   "formato": "reel",
   "trial": false,
@@ -2146,13 +2159,18 @@
     "em": "2026-12-06T07:40-03:00",
     "por": "criacao",
     "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA FOLLOW-UP, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.4, 8.67, 8.67] → 8.67."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "07/12 12h passou sem aprovação (pedido de 1 toque do E12 sem resposta em 16 h). Vai para 08/12 12h, o próximo horário de reel, e segue como o pedido do E12 (a janela de 24 h do 1º pedido vence às 07h de 08/12). Conteúdo já aprovado por ele em 01/12; legenda: ele escolhe entre a do plano e o \"Comenta aí!!\". O texto \"hoje\" da legenda vale em qualquer dia."
    }
   ],
-  "reserva_de": "2026-12-07-muse-R2",
+  "reserva_de": "2026-12-08-muse-R3",
   "molde": "controle",
   "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
   "status_anterior": "reserva",
-  "data_anterior": "2026-12-08",
+  "data_anterior": "2026-12-07 12:00",
   "cta_palavra": "FOLLOW-UP",
   "rodadas_legenda": [
    8.4,
@@ -3449,7 +3467,7 @@
  },
  {
   "id": "2026-12-06-muse-R10",
-  "data": "2026-12-06",
+  "data": "2026-12-13",
   "horario": "12:00",
   "formato": "reel",
   "titulo": "Eu sou o Otávio (apresentação, fixar)",
@@ -3480,12 +3498,25 @@
     "em": "2026-12-06T23:45-03:00",
     "por": "análise",
     "o_que": "horário de 06/12 passou sem gravação. O roteiro continua valendo: entra no 1º horário livre depois de gravado e editado (ordem em data/decisoes.md)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista (SISTEMA-VIRAL §4): 06/12 passou sem gravação. 13/12 12h é o 1º horário de reel livre do plano depois das reservas e do C3. O R10 fala \"hoje à noite eu mostro o teste de 10 segundos\": o R1 vai no mesmo dia, 19h."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-06 12:00",
+  "molde": "controle",
+  "historia": "real: quem o Otávio é e o que faz (docs/ESTEIRA.md, \"Quem é a marca\"). Conferir com ele a grafia do nome da empresa: o roteiro diz \"Accellera\", os documentos dizem \"Acelera\""
  },
  {
   "id": "2026-12-06-muse-R1",
-  "data": "2026-12-06",
+  "data": "2026-12-13",
   "horario": "19:00",
   "formato": "reel",
   "titulo": "Sua marca seria lembrada sem o logo?",
@@ -3516,13 +3547,26 @@
     "em": "2026-12-06T23:45-03:00",
     "por": "análise",
     "o_que": "horário de 06/12 passou sem gravação. O roteiro continua valendo: entra no 1º horário livre depois de gravado e editado (ordem em data/decisoes.md)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: 06/12 passou sem gravação. Vai para 13/12 19h, no mesmo dia do R10 (que promete o teste \"hoje à noite\"). O R12 desse horário vai para a fila."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-06 19:00",
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio um cliente (sem nome) que reconheceu ou não reconheceu uma marca sem o logo"
  },
  {
   "id": "2026-12-07-muse-R2",
-  "data": "2026-12-07",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Por que um logo custa R$ 300 para um e R$ 30 mil para outro?",
   "plano": "muse-dezembro",
@@ -3547,12 +3591,25 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: 07/12 passou sem gravação e não há horário de reel livre até 14/12. Fica na fila de gravação, sem data: entra no 1º horário de reel livre depois de gravado e editado (ordem da G1 em data/decisoes.md)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = M11, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-07 12:00",
+  "molde": "M11",
+  "historia": "sem história: pedir ao Otávio um caso real de cliente que achou caro um projeto de marca e o que ele explicou"
  },
  {
   "id": "2026-12-07-muse-C1",
-  "data": "2026-12-07",
+  "data": "2026-12-12",
   "horario": "18:00",
   "formato": "carrossel",
   "titulo": "C1 · 10 verdades duras sobre marca",
@@ -3573,6 +3630,11 @@
     "em": "2026-12-06T07:40-03:00",
     "por": "criacao",
     "o_que": "roteiro → rascunho v1 (12 slides, palavra VERDADES); material VERDADES reescrito para bater com o carrossel; foto da capa pedida ao Otávio"
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "07/12 18h passou sem aprovação. Entra em 12/12 18h (o R11 desse horário não foi gravado e vai para a fila). O texto não fala de dia (\"hoje\" é genérico; \"em dezembro\" segue valendo)."
    }
   ],
   "versao": 1,
@@ -3610,7 +3672,8 @@
    ]
   },
   "foto_pendente": true,
-  "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf"
+  "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
+  "data_anterior": "2026-12-07 18:00"
  },
  {
   "id": "2026-12-08-muse-R3",
@@ -3640,8 +3703,15 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio o nome que vem primeiro na cabeça na cidade dele para algum serviço, e por quê"
  },
  {
   "id": "2026-12-08-muse-R4",
@@ -3671,8 +3741,15 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "real só com o print dos horários mais ativos dos Insights dele (a API do conector não entrega online_followers em total). Sem o print, não grava a frase \"tá aqui no meu painel\""
  },
  {
   "id": "2026-12-09-muse-R5",
@@ -3702,8 +3779,15 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = M11, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "molde": "M11",
+  "historia": "caso público (Caixa, R$ 3,5 milhões, manteve o X), sem história do Otávio; números a conferir na fonte antes de gravar"
  },
  {
   "id": "2026-12-09-muse-C2",
@@ -3786,7 +3870,7 @@
     "Com todo respeito, quem diz que marketing é só postar no Instagram nunca vendeu nada.",
     "Dói ouvir isso, porque a gente faz posicionamento, preço, reputação, funil — e a empresa vê só 'quem faz post bonitinho'.",
     "O problema não é talento. É percepção: se você se vende como quem posta, te pagam como quem posta. Se você se vende como quem constrói marca, te pagam como quem constrói marca.",
-    "Comenta DOR que eu te mando o diagnóstico gratuito de marca — e a gente reposiciona isso junto."
+    "Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta."
    ],
    "tipo": "seguidor"
   },
@@ -3798,8 +3882,20 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Comenta DOR que eu te mando o diagnóstico gratuito de marca — e a gente reposiciona isso junto.\" Depois: \"Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\". Só a frase do CTA mudou."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio a última vez que ouviu \"marketing é só postar\" de um cliente ou sócio"
  },
  {
   "id": "2026-12-10-muse-R7",
@@ -3830,8 +3926,15 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio um cliente (sem nome) que travou numa das 3 perguntas"
  },
  {
   "id": "2026-12-11-muse-R8",
@@ -3862,8 +3965,15 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio um cliente feliz que nunca avaliou (sem nome; ex.: a paciente do estático de 01/12)"
  },
  {
   "id": "2026-12-11-muse-C3",
@@ -3903,7 +4013,7 @@
     "Abri meus números pequenos. Eu tenho 138 seguidores — e vou te mostrar o que isso gera de verdade.",
     "Nos últimos 28 dias: 2.568 views, 117 interações, 131 visitas ao perfil. Pouco? Para quem está começando, é o mapa — não é o troféu.",
     "O que eu aprendi: Reels trazem quem não me segue, carrossel segura quem já segue, e Story é onde a relação acontece.",
-    "Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca."
+    "Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento."
    ],
    "tipo": "seguidor"
   },
@@ -3915,13 +4025,25 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Eu vou documentar dezembro inteiro aqui. Segue o perfil e comenta MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento.\". Só a palavra e o material mudaram; o resto da frase ficou."
    }
-  ]
+  ],
+  "molde": "controle",
+  "historia": "real: números da própria conta. Usar os do dia da gravação (hoje 139 seguidores, não 138) e conferir os de 28 dias na véspera"
  },
  {
   "id": "2026-12-12-muse-R11",
-  "data": "2026-12-12",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Hack de 30 segundos: crie uma pasta com 10 marcas que você admira",
   "plano": "muse-dezembro",
@@ -3947,13 +4069,26 @@
     "em": "2026-12-06T04:50-03:00",
     "por": "guardiao",
     "o_que": "fonte preenchida com \"plano Muse\", como manda decisoes.md de 05/12 (o roteirista não rodou). molde e historia continuam com o roteirista."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: o horário de 12/12 18h passou para o C1 (carrossel não depende de gravação). Fica na fila de gravação, sem data: entra no 1º horário de reel livre depois de gravado e editado (ordem da G1 em data/decisoes.md)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-12 18:00",
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio as 10 marcas da pasta dele"
  },
  {
   "id": "2026-12-13-muse-R12",
-  "data": "2026-12-13",
-  "horario": "19:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Postar vida pessoal é estratégia ou armadilha?",
   "plano": "muse-dezembro",
@@ -3979,8 +4114,21 @@
     "em": "2026-12-07T04:55-03:00",
     "por": "guardiao",
     "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros roteiros do plano (decisoes.md). molde e historia ficam com o roteirista (ou com a análise, pela contingência de 07/12)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: o horário de 13/12 19h passou para o R1 (o R10 promete o teste \"hoje à noite\"). Fica na fila de gravação, sem data: entra no 1º horário de reel livre depois de gravado e editado (ordem da G1 em data/decisoes.md)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-13 19:00",
+  "molde": "controle",
+  "historia": "sem história: pedir ao Otávio um recorte real de bastidor da semana que ele postaria"
  },
  {
   "id": "2026-12-14-muse-R13",
@@ -3999,12 +4147,26 @@
     "O superpoder de quem constrói marca é ouvir, não falar.",
     "Numa reunião, o cliente falou por 20 minutos e eu só ouvi. No final, ele disse: 'é exatamente isso que eu preciso'. Eu não tinha vendido nada — eu tinha ouvido.",
     "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa saber o que o cliente realmente quer ouvir.",
-    "Comenta DOR que eu te mando o diagnóstico gratuito de marca."
+    "Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta."
    ],
    "tipo": "seguidor"
   },
   "legenda_muse": "Branding não é falar mais alto — é ser lembrado quando você não está na sala. E para ser lembrado, você precisa ouvir antes de falar. Comente DOR que eu te mando o diagnóstico gratuito de marca. #branding #marketing #posicionamento",
-  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Ícaro de Carvalho e conta uma reunião que precisa ter acontecido de verdade (regra de originalidade)."
+  "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel do Ícaro de Carvalho e conta uma reunião que precisa ter acontecido de verdade (regra de originalidade).",
+  "molde": "controle",
+  "historia": "sem história: o roteiro afirma uma reunião real (\"o cliente falou por 20 minutos\"). Pedir ao Otávio para confirmar que aconteceu; sem confirmação, a cena não grava",
+  "revisoes": [
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "CTA trocado pela regra do plano (docs/PLANO-DEZEMBRO.md, linha 6: \"sem diagnóstico gratuito por ora; DIAGNÓSTICO vira MARCA; DOR manda só os 3 sinais\"). Antes: \"Comenta DOR que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comenta DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\". Só a frase do CTA mudou."
+   }
+  ]
  },
  {
   "id": "2026-12-14-muse-C4",
@@ -5011,7 +5173,7 @@
  },
  {
   "id": "2026-12-07-story-09h-logo-tapado",
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "horario": "09:00",
   "formato": "story",
   "slides": 3,
@@ -5053,11 +5215,19 @@
   "obs": "Story com figurinha: não vai pela API. O Otávio posta pelo app às 09h com a enquete na tela 2 (posts/2026-12-07-story-09h-logo-tapado/ROTEIRO.txt). Status roteiro para o agendador não postar sem a figurinha. Abaixo do mínimo em potência e arte nas 3 rodadas; entregue como melhor versão porque é a enquete pedida pelo plano e pelo E11. Depois da 3ª rodada: tela 3 abre com 'Marcou “não saberia”?' (clareza 7 no copy).",
   "metricool": null,
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "data_anterior": "2026-12-07 09:00",
+  "revisoes": [
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "07/12 09h passou sem o Otávio postar pelo app. Vai para 08/12 09h (E11, enquete). Cabeçalho do ROTEIRO.txt atualizado."
+   }
+  ]
  },
  {
   "id": "2026-12-07-story-20h-verdades",
-  "data": "2026-12-07",
+  "data": "2026-12-12",
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -5098,7 +5268,15 @@
   "obs": "Vai pela API, sem figurinha e sem pedir clique. Só sai depois do C1 publicado (campo chama). Arte abaixo do mínimo nas 3 rodadas (CTA sem pílula: o motor de story não tem; sem imagem real). Depois da 3ª rodada: tela 2 reescrita ('Manda hoje pros últimos 5 clientes…'), tela 1 com 'últimos 3 meses'. Se o C1 mudar de dia, este story muda junto.",
   "metricool": null,
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "data_anterior": "2026-12-07 20:00",
+  "revisoes": [
+   {
+    "em": "2026-12-07T23:40-03:00",
+    "por": "análise",
+    "o_que": "Anda junto com o C1 (campo chama): 12/12 20h, 2 h depois do C1. \"Manda hoje\" vale em qualquer dia."
+   }
+  ]
  },
  {
   "id": "2026-12-09-story-20h-preco",

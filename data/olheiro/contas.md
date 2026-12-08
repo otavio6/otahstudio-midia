@@ -34,6 +34,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Olheiro 03/12:** @profgalloway, na amostra de 30 posts (05/11 a 02/12), só tem política e governo (caso Jensen Huang, eleição, Casa Branca). Desde a 1ª leitura, em 29/11, não trouxe nenhum padrão aproveitável. Se seguir assim, sai pela regra das 4 semanas (prazo: 27/12). @handshakesnhugz entra no crédito do M8 (junto com @thiagoreis) se o molde for testado.
 
+**Crédito por molde (análise de 07/12):** sem mudança. Nenhum molde das referências foi ao ar pelo 4º dia sem post. Crédito pendente: M4 → @thiagoreis (DgSmwfBJRg3) e @thechrisdo quando o Teste 02 (10/12 12h) ou o Teste 07 (10/12 18h) sair; M11 → @thiagoreis, @falajoaobranco e @hormozi quando o R2 ou o R5 forem gravados e saírem; M12 → @leilahormozi, @falajoaobranco e @hormozi (semana de 14/12).
+
 **Crédito por molde (análise de 06/12):** sem mudança. Nenhum molde das referências foi ao ar pelo 3º dia sem post (Teste 02, M4, sem aprovação, remarcado para 10/12). Crédito pendente: M4 → @thiagoreis (DgSmwfBJRg3) e @thechrisdo quando o Teste 07 (08/12) ou o Teste 02 (10/12) sair; M11 → @thiagoreis, @falajoaobranco e @hormozi quando houver reel M11.
 
 **Crédito por molde (análise de 05/12):** sem mudança. Nenhum molde das referências foi ao ar (nada saiu em 04 e 05/12). Se o Teste 02 (06/12 12h) e o Teste 07 (08/12 12h) saírem, o crédito do M4 vai para @thiagoreis (DgSmwfBJRg3) e @thechrisdo.

@@ -730,10 +730,22 @@
       "id": "analise-2026-12-07T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-07T23:18:59-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-07T23:27:05-03:00",
+      "resumo": "4º dia sem nada no ar e 7º sem reel (139 seguidores, +2 sem post novo com 19 visitas ao perfil de fora dos posts; semana −75% de alcance; faltam 61): reunião aprovada na v1 recusada pelo servidor (4ª falha do E10, nenhuma armadilha restante), Teste 03 do pedido de 1 toque, C1 e stories sem aprovação; a análise remarcou Teste 03 para 08/12 12h (segue como pedido do E12), Teste 07 para 10/12 18h, C1 e story para 12/12, R10 e R1 para 13/12, preencheu molde/historia de R1–R13 (M4 + M11 na semana), tirou o 'diagnóstico gratuito' dos CTAs de R6, R9 e R13 pela regra do plano e abriu o E13 (perfil arrumado); lista de seguidores não comparada (otahstudio-brutos 403, 4º dia).",
+      "etapas": {
+        "posts_medidos": 15,
+        "seguidores": 139,
+        "ganho_dia": 2,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 1,
+        "remarcados": 8,
+        "roteiros_molde_historia": 13,
+        "ctas_corrigidos": 3,
+        "experimentos_novos": 1,
+        "leads": 0,
+        "comentarios_pendentes": 0
+      }
     }
   ]
 }

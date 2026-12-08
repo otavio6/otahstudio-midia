@@ -1,4 +1,4 @@
-Story 07/12, 09h · para o Otávio postar pelo app (tem figurinha, a API não aceita)
+Story 08/12, 09h · para o Otávio postar pelo app (tem figurinha, a API não aceita) · remarcado pela análise de 07/12 (era 07/12 09h)
 
 Tela 1 (01.png): posta como está.
 Tela 2 (02.png): cola a figurinha de ENQUETE no vazio do meio.
