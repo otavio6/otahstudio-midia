@@ -751,10 +751,22 @@
       "id": "criacao-2026-12-08T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-08T06:48:05-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-08T07:05:55-03:00",
+      "resumo": "C3 'mesmo serviço, mesmo R$ 2.500' (11/12 18h, 7 slides, PREÇO, andar fundo): o R$ 300 → R$ 18,5 mil do plano não tinha fonte e virou o mesmo orçamento antes e depois, com o dado da Cronoshare; entregue como melhor versão depois de 3 rodadas de revisores independentes (potência 7,33, copy 8,21, arte 6,9 com uso de imagem 5: capa sem foto, pedida ao Otávio até 10/12 18h); nenhum story novo (decisoes.md): os de hoje são o das 09h (app, enquete) e o das 20h (recesso); a mensagem abriu com o pedido de 1 toque do Teste 03 às 12h, com a escolha da legenda (E12); painel_* ok: 0 decisões novas, 0 comentários, 0 leads, 0 ideias; esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 1,
+        "rodadas_revisao": 3,
+        "pecas": 1,
+        "carrosseis": 1,
+        "stories_novos": 0,
+        "stories_do_dia": 2,
+        "reels": 0,
+        "rascunhos": 1,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "decisoes_novas": 0
+      }
     }
   ]
 }
