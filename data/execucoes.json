@@ -746,6 +746,15 @@
         "leads": 0,
         "comentarios_pendentes": 0
       }
+    },
+    {
+      "id": "criacao-2026-12-08T06:48",
+      "tarefa": "criacao",
+      "inicio": "2026-12-08T06:48:05-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
