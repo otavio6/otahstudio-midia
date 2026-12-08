@@ -1,0 +1,96 @@
+{
+  "peca": "2026-12-11-muse-C3",
+  "versao": 1,
+  "rodadas": {
+    "potencia": [
+      {
+        "rodada": 1,
+        "media": 7.17,
+        "nota": "ângulo repetia o C2 (4,0); guardanapo da Paula Scher batido"
+      },
+      {
+        "rodada": 2,
+        "media": 7.33,
+        "criterios": {
+          "relevancia": 8.0,
+          "timing": 6.0,
+          "ponte": 7.5,
+          "compartilhamento": 7.0,
+          "angulo_novo": 5.5,
+          "risco": 10.0
+        }
+      }
+    ],
+    "copy": [
+      {
+        "rodada": 1,
+        "media": 7.54,
+        "nota": "par espelhado no slide 7 (seção 7); capa contraditória; 1998 e Creative Factor fora das fontes"
+      },
+      {
+        "rodada": 2,
+        "media": 8.04
+      },
+      {
+        "rodada": 3,
+        "media": 8.21,
+        "criterios": {
+          "gancho": 8.5,
+          "angulo": 8.0,
+          "retencao": 7.5,
+          "clareza": 8.0,
+          "prova": 7.5,
+          "fecho": 9.0,
+          "tom": 8.5,
+          "impacto": 8.0,
+          "conformidade": 8.5,
+          "voz_legenda": 9.0,
+          "sem_cara_de_ia": 8.5,
+          "publico_angulo": 7.5
+        }
+      }
+    ],
+    "qualidade": [
+      {
+        "rodada": 1,
+        "media": 6.44
+      },
+      {
+        "rodada": 2,
+        "media": 6.9
+      },
+      {
+        "rodada": 3,
+        "media": 6.9,
+        "criterios": {
+          "composicao": 7.5,
+          "alinhamento": 6.5,
+          "espacamento": 6.5,
+          "legibilidade": 7.5,
+          "marca": 8.0,
+          "novidade": 7.5,
+          "imagem": 5.0,
+          "acabamento": 7.0
+        }
+      }
+    ]
+  },
+  "final": {
+    "potencia": 7.33,
+    "copy": 8.21,
+    "qualidade": 6.9
+  },
+  "ajustes_depois_da_3a_rodada": [
+    "capa: 'Mesmo serviço' no lugar de 'Mesmo orçamento'; rodapé igual nos dois cartões; cartão B dentro da margem; rótulos A/B maiores",
+    "slide 2: vão entre pílulas",
+    "slide 3: olho 'Fui ver quanto custa uma identidade visual num guia de preços. Olha a distância:'",
+    "slide 4: título fecha o loop do 31×",
+    "slide 7: 'Quer a mensagem pronta pra mandar o seu preço?' (o material do plano é o modelo com 2 opções)",
+    "legenda: 'passa de 31 vezes'"
+  ],
+  "pendente": "foto ou print real na capa (teto de 6 em uso de imagem pela regra de 03/12): pedido ao Otávio até 10/12 18h",
+  "fontes": [
+    "https://www.cronoshare.com.br/quanto-custa/criar-logotipo",
+    "https://www.cronoshare.com.br/quanto-custa/projeto-identidade-visual"
+  ]
+}

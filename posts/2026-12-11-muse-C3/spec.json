@@ -1,0 +1,156 @@
+{
+  "id": "C3",
+  "series": "2026 · OH/071",
+  "template": "Preço: o mesmo orçamento antes e depois (plano Muse, C3)",
+  "allowCaps": [
+    "PREÇO"
+  ],
+  "slides": [
+    {
+      "m": "A",
+      "theme": "dark",
+      "grid": false,
+      "label": "Preço · Orçamento",
+      "title": "Mesmo serviço, mesmo R$ 2.500.\n||Qual você fecharia sem pedir desconto?",
+      "tsize": 72,
+      "maxw": 920,
+      "top": 190,
+      "imgSrc": "gfx/orcamentos.png",
+      "imgX": 52,
+      "imgY": 565,
+      "imgW": 980,
+      "imgH": 620
+    },
+    {
+      "m": "E",
+      "theme": "light",
+      "eyebrow": "Quando o preço chega seco, o cliente pensa:",
+      "cardTop": 400,
+      "cardH": 380,
+      "pills": [
+        {
+          "t": "Tá caro",
+          "x": 50,
+          "y": 44
+        },
+        {
+          "t": "Vou ver com outro",
+          "x": 250,
+          "y": 44
+        },
+        {
+          "t": "Faz por menos?",
+          "x": 120,
+          "y": 128
+        },
+        {
+          "t": "Depois eu vejo",
+          "x": 430,
+          "y": 128
+        },
+        {
+          "t": "Meu sobrinho faz",
+          "x": 50,
+          "y": 212
+        },
+        {
+          "t": "O que vem nisso?",
+          "x": 330,
+          "y": 296,
+          "lime": true
+        }
+      ],
+      "title": "E quase nunca pergunta em voz alta. ||Só some."
+    },
+    {
+      "m": "U",
+      "theme": "dark",
+      "grid": false,
+      "eyebrow": "Fui ver quanto custa uma identidade visual num guia de preços. Olha a distância:",
+      "num": "31×",
+      "size": 380,
+      "numTop": 340,
+      "title": "Identidade visual com manual de marca:\nde R$ 800 a mais de *R$ 25 mil*.",
+      "titleTop": 740,
+      "source": "Cronoshare, “Quanto custa criar um logotipo”, 28/01/2026",
+      "srcTop": 1030,
+      "tsize": 62
+    },
+    {
+      "m": "W",
+      "theme": "light",
+      "eyebrow": "O que o próprio guia diz que sobe o preço:",
+      "title": "Por que um cobra mais de 31 vezes o outro? ||O cliente recebe o arquivo e não vê nada disso.",
+      "cardTop": 640,
+      "cardH": 360,
+      "hot": 0,
+      "alignTop": true,
+      "textTop": 110,
+      "items": [
+        {
+          "t": "Pesquisa",
+          "s": "Estudar a empresa antes do primeiro traço.",
+          "ic": "doc"
+        },
+        {
+          "t": "Quem faz",
+          "s": "Reputação e portfólio de quem assina.",
+          "ic": "chip"
+        },
+        {
+          "t": "Aplicações",
+          "s": "Papelaria, fachada, embalagem. Cada uso entra no preço.",
+          "ic": "tag"
+        }
+      ],
+      "noIcon": true,
+      "tsize": 60
+    },
+    {
+      "m": "B",
+      "theme": "dark",
+      "eyebrow": "Agora troca o designer por você.",
+      "top": 230,
+      "title": "O seu cliente também só vê o resultado. ||Se o orçamento não conta o que você fez antes, pra ele o seu trabalho *começa no dia que ele paga*.",
+      "tsize": 50,
+      "titleTop": 300,
+      "maxw": 900,
+      "imgSrc": "gfx/tres.png",
+      "imgX": 60,
+      "imgY": 620,
+      "imgW": 960,
+      "imgH": 560
+    },
+    {
+      "m": "G",
+      "theme": "light",
+      "eyebrow": "Salva pra usar no próximo orçamento:",
+      "title": "Antes do preço, escreve *3 linhas*.",
+      "listTop": 540,
+      "items": [
+        {
+          "t": "O que eu faço antes de começar",
+          "s": "Ex.: “Antes de orçar, olho o seu perfil e o de 3 concorrentes.”"
+        },
+        {
+          "t": "O erro que eu já vi e evito",
+          "s": "Ex.: “Já vi logo bonito sumir na fachada. Por isso testo no tamanho real.”"
+        },
+        {
+          "t": "Onde você vai usar o que eu entrego",
+          "s": "Ex.: “Entrego pronto pra fachada, saco de pão e Instagram.”"
+        }
+      ]
+    },
+    {
+      "m": "M2",
+      "theme": "dark",
+      "title": "Quer a mensagem pronta pra mandar o seu preço?",
+      "body": "E me segue: em dezembro eu falo muito de preço e marca.",
+      "cta": "Comenta “PREÇO”",
+      "note": "e eu te mando o modelo de mensagem com 2 opções, pronto pro WhatsApp.",
+      "ctaTop": 860,
+      "top": 380
+    }
+  ]
+}
