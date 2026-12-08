@@ -725,6 +725,15 @@
         "ideias_painel": 0,
         "refazer": 0
       }
+    },
+    {
+      "id": "analise-2026-12-07T23:18",
+      "tarefa": "analise",
+      "inicio": "2026-12-07T23:18:59-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
