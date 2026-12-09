@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-11-story-09h-autoridade",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 500,
+   "size": 92,
+   "label": "O que eu penso",
+   "title": "O cliente que\n*não fechou* com você\n||saiu sabendo o quê?",
+   "pics": [
+    {
+     "src": "gfx/conversa.png",
+     "x": 80,
+     "y": 930,
+     "w": 920,
+     "h": 520
+    }
+   ],
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/073"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "light",
+   "top": 470,
+   "size": 80,
+   "title": "Autoridade\nvem do latim.",
+   "pics": [
+    {
+     "src": "gfx/verbete.png",
+     "x": 20,
+     "y": 720,
+     "w": 1040,
+     "h": 480
+    }
+   ],
+   "after": {
+    "top": 1230,
+    "size": 56,
+    "title": "||Eu leio assim: quem tem autoridade\ndeixa o outro maior do que chegou."
+   },
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/073"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 520,
+   "size": 80,
+   "title": "Inclusive quem\n*não fecha*.",
+   "body": "Na prática: antes de encerrar, deixa com ele uma coisa pra fazer sozinho.",
+   "cta": "E com você, o que o cliente leva da conversa?\n||Me responde aqui no direct ↓",
+   "ctaTop": 1270,
+   "ctaSize": 46,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/073"
+   ],
+   "footTop": 1530,
+   "pics": [
+    {
+     "src": "gfx/postit.png",
+     "x": 80,
+     "y": 860,
+     "w": 920,
+     "h": 400
+    }
+   ]
+  }
+ ]
+}

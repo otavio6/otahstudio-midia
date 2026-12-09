@@ -1,0 +1,137 @@
+{
+  "id": "C4",
+  "series": "2026 · OH/072",
+  "template": "Sinais do carrossel viram perguntas de marca (plano Muse, C4)",
+  "allowCaps": [
+    "MARCA"
+  ],
+  "slides": [
+    {
+      "m": "A",
+      "theme": "dark",
+      "grid": false,
+      "label": "Instagram · Posicionamento",
+      "title": "Posta toda semana e só\n||a mesma turma curte?",
+      "tsize": 92,
+      "top": 180,
+      "body": "O seu carrossel já está dizendo o que falta na sua marca.",
+      "imgSrc": "gfx/capas.png",
+      "imgX": 80,
+      "imgY": 560,
+      "imgW": 920,
+      "imgH": 680
+    },
+    {
+      "m": "B",
+      "theme": "light",
+      "top": 220,
+      "eyebrow": "O chefe do Instagram, falando de uma das métricas que mais importam pra quem está começando:",
+      "titleTop": 420,
+      "title": "De cada 100 que viram,\n||quantos mandaram pra alguém.",
+      "body": "“Se você é um criador novo, essa é provavelmente uma das métricas mais importantes.”",
+      "imgSrc": "gfx/pontos.png",
+      "imgX": 80,
+      "imgY": 900,
+      "imgW": 920,
+      "imgH": 330
+    },
+    {
+      "m": "O2",
+      "theme": "dark",
+      "top": 240,
+      "step": 520,
+      "tSize": 50,
+      "items": [
+        {
+          "i": "01",
+          "t": "Pra quem já te segue, a curtida conta um pouco mais.",
+          "s": "Se só a mesma turma curte, você está falando com quem já te conhece. Pergunta: **quem é o cliente exato que você quer atrair?**"
+        },
+        {
+          "i": "02",
+          "t": "E o envio pesa um pouco mais pra chegar em quem ainda não te segue.",
+          "s": "Pro sócio ou pra equipe, a pessoa manda o que consegue explicar em uma frase. Pergunta: **o que você vende, em uma frase?**"
+        }
+      ],
+      "noGrid": true
+    },
+    {
+      "m": "B",
+      "theme": "light",
+      "top": 200,
+      "eyebrow": "Na mesma conversa, ele contou que o carrossel que a pessoa passou direto pode voltar no feed dela já aberto no 2º slide.",
+      "imgSrc": "gfx/segundo.png",
+      "imgX": 50,
+      "imgY": 400,
+      "imgW": 980,
+      "imgH": 600,
+      "titleTop": 1040,
+      "tsize": 72,
+      "title": "*(03)* O 2º slide ||pode virar capa."
+    },
+    {
+      "m": "V",
+      "theme": "dark",
+      "title": "E os outros ||dois sinais:",
+      "a": "Se ela",
+      "b": "Ela está dizendo",
+      "listTop": 470,
+      "rows": [
+        [
+          "(04) Salvou",
+          "Vou precisar disso. Põe um slide que ela usa sem você."
+        ],
+        [
+          "(05) Comentou",
+          "Me reconheci. Escreve a cena: cliente, hora, frase."
+        ]
+      ],
+      "imgSrc": "gfx/icones.png",
+      "imgX": 80,
+      "imgY": 1000,
+      "imgW": 920,
+      "imgH": 230,
+      "grid": false
+    },
+    {
+      "m": "T",
+      "theme": "light",
+      "eyebrow": "Printa pro próximo post.",
+      "title": "Antes de postar, ||3 testes.",
+      "lineY": 700,
+      "points": [
+        {
+          "y": "1",
+          "t": "**Pra quem a pessoa mandaria isso?**"
+        },
+        {
+          "y": "2",
+          "t": "**O 2º slide segura alguém sozinho?**"
+        },
+        {
+          "y": "3",
+          "t": "**Que slide ela vai querer abrir de novo?**"
+        }
+      ],
+      "foot": "Passou nos 3? ||Pode postar.",
+      "footTop": 1080,
+      "ptSize": 32,
+      "grid": false
+    },
+    {
+      "m": "M2",
+      "theme": "dark",
+      "top": 230,
+      "title": "Você viu 2 das 5 perguntas ||de marca no slide 3.",
+      "cta": "Comente “MARCA”",
+      "icon": "arrow",
+      "ctaTop": 590,
+      "imgSrc": "gfx/pdf.png",
+      "imgX": 160,
+      "imgY": 735,
+      "imgW": 760,
+      "imgH": 540,
+      "note": "Te mando as 5 no direct, pra saber se a sua marca tem posicionamento."
+    }
+  ]
+}

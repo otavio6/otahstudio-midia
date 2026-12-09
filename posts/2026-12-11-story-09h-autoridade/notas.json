@@ -1,0 +1,76 @@
+{
+  "peca": "2026-12-11-story-09h-autoridade",
+  "versao": 1,
+  "rodadas": {
+    "potencia": [
+      {
+        "rodada": 1,
+        "ideias": {
+          "A % assistido curto×longo": 6.0,
+          "B follow-up (repete Teste 03)": 6.0
+        },
+        "nota": "A: conclusão errada pelo método (% favorece o curto; em segundos os longos seguram igual)"
+      },
+      {
+        "rodada": 2,
+        "ideias": {
+          "C auctoritas": 6.3
+        }
+      },
+      {
+        "rodada": 3,
+        "ideias": {
+          "D cliente que não fechou + auctoritas": 6.7
+        },
+        "nota": "não passou (7,5); feita a melhor versão: dia fraco para story"
+      }
+    ],
+    "copy": [
+      {
+        "rodada": 1,
+        "media": 7.95
+      },
+      {
+        "rodada": 2,
+        "media": 8.5
+      },
+      {
+        "rodada": 3,
+        "media": 8.5
+      }
+    ],
+    "qualidade": [
+      {
+        "rodada": 1,
+        "media": 7.17
+      },
+      {
+        "rodada": 2,
+        "media": 7.78
+      },
+      {
+        "rodada": 3,
+        "media": 7.94,
+        "criterios": {
+          "composicao": 8,
+          "alinhamento": 9,
+          "espacamento": 7.5,
+          "legibilidade": 8.5,
+          "marca": 8,
+          "novidade": 7.5,
+          "imagem": 7,
+          "acabamento": 8,
+          "leitura_3s": 8
+        },
+        "depois_da_nota": "carimbo em tinta escura (1 destaque só), tela 3 ganhou a proposta com post-it e respiro antes do rodapé, sombra do verbete com folga; sem nova nota (limite de 2 voltas à construção)"
+      }
+    ]
+  },
+  "notas": {
+    "potencia": 6.7,
+    "copy": 8.5,
+    "qualidade": 7.94
+  },
+  "fonte": "https://en.wikipedia.org/wiki/Auctoritas (Benveniste: auctor de augeo, aumentar) · visão do Otávio em data/visoes-do-otavio.md (02/12)",
+  "obs": "melhor versão, abaixo da régua de potência e de qualidade; sem foto real (banco fotos/otavio vazio)"
+}

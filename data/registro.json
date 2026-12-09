@@ -4318,21 +4318,64 @@
     "data": "2026-12-14",
     "horario": "18:00",
     "formato": "carrossel",
-    "titulo": "5 coisas que um carrossel te ensina sobre quem te segue",
+    "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
     "plano": "muse-dezembro",
     "codigo": "C4",
     "cta_palavra": "MARCA",
-    "status": "roteiro",
-    "andar": "meio",
-    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
-    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+    "status": "rascunho",
+    "andar": "fundo",
+    "obs": "Feito pela criação em 09/12. Capa com slides reais do próprio Otávio (C1, C2, C3), sem números próprios expostos (o revisor de potência vetou 'zero salvamentos' no feed). Sem foto dele: o banco fotos/otavio está vazio.",
+    "fonte": "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri · https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/ · plano Muse (docs/PLANO-DEZEMBRO.md)",
     "revisoes": [
       {
         "em": "2026-12-08T04:50-03:00",
         "por": "guardiao",
         "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros carrosséis do plano (C1–C3). Capa ainda sem foto: a criação produz com foto ou print real (regra de 03/12)."
+      },
+      {
+        "em": "2026-12-09T08:10-03:00",
+        "por": "criacao",
+        "o_que": "roteiro → rascunho v1 (7 slides, MARCA, andar fundo). Tema do plano adaptado: sinais do carrossel viram perguntas de posicionamento, com a fala recente do Mosseri como gatilho; 3 rodadas de potência, 3 de copy e 3 de arte"
       }
-    ]
+    ],
+    "versao": 1,
+    "slides": 7,
+    "tema": "Os sinais do carrossel (curtida, envio, 2º slide, salvamento, comentário) lidos como perguntas de marca. Gatilho: Adam Mosseri (Uppbeat, 03/11/2026: envios por alcance são 'provavelmente uma das métricas mais importantes' para criador novo; carrossel pode voltar no feed aberto no 2º slide) e Social Media Today (22/01/2025: curtida pesa um pouco mais com quem segue, envio com quem não segue). 2 das 5 perguntas do checklist MARCA no slide 3; as 5 no direct.",
+    "angulo": "crença errada + mecanismo",
+    "metodo": "mecanismo único",
+    "pensamento": "Posto toda semana e só a mesma turma curte. Ninguém novo chega.",
+    "gancho": "Posta toda semana e só a mesma turma curte?",
+    "ganchos_reserva": [
+      "Gente nova chega pelo direct dos outros.",
+      "O seu carrossel já está dizendo o que falta na sua marca."
+    ],
+    "assinatura": "capa:A-titulo+leque-de-3-capas-reais-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices-sem-grade-escuro | B-1o-e-2o-slide-reais-lado-a-lado-claro | V-sinal×o-que-diz+4-icones-escuro | T-3-testes-linha-claro | M2-cta+folha-do-PDF-real-escuro",
+    "notas": {
+      "potencia": 7.5,
+      "copy": 8.5,
+      "qualidade": 8.56
+    },
+    "rodadas": {
+      "potencia": [
+        5.5,
+        7.2,
+        7.5
+      ],
+      "copy": [
+        7.8,
+        8.41,
+        8.5
+      ],
+      "qualidade": [
+        7.81,
+        8.31,
+        8.56
+      ]
+    },
+    "material": "docs/materiais/01-MARCA_checklist_de_5_perguntas.pdf",
+    "metricool": null,
+    "instagram_media_id": null,
+    "permalink": null
   },
   {
     "id": "2026-12-15-muse-R14",
@@ -4370,6 +4413,11 @@
         "por": "guardiao",
         "o_que": "fonte vazia preenchida",
         "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2.3); a análise preencheu molde e historia em 08/12 mas não a fonte"
+      },
+      {
+        "em": "2026-12-09T08:10-03:00",
+        "por": "criacao",
+        "o_que": "aviso: o C4 (14/12 18h) fala de carrossel e sinais do Instagram com a fala do Mosseri. Ao reescrever o R14 (15/12), não usar Mosseri, envios nem '2º slide'; o ângulo dos números da própria conta continua livre."
       }
     ],
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md); reescrever por originalidade (tema de reel da Camila Vidal) com os números da própria conta"
@@ -5530,5 +5578,39 @@
       }
     ],
     "status_anterior": "rascunho"
+  },
+  {
+    "id": "2026-12-11-story-09h-autoridade",
+    "data": "2026-12-11",
+    "horario": "09:00",
+    "formato": "story",
+    "slides": 3,
+    "andar": "meio",
+    "titulo": "Story 09h: o cliente que não fechou saiu sabendo o quê?",
+    "tema": "Autoridade vem de auctor (de augeo, aumentar, segundo Benveniste); leitura do Otávio: quem tem autoridade deixa o outro maior do que chegou, inclusive quem não fecha. Prática: antes de encerrar, deixar com o cliente uma coisa pra fazer sozinho.",
+    "fonte": "https://en.wikipedia.org/wiki/Auctoritas · data/visoes-do-otavio.md (02/12)",
+    "angulo": "identidade",
+    "metodo": "Hook-Story-Lesson",
+    "pensamento": "Cliente que não fecha é tempo perdido.",
+    "gancho": "O cliente que não fechou com você saiu sabendo o quê?",
+    "assinatura": "story: label-mono+titulo+proposta-com-carimbo-escuro | titulo+verbete-de-dicionario-claro | titulo+proposta-com-post-it+cta-direct-escuro",
+    "notas": {
+      "potencia": 6.7,
+      "copy": 8.5,
+      "qualidade": 7.94
+    },
+    "status": "rascunho",
+    "versao": 1,
+    "metricool": null,
+    "instagram_media_id": null,
+    "permalink": null,
+    "obs": "Sem figurinha, sem chama e sem texto de tempo (decisoes.md 09/12). Melhor versão: potência e arte abaixo da régua (detalhe em notas.json).",
+    "revisoes": [
+      {
+        "em": "2026-12-09T08:10-03:00",
+        "por": "criacao",
+        "o_que": "criado (3 telas), 11/12 é dia sem reel"
+      }
+    ]
   }
 ]

@@ -1,0 +1,105 @@
+{
+  "peca": "2026-12-14-muse-C4",
+  "versao": 1,
+  "revisores": "subagentes independentes (A2 potência, A5 copy, A7 qualidade), sem o raciocínio da criação",
+  "rodadas": {
+    "potencia": [
+      {
+        "rodada": 1,
+        "ideias": {
+          "C4-1 números próprios (zero salvamentos)": 5.5,
+          "C4-2 genérico de métricas": 5.5
+        },
+        "nota": "C4-1: lições não saem dos dados (amostra de zeros), repete o 'abri meus números' do R9 e expõe número baixo no feed (fundo)"
+      },
+      {
+        "rodada": 2,
+        "ideias": {
+          "C4-3 Mosseri: envios e 2º slide": 7.2
+        },
+        "nota": "ponte com marca colada no fim; checklist do plano trocado"
+      },
+      {
+        "rodada": 3,
+        "ideias": {
+          "C4-4 sinais do carrossel viram perguntas de posicionamento": 7.5
+        },
+        "criterios": {
+          "relevancia": 8,
+          "timing": 8,
+          "ponte": 7,
+          "compartilhamento": 7,
+          "angulo_novo": 6,
+          "risco": 9
+        }
+      }
+    ],
+    "copy": [
+      {
+        "rodada": 1,
+        "media": 7.8,
+        "nota": "reprovado na seção 7 (fórmula 'Quem X, Y. Quem Z, W.' no slide 5 e par espelhado no 3); 'em novembro' e 'pesa mais' afirmavam mais que as fontes"
+      },
+      {
+        "rodada": 2,
+        "media": 8.41,
+        "nota": "olho do slide 2 dizia 'a métrica que mais importa'"
+      },
+      {
+        "rodada": 3,
+        "media": 8.5,
+        "criterios": {
+          "gancho": 8.5,
+          "angulo": 8.5,
+          "retencao": 8.5,
+          "clareza": 8.5,
+          "prova": 8.5,
+          "fecho": 8.5,
+          "tom": 9,
+          "impacto": 8,
+          "conformidade": 8.5,
+          "voz_legenda": 8.5,
+          "sem_cara_de_ia": "passa",
+          "publico_angulo": 8.5
+        },
+        "ressalva": "títulos do slide 3 paralelos; resolvido variando a estrutura do (02)"
+      }
+    ],
+    "qualidade": [
+      {
+        "rodada": 1,
+        "media": 7.81,
+        "nota": "checklist printável pelo 3º carrossel seguido; O2 duas vezes; vazios"
+      },
+      {
+        "rodada": 2,
+        "media": 8.31
+      },
+      {
+        "rodada": 3,
+        "media": 8.56,
+        "criterios": {
+          "composicao": 8.5,
+          "alinhamento": 9,
+          "espacamento": 8.5,
+          "legibilidade": 9,
+          "marca": 9,
+          "novidade": 8,
+          "imagem": 8.5,
+          "acabamento": 8
+        },
+        "depois_da_nota": "corrigidos os 4 detalhes que o revisor listou (desfoque do PDF com borda dura, prévia mostrando as 2 perguntas do slide 3, números repetidos no slide 5, respiro da capa); sem nova nota"
+      }
+    ]
+  },
+  "notas": {
+    "potencia": 7.5,
+    "copy": 8.5,
+    "qualidade": 8.56
+  },
+  "fontes": [
+    "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri",
+    "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/"
+  ],
+  "imagens": "capa e slide 4: slides reais de C1, C2 e C3 do próprio Otávio (posts/…/01.png e 02.png, só lidos); slide 7: página 1 real do PDF do MARCA (docs/materiais/01-MARCA…pdf); ícones genéricos; nenhuma interface de terceiro"
+}
