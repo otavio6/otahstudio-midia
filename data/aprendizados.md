@@ -1,87 +1,81 @@
-# Aprendizados · atualizado em 2026-12-07 23:45 (-03:00)
+# Aprendizados · atualizado em 2026-12-08 23:27 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (15 posts e reels da janela, conta do dia e da semana, seguidores, painel, brutos, leads, comentários), leitura das 23h18 às 23h30. Metricool não foi consultado (o conector respondeu tudo; sem reel novo, a taxa de pulo fica a leitura de 03/12). Contas feitas em código; dados em `data/performance/2026-12-07.json`.
+Fonte: conector Instagram OTAHSTUDIO (conta do dia, 2 reels e 1 story novos, 3 carrosséis/estáticos relidos, comentários, painel, brutos, leads), leitura das 23h18 às 23h35; Metricool (brandId 8094677) para a taxa de pulo atualizada dos 5 reels de novembro e os seguidores por dia. O Metricool ainda não tem os reels de 08/12. Contas feitas em código; dados em `data/performance/2026-12-08.json`.
 
 ## Placar · meta atual: 200
 - Seguidores: **139**. Faltam **61** para 200 (e 861 para 1.000).
-- Ganho do dia: **+2** (137→139). Semana (30/11→07/12): **+1** (138→139). Desde 13/11: **+5** (134→139). 30 dias (08/11–07/12): 9 ganhos, 4 perdas, **+5**.
-- Ritmo: 5 seguidores em 24 dias (0,21 por dia): 200 fica para daqui a ~290 dias. Para bater 200 em 31/12 seriam **2,54 por dia** durante 24 dias.
-- Qual peça trouxe seguidor: **nenhuma**. Os +2 de hoje vieram sem peça nova: `follows` = 0 nas 10 peças de feed, os reels quase não mudaram (+1 de alcance no orçamento) e as visitas ao perfil vindas das peças não mudaram. Em 06 e 07/12 o perfil teve **19 visitas (9 + 10) de fora dos posts**: alguém está chegando ao perfil por busca, link, direct ou perfil compartilhado. A API não diz de onde (E1 e E13).
-- Alcance do dia: **9** (janela 06/12 21h → 07/12 21h). Sequência: 75 (29/11) → 46 → 26 → 13 → 17 → 6 → 2 → 9 → **9**.
-- Alcance somado 01–07/12: **82**, contra **324** em 24–30/11: **−75%**. Contas únicas da semana (API): 40.
-- **4º dia seguido sem nenhuma publicação. 7º dia sem reel e sem story** (o último foi 30/11). Em 07/12:
-  - **reunião (10h, aprovada na v1 em 28/11): o servidor recusou** ("A peça mudou depois da aprovação"), como previsto desde 04/12. 4ª falha por versão divergente. Não sobra nenhuma peça programada no servidor;
-  - Teste 03 (12h, o pedido de 1 toque do E12), C1 (18h) e os stories das 09h (app) e 20h: **sem aprovação**;
-  - R2 (12h): só roteiro, não gravado.
-- **Nenhuma decisão no painel desde 01/12 13h44** (6 dias). **Nada gravado desde 30/11** (0 brutos novos).
-- **O servidor ainda lê as palavras antigas** (varredura 07/12 23h19): das 15 palavras do plano, só PREÇO.
-- Leads: painel **vazio** (sem erro). Comentários pendentes: **0**.
-- Lista de seguidores (quem entrou e quem saiu): **não comparada**; `otahstudio-brutos` não está liberado para esta tarefa agendada (GitHub 403 em 04, 05, 06 e 07/12).
+- Ganho do dia: **0** (139→139). Semana (01/12→08/12): **+2** (137→139). Desde 13/11: **+5** (134→139). 30 dias (09/11–08/12): +5.
+- Ritmo: 5 seguidores em 25 dias (0,20 por dia). Para bater 200 em 31/12 seriam **2,65 por dia** durante 23 dias.
+- Qual peça trouxe seguidor: **nenhuma hoje**. Os 2 reels e o story saíram e o número não mexeu (a API não dá `follows` por reel; o story deu 0).
+- **O Otávio voltou ao painel: 13 aprovações entre 13h49 e 13h53** (tudo o que havia no calendário até 12/12). A última decisão antes disso era de 01/12 13h44 (7 dias).
+- **Saíram hoje:** Teste 03 (13h51, aprovado para sair na hora, legenda do plano com FOLLOW-UP), Teste 01 (18h01, MARCA) e o story do recesso (20h). **1º reel desde 30/11 e 1ª publicação desde 03/12.** O story das 09h (enquete, pelo app): não dá para confirmar se saiu.
+- Alcance do dia: **82** (janela 07/12 21h → 08/12 21h; quase só o Teste 03). Sequência: 26 (01/12) → 13 → 17 → 6 → 2 → 9 → 9 → **82**. Semana 02–08/12: **138** contra 315 em 25/11–01/12 (**−56%**; era −75% ontem). O dia de hoje sozinho é 60% da semana.
+- **Programado no servidor (aprovado):** Teste 06 (09/12 12h), C2 (09/12 18h) e o story que chama ele (20h), Teste 02 e Teste 07 (10/12 12h e 18h), C3 (11/12 18h), C1 (12/12 18h) e o story dele (20h). **8 peças congeladas**: qualquer troca de arquivo ou versão derruba a aprovação (E10).
+- **Depois de 10/12 não existe reel editado.** 11 a 15/12 ficam sem reel se nada for gravado (0 brutos desde 30/11).
+- Leads: painel **vazio**. Comentários pendentes: **0**. Palavras: o servidor ainda lê a lista antiga (das 15 do plano, só PREÇO); 0 comentários com FOLLOW-UP ou MARCA.
+- Lista de seguidores (quem entrou e quem saiu): **não comparada**; `otahstudio-brutos` não está liberado para esta tarefa agendada (GitHub 403, 5º dia).
 
 ## Por andar
-No plano de dezembro o reel é descoberta (topo), o carrossel é meio (prova e material) e o story é retenção. Os números abaixo são os de antes do plano: nenhuma peça do plano saiu.
-
 | Andar | Formato | Peças | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
-| Topo | reel | 5 da esteira | alcance de quem não segue, seguidores | alcance médio **58,0** (mediana 56); tempo médio mediano 9,6 s; 0 salvamentos, 0 compartilhamentos; **0 reels novos de 01 a 07/12** | alcance de não seguidores e follows por reel (a API do conector não entrega) |
-| Meio | story | 8 (23–30/11) | respostas e toques | 120 de alcance somado, **0 respostas**, 140 toques. **0 stories de 01 a 07/12**; E11 (enquete) sem medida | — |
-| Fundo/meio | carrossel/estático | 10 | directs, conversas, palavra | alcance médio **16,1** (mediana 15,5), 0 seguidores, 6 visitas ao perfil, 0 comentários, 0 leads; **nenhum novo** (C1 sem aprovação; reunião recusada) | directs sem palavra-chave (o painel não conta) |
+| Topo | reel | 2 novos (+5 da base) | alcance de quem não segue, seguidores | **Teste 03: 64 de alcance em 9,6 h** (mediana da base 57), **41,4% assistido** (base 18,3%), tempo médio 11,2 s (base 9,6 s), 14 curtidas, 0 salvamentos/compartilhamentos. **Teste 01: 33 em 5,5 h**, 32,5% assistido, 7,4 s, 2 comentários (nenhum com a palavra). Seguidores do dia: 0 | alcance de não seguidores e follows por reel (a API não entrega); taxa de pulo dos 2 (Metricool ainda sem eles) |
+| Meio | story | 1 novo | respostas e toques | recesso: **20 de alcance em 3,5 h** (os 8 de novembro tiveram média 15), 0 respostas, 24 toques, 0 visitas ao perfil. Sem figurinha (não conta para o E11) | story de enquete pelo app sem confirmação |
+| Fundo/meio | carrossel/estático | 0 novos | directs, conversas, palavra | nada novo desde 03/12; média dos 10 de 30 dias 16,1, 0 seguidores, 0 leads. C2 (PREÇO) sai amanhã 18h | directs sem palavra-chave |
 
-- **Por molde:** nenhum reel publicado com molde (M1–M12). Nada mudou de status. Semana 07–13/12 em teste: M4 (reservas) e M11 (R2 e R5).
-- **Por fonte:** nenhum reel publicado tem fonte de referência. Nenhum crédito a dar às contas.
+- **Por molde:** os 2 reels de hoje são **controle** (lote da casa de 30/11). Nenhum molde medido. 1ª medida de M4: Teste 02 e Teste 07 (10/12), lidos em 12/12.
+- **Por fonte:** Teste 03 e Teste 01 são da casa. Nenhum crédito a dar às contas de referência.
 
 ## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
-Janela 08/11–07/12: o reel de 06/11 (202) saiu hoje. Entre parênteses, a leitura de 06/12.
+Janela 09/11–08/12. Reels de 08/12 com menos de 10 h: leitura parcial.
 
-| Peça | Formato | Data/hora | Alcance (ontem) | Views | Salv. | Compart. | Interações | Tempo médio |
-|---|---|---|---|---|---|---|---|---|
-| tem concorrente pior que você cobrando mais caro | reel | 29/11 18:20 | **85** (85) | 126 | 0 | 0 | 8 | 7,6 s |
-| deu desconto na Black? fevereiro vai ser pior | reel | 28/11 14:02 | **68** (68) | 105 | 0 | 0 | 10 | 13,0 s |
-| 45% sem desconto real | reel | 25/11 12:02 | **56** (56) | 99 | 0 | 0 | 9 | 9,8 s |
-| antes do anúncio, o WhatsApp do atendimento | reel | 28/11 10:01 | **52** (51) | 92 | 0 | 0 | 11 | 9,6 s |
-| seus clientes de seis meses atrás | reel | 30/11 10:02 | **29** (29) | 77 | 0 | 0 | 2 | 7,5 s |
-| cliente que te ama e zero avaliação na internet | estático | 01/12 10:00 | **26** (26) | 74 | 0 | 0 | 5 | — |
-| o novato copia o colega do lado | carrossel | 30/11 18:01 | **18** (18) | 72 | 0 | 0 | 1 | — |
-| WhatsApp, 3 mensagens para deixar agendadas | carrossel | 25/11 18:01 | **18** (17) | 62 | 0 | 0 | 4 | — |
-| o teste do "achei caro" | estático | 26/11 11:00 | **17** (17) | 37 | 0 | 0 | 2 | — |
-| Black Friday em clínica (checklist slide 6) | carrossel | 24/11 11:00 | **16** (16) | 53 | 0 | 0 | 3 | — |
-| conhece alguém bom em ___? | estático | 29/11 10:00 | **15** (15) | 30 | 0 | 0 | 1 | — |
-| "qual o valor?" e sumiu | carrossel | 27/11 10:00 | **14** (14) | 56 | 0 | 0 | 2 | — |
-| o seu cliente já escreveu o seu próximo post (Nivea) | estático | 28/11 18:00 | **13** (13) | 46 | 0 | 0 | 2 | — |
-| se a sua atendente sair amanhã | carrossel | 03/12 10:01 | **12** (11) | 48 | 0 | 0 | 1 | — |
-| mandou um preço só? (orçamento em 3 opções) | carrossel | 02/12 10:01 | **12** (12) | 43 | 0 | 0 | 0 | — |
+| Peça | Formato | Data/hora | Alcance | Views | Salv. | Compart. | Interações | Tempo médio | % assistido | Pulo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| tem concorrente pior que você cobrando mais caro | reel | 29/11 18:20 | **85** | 126 | 0 | 0 | 8 | 7,6 s | 20,6% | 68,1% |
+| deu desconto na Black? fevereiro | reel | 28/11 14:02 | **68** | 105 | 0 | 0 | 10 | 13,0 s | 18,3% | 66,2% |
+| **venda parada no WhatsApp (Teste 03)** | reel | 08/12 13:51 | **64** (9,6 h) | 109 | 0 | 0 | 14 | 11,2 s | **41,4%** | — |
+| 45% sem desconto real | reel | 25/11 12:02 | **57** | 100 | 0 | 0 | 9 | 9,7 s | 17,7% | 65,6% |
+| antes do anúncio, o WhatsApp do atendimento | reel | 28/11 10:01 | **52** | 92 | 0 | 0 | 11 | 9,6 s | 18,3% | 57,1% |
+| **cada post de um jeito (Teste 01)** | reel | 08/12 18:01 | **33** (5,5 h) | 70 | 0 | 0 | 9 | 7,4 s | 32,5% | — |
+| seus clientes de seis meses atrás | reel | 30/11 10:02 | **31** | 79 | 0 | 0 | 2 | 7,8 s | 20,7% | 73,7% |
+| cliente que te ama e zero avaliação | estático | 01/12 10:00 | 26 | 74 | 0 | 0 | 5 | — | — | — |
+| o novato copia o colega do lado | carrossel | 30/11 18:01 | 18 | 72 | 0 | 0 | 1 | — | — | — |
+| WhatsApp, 3 mensagens agendadas | carrossel | 25/11 18:01 | 18 | 62 | 0 | 0 | 4 | — | — | — |
+| o teste do "achei caro" | estático | 26/11 11:00 | 17 | 37 | 0 | 0 | 2 | — | — | — |
+| Black Friday em clínica | carrossel | 24/11 11:00 | 16 | 53 | 0 | 0 | 3 | — | — | — |
+| conhece alguém bom em ___? | estático | 29/11 10:00 | 15 | 30 | 0 | 0 | 1 | — | — | — |
+| "qual o valor?" e sumiu | carrossel | 27/11 10:00 | 14 | 56 | 0 | 0 | 2 | — | — | — |
+| Nivea | estático | 28/11 18:00 | 13 | 46 | 0 | 0 | 2 | — | — | — |
+| se a sua atendente sair amanhã | carrossel | 03/12 10:01 | 12 | 48 | 0 | 0 | 2 | — | — | — |
+| orçamento em 3 opções | carrossel | 02/12 10:01 | 12 | 43 | 0 | 0 | 0 | — | — | — |
 
-Stories (8, expirados, última medição): soma 120, 0 respostas.
-
-- **Top 5 por alcance:** os 5 reels (85, 68, 56, 52, 29). **Bottom 5:** orçamento em 3 opções (12), atendente (12), Nivea (13), "qual o valor?" (14), "alguém bom em" (15). Todos carrossel/estático.
-- **Compartilhamento, salvamento e seguidores:** não dá para ranquear. Salvamentos = 0 nas 15 peças; compartilhamentos = 0 (o único, do reel de 06/11, saiu da janela); `follows` = 0 nos 10 carrosséis/estáticos.
-- **Médias de alcance:** reels da esteira (5) **58,0**; carrossel/estático (10) **16,1**: **3,6×**.
-- **Horário:** reels das 10h 52 e 29 (média 40,5); das 12h às 18h20, 56, 68 e 85 (média 69,7, **1,7×**). O plano usa 12h e 18–19h: os dois na faixa boa.
+- **Top 5 por alcance:** 4 reels de novembro e o Teste 03 (85, 68, 64, 57, 52). **Bottom 5:** todos carrossel/estático (12, 12, 13, 14, 15).
+- **Compartilhamento, salvamento e seguidores:** sem como ranquear: 0 salvamentos e 0 compartilhamentos nas 17 peças de feed e reel; `follows` 0 nos 10 de feed.
+- **% assistido (novo critério de ranking):** Teste 03 41,4% e Teste 01 32,5% contra 17,7% a 20,7% dos 5 reels de novembro.
+- **Médias de alcance (30 dias, peças com mais de 7 dias):** reels 58,6 (mediana 57); carrossel/estático 16,1: **3,6×**.
 
 ## O que funciona (com dados)
-1. **Reel é o único formato que sai da bolha.** Os 5 reels são os 5 primeiros (29 a 85) e passam todos os 10 carrosséis/estáticos (12 a 26).
-2. **Reel novo puxa o alcance da conta.** Dias com reel novo (25, 28, 29 e 30/11): média **60,2**. Dias sem (23, 24, 26, 27/11 e 01 a 07/12): média **18,0**. **3,3×** em 15 dias.
-3. **Afirmação contraintuitiva sobre preço no 1º segundo:** fevereiro (68) e concorrente (85), média 76,5, **1,7×** os outros 3 reels da esteira (45,7). Falta 1 reel para virar regra.
-4. **Reel à tarde:** 69,7 contra 40,5 dos reels das 10h (n=5).
-5. **Aprovar com antecedência funciona:** as 14 peças de feed aprovadas com 47 a 217 h de antecedência e sem mudança depois saíram no horário.
-6. **O perfil converte visita mesmo parado:** 19 visitas de fora dos posts em 06–07/12 e +2 seguidores (≈1 a cada 10 visitas). Sinal de 2 dias, não regra (E13).
+1. **Reel é o único formato que sai da bolha.** Os 6 primeiros por alcance são reels; nenhum carrossel/estático passou de 26.
+2. **Reel novo puxa a conta.** Dias com reel novo (25, 28, 29, 30/11 e 08/12): média **64,6**. Dias sem (11 dias): **18,0**. **3,6×.** Hoje confirmou: de 9 para 82.
+3. **Reel curto (até ~37 s) segura mais.** % assistido: Teste 03 (27 s) 41,4%, Teste 01 (23 s) 32,5%, agenda (37,5 s) 20,7%, concorrente (36,6 s) 20,6% contra 17,7% a 18,3% dos 3 de 52 a 71 s. **4 a favor, 0 contra** no % assistido; e o Teste 03 também segura mais em segundos (11,2 s contra a mediana de 9,6). Vira regra de roteiro (20 a 30 s; `docs/ROTEIRO.md` já pede 20 a 35 s). O teste limpo de alcance sai em 09–10/12 (E14).
+4. **Caso real com número no começo:** Teste 03 ("numa clínica que eu atendo… 13 cirurgias vendidas no mês", até ~8 s) é o reel com mais curtidas da janela (14) e o maior % assistido. 1 reel: sinal, não regra (combina com o M13 do olheiro).
+5. **Afirmação contraintuitiva sobre preço no 1º segundo:** fevereiro (68) e concorrente (85). Falta 1 reel para virar regra.
+6. **Aprovar com antecedência funciona:** as 14 peças de feed aprovadas com 47 a 217 h e sem mudança depois saíram no horário; hoje as 3 aprovadas sem mudança saíram.
 
 ## O que não funciona (com dados)
-1. **Ficar sem postar:** 4 dias sem nada, alcance 6, 2, 9 e 9; semana −75% de alcance contra a anterior.
-2. **Esperar aprovação sem prazo:** 6 dias sem decisão no painel; bloco grande (E9, 3 dias) e pedido de 1 toque (E12, 1º pedido) deram 0 aprovação até agora.
-3. **Carrossel e estático não crescem a conta:** 10 peças, alcance 12 a 26, 0 salvamentos, 0 comentários, 0 compartilhamentos, 0 seguidores.
-4. **Mudar peça já aprovada:** o servidor recusa na hora de postar. Custou 04, 05, 06 e 07/12 (4 posts aprovados). Não há mais nenhuma programada no servidor.
-5. **Reel que depende de gravar no dia:** 0 brutos desde 30/11; G1 não aconteceu.
-6. **Reel das 10h:** 52 e 29 contra 56 a 85 dos reels da tarde (n=5).
-7. **Gancho de comando ("pega a lista de quem comprou…"):** agenda de maio, 29 de alcance e 76,7% de pulo, o pior reel nas duas medidas.
-8. **Pergunta escrita no story não gera resposta:** 8 stories, 0 respostas (E11 troca por enquete).
-9. **Pedir comentário ou compartilhamento sem audiência não gera nada:** 0 comentários nos 10 carrosséis/estáticos; 0 compartilhamentos nos 5 reels da esteira.
-10. **Reel de Teste não sai:** erro de permissão da Meta (code 10/2207081) até a conta passar de 200 (E6).
+1. **Ficar sem postar:** 01–07/12 sem reel: alcance 26, 13, 17, 6, 2, 9, 9.
+2. **Mudar peça já aprovada:** o servidor recusa na hora (04, 05, 06 e 07/12). Agora há 8 peças aprovadas no servidor: nenhuma pode ser mexida.
+3. **Carrossel e estático não crescem a conta:** 10 peças, alcance 12 a 26, 0 salvamentos, 0 compartilhamentos, 0 seguidores.
+4. **Reel que depende de gravar:** 0 brutos desde 30/11; depois de 10/12 não há reel pronto.
+5. **Reel longo:** os 3 de 52 a 71 s ficam em 17,7% a 18,3% assistido. Os 2 aprovados de 10/12 (Teste 02, 57,8 s; Teste 07, 63,6 s) são longos: são a contraprova do E14.
+6. **Pergunta escrita no story não gera resposta:** 9 stories, 0 respostas (o recesso também, sem figurinha).
+7. **Gancho de comando ("pega a lista…"):** agenda de maio, 31 de alcance e 73,7% de pulo, o pior reel nas duas medidas.
+8. **Pedir comentário sem audiência:** 0 comentários com palavra nos 2 reels de hoje; 0 nos 10 de feed.
+9. **Reel de Teste não sai** abaixo de 200 (erro 2207081, E6).
 
 ## O que testar a seguir (até 3)
-1. **Pedido de 1 toque (E12), 2º dia:** o Teste 03 foi para 08/12 12h e continua sendo a peça do pedido. Meta: 1 aprovação em 24 h.
-2. **Perfil arrumado (E13, aberto hoje):** com 19 visitas em 2 dias chegando de fora, aplicar o checklist (bio A, fixados, destaques) e medir seguidores por 10 visitas (base 1,05; meta 1,5).
-3. **Enquete no story (E11):** story das 09h de 08/12 (app) e do recesso (20h).
+1. **E14 (aberto hoje): reel curto × longo.** Teste 06 (20,9 s, 09/12 12h) contra Teste 02 (57,8 s) e Teste 07 (63,6 s) de 10/12. Já está tudo aprovado: só medir em 24 e 48 h.
+2. **E5: 12h × 18–19h.** Teste 06 (09/12 12h) é a 1ª medida limpa de 12h; Teste 01 (18h) e Teste 07 (10/12 18h) as da noite.
+3. **G1 gravada até 10/12** para 11 a 15/12 não ficarem sem reel (é o que mais pesa no alcance: 3,6×).
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
 Notas de copy entre 6,1 e 6,3 e de visual entre 6,4 e 7,1. Os problemas se repetiram nos três:
@@ -131,6 +125,10 @@ Nota mínima aceitável 8 em todo critério, meta 10. Vale para arte e vídeo. O
 - **Formato curto (≤ 37,5 s)**: concorrente 16,6% e agenda de maio 21,6% assistidos; os de 52 a 71 s ficam entre 18,2% e 19,6%. Com a leitura nova da agenda, fica **1 a favor, 1 contra** (regra só com 3).
 - **Placar das variáveis (regra só com 3+ reels):** afirmação contraintuitiva falada no 1º segundo (fevereiro, concorrente): **2 a favor em alcance** (63 e 82), pulo pior que a base nos 2. Gancho visual de tema + pergunta-condição (Black): **0 a favor, 1 contra**. "A primeira coisa que você deve fazer" (orçamento): **1 reel**, menor pulo, alcance médio (47). Comando/tarefa (agenda de maio): **1 reel contra** (menor alcance e maior pulo). Formato curto: **1 a favor, 1 contra** no % assistido. Nenhuma regra ainda.
 - Compartilhamento: 0 nos 5 reels da esteira. Só a agenda de maio passou de 20% assistido.
+- **Teste 03 (v4, 08/12 13:51, leitura de 9,6 h).** Lote da casa (30/11), 27 s, gancho falado "Quanto de venda você tá perdendo no seu WhatsApp?" + tela QUEM PEDIU PREÇO E SUMIU AINDA TÁ NO SEU WHATSAPP; caso real com número ("13 cirurgias vendidas no mês") até ~8 s; revisor 9. Alcance **64**, 109 views, tempo médio **11,2 s de 27 s (41,4%)**, 14 curtidas. Pulo: Metricool ainda sem o reel. O maior % assistido da conta.
+- **Teste 01 (v4, 08/12 18:01, leitura de 5,5 h).** 22,7 s, gancho falado "Se cada post seu tem uma cor e uma fonte, o cliente não te reconhece no feed" + tela SEU FEED NÃO PARECE SEU; tomada da repetição refeita a pedido do Otávio (olhando para a câmera). Alcance **33**, 70 views, tempo médio **7,4 s (32,5%)**, 2 comentários.
+- **Formato curto: agora 4 a favor, 0 contra no % assistido** (Teste 03 41,4%, Teste 01 32,5%, agenda 20,7%, concorrente 20,6% × 17,7–18,3% dos 3 longos). Regra: roteiro de reel com 20 a 30 s. Alcance por duração: E14 (Teste 06 curto × Teste 02 e 07 longos).
+- Leitura de 08/12 (Metricool IGRE30, pulo atualizado): agenda 73,7%, concorrente 68,1%, fevereiro 66,2%, Black 65,6%, orçamento 57,1% (mediana **66,2%**); tempo médio mediano 9,6 s; % assistido mediano **18,3%** (durações do registro); alcance mediano **57**.
 - Fila (07/12): nenhum reel novo pelo 7º dia. Teste 03 não saiu em 07/12 12h (sem aprovação) e foi para **08/12 12h** (segue como o pedido do E12); Teste 07 foi para **10/12 18h** (horário do R7 sem gravação). Reservas sem aprovação: Teste 03 e Teste 01 (08/12 12h e 18h), Teste 06 (09/12 12h), Teste 02 e Teste 07 (10/12 12h e 18h). O reel de 06/11 saiu da janela de 30 dias. Tempo médio na leitura de hoje (conector): agenda 7,5 s, concorrente 7,6 s, orçamento 9,6 s, Black 9,8 s, fevereiro 13,0 s (mediana 9,6 s).
 - Fila (06/12): nenhum reel novo pelo 6º dia. Teste 02 não saiu em 06/12 12h (sem aprovação) e foi remarcado para **10/12 12h** (o dia que ficava sem reel). Reservas sem aprovação: Teste 03 (07/12 12h), Teste 07 e Teste 01 (08/12 12h e 18h), Teste 06 (09/12 12h), Teste 02 (10/12 12h). Tempo médio na leitura de hoje (conector): agenda 7,5 s, concorrente 7,6 s, orçamento 9,2 s, Black 9,8 s, fevereiro 13,0 s (mediana 9,2 s).
 - Fila (05/12): nenhum reel novo pelo 5º dia. Reservas editadas e sem aprovação: Teste 02 (06/12 12h), Teste 03 (07/12 12h), Teste 07 e Teste 01 (08/12 12h e 18h), Teste 06 (09/12 12h), todos como reel normal. Reel E7 do reajuste fora (slides em sequência; o plano proíbe reel majoritariamente texto). Nada do plano gravado (G1 não aconteceu).

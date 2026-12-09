@@ -772,10 +772,25 @@
       "id": "analise-2026-12-08T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-08T23:18:53-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-08T23:27:00-03:00",
+      "resumo": "O Otávio aprovou 13 peças no painel (13h49–13h53) e saíram o 1º reel desde 30/11 (Teste 03, 64 de alcance em 9,6 h e 41,4% assistido), o Teste 01 e o story do recesso (139 seguidores, 0 no dia, faltam 61); a análise congelou as 8 peças programadas (E10), abriu o E14 (reel curto × longo), mandou R3–R7 para a fila, achou o risco dos 2 stories com \"chama\" ficarem segurados e pediu a gravação da G1, porque 11 a 15/12 não têm reel; parcial porque a lista de seguidores não foi comparada (otahstudio-brutos 403) e o Metricool ainda não tem os reels de hoje.",
+      "etapas": {
+        "posts_medidos": 20,
+        "seguidores": 139,
+        "ganho_dia": 0,
+        "publicados_conferidos": 3,
+        "programados_conferidos": 8,
+        "aprovacoes_no_painel_hoje": 13,
+        "reels_novos": 2,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "experimentos_abertos": 1,
+        "roteiros_remarcados": 5,
+        "molde_historia_preenchidos": 2,
+        "dias_sem_reel_proximos_7": 5,
+        "seguidores_lista": "403"
+      }
     }
   ]
 }

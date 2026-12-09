@@ -1953,7 +1953,7 @@
       "qualidade": null,
       "copy_legenda": 8.58
     },
-    "status": "rascunho",
+    "status": "agendado",
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
@@ -2019,9 +2019,14 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Sai de 08/12 12h para o Teste 03 (conteúdo que ele já aprovou, mais chance de ok). Entra em 10/12 18h, horário de reel do R7 sem gravação (regra do plano: reserva anda para o próximo horário de reel sem gravação). Segue M4: 2ª medida do molde junto com o Teste 02 (10/12 12h)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 5; programado no servidor para 10/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
-    "status_anterior": "reserva",
+    "status_anterior": "rascunho",
     "data_anterior": "2026-12-08 12:00",
     "reserva_de": "2026-12-10-muse-R7",
     "cta_palavra": "PENSAR",
@@ -2103,10 +2108,10 @@
       "qualidade": null,
       "copy_legenda": 8.67
     },
-    "status": "rascunho",
+    "status": "publicado",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "18006556377001872",
+    "permalink": "https://www.instagram.com/reel/DgseXCtqZbk/",
     "versao": 4,
     "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "video": "video.mp4",
@@ -2164,19 +2169,25 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "07/12 12h passou sem aprovação (pedido de 1 toque do E12 sem resposta em 16 h). Vai para 08/12 12h, o próximo horário de reel, e segue como o pedido do E12 (a janela de 24 h do 1º pedido vence às 07h de 08/12). Conteúdo já aprovado por ele em 01/12; legenda: ele escolhe entre a do plano e o \"Comenta aí!!\". O texto \"hoje\" da legenda vale em qualquer dia."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "painel_decisoes: aprovado no painel em 08/12 13h49 (v4, legenda do plano com FOLLOW-UP) para sair na hora; publicado 13h51. Status publicado."
       }
     ],
     "reserva_de": "2026-12-08-muse-R3",
     "molde": "controle",
     "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-    "status_anterior": "reserva",
+    "status_anterior": "rascunho",
     "data_anterior": "2026-12-07 12:00",
     "cta_palavra": "FOLLOW-UP",
     "rodadas_legenda": [
       8.4,
       8.67,
       8.67
-    ]
+    ],
+    "publicado_em": "2026-12-08T13:51-03:00"
   },
   {
     "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
@@ -2250,10 +2261,10 @@
       "qualidade": null,
       "copy_legenda": 8.17
     },
-    "status": "rascunho",
+    "status": "publicado",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "18075197759502055",
+    "permalink": "https://www.instagram.com/reel/Dgs63tzhvD1/",
     "versao": 4,
     "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "video": "video.mp4",
@@ -2307,19 +2318,25 @@
         "em": "2026-12-06T07:40-03:00",
         "por": "criacao",
         "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA MARCA, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.2, 8.29, 8.17] → 8.17. Depois da 3ª rodada: frase cortada e ponte com o material (sem nova revisão)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "painel_decisoes: aprovado no painel em 08/12 13h50 (v4); publicado 18h01. Status publicado."
       }
     ],
     "reserva_de": "2026-12-08-muse-R4",
     "molde": "controle",
     "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-    "status_anterior": "reserva",
+    "status_anterior": "rascunho",
     "data_anterior": "2026-12-09",
     "cta_palavra": "MARCA",
     "rodadas_legenda": [
       8.2,
       8.29,
       8.17
-    ]
+    ],
+    "publicado_em": "2026-12-08T18:01-03:00"
   },
   {
     "id": "2026-12-01-teste-06-vive-de-indicacao",
@@ -2350,7 +2367,7 @@
       "qualidade": null,
       "copy_legenda": 8.42
     },
-    "status": "rascunho",
+    "status": "agendado",
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
@@ -2398,12 +2415,17 @@
         "em": "2026-12-06T07:40-03:00",
         "por": "criacao",
         "o_que": "legenda no padrão do plano (palavra do tema na 1ª frase, CTA MARCA, me segue); versão 4. Peça não estava aprovada nesta versão, então não houve perda de aprovação. Revisor de copy: [8.1, 8.58, 8.42] → 8.42. Depois da 3ª rodada: frase cortada e ponte com o material (sem nova revisão)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 4; programado no servidor para 09/12 12h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
     "reserva_de": "2026-12-09-muse-R5",
     "molde": "controle",
     "fonte": "da casa (lote de Reels de Teste gravado em 30/11)",
-    "status_anterior": "reserva",
+    "status_anterior": "rascunho",
     "data_anterior": "2026-12-10",
     "cta_palavra": "MARCA",
     "rodadas_legenda": [
@@ -2527,7 +2549,7 @@
       "qualidade": null,
       "copy_legenda": 8.75
     },
-    "status": "rascunho",
+    "status": "agendado",
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
@@ -2598,9 +2620,14 @@
         "em": "2026-12-06T23:45-03:00",
         "por": "análise",
         "o_que": "remarcado de 2026-12-06 12:00 para 2026-12-10 12:00: não saiu (sem aprovação). Peça sem aprovação, versão não muda. Vai para o 1º horário de reel sem gravação nem reserva (10/12 12h, R6), conforme a regra de reserva do plano; assim 10/12 deixa de ficar sem reel."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 5; programado no servidor para 10/12 12h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
-    "status_anterior": "reserva",
+    "status_anterior": "rascunho",
     "data_anterior": "2026-12-06",
     "reserva_de": "2026-12-10-muse-R6",
     "cta_palavra": "PENSAR",
@@ -3399,9 +3426,9 @@
       "qualidade": 7.78
     },
     "metricool": null,
-    "status": "rascunho",
-    "instagram_media_id": null,
-    "permalink": null,
+    "status": "publicado",
+    "instagram_media_id": "18156614773534738",
+    "permalink": "https://www.instagram.com/stories/otaviohenriqve/4047929566308340607",
     "obs": "Sem 'chama' e sem texto de tempo relativo; entregue com 1 dia de antecedência (decisoes.md 03/12). Sem figurinha e sem pergunta para responder (8 stories com pergunta, 0 respostas). Copy: 8,00 → 8,25 → 8,04 → 8,50 (versão final; clareza 7 e impacto 7,5, abaixo de 8). Arte: 7,11 → 7,89 → 7,78, abaixo do mínimo; enviada como melhor versão. Depois da última nota de arte, sem nova revisão: tirada a ponta do balão da tela 3 (fresta apontada) e balão alinhado à margem de 80 px.",
     "data_anterior": "2026-12-05",
     "revisoes": [
@@ -3419,9 +3446,15 @@
         "em": "2026-12-06T23:45-03:00",
         "por": "análise",
         "o_que": "remarcado de 2026-12-06 20:00 para 2026-12-08 20:00: não saiu (sem aprovação). Peça sem aprovação, versão não muda. 07/12 já tem stories às 09h e 20h; 08/12 20h estava livre. O texto não fala de tempo relativo."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "painel_decisoes: aprovado no painel em 08/12 13h50 (v1); publicado 20h00. Status publicado."
       }
     ],
-    "status_anterior": "reserva"
+    "status_anterior": "rascunho",
+    "publicado_em": "2026-12-08T20:00-03:00"
   },
   {
     "id": "2026-12-07-story-ia-promete",
@@ -3616,7 +3649,7 @@
     "plano": "muse-dezembro",
     "codigo": "C1",
     "cta_palavra": "VERDADES",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "meio",
     "obs": "Feito pela criação em 06/12. Arte abaixo do mínimo nas 3 rodadas (uso de imagem 3–4): a capa não tem foto nem print real (regra de 03/12) porque o banco fotos/otavio/ está vazio e esta execução não alcança a web para print. Pedido ao Otávio: foto 1 de docs/FOTO.md (retrato meio-corpo, parede lisa, espaço em cima) até 07/12 12h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Depois da 3ª rodada, sem nova revisão: slide 12 com o celular abaixo do texto, 'slide'→'frase' nos itens 05 e 06, PDF igual ao carrossel. PDF do material VERDADES refeito com as mesmas 10 verdades (engine/materiais/gerar.py).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.brightlocal.com/research/local-consumer-review-survey/ · insights da conta (data/aprendizados.md, 05/12)",
@@ -3635,6 +3668,11 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "07/12 18h passou sem aprovação. Entra em 12/12 18h (o R11 desse horário não foi gravado e vai para a fila). O texto não fala de dia (\"hoje\" é genérico; \"em dezembro\" segue valendo)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 12/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
     "versao": 1,
@@ -3673,11 +3711,12 @@
     },
     "foto_pendente": true,
     "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
-    "data_anterior": "2026-12-07 18:00"
+    "data_anterior": "2026-12-07 18:00",
+    "status_anterior": "rascunho"
   },
   {
     "id": "2026-12-08-muse-R3",
-    "data": "2026-12-08",
+    "data": null,
     "horario": "12:00",
     "formato": "reel",
     "titulo": "Branding em uma frase (frase-mãe)",
@@ -3708,14 +3747,20 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "08/12 12h passou sem gravação; o horário foi do Teste 03 (reserva dele, publicado). Vai para a fila sem data."
       }
     ],
     "molde": "controle",
-    "historia": "sem história: pedir ao Otávio o nome que vem primeiro na cabeça na cidade dele para algum serviço, e por quê"
+    "historia": "sem história: pedir ao Otávio o nome que vem primeiro na cabeça na cidade dele para algum serviço, e por quê",
+    "data_anterior": "2026-12-08 12:00"
   },
   {
     "id": "2026-12-08-muse-R4",
-    "data": "2026-12-08",
+    "data": null,
     "horario": "18:00",
     "formato": "reel",
     "titulo": "Eu postava às 10h. Meu público entra às 18h.",
@@ -3746,14 +3791,20 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "08/12 18h passou sem gravação; o horário foi do Teste 01 (reserva dele, publicado). Vai para a fila sem data (segue precisando do print real dos Insights)."
       }
     ],
     "molde": "controle",
-    "historia": "real só com o print dos horários mais ativos dos Insights dele (a API do conector não entrega online_followers em total). Sem o print, não grava a frase \"tá aqui no meu painel\""
+    "historia": "real só com o print dos horários mais ativos dos Insights dele (a API do conector não entrega online_followers em total). Sem o print, não grava a frase \"tá aqui no meu painel\"",
+    "data_anterior": "2026-12-08 18:00"
   },
   {
     "id": "2026-12-09-muse-R5",
-    "data": "2026-12-09",
+    "data": null,
     "horario": "12:00",
     "formato": "reel",
     "titulo": "A Caixa gastou R$ 3,5 milhões e manteve o X",
@@ -3784,10 +3835,16 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = M11, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "o horário de 09/12 12h está com o Teste 06, aprovado pelo Otávio em 08/12 (programado no servidor; peça aprovada não muda sem ele). Não gravado: vai para a fila sem data."
       }
     ],
     "molde": "M11",
-    "historia": "caso público (Caixa, R$ 3,5 milhões, manteve o X), sem história do Otávio; números a conferir na fonte antes de gravar"
+    "historia": "caso público (Caixa, R$ 3,5 milhões, manteve o X), sem história do Otávio; números a conferir na fonte antes de gravar",
+    "data_anterior": "2026-12-09 12:00"
   },
   {
     "id": "2026-12-09-muse-C2",
@@ -3798,7 +3855,7 @@
     "plano": "muse-dezembro",
     "codigo": "C2",
     "cta_palavra": "PREÇO",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "meio",
     "obs": "Feito pela criação em 07/12, entregue como melhor versão depois de 3 rodadas: arte 8,13 com uso de imagem 5 (capa com etiqueta desenhada, sem foto nem print real: a sessão não alcança a web e fotos/otavio/ está vazio) e copy 8,40 (clareza e impacto 7,5). Pedido ao Otávio: foto de uma etiqueta de preço de verdade na mão dele, ou print real de uma conversa com 'vi mais barato na internet' (dados borrados), até 08/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Ajustes depois da 3ª rodada estão em notas.json. Motor: D2 ganhou footSize (tamanho da fonte do rodapé).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://sebrae.com.br/content/dam/portal-sebrae/na/midias/documentos/pdfs/ebook_precificacao-mei-contrata-brasil.pdf · https://sebraepr.com.br/comunidade/artigo/como-calcular-preco-de-servico-e-fazer-um-orcamento-profissional",
@@ -3812,6 +3869,11 @@
         "em": "2026-12-07T08:05-03:00",
         "por": "criacao",
         "o_que": "roteiro → rascunho v1 (9 slides, palavra PREÇO, material 02-PRECO já existente); 3 rodadas de revisão independente; foto da capa pedida ao Otávio"
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
     "versao": 1,
@@ -3851,11 +3913,12 @@
     "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
     "metricool": null,
     "instagram_media_id": null,
-    "permalink": null
+    "permalink": null,
+    "status_anterior": "rascunho"
   },
   {
     "id": "2026-12-10-muse-R6",
-    "data": "2026-12-10",
+    "data": null,
     "horario": "12:00",
     "formato": "reel",
     "titulo": "Designer não é rico? Reação: marketing é só postar?",
@@ -3897,14 +3960,20 @@
         "em": "2026-12-08T04:50-03:00",
         "por": "guardiao",
         "o_que": "legenda_muse ainda oferecia o diagnóstico gratuito que o plano tirou (docs/PLANO-DEZEMBRO.md, ajustes de 05/12); a análise de 07/12 trocou só o CTA do roteiro. Antes: \"Comente DOR que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comente DOR que eu te mando os 3 sinais de que você está sendo pago como quem posta.\" (igual ao CTA já trocado). Só essa frase mudou."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "o horário de 10/12 12h está com o Teste 02, aprovado pelo Otávio em 08/12 (programado). Não gravado: vai para a fila sem data."
       }
     ],
     "molde": "controle",
-    "historia": "sem história: pedir ao Otávio a última vez que ouviu \"marketing é só postar\" de um cliente ou sócio"
+    "historia": "sem história: pedir ao Otávio a última vez que ouviu \"marketing é só postar\" de um cliente ou sócio",
+    "data_anterior": "2026-12-10 12:00"
   },
   {
     "id": "2026-12-10-muse-R7",
-    "data": "2026-12-10",
+    "data": null,
     "horario": "18:00",
     "formato": "reel",
     "titulo": "3 perguntas para saber se sua marca tem posicionamento",
@@ -3936,10 +4005,16 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "o horário de 10/12 18h está com o Teste 07, aprovado pelo Otávio em 08/12 (programado). Não gravado: vai para a fila sem data."
       }
     ],
     "molde": "controle",
-    "historia": "sem história: pedir ao Otávio um cliente (sem nome) que travou numa das 3 perguntas"
+    "historia": "sem história: pedir ao Otávio um cliente (sem nome) que travou numa das 3 perguntas",
+    "data_anterior": "2026-12-10 18:00"
   },
   {
     "id": "2026-12-11-muse-R8",
@@ -3989,7 +4064,7 @@
     "plano": "muse-dezembro",
     "codigo": "C3",
     "cta_palavra": "PREÇO",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "meio",
     "obs": "Feito pela criação em 08/12 e entregue como melhor versão depois de 3 rodadas de revisores independentes (detalhe em notas.json). O 'R$ 300 → R$ 18,5 mil' do plano não tinha fonte nem caso real: virou o mesmo orçamento antes e depois, com o dado aberto da Cronoshare. Arte 6,9 com uso de imagem 5 (capa com orçamentos desenhados, sem foto ou print real; a sessão não baixa imagem da web e fotos/otavio/ está vazio). Pedido ao Otávio: foto dele com um orçamento impresso na mão, ou print real de um orçamento dele (dados borrados), até 10/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.cronoshare.com.br/quanto-custa/criar-logotipo · https://www.cronoshare.com.br/quanto-custa/projeto-identidade-visual",
@@ -4003,6 +4078,11 @@
         "em": "2026-12-08T07:40-03:00",
         "por": "criacao",
         "o_que": "roteiro → rascunho v1 (7 slides, PREÇO, material 02-PRECO). Número do plano sem fonte trocado pelo dado da Cronoshare; 3 rodadas de revisão independente; foto da capa pedida ao Otávio até 10/12 18h"
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 11/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
     ],
     "versao": 1,
@@ -4042,7 +4122,8 @@
     "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
     "metricool": null,
     "instagram_media_id": null,
-    "permalink": null
+    "permalink": null,
+    "status_anterior": "rascunho"
   },
   {
     "id": "2026-12-12-muse-R9",
@@ -4275,7 +4356,16 @@
       "tipo": "seguidor"
     },
     "legenda_muse": "Reels descobre, carrossel filtra. Quem chega ao fim de um carrossel de 10 slides é mais interessado — e é com ele que eu quero conversar. Comente MARCA que eu te mando meu carrossel-modelo de 7 slides. #branding #conteudo #marketing",
-    "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel da Camila Vidal (regra de originalidade)."
+    "obs": "Roteiro da Muse, ainda sem revisão. Precisa reescrever antes de gravar: tema de um reel da Camila Vidal (regra de originalidade).",
+    "molde": "controle",
+    "historia": "real: números da própria conta (30 dias até 08/12: reel 57 de alcance mediano × carrossel/estático 15,5; ver data/aprendizados.md)",
+    "revisoes": [
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "molde e historia preenchidos (sem reescrever o roteiro). A nota de originalidade (tema de reel da Camila Vidal) continua valendo: reescrever antes de gravar."
+      }
+    ]
   },
   {
     "id": "2026-12-15-muse-R15",
@@ -4288,7 +4378,16 @@
     "cta_palavra": "mesma palavra do original",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "molde": "controle",
+    "historia": "real: o caso das 13 cirurgias do Teste 03 (vencedor provisório da semana 1: alcance 64 em 9,6 h e 41,4% assistido); confirmar o vencedor em 11/12 com 24 h de Teste 06, 02 e 07",
+    "revisoes": [
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "molde e historia preenchidos. \"Variação do vencedor da semana 1\": hoje o vencedor provisório é o Teste 03 (venda parada no WhatsApp, FOLLOW-UP). Outro ângulo do mesmo tema, mesma palavra, até 30 s (E14)."
+      }
+    ]
   },
   {
     "id": "2026-12-16-muse-R16",
@@ -5245,7 +5344,7 @@
   },
   {
     "id": "2026-12-07-story-09h-logo-tapado",
-    "data": "2026-12-08",
+    "data": null,
     "horario": "09:00",
     "formato": "story",
     "slides": 3,
@@ -5288,12 +5387,17 @@
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
-    "data_anterior": "2026-12-07 09:00",
+    "data_anterior": "2026-12-08 09:00",
     "revisoes": [
       {
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "07/12 09h passou sem o Otávio postar pelo app. Vai para 08/12 09h (E11, enquete). Cabeçalho do ROTEIRO.txt atualizado."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "08/12 09h: postagem pelo app não confirmada (o conector não lista stories postados pelo app). Vai para a fila sem data; só volta com o Otávio topando postar pelo app (E11)."
       }
     ]
   },
@@ -5305,7 +5409,7 @@
     "slides": 3,
     "versao": 1,
     "andar": "meio",
-    "status": "rascunho",
+    "status": "agendado",
     "chama": "2026-12-07-muse-C1",
     "titulo": "Story 20h: avaliação velha não conta (chama o C1)",
     "tema": "A verdade 9 do C1 com o dado da BrightLocal 2026 (EUA), a ação da semana (pedir avaliação aos últimos 5 clientes satisfeitos, com o link pronto) e o CTA VERDADES no post das 18h",
@@ -5347,8 +5451,14 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Anda junto com o C1 (campo chama): 12/12 20h, 2 h depois do C1. \"Manda hoje\" vale em qualquer dia."
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 12/12 20h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
-    ]
+    ],
+    "status_anterior": "rascunho"
   },
   {
     "id": "2026-12-09-story-20h-preco",
@@ -5358,7 +5468,7 @@
     "slides": 3,
     "versao": 1,
     "andar": "meio",
-    "status": "rascunho",
+    "status": "agendado",
     "chama": "2026-12-09-muse-C2",
     "titulo": "Story 20h: última mensagem de preço (chama o C2)",
     "tema": "Teste rápido: a última mensagem de preço só tinha o número? Comparação ✕ 'Fica R$ X.' × ✓ com o que está incluso (exemplo de serviço); chama o C2 das 18h com a miniatura da capa",
@@ -5398,7 +5508,13 @@
         "em": "2026-12-07T08:05-03:00",
         "por": "criacao",
         "o_que": "criado (3 telas), 3 rodadas de revisão independente"
+      },
+      {
+        "em": "2026-12-08T23:27-03:00",
+        "por": "análise",
+        "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 20h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       }
-    ]
+    ],
+    "status_anterior": "rascunho"
   }
 ]
