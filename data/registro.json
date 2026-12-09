@@ -4364,8 +4364,15 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise (contingência do roteirista)",
         "o_que": "molde e historia preenchidos (sem reescrever o roteiro). A nota de originalidade (tema de reel da Camila Vidal) continua valendo: reescrever antes de gravar."
+      },
+      {
+        "em": "2026-12-09T04:50-03:00",
+        "por": "guardiao",
+        "o_que": "fonte vazia preenchida",
+        "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2.3); a análise preencheu molde e historia em 08/12 mas não a fonte"
       }
-    ]
+    ],
+    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md); reescrever por originalidade (tema de reel da Camila Vidal) com os números da própria conta"
   },
   {
     "id": "2026-12-15-muse-R15",
@@ -4386,8 +4393,15 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise (contingência do roteirista)",
         "o_que": "molde e historia preenchidos. \"Variação do vencedor da semana 1\": hoje o vencedor provisório é o Teste 03 (venda parada no WhatsApp, FOLLOW-UP). Outro ângulo do mesmo tema, mesma palavra, até 30 s (E14)."
+      },
+      {
+        "em": "2026-12-09T04:50-03:00",
+        "por": "guardiao",
+        "o_que": "fonte vazia preenchida",
+        "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2.3); a análise preencheu molde e historia em 08/12 mas não a fonte"
       }
-    ]
+    ],
+    "fonte": "da casa: variação do Teste 03 (2026-12-01-teste-03-venda-parada-no-whatsapp, https://www.instagram.com/reel/DgseXCtqZbk/), decisão 5 de data/decisoes.md (08/12)"
   },
   {
     "id": "2026-12-16-muse-R16",
