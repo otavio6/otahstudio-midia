@@ -791,6 +791,15 @@
         "dias_sem_reel_proximos_7": 5,
         "seguidores_lista": "403"
       }
+    },
+    {
+      "id": "criacao-2026-12-09T06:48",
+      "tarefa": "criacao",
+      "inicio": "2026-12-09T06:48:05-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
