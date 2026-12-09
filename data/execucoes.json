@@ -796,10 +796,26 @@
       "id": "criacao-2026-12-09T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-09T06:48:05-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-09T07:16:46-03:00",
+      "resumo": "C4 'Posta toda semana e só a mesma turma curte?' (14/12 18h, 7 slides, MARCA, andar fundo; capa com slides reais do Otávio e a fala do Mosseri de nov/2026 como gatilho) aprovado pelos revisores (potência 7,5, copy 8,5, arte 8,56) e story de 11/12 9h (meio, auctoritas) entregue como melhor versão (copy 8,5, arte 7,94, potência 6,7); mensagem abriu com o pedido de gravação de R10 e R1 (E12); painel_* ok: 0 decisões novas, 0 comentários, 0 leads, 0 ideias, 0 palavras comentadas; radar externo só para o gatilho do C4 (o mix do dia vem do plano); parcial porque o story ficou abaixo da régua e não há foto do Otávio no banco; esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 8,
+        "rodadas_potencia": 3,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "pecas": 2,
+        "carrosseis": 1,
+        "stories_novos": 1,
+        "reels": 0,
+        "rascunhos": 2,
+        "aprovadas_revisores": 1,
+        "melhor_versao": 1,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "decisoes_novas": 0,
+        "palavras_comentadas": 0
+      }
     }
   ]
 }
