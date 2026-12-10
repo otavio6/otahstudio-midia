@@ -816,6 +816,15 @@
         "decisoes_novas": 0,
         "palavras_comentadas": 0
       }
+    },
+    {
+      "id": "analise-2026-12-09T23:18",
+      "tarefa": "analise",
+      "inicio": "2026-12-09T23:18:03-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
