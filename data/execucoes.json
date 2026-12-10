@@ -845,10 +845,26 @@
       "id": "criacao-2026-12-10T06:48",
       "tarefa": "criacao",
       "inicio": "2026-12-10T06:48:02-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-10T07:00:28-03:00",
+      "resumo": "Story de 13/12 10h 'Sua mensagem de Natal vai pra lista inteira?' (meio; lista de transmissão × Natura voltou pra carta, fonte Marcas pelo Mundo 05/12) entregue como melhor versão depois de 3 rodadas de revisores independentes (potência 8,17, copy 8,5 passou, arte 8,17 abaixo de 8,5); sem feed hoje (decisoes.md: C5 é da criação de 11/12); mensagem abriu com o pedido de gravação de R10 e R1 (E12) e repetiu o E15; story de 11/12 09h e C4 seguem esperando aprovação; painel_* ok: 0 decisões novas, 0 comentários, 0 leads, 0 ideias, 0 palavras nos 4 posts do plano; 6 aprovadas intocadas; parcial porque a arte ficou abaixo da régua; esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 4,
+        "aprovadas_potencia": 2,
+        "rodadas_copy": 3,
+        "rodadas_arte": 3,
+        "pecas": 1,
+        "carrosseis": 0,
+        "stories_novos": 1,
+        "reels": 0,
+        "rascunhos": 1,
+        "aprovadas_revisores": 0,
+        "melhor_versao": 1,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "decisoes_novas": 0,
+        "palavras_comentadas": 0
+      }
     }
   ]
 }
