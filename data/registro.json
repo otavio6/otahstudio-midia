@@ -2422,7 +2422,7 @@
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 4; programado no servidor para 09/12 12h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       },
       {
-        "em": "2026-12-09T23:30-03:00",
+        "em": "2026-12-09T23:20-03:00",
         "por": "análise",
         "o_que": "agendado → publicado (12:01 de 09/12, painel_decisoes e list_recent_media)"
       }
@@ -3882,7 +3882,7 @@
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       },
       {
-        "em": "2026-12-09T23:30-03:00",
+        "em": "2026-12-09T23:20-03:00",
         "por": "análise",
         "o_que": "agendado → publicado (18:01 de 09/12, painel_decisoes e list_recent_media)"
       }
@@ -4446,7 +4446,7 @@
     "status": "roteiro",
     "andar": "topo",
     "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
-    "molde": "controle",
+    "molde": "M13",
     "historia": "real: o caso das 13 cirurgias do Teste 03 (vencedor provisório da semana 1: alcance 64 em 9,6 h e 41,4% assistido); confirmar o vencedor em 11/12 com 24 h de Teste 06, 02 e 07",
     "revisoes": [
       {
@@ -4459,9 +4459,14 @@
         "por": "guardiao",
         "o_que": "fonte vazia preenchida",
         "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2.3); a análise preencheu molde e historia em 08/12 mas não a fonte"
+      },
+      {
+        "em": "2026-12-09T23:25-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "molde controle → M13 (número próprio em contraste até 7 s: '13 cirurgias num mês'), 1 dos 2 moldes em teste da semana de 14/12. Base: R1 do olheiro de 09/12. Dado: os 2 reels do tema 'pedido de preço parado no WhatsApp' têm o menor pulo da conta (Teste 03 55,6%, orçamento 55,2%; mediana 65,3%) e o Teste 03 é o maior alcance da semana (80). Sem roteiro novo escrito e sem nota."
       }
     ],
-    "fonte": "da casa: variação do Teste 03 (2026-12-01-teste-03-venda-parada-no-whatsapp, https://www.instagram.com/reel/DgseXCtqZbk/), decisão 5 de data/decisoes.md (08/12)"
+    "fonte": "da casa: variação do Teste 03 (2026-12-01-teste-03-venda-parada-no-whatsapp, https://www.instagram.com/reel/DgseXCtqZbk/), decisão 5 de data/decisoes.md (08/12) · base sugerida: R1 do olheiro de 09/12 ('Quanto vale uma mensagem esquecida no WhatsApp?', estrutura de @falajoaobranco https://www.instagram.com/reel/Dgr8IS5x-ds/)"
   },
   {
     "id": "2026-12-16-muse-R16",
@@ -4474,7 +4479,16 @@
     "cta_palavra": "CASO",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "molde": "M12",
+    "historia": "sem história: pedir ao Otávio a marca local (da cidade dele) que ele quer julgar e o que ele viu de dentro dela",
+    "revisoes": [
+      {
+        "em": "2026-12-09T23:25-03:00",
+        "por": "análise (contingência do roteirista)",
+        "o_que": "molde e história preenchidos: M12 (um caso só, nomeado na 1ª frase e contado até o desfecho), 2º molde em teste da semana de 14/12; história a pedir ao Otávio. Sem roteiro novo escrito e sem nota."
+      }
+    ]
   },
   {
     "id": "2026-12-16-muse-C5",
@@ -5589,7 +5603,7 @@
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 20h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
       },
       {
-        "em": "2026-12-09T23:30-03:00",
+        "em": "2026-12-09T23:20-03:00",
         "por": "análise",
         "o_que": "segurado pelo servidor às 20h (o registro ainda não dizia C2 publicado), como previsto na decisão 4 de 08/12; segue 'agendado'. Com o C2 marcado publicado agora, o servidor pode soltar o story perto da meia-noite."
       }
