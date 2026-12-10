@@ -8,6 +8,24 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 
 ---
 
+## Topo de funil que prende: conversa, loop aberto e cultura pop (regra do Otávio, 10/12/2026)
+
+> "Pensa que o insta é uma conversa do consumidor com a plataforma. Quando eu passo, eu não posso interromper essa conversa, eu preciso ou participar ou criar uma nova." · "Como um filme bom."
+
+**Por que agora.** Nos 30 dias até 09/12: 0 salvamentos e 0 compartilhamentos em 19 peças, pulo mediano de 65% e de 18% a 39% assistido (`data/aprendizados.md`). A pessoa sai antes da história andar. Esta seção vale para reel, carrossel e story, e para quem escreve e quem revisa.
+
+1. **Entrar na conversa, não interromper.** A primeira frase e a primeira imagem pegam algo que a pessoa já está vendo ou vivendo hoje. Ou **participa** de uma conversa que já existe (a série, o app, a campanha, a notícia, a trend, o meme, a data do calendário: retrospectiva do Spotify, amigo secreto, 13º, férias, Natal da Natura, o rebranding da semana), ou **cria uma nova** com uma cena que ela mesma já viveu ("pediu a chave do Pix às 19h, você mandou às 21h"). Nunca abre com "hoje eu vou falar de", com o tema ou com o serviço.
+2. **Topo não precisa falar do serviço.** Topo gera demanda e ensina: o assunto pode ser comportamento, consumo, uma marca famosa, uma história. A ponte para marca e venda aparece no meio ou no fim, como a lição da história. Formatos que o topo pede: lista numerada contada como história ("3 coisas que…", "10 coisas que…", cada item uma mini-cena), caso de marca do momento, "eu testei", antes e depois. O formato vencedor sai dos números da análise, não do gosto.
+3. **Narrativa em loop aberto, como um filme.** Cada frase (reel) ou cada slide (carrossel) responde só metade e abre a pergunta seguinte, maior.
+   - O gancho abre a pergunta principal, e ela só fecha no fim.
+   - A cada 2 ou 3 frases, ou a cada slide, abre um loop novo: "só que…", "até que…", "e foi aí que…", um número que ainda não foi explicado, alguém com algo em jogo, um detalhe estranho.
+   - A resposta de um loop cria um problema maior; ninguém resolve tudo no meio.
+   - O fim paga a pergunta principal e deixa uma ponta para o próximo post (série, "amanhã eu conto…"), quando houver.
+   - Carrossel: a última linha de cada slide faz querer arrastar. Slide que fecha o assunto antes do último está no lugar errado.
+4. **Emoção concreta.** Sempre alguém com algo em jogo: dinheiro, saúde, relação, reputação (os três desejos acima). Mostra a sensação por um gesto, um objeto, uma frase dita, sem nomear a emoção.
+5. **Imagem que a pessoa reconhece da vida dela.** Além de ter a ver com o assunto, a foto conversa com o que as pessoas consomem e postam: o app aberto, a série, a campanha que está na TV, a notícia do dia, o produto da rotina. Ordem: imagem oficial ou print real com crédito; foto real do Freepik; nunca ilustração genérica no lugar de uma coisa reconhecível.
+6. **Teste antes de mandar para revisão.** Leia em voz alta e marque todo ponto em que a pessoa poderia parar satisfeita antes do fim. Em cada ponto marcado falta um loop: reescreva.
+
 ## Para onde a narrativa deságua (regra do Otávio, 04/12)
 
 Todo roteiro termina num dos três desejos que movem compra (Russell Brunson: saúde, riqueza, relacionamentos). Antes de escrever, o roteirista declara o campo `desejo` no registro e o fecho do roteiro tem que entregar esse desejo de forma concreta.

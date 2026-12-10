@@ -6,6 +6,8 @@ Vale para tudo o que a esteira escreve: gancho, texto da arte, legenda, roteiro 
 
 Toda copy é escrita com a skill `copythinkers`, no módulo que a ocasião pede (o mapa está no A4 do `docs/ESTEIRA.md`). Este guia continua valendo por cima dela: público, voz, maldade comercial e a lista da seção 7. Do que a skill entrega, só a peça entra no post; a explicação e a assinatura dela ficam de fora.
 
+**Topo, narrativa e cultura pop (10/12/2026):** toda peça segue a seção "Topo de funil que prende" do `docs/ROTEIRO.md`: entra numa conversa que já existe ou cria uma com uma cena vivida, conta em loop aberto (cada frase abre a próxima) e usa imagem que a pessoa reconhece da vida dela.
+
 ## 1. Começa no público, não no tema
 
 Antes de escrever uma linha, responda por escrito:

@@ -172,6 +172,11 @@ Dá nota de 0 a 10 em cada critério:
   - uma chamada principal, e a palavra-chave entrega o que a peça ensina (confira `data/palavras-chave.json`);
   - dono: a frase principal não cabe na boca de qualquer concorrente;
   - refação: quando a peça é uma versão nova, compare com a anterior (git) e confira se a frase mais forte do original não se perdeu.
+- **critérios de topo e retenção (desde 10/12/2026, `docs/ROTEIRO.md`, seção "Topo de funil que prende"):**
+  - conversa: a abertura entra numa conversa que a pessoa já está tendo (cultura pop, app, campanha, notícia, trend, data) ou numa cena que ela viveu; abrir pelo tema ou pelo serviço deixa "gancho" abaixo de 8;
+  - loop aberto: o revisor marca cada ponto em que dá para parar satisfeito antes do fim; qualquer ponto marcado antes do último terço deixa "retenção" abaixo de 8;
+  - emoção: alguém com algo em jogo, mostrado por gesto, objeto ou fala;
+  - imagem: a foto é reconhecível da vida da pessoa e tem a ver com o assunto; ilustração genérica no lugar de algo reconhecível deixa "impacto" abaixo de 8.
 
 **Como a revisão trata a copy da CopyThinkers.** O revisor continua sendo outro subagente, sem o histórico da produção. Ele recebe só a peça final, o pedido, as referências e estes critérios; nunca a seção "Por trás da copy" nem a justificativa do copywriter (a explicação da skill é raciocínio de quem fez e não entra na nota). A régua não muda: média ≥ 8,5 e nenhum critério abaixo de 8. A seção 7 do `docs/COPY.md` continua reprovando sozinha, mesmo que a técnica venha da skill. Se revisor e skill discordarem, vale o `docs/COPY.md` e a voz do Otávio; o revisor cita o trecho e a regra.
 
