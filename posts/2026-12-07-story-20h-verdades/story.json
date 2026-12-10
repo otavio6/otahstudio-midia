@@ -1,56 +1,66 @@
 {
- "id": "2026-12-07-story-20h-verdades",
- "telas": [
-  {
-   "theme": "light",
-   "top": 420,
-   "size": 70,
-   "label": "Verdade 09 de 10",
-   "title": "Suas 5 estrelas\nsão *de quando*?\n||Numa pesquisa nos EUA,\n74% procuram avaliação\ndos últimos 3 meses.",
-   "big": "74%",
-   "bigTop": 950,
-   "bigSize": 360,
-   "foot": [
-    "BrightLocal 2026, EUA",
-    "2026 · OH/069"
-   ],
-   "footTop": 1495
-  },
-  {
-   "theme": "dark",
-   "top": 520,
-   "size": 80,
-   "label": "O que eu faria essa semana",
-   "title": "Pede avaliação hoje\npros últimos 5 clientes\nque saíram *satisfeitos*.",
-   "body": "Com o link pronto na mensagem. E daqui pra frente, pede logo depois da entrega.",
-   "foot": [
-    "Marca · Posicionamento",
-    "2026 · OH/069"
-   ],
-   "footTop": 1495
-  },
-  {
-   "theme": "light",
-   "top": 420,
-   "size": 76,
-   "title": "Essa é a verdade 9\ndo post das 18h.",
-   "pics": [
+  "id": "2026-12-07-story-20h-verdades",
+  "telas": [
     {
-     "src": "gfx/pdf_verdades.png",
-     "x": 80,
-     "y": 660,
-     "w": 420,
-     "h": 490
+      "theme": "light",
+      "top": 420,
+      "size": 70,
+      "label": "Verdade 09 de 10",
+      "title": "Suas 5 estrelas\nsão *de quando*?\n||Numa pesquisa nos EUA,\n74% procuram avaliação\ndos últimos 3 meses.",
+      "big": "74%",
+      "bigTop": 950,
+      "bigSize": 360,
+      "foot": [
+        "BrightLocal 2026, EUA",
+        "2026 · OH/069"
+      ],
+      "footTop": 1495
+    },
+    {
+      "theme": "dark",
+      "top": 520,
+      "size": 80,
+      "label": "O que eu faria essa semana",
+      "title": "Pede avaliação hoje\npros últimos 5 clientes\nque saíram *satisfeitos*.",
+      "body": "Com o link pronto na mensagem. E daqui pra frente, pede logo depois da entrega.",
+      "foot": [
+        "Marca · Posicionamento",
+        "2026 · OH/069"
+      ],
+      "footTop": 1495,
+      "pics": [
+        {
+          "src": "fotos/celular.jpg",
+          "x": 80,
+          "y": 1010,
+          "w": 920,
+          "h": 420,
+          "r": 28
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "top": 420,
+      "size": 76,
+      "title": "Essa é a verdade 9\ndo post das 18h.",
+      "pics": [
+        {
+          "src": "gfx/pdf_verdades.png",
+          "x": 80,
+          "y": 660,
+          "w": 420,
+          "h": 490
+        }
+      ],
+      "cta": "Comenta *VERDADES* lá\nque eu te mando o PDF com as 10.",
+      "ctaTop": 1230,
+      "ctaSize": 54,
+      "foot": [
+        "Marca · Posicionamento",
+        "2026 · OH/069"
+      ],
+      "footTop": 1495
     }
-   ],
-   "cta": "Comenta *VERDADES* lá\nque eu te mando o PDF com as 10.",
-   "ctaTop": 1230,
-   "ctaSize": 54,
-   "foot": [
-    "Marca · Posicionamento",
-    "2026 · OH/069"
-   ],
-   "footTop": 1495
-  }
- ]
+  ]
 }

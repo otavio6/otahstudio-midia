@@ -15,11 +15,12 @@
       "tsize": 72,
       "maxw": 920,
       "top": 190,
-      "imgSrc": "gfx/orcamentos.png",
-      "imgX": 52,
-      "imgY": 565,
-      "imgW": 980,
-      "imgH": 620
+      "imgSrc": "gfx/capa_foto.png",
+      "imgX": 80,
+      "imgY": 600,
+      "imgW": 920,
+      "imgH": 560,
+      "imgR": 28
     },
     {
       "m": "E",

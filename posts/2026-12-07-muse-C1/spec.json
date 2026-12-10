@@ -9,14 +9,20 @@
     {
       "m": "I0",
       "theme": "dark",
-      "num": "10",
+      "num": "",
       "label": "Marca · Verdades duras",
       "title": "10 verdades duras sobre marca ||pra quem já pagou designer e ainda briga por preço.",
       "tsize": 92,
       "maxw": 880,
       "listTop": 740,
       "numSize": 560,
-      "numTop": 660
+      "numTop": 660,
+      "imgSrc": "fotos/capa_balcao.jpg",
+      "imgX": 80,
+      "imgY": 720,
+      "imgW": 920,
+      "imgH": 430,
+      "imgR": 24
     },
     {
       "m": "I",
