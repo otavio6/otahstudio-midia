@@ -4,6 +4,8 @@ Pedido do Otávio em 28/11/2026. A régua é a escada de 5 degraus que ele troux
 
 Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), para quem edita (skill `edicao-video-otaviohenriqve`, `docs/EDICAO.md`) e para os revisores.
 
+**Escrita com a skill CopyThinkers (10/12/2026):** roteiro de reel é escrito com a skill `copythinkers`, módulo [Viral], seguindo o A4 do `docs/ESTEIRA.md` (o que entra na peça, o que fica fora e quem manda em conflito). Este documento e o `docs/COPY.md` continuam valendo por cima dela: conversa, sem aula, no jeito do Otávio falar.
+
 ---
 
 ## Para onde a narrativa deságua (regra do Otávio, 04/12)

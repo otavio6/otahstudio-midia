@@ -865,6 +865,20 @@
         "decisoes_novas": 0,
         "palavras_comentadas": 0
       }
+    },
+    {
+      "id": "manual-2026-12-10T15:30",
+      "tarefa": "manual",
+      "inicio": "2026-12-10T14:45:00-03:00",
+      "status": "ok",
+      "fim": "2026-12-10T15:35:00-03:00",
+      "resumo": "Copys de 14 peças pendentes refeitas com a skill CopyThinkers (pedido do Otávio no chat); 6 já aprovadas voltaram para rascunho e precisam de novo Aprovar; Teste 07 (hoje 18h) mantido como aprovado; pipeline (ESTEIRA A4/A5, COPY.md, ROTEIRO.md e tarefas Criação e Roteirista) passa a escrever com a skill; regra de foto real do Freepik/web.",
+      "etapas": {
+        "pecas_refeitas": 14,
+        "reaprovar": 6,
+        "revisoes_independentes": 2,
+        "passaram": 5
+      }
     }
   ]
 }

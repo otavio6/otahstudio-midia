@@ -45,29 +45,15 @@
         {
           "i": "01",
           "t": "Pra quem já te segue, a curtida conta um pouco mais.",
-          "s": "Se só a mesma turma curte, você está falando com quem já te conhece. Pergunta: **quem é o cliente exato que você quer atrair?**"
+          "s": "Se só a mesma turma curte, você tá falando com quem já te conhece. Pergunta: **quem é o cliente exato que você quer atrair?**"
         },
         {
           "i": "02",
           "t": "E o envio pesa um pouco mais pra chegar em quem ainda não te segue.",
-          "s": "Pro sócio ou pra equipe, a pessoa manda o que consegue explicar em uma frase. Pergunta: **o que você vende, em uma frase?**"
+          "s": "Eu aposto que a pessoa só manda pro sócio o que consegue explicar em uma frase. Pergunta: **o que você vende, em uma frase?**"
         }
       ],
       "noGrid": true
-    },
-    {
-      "m": "B",
-      "theme": "light",
-      "top": 200,
-      "eyebrow": "Na mesma conversa, ele contou que o carrossel que a pessoa passou direto pode voltar no feed dela já aberto no 2º slide.",
-      "imgSrc": "gfx/segundo.png",
-      "imgX": 50,
-      "imgY": 400,
-      "imgW": 980,
-      "imgH": 600,
-      "titleTop": 1040,
-      "tsize": 72,
-      "title": "*(03)* O 2º slide ||pode virar capa."
     },
     {
       "m": "V",
@@ -78,11 +64,11 @@
       "listTop": 470,
       "rows": [
         [
-          "(04) Salvou",
+          "(03) Salvou",
           "Vou precisar disso. Põe um slide que ela usa sem você."
         ],
         [
-          "(05) Comentou",
+          "(04) Comentou",
           "Me reconheci. Escreve a cena: cliente, hora, frase."
         ]
       ],
@@ -123,7 +109,7 @@
       "theme": "dark",
       "top": 230,
       "title": "Você viu 2 das 5 perguntas ||de marca no slide 3.",
-      "cta": "Comente “MARCA”",
+      "cta": "Comenta “MARCA”",
       "icon": "arrow",
       "ctaTop": 590,
       "imgSrc": "gfx/pdf.png",

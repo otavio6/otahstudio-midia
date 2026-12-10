@@ -26,7 +26,7 @@
    "theme": "light",
    "top": 430,
    "size": 76,
-   "label": "Enquanto isso",
+   "label": "Enquanto isso, na Natura",
    "title": "Na Natura, o presente\nvai com *carta*.",
    "body": "Nas lojas tem papel pra escrever\npra quem vai ganhar. Até o CEO\nescreveu pras consultoras.",
    "pics": [
@@ -50,8 +50,8 @@
    "theme": "dark",
    "top": 1060,
    "size": 74,
-   "label": "No seu negócio",
-   "title": "Cita uma coisa\n*que só vocês dois lembram.*",
+   "label": "Faz assim",
+   "title": "Três linhas, pra uma\npessoa só, com uma coisa\n*que só vocês dois lembram.*",
    "pics": [
     {
      "src": "gfx/pessoal.png",

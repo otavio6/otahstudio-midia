@@ -25,7 +25,7 @@
       "idx": "01",
       "of": 10,
       "title": "Marca sem posicionamento acaba brigando por *preço*.",
-      "body": "Se ninguém sabe por que escolher você, sobra comparar o valor."
+      "body": "Se ninguém sabe por que escolher você, ele manda o seu orçamento e o do concorrente pro sócio e pergunta qual é mais barato."
     },
     {
       "m": "I",
@@ -33,8 +33,8 @@
       "grid": false,
       "idx": "02",
       "of": 10,
-      "title": "Ninguém lembra de quem é só mais um.",
-      "body": "Tapa o logo do seu último post. O cliente ainda saberia que é seu?"
+      "title": "Tapa o logo do seu último post. O cliente ainda saberia que é *seu*?",
+      "body": "Se não saberia, o seu post parece o de todo mundo, e ele lembra de quem aparece primeiro."
     },
     {
       "m": "I",
@@ -53,7 +53,7 @@
       "idx": "04",
       "of": 10,
       "title": "Se a marca não ajuda a vender, ela vira *enfeite*.",
-      "body": "Toda peça precisa responder uma pergunta: isso ajuda a vender?"
+      "body": "Antes de postar, pergunta: isso ajuda a vender? Post de “bom dia” com foto de café não responde."
     },
     {
       "m": "I",
@@ -80,8 +80,8 @@
       "grid": false,
       "idx": "07",
       "of": 10,
-      "title": "Se você some do feed, o cliente *esquece*.",
-      "body": "Na minha conta, em 13 dias, os dias com reel novo alcançaram 3 vezes mais gente que os dias sem."
+      "title": "Se você some do feed, menos gente te *vê*.",
+      "body": "Na minha conta, em 13 dias, os dias com reel novo alcançaram 3 vezes mais gente que os dias sem. E quem não te vê não lembra de você na hora de comprar."
     },
     {
       "m": "I",
@@ -98,8 +98,8 @@
       "grid": false,
       "idx": "09",
       "of": 10,
-      "title": "Avaliação velha quase não *conta* mais.",
-      "body": "Numa pesquisa da BrightLocal de 2026 nos EUA, 74% das pessoas disseram que só levam em conta avaliações dos últimos três meses. Pede avaliação pros clientes deste mês."
+      "title": "O cliente quer ver avaliação *recente*.",
+      "body": "Numa pesquisa da BrightLocal de 2026 nos EUA, 74% das pessoas disseram que procuram avaliações dos últimos três meses. Pede avaliação pros clientes deste mês."
     },
     {
       "m": "I",
@@ -116,17 +116,16 @@
       "visual": "grid16",
       "top": 230,
       "tsize": 70,
-      "title": "Branding é fazer o cliente lembrar de você antes do concorrente, ||e pagar mais por isso.",
+      "title": "Qual dessas você mandaria ||pro seu sócio?",
       "cta": "Comenta “VERDADES”",
       "icon": "arrow",
       "ctaTop": 1095,
-      "note": "e eu te mando o PDF com as 10.",
+      "note": "e eu te mando as 10 num PDF pra encaminhar.",
       "imgSrc": "gfx/pdf_verdades.png",
       "imgX": 80,
       "imgY": 690,
       "imgW": 310,
-      "imgH": 368,
-      "body": "Me segue que em dezembro eu\nsó falo de marca e venda."
+      "imgH": 368
     }
   ]
 }

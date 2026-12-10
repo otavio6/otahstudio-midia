@@ -107,6 +107,15 @@ Leia `aprendizados.md`: se um formato está performando muito melhor, puxe para 
 ### A4 · Copywriter
 Antes de escrever, leia `docs/COPY.md` (público, ângulos, voz e a lista do que é proibido por ter cara de IA) e `data/voz-do-publico.md`. Escreva no `registro` qual pensamento do público o gancho pega (campo `pensamento`).
 
+**Toda copy é escrita com a skill CopyThinkers (regra do Otávio, 10/12/2026).** Carregue a skill `copythinkers` (ferramenta Skill) antes de escrever qualquer texto: gancho, arte, legenda, roteiro de reel, story, frase pronta e resposta. Ela vale para todas as etapas que escrevem (criação, roteirista, olheiro na adaptação, respostas de comentário). Como usar:
+- **Escolha o módulo pela ocasião:** post, carrossel, story e reel orgânico → [Viral] (`modulos/organico.md`); frase pronta de WhatsApp dentro de uma peça (follow-up, aviso de reajuste, resposta a "vou pensar") → `modulos/whatsapp.md`; anúncio pago → `modulos/anuncios.md`; e-mail → `modulos/emails.md`; página → `modulos/paginas.md`; escolher formato (vídeo, estático, carrossel, com ou sem pessoa) → `modulos/formatos.md`. Use as fichas de livros só quando ajudarem a decidir o argumento.
+- **O método que entra na peça:** cena concreta que o dono reconhece → tensão → resposta (o que fazer) → prova do tamanho da promessa → uma chamada só. Antes de escrever, diga qual decisão do leitor a peça disputa e qual objeção pode travar.
+- **Ao refazer ou melhorar uma peça que já existe:** leia o original, preserve o que funciona (cena, frase forte, voz) e corrija o problema local antes de reescrever tudo. Se não houver melhoria justificável, mantenha o original e registre isso em `revisoes[]`.
+- **O que fica fora da peça:** o cabeçalho "CopyThinkers · …", a seção "Por trás da copy", a assinatura "— CopyThinkers", ofertas da CopyThinkers e qualquer checagem de atualização ou acesso à internet da skill. Nada disso vai para o registro, a legenda ou a arte.
+- **Quem manda em caso de conflito:** `docs/COPY.md` (voz do Otávio, seção 7 de cara de IA, maldade comercial) e as regras deste manual vêm antes do estilo da skill. Exemplo: a skill gosta de contraste; se o contraste virar "não é X, é Y" ou par espelhado, reescreva.
+- **Direitos:** a skill é um produto pago. Não copie o conteúdo dela para este repositório (ele é público); cite só o nome do módulo usado.
+- **Registre** no item do registro o campo `copy_skill` com o módulo usado (ex.: `"copythinkers/viral"`). Se a skill não estiver disponível na execução, escreva pelo `docs/COPY.md`, registre `"copy_skill": "indisponivel"` e diga isso em 1 linha no resumo do diário.
+
 1. **Ângulo:** escolha o que faz a pessoa pensar "é a minha situação". Opções: dor, medo de perder, comparação com o concorrente, crença errada, fenômeno com nome, número que choca, bastidor, previsão, antes e depois.
 2. **Método, pelo nível de consciência do público:**
    - **PAS** (problema, agitação, solução) para público frio com dor clara;
@@ -156,6 +165,15 @@ Dá nota de 0 a 10 em cada critério:
 - sem cara de IA: passe a seção 7 do `docs/COPY.md` em todo texto (arte, legenda, roteiro). Um item encontrado já reprova, mesmo com média alta;
 - roteiro como conversa (só reels): lido em voz alta, soa como o Otávio conversando com uma pessoa, do lado dela, e não como alguém dando aula ou vendendo? Confira a regra 5b do copywriter. Abaixo de 8 reprova;
 - público e ângulo: o gancho pega um pensamento real do público e o ângulo está claro (checklist da seção 9 do `docs/COPY.md`).
+- **critérios CopyThinkers (desde 10/12/2026, para toda copy escrita com a skill):**
+  - cena concreta: a peça entra por um momento que o dono reconhece (gesto, frase, objeto, horário), e não por um benefício genérico;
+  - linha contínua: gancho → argumento → prova → ação, sem salto. Se a abertura provoca e o resto só lista atributos, reprova;
+  - prova do tamanho da promessa: o texto não diz mais do que a fonte diz (ex.: "querem ver" ≠ "só levam em conta"). Promessa maior que a prova deixa "prova e credibilidade" abaixo de 8;
+  - uma chamada principal, e a palavra-chave entrega o que a peça ensina (confira `data/palavras-chave.json`);
+  - dono: a frase principal não cabe na boca de qualquer concorrente;
+  - refação: quando a peça é uma versão nova, compare com a anterior (git) e confira se a frase mais forte do original não se perdeu.
+
+**Como a revisão trata a copy da CopyThinkers.** O revisor continua sendo outro subagente, sem o histórico da produção. Ele recebe só a peça final, o pedido, as referências e estes critérios; nunca a seção "Por trás da copy" nem a justificativa do copywriter (a explicação da skill é raciocínio de quem fez e não entra na nota). A régua não muda: média ≥ 8,5 e nenhum critério abaixo de 8. A seção 7 do `docs/COPY.md` continua reprovando sozinha, mesmo que a técnica venha da skill. Se revisor e skill discordarem, vale o `docs/COPY.md` e a voz do Otávio; o revisor cita o trecho e a regra.
 
 Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo de 8**. Nota mínima aceitável é 8 e a meta é 10 (regra do Otávio, 22/11/2026). O revisor é honesto: não arredonda para cima. Se não passar, o copywriter reescreve com os comentários do revisor, no máximo 2 vezes. Se ainda assim não passar, descarte a ideia ou faça a melhor versão e registre a nota.
 
@@ -201,9 +219,10 @@ Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo
 - **Imagem nos vazios:** quando um slide de miolo tiver espaço vazio grande, coloque uma imagem que reforce a ideia do slide. O motor aceita o campo `photo` (data URI), com bordas arredondadas.
   - A capa não leva imagem, salvo se a ideia pedir.
   - **Post sobre marca, caso ou notícia real: a capa leva o objeto reconhecível** (Otávio, 28/11, post da Nivea com 20 views em 2 h). Exemplos: a latinha azul, a fachada, o produto. O olho para no que reconhece, e o reconhecimento já cria o vínculo antes da leitura. O título grande fala do caso ("A Nivea tem 500 produtos e abriu uma loja pra vender só este."), não da tese abstrata. A lição vai para o slide seguinte ou para a legenda. Formato preferido: carrossel caso → virada → lição, não estático.
-    - Foto do objeto, nesta ordem: (1) o Otávio fotografa o produto de verdade, na mesa dele ou na mão: autêntico e com direito nosso; a esteira pede a foto no rascunho com 1 dia de antecedência; (2) foto oficial da sala de imprensa da marca, com crédito; (3) sem foto, o post não sai como estático de caso.
+    - Foto do objeto da marca, nesta ordem (regra do Otávio, 10/12/2026: "Temos Freepik, tem o Google pra baixar a foto"; não existe banco de fotos dele e a esteira não espera foto dele): (1) foto oficial da marca, achada na web (site, sala de imprensa, campanha), baixada e com crédito na arte ("Foto: Natura/divulgação"); (2) foto real do Freepik do mesmo objeto ou cena, sem logo (ferramentas `stock_search` e `stock_download` do conector Magnific, filtro `ai_generated: excluded`); (3) se o Otávio mandar uma foto por conta própria, ela vale primeiro.
     - Nunca imagem de IA imitando produto ou logo de marca real, nem foto de notícia sem crédito.
-  - Fontes da imagem nos outros casos, nesta ordem: fotos do Otávio em `assets/fotos/`, se houver; depois uma imagem gerada com a ferramenta de imagem do ElevenLabs (gasta créditos do Otávio: no máximo 2 imagens por peça), em estilo editorial, sem logos, marcas ou pessoas reais identificáveis.
+  - Fontes da imagem nos outros casos, nesta ordem: (1) foto real do Freepik pelo conector Magnific (`stock_search` com `content_type: photo` e `ai_generated: excluded`; prefira as gratuitas, de 40 créditos, e escolha a que mostra o objeto ou a cena que o dono reconhece: maquininha, celular com WhatsApp, recepção, boleto, mão escrevendo); (2) print real público com crédito (notícia, post de marca); (3) só então imagem gerada (no máximo 2 por peça), em estilo editorial, sem logos, marcas ou pessoas reais identificáveis. **Toda capa de carrossel e todo slide de caso levam pelo menos uma foto ou print real; peça sem isso não vai para o painel.**
+  - **Download:** o ambiente precisa ter liberados na rede os domínios das imagens (Freepik/Magnific e os sites das marcas). Se o download for bloqueado, a peça não cai para ilustração: a esteira avisa o Otávio em 1 linha, com o link da foto escolhida, e segura a peça.
   - Se usar imagem gerada por IA com aparência realista, diga isso na legenda.
 - **Sem repetir layout:** compare com as `assinatura` das 10 últimas peças no `registro.json`. A capa e a sequência de módulos não podem repetir. Varie a composição dentro da identidade:
   - fundo claro ou escuro;

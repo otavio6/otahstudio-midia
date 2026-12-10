@@ -49,7 +49,7 @@
           "y": 128
         },
         {
-          "t": "Meu sobrinho faz",
+          "t": "Achei mais barato",
           "x": 50,
           "y": 212
         },
@@ -130,15 +130,15 @@
       "items": [
         {
           "t": "O que eu faço antes de começar",
-          "s": "Ex.: “Antes de orçar, olho o seu perfil e o de 3 concorrentes.”"
+          "s": "Ex.: “Antes de orçar, ando no carro com você.”"
         },
         {
           "t": "O erro que eu já vi e evito",
-          "s": "Ex.: “Já vi logo bonito sumir na fachada. Por isso testo no tamanho real.”"
+          "s": "Ex.: “Já vi cláusula de multa virar processo. Por isso leio o contrato antigo.”"
         },
         {
           "t": "Onde você vai usar o que eu entrego",
-          "s": "Ex.: “Entrego pronto pra fachada, saco de pão e Instagram.”"
+          "s": "Ex.: “Entrego as fotos prontas pro site e pro perfil.”"
         }
       ]
     },
@@ -146,9 +146,9 @@
       "m": "M2",
       "theme": "dark",
       "title": "Quer a mensagem pronta pra mandar o seu preço?",
-      "body": "E me segue: em dezembro eu falo muito de preço e marca.",
+      "body": "Depois das 3 linhas, vem o preço.",
       "cta": "Comenta “PREÇO”",
-      "note": "e eu te mando o modelo de mensagem com 2 opções, pronto pro WhatsApp.",
+      "note": "e eu te mando o modelo com uma opção básica e uma completa, pronto pro WhatsApp.",
       "ctaTop": 860,
       "top": 380
     }

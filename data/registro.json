@@ -1018,7 +1018,7 @@
     "data": null,
     "horario": "18:00",
     "formato": "reel",
-    "versao": 3,
+    "versao": 4,
     "titulo": "Reel: se você sumir uma semana, o que trava?",
     "tema": "Seguidor · a empresa que depende do dono (férias de fim de ano): o teste das perguntas da semana",
     "fonte": "Instituto Locomotiva / Itaú Empresas, 'Cabeça de Dono' (1.001 donos de PME, 2024): 33% são os únicos a executar atividades do dia a dia em uma ou mais áreas; 62% querem mais tempo com a família — https://agenciabrasil.ebc.com.br/economia/noticia/2024-10/lideres-de-pequenas-e-medias-empresas-enfrentam-solidao-na-gestao",
@@ -1035,10 +1035,10 @@
       "fala": [
         "Se você sumir uma semana, o que trava no seu negócio?",
         "Eu chego no escritório às nove e saio às dez da noite. E tem coisa que até hoje só eu resolvo.",
-        "Numa pesquisa com mil donos de empresa, um em cada três é o único que faz alguma parte do próprio negócio.",
-        "Pensa na sua semana. Quantas vezes te perguntaram preço, desconto, o que fazer com aquele cliente difícil, e só você soube responder?",
+        "Numa pesquisa do Itaú com mil donos, um em cada três é o único que faz alguma parte do negócio.",
+        "Pensa na sua semana. Quantas vezes te perguntaram desconto ou o que fazer com cliente difícil, e só você soube responder?",
         "O seu negócio anda na velocidade que você aguenta.",
-        "Essa semana, escolhe uma coisa que só você resolve, tipo desconto. Fala pra sua equipe até onde ela pode ir sem te chamar.",
+        "Essa semana, escolhe uma, tipo desconto, e fala pra equipe até onde ela pode ir sem te chamar.",
         "Uma por mês. No fim do ano que vem, são doze coisas que já não dependem de você.",
         "Salva e escolhe a primeira hoje."
       ],
@@ -1054,21 +1054,14 @@
       },
       "tipo": "seguidor",
       "cena": "No escritório à noite (gravar depois das 21h, de verdade), luz da mesa, mostrando o relógio do celular ou da parede no quadro 0.",
-      "gravacao": "Gravar os 3 ganchos. 131 palavras (~41 s). PARA O OTÁVIO antes de gravar: (1) 'tem coisa que até hoje só eu resolvo' é verdade? (2) Melhor ainda: uma coisa real que você tirou de você e passou pro João, pro André ou pro sistema. Aí a fala 2 ganha 'A primeira que eu tirei de mim foi X. Hoje quem faz é Y.' Na tela, na fala 3: 'Locomotiva/Itaú, 1.001 donos'."
+      "gravacao": "Gravar os 3 ganchos. 124 palavras (~40 s). PARA O OTÁVIO antes de gravar: (1) 'tem coisa que até hoje só eu resolvo' é verdade? (2) Melhor ainda: uma coisa real que você tirou de você e passou pro João, pro André ou pro sistema. Aí a fala 2 ganha 'A primeira que eu tirei de mim foi X. Hoje quem faz é Y.' Na tela, na fala 3: 'Locomotiva/Itaú, 1.001 donos'."
     },
     "assinatura": "reel",
     "notas": {
       "potencia": 7.67,
-      "copy": {
-        "rodadas": [
-          6,
-          8
-        ],
-        "final": 8,
-        "teto_sem_otavio": 8,
-        "com_fato_real": 9
-      },
-      "qualidade": null
+      "copy": 8.47,
+      "qualidade": null,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy. | 02/12 rodada 2: 8 (passa); D1 aplicado (passo virou limite de decisão, para não repetir o de 05/12). Vai a 9 com o fato real do Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "metricool": null,
@@ -1084,10 +1077,16 @@
         "em": "2026-12-04T23:45-03:00",
         "por": "analise",
         "nota": "04/12 · remarcado pela análise · 09/12 ficou com o reel de IA; 10/12 estava sem reel (só o cliente fiel, em espera). Não gravado (2026-12-09 18:00 → 2026-12-10 18:00)"
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
       }
     ],
     "status_anterior": "roteiro",
-    "data_anterior": "2026-12-10"
+    "data_anterior": "2026-12-10",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-11-27-story-black-visto",
@@ -1282,7 +1281,7 @@
     "data": null,
     "horario": "10:00",
     "formato": "reel",
-    "versao": 1,
+    "versao": 2,
     "titulo": "Reel: pergunta pra IA quem é o melhor da sua cidade",
     "tema": "Seguidor · a IA como nova vitrine: teste ao vivo no ChatGPT",
     "fonte": "https://olhardigital.com.br/2026/11/27/pro/black-friday-deve-movimentar-r-115-bilhoes-no-brasil",
@@ -1297,14 +1296,12 @@
     "roteiro": {
       "tela": "PERGUNTA PRA IA QUEM É O MELHOR DA SUA CIDADE",
       "fala": [
-        "Faz um teste comigo agora, rapidinho. Abre o ChatGPT e pergunta assim, ó, quem é o melhor em tal coisa aqui na minha cidade. Põe o que você faz e onde você tá.",
-        "E por que isso importa? Saiu uma pesquisa da Amazon com a HarrisX nessa Black. 34% das pessoas usam IA pra achar oferta. Um terço!",
+        "Faz um teste comigo agora, rapidinho. Abre o ChatGPT e pergunta assim, ó, quem é o melhor no que você faz aqui na sua cidade.",
+        "Numa pesquisa da Amazon com a HarrisX, 34% dos brasileiros disseram que já usam IA pra achar oferta.",
         "Se a pessoa já pergunta pra IA onde comprar a TV, daqui a pouco ela pergunta quem resolve o problema dela.",
-        "Aí, se o seu nome apareceu, ótimo. Lê com calma o que ela falou de você, porque é isso que ela vai dizer pra quem perguntar.",
-        "Se não apareceu, cara, olha quem apareceu no seu lugar. Abre o perfil, o site, as avaliações dele, e compara com o seu.",
-        "Repara em duas coisas. Se ele diz com todas as letras o que faz e pra quem. E se tem cliente falando bem dele num lugar que todo mundo vê, tipo avaliação no Google.",
-        "Pra IA te indicar, alguém precisa ter escrito em algum lugar o que você faz e que você faz bem.",
-        "Me segue que eu vou mostrar o que eu arrumaria no seu perfil pra ter mais chance de aparecer nessa resposta."
+        "Se o seu nome apareceu, lê o que ela falou de você.",
+        "Se não apareceu, cara, abre o perfil de quem apareceu no seu lugar e compara.",
+        "Me segue que em dezembro eu falo muito de venda e marca."
       ],
       "gravacao": "Fazer o teste de verdade com o que o Otávio faz e mostrar a tela com o resultado, aparecendo ou não. Borrar nome de outras empresas. Cortar a espera da resposta (30 a 45 s no total).",
       "tipo": "seguidor"
@@ -1312,8 +1309,9 @@
     "assinatura": "reel",
     "notas": {
       "potencia": 7.92,
-      "copy": 8.5,
-      "qualidade": null
+      "copy": 7.84,
+      "qualidade": null,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -1322,7 +1320,15 @@
     "obs": " | 02/12: revisor de copy deu 3 (fora do ouro, 203 palavras, número sem amostra). Fica em espera: só volta se o Otávio fizer o teste de verdade ('quem é o melhor em branding em BH?') e o roteiro abrir pelo resultado. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "andar": "topo",
     "status_anterior": "em_espera",
-    "data_anterior": "2026-12-06"
+    "data_anterior": "2026-12-06",
+    "copy_skill": "copythinkers/viral",
+    "revisoes": [
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
+      }
+    ]
   },
   {
     "id": "2026-12-07-reuniao-quem-faz",
@@ -1460,7 +1466,7 @@
     "data": null,
     "horario": "18:00",
     "formato": "reel",
-    "versao": 2,
+    "versao": 3,
     "titulo": "Reel: você é o último a saber",
     "tema": "Seguidor · gestão: o dono que só chama o time quando dá errado recebe o problema tarde",
     "fonte": "opinião / bastidor de gestão (sem número)",
@@ -1477,14 +1483,14 @@
       "fala": [
         "Seu time tá escondendo um problema de você agora. E pode ser por sua causa.",
         "O cliente reclama no WhatsApp na terça. Quem atende tenta resolver sozinho pra não te incomodar. Você só fica sabendo na sexta, quando ele já cancelou.",
-        "Aí você pergunta: por que ninguém me falou antes? E a resposta tá na última vez que alguém te trouxe um problema.",
-        "Você só chama alguém pra conversar quando deu errado. Então, pra equipe, trazer problema virou sinônimo de bronca. E ninguém quer ser quem traz a notícia.",
-        "Quando alguém te trouxer problema, a primeira coisa que você fala é 'obrigado por me contar'. Depois: 'o que você já tentou?'",
+        "Aí você pergunta por que ninguém te falou antes. Pensa comigo, quando foi a última vez que você chamou alguém pra conversar sem ter dado nada errado?",
+        "Se demorou pra lembrar, pra equipe trazer problema virou bronca. E ninguém quer ser quem traz a notícia.",
+        "Quando alguém te trouxer problema, a primeira coisa que você fala é 'obrigado por me contar'. E logo depois pergunta 'o que você já tentou?'.",
         "Se contar problema não der bronca, você fica sabendo na terça.",
         "Manda pra quem lidera a equipe com você."
       ],
       "tipo": "seguidor",
-      "gravacao": "Gravar os 3 ganchos. 130 palavras (~41 s). PARA O OTÁVIO (sobe para 9): um caso real com o João ou o André — alguém trouxe um problema tarde, ou cedo, e o que você mudou. Se tiver, ele entra no lugar da fala 3."
+      "gravacao": "Gravar os 3 ganchos. 130 palavras (~42 s). PARA O OTÁVIO (sobe para 9): um caso real com o João ou o André — alguém trouxe um problema tarde, ou cedo, e o que você mudou. Se tiver, ele entra no lugar da fala 3."
     },
     "edicao": {
       "gancho_tipo": "acusação gentil"
@@ -1492,16 +1498,9 @@
     "assinatura": "reel",
     "notas": {
       "potencia": 8.08,
-      "copy": {
-        "rodadas": [
-          8.53,
-          5
-        ],
-        "final": 5,
-        "com_D1_D5": 8,
-        "com_caso_real": 9
-      },
-      "qualidade": null
+      "copy": 8.39,
+      "qualidade": null,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -1516,10 +1515,16 @@
         "em": "2026-12-04T23:45-03:00",
         "por": "analise",
         "nota": "04/12 · remarcado pela análise · 06/12 18h é o Teste 02 (pronto); 1º dia livre é 14/12. Não gravado (2026-12-06 18:00 → 2026-12-14 18:00)"
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
       }
     ],
     "status_anterior": "roteiro",
-    "data_anterior": "2026-12-14"
+    "data_anterior": "2026-12-14",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-05-pix-depois-do-sim",
@@ -1527,7 +1532,7 @@
     "horario": "10:00",
     "formato": "carrossel",
     "slides": 6,
-    "versao": 2,
+    "versao": 3,
     "titulo": "Pix: a venda que morre depois do sim",
     "tema": "Pix passou o cartão na abertura da Black Week (Nuvemshop); onde a venda morre depois do sim + mensagem-modelo + teste do relógio",
     "fonte": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/28/pix-ultrapassa-cartao-credito-black-friday",
@@ -1542,8 +1547,9 @@
     "assinatura": "capa:dois-horarios-gigantes-escura | barras-verticais-pix×cartao-claro | texto+balao-esperando-escuro | 4-baloes-erro-x-vermelho-claro | conversa-resolvida-1903-lima-escuro | regua-quero→comprovante+salvar-claro",
     "notas": {
       "potencia": 7.75,
-      "copy": 8.75,
-      "qualidade": 8.38
+      "copy": 8.54,
+      "qualidade": 8.38,
+      "copy_obs": "revisor A5 independente, rodada 1 (10/12): passou."
     },
     "metricool": {
       "id": 0,
@@ -1562,8 +1568,14 @@
         "em": "2026-12-05T23:45-03:00",
         "por": "analise",
         "o_que": "não saiu em 05/12 10h (versão divergente); rascunho → reserva, fora do calendário do plano de dezembro. Para voltar, precisa de nova aprovação da v2 num horário de carrossel livre."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
       }
-    ]
+    ],
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-01-teste-02-mandou-so-o-preco-no-direct",
@@ -2686,7 +2698,7 @@
     "data": null,
     "horario": "18:00",
     "formato": "reel",
-    "versao": 2,
+    "versao": 3,
     "titulo": "Reel: promover o melhor vendedor",
     "tema": "Seguidor · vendas/equipe: promover o melhor vendedor a gerente pode piorar as vendas da equipe (estudo com 214 empresas)",
     "fonte": "https://www.nber.org/papers/w24343 (Benson, Li e Shue, 2018); resumo: https://www.weforum.org/stories/2018/06/he-peter-principle-isnt-just-real-its-costly/",
@@ -2705,15 +2717,13 @@
         "Ele bate toda meta, você coloca ele pra cuidar da equipe. Na outra semana ele tá apartando briga, e ninguém mais bate a meta que ele batia.",
         "Uma pesquisa olhou mais de cinquenta mil vendedores de 214 empresas nos Estados Unidos.",
         "Quanto mais o cara vendia antes da promoção, pior a equipe dele vendia depois.",
-        "E os que vendiam menos? A equipe deles melhorou.",
-        "Vender e cuidar de gente são trabalhos diferentes.",
+        "E os que vendiam menos? A equipe deles se saiu melhor.",
         "Antes de promover, repara se ele já ajuda os colegas a fechar venda. Na pesquisa, quem tinha esse histórico virava gerente melhor.",
         "Se ele não ajuda ninguém, aumenta a comissão e deixa ele vendendo.",
-        "Gerente bom é quem já faz o colega vender mais.",
         "Manda pro seu sócio antes da próxima promoção."
       ],
       "tipo": "seguidor",
-      "gravacao": "Gravar os 3 ganchos. 133 palavras (~42 s). Na tela, nas falas 3 a 5: '214 empresas dos EUA · NBER, 2018'. PARA O OTÁVIO: 'aumenta a comissão e deixa ele vendendo' é o que você faria? Se não for, a frase sai. Um caso do seu time leva a nota a 9."
+      "gravacao": "Gravar os 3 ganchos. 120 palavras (~39 s). Na tela, nas falas 3 a 5: '214 empresas dos EUA · NBER, 2018'. PARA O OTÁVIO: 'aumenta a comissão e deixa ele vendendo' é o que você faria? Se não for, a frase sai. Um caso do seu time leva a nota a 9."
     },
     "edicao": {
       "gancho_tipo": "afirmação contraintuitiva",
@@ -2722,16 +2732,9 @@
     "assinatura": "reel",
     "notas": {
       "potencia": 8.0,
-      "copy": {
-        "rodadas": [
-          7.66,
-          5
-        ],
-        "final": 5,
-        "com_D1_D4": 8,
-        "com_caso_real": 9
-      },
-      "qualidade": null
+      "copy": 8.42,
+      "qualidade": null,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -2746,10 +2749,16 @@
         "em": "2026-12-04T04:50-03:00",
         "por": "guardiao",
         "o_que": "campo molde vazio → M6 (já estava em edicao.molde) · ordem da análise de 03/12, para a medição do molde."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
       }
     ],
     "status_anterior": "roteiro",
-    "data_anterior": "2026-12-08"
+    "data_anterior": "2026-12-08",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-04-nome-do-servico",
@@ -2998,7 +3007,7 @@
     "horario": "10:00",
     "formato": "carrossel",
     "slides": 7,
-    "versao": 2,
+    "versao": 3,
     "titulo": "Carrossel: reajuste sem 'infelizmente'",
     "tema": "Preço: como avisar o reajuste de janeiro (em dezembro, com data, sem pedir desculpa, valor de hoje garantido para quem já é cliente) + mensagem pronta + resposta ao 'nossa, subiu?'",
     "fonte": "atemporal/sazonal (sem fonte externa; nenhum número citado)",
@@ -3013,8 +3022,9 @@
     "assinatura": "capa:balao-aviso-infelizmente-riscado+x-vermelho-clara | texto+conversa-pedido-de-desconto-escuro | MS pilha-boletos-iptu-ipva-1-azul-claro | calendario-duplo-dez-jan-20-lima-15-contorno-escuro | MS mensagem-na-caixa-de-digitacao-com-pilulas-claro | C card-escuro-citacao-traco-lima | M2 checklist-3-itens+salvar-claro",
     "notas": {
       "potencia": 7.6,
-      "copy": 8.88,
-      "qualidade": 8.44
+      "copy": 8.62,
+      "qualidade": 8.44,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -3023,21 +3033,29 @@
     "obs": "Copy aprovada (8,88). Arte: melhor versão após 3 rodadas (8,44; espaçamento 7,5). Horário: Metricool aponta 10h como o melhor da terça (4942); reel da farofa às 18h no mesmo dia. | 03/12: capa com print real da matéria do Showmetech sobre o aumento da Netflix (17/10/2026) (regra do Otávio: imagem que a pessoa reconhece). Precisa de nova aprovação. | 03/12 14h: revisor reprovou as capas v2 (5 a 6,5): título pequeno e vazio embaixo; refeitas com título de 90 a 112 px e celular de altura cheia. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "andar": "fundo",
     "status_anterior": "rascunho",
-    "data_anterior": "2026-12-08"
+    "data_anterior": "2026-12-08",
+    "copy_skill": "copythinkers/viral",
+    "revisoes": [
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
+      }
+    ]
   },
   {
     "id": "2026-12-10-reel-cliente-fiel-paga-mais",
     "data": null,
     "horario": "18:00",
     "formato": "reel",
-    "versao": 1,
+    "versao": 2,
     "titulo": "Reel: o cliente fiel paga mais caro",
     "tema": "Seguidor · relacionamento/marca: promoção só para cliente novo enquanto quem compra há anos paga cheio; dar a novidade primeiro a quem já é cliente",
     "fonte": "atemporal (sem fonte externa). Prova opcional conferida: FCA, Reino Unido, proibição do 'price walking' em seguro de carro e casa desde 01/01/2022 — https://www.fca.org.uk/news/press-releases/new-year-delivers-fairer-home-motor-insurance-renewals",
     "angulo": "identidade + bolso",
     "metodo": "Hook-Story-Lesson",
     "pensamento": "Preciso trazer cliente novo todo mês.",
-    "gancho": "O cliente mais fiel da sua empresa é o que paga mais caro.",
+    "gancho": "O seu cliente mais fiel pode ser o que paga mais caro.",
     "ganchos_reserva": [
       "Quem compra de você há anos paga mais caro do que quem chegou ontem?",
       "Tem promoção só pra cliente novo aí? O seu cliente antigo tá vendo."
@@ -3045,11 +3063,11 @@
     "roteiro": {
       "tela": "CLIENTE ANTIGO PAGANDO MAIS CARO",
       "fala": [
-        "O cliente mais fiel da sua empresa é o que paga mais caro.",
+        "O seu cliente mais fiel pode ser o que paga mais caro.",
         "Sabe quando a operadora dá um preço bem menor pra quem acabou de chegar? Você se sente bobo.",
         "Aí você faz promoção só pra cliente novo, e quem compra há anos vê tudo no story.",
-        "Você mostrou pro antigo que ele importa menos. E ele começa a ouvir o concorrente.",
-        "Antes da próxima promoção, dá a novidade primeiro pra quem já é cliente. Pra mim, quem fica tem que ganhar por ficar.",
+        "Você mostrou pro antigo que ele importa menos. Isso é tão comum que no Reino Unido, desde 2022, seguradora é proibida de cobrar de quem renova mais do que de cliente novo.",
+        "Antes da próxima promoção, dá primeiro pra quem já é cliente o lançamento, a condição, a vaga na agenda. Pra mim, quem fica tem que ganhar por ficar.",
         "Manda pro seu sócio antes da promoção de janeiro."
       ],
       "batidas": {
@@ -3061,7 +3079,7 @@
       },
       "tipo": "seguidor",
       "cena": "Na mesa do escritório, celular na mão rolando um story de promoção no quadro 0; olha para a câmera no gancho.",
-      "gravacao": "Gravar os 3 ganchos. ~92 palavras (~31 s). Opcional: trocar 'E ele começa a ouvir o concorrente.' por 'Na Inglaterra, cobrar mais de quem renova virou proibido pra seguradora em 2022.' (fonte FCA no registro; mostrar a fonte na tela)."
+      "gravacao": "Gravar os 3 ganchos. 116 palavras (~37 s)."
     },
     "edicao": {
       "gancho_tipo": "afirmação contraintuitiva",
@@ -3070,8 +3088,9 @@
     "assinatura": "reel",
     "notas": {
       "potencia": 7.8,
-      "copy": 8.41,
-      "qualidade": null
+      "copy": 8.11,
+      "qualidade": null,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -3080,7 +3099,15 @@
     "obs": "Melhor versão após 3 rodadas de copy (7,44 → 8,34 → 8,41; prova e impacto 7,5). 4º reel com afirmação contraintuitiva no 1º segundo na fila (depois do vendedor-gerente de 07/12). Horário: Metricool aponta 18h como o melhor da quinta (5078) e os reels da tarde vêm alcançando mais. | 02/12 rodada 3: 5, teto 7 sem uma cena vivida pelo Otávio (assunto fora do ouro). Em espera: volta se ele tiver a cena (cliente antigo pagando mais: operadora, academia), com os D1 a D5 do revisor. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "andar": "topo",
     "status_anterior": "em_espera",
-    "data_anterior": "2026-12-10"
+    "data_anterior": "2026-12-10",
+    "copy_skill": "copythinkers/viral",
+    "revisoes": [
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
+      }
+    ]
   },
   {
     "id": "2026-12-05-reel-menos-horas-equipe",
@@ -3356,7 +3383,7 @@
     "horario": "15:00",
     "formato": "reel",
     "slides": null,
-    "versao": 1,
+    "versao": 2,
     "andar": "topo",
     "titulo": "Reel E7: reajuste sem 'infelizmente'",
     "tema": "E7 (reel feito de carrossel): o carrossel do reajuste (rascunho, 08/12) em 13 s sem fala: tirar o 'infelizmente' do aviso, o cliente que pensa em desconto, a mensagem pronta (completa na legenda) e o checklist para salvar",
@@ -3389,8 +3416,9 @@
     },
     "notas": {
       "potencia": 7.6,
-      "copy": 8.46,
-      "qualidade": 7.0
+      "copy": 8.62,
+      "qualidade": 7.0,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "metricool": null,
     "status": "reserva",
@@ -3403,8 +3431,14 @@
         "em": "2026-12-05T23:45-03:00",
         "por": "analise",
         "o_que": "sem aprovação, não saiu em 05/12 15h. Rascunho → reserva. Não entra como reserva de reel do plano: é feito de slides (majoritariamente texto na tela), e o plano de dezembro (seção 6.5) proíbe reel assim. E7 suspenso."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
       }
-    ]
+    ],
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-05-story-recesso",
@@ -3655,7 +3689,7 @@
     "plano": "muse-dezembro",
     "codigo": "C1",
     "cta_palavra": "VERDADES",
-    "status": "agendado",
+    "status": "rascunho",
     "andar": "meio",
     "obs": "Feito pela criação em 06/12. Arte abaixo do mínimo nas 3 rodadas (uso de imagem 3–4): a capa não tem foto nem print real (regra de 03/12) porque o banco fotos/otavio/ está vazio e esta execução não alcança a web para print. Pedido ao Otávio: foto 1 de docs/FOTO.md (retrato meio-corpo, parede lisa, espaço em cima) até 07/12 12h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Depois da 3ª rodada, sem nova revisão: slide 12 com o celular abaixo do texto, 'slide'→'frase' nos itens 05 e 06, PDF igual ao carrossel. PDF do material VERDADES refeito com as mesmas 10 verdades (engine/materiais/gerar.py).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.brightlocal.com/research/local-consumer-review-survey/ · insights da conta (data/aprendizados.md, 05/12)",
@@ -3679,9 +3713,14 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 12/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
     ],
-    "versao": 1,
+    "versao": 2,
     "slides": 12,
     "tema": "10 verdades duras sobre marca, uma por slide, para quem já pagou designer e ainda briga por preço; provas: dado da própria conta (dias com reel novo alcançaram 3× mais gente, 23/11–05/12) e BrightLocal 2026 (74% só levam em conta avaliações dos últimos 3 meses, EUA)",
     "angulo": "crença errada",
@@ -3695,8 +3734,9 @@
     "assinatura": "capa:I0-numero-vazado+lista-fantasma-escura | I x10 alternando indice-gigante-sem-grid | M2 frase-mae+celular-com-PDF-a-esquerda+pilula-claro",
     "notas": {
       "potencia": 7.83,
-      "copy": 8.5,
-      "qualidade": 6.56
+      "copy": 8.41,
+      "qualidade": 6.56,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "rodadas": {
       "potencia": [
@@ -3718,7 +3758,8 @@
     "foto_pendente": true,
     "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
     "data_anterior": "2026-12-07 18:00",
-    "status_anterior": "rascunho"
+    "status_anterior": "rascunho",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-08-muse-R3",
@@ -4076,7 +4117,7 @@
     "plano": "muse-dezembro",
     "codigo": "C3",
     "cta_palavra": "PREÇO",
-    "status": "agendado",
+    "status": "rascunho",
     "andar": "meio",
     "obs": "Feito pela criação em 08/12 e entregue como melhor versão depois de 3 rodadas de revisores independentes (detalhe em notas.json). O 'R$ 300 → R$ 18,5 mil' do plano não tinha fonte nem caso real: virou o mesmo orçamento antes e depois, com o dado aberto da Cronoshare. Arte 6,9 com uso de imagem 5 (capa com orçamentos desenhados, sem foto ou print real; a sessão não baixa imagem da web e fotos/otavio/ está vazio). Pedido ao Otávio: foto dele com um orçamento impresso na mão, ou print real de um orçamento dele (dados borrados), até 10/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.cronoshare.com.br/quanto-custa/criar-logotipo · https://www.cronoshare.com.br/quanto-custa/projeto-identidade-visual",
@@ -4095,9 +4136,14 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 11/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
     ],
-    "versao": 1,
+    "versao": 2,
     "slides": 7,
     "tema": "O mesmo orçamento escrito de dois jeitos (antes e depois); guia de preços da Cronoshare (28/01/2026): identidade visual com manual de R$ 800 a mais de R$ 25 mil (passa de 31×) e o que sobe o preço (pesquisa, quem faz, aplicações) não aparece no arquivo; virada para qualquer negócio (mecânico, advogada, fotógrafo, exemplos); prática: 3 linhas antes do preço",
     "angulo": "antes e depois + bolso",
@@ -4111,8 +4157,9 @@
     "assinatura": "capa:A-titulo-no-topo+2-orcamentos-desenhados-lado-a-lado-escura | E-pilulas-em-card-claro | U-31x-limao+fonte-escuro | W-3-cartoes-sem-icone-claro | B-virada+3-mini-orcamentos-escuro | G-3-linhas-printavel-claro | M2-cta-esquerda-escuro",
     "notas": {
       "potencia": 7.33,
-      "copy": 8.21,
-      "qualidade": 6.9
+      "copy": 8.69,
+      "qualidade": 6.9,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "rodadas": {
       "potencia": [
@@ -4135,7 +4182,8 @@
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
-    "status_anterior": "rascunho"
+    "status_anterior": "rascunho",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-12-muse-R9",
@@ -4348,10 +4396,15 @@
         "em": "2026-12-09T08:10-03:00",
         "por": "criacao",
         "o_que": "roteiro → rascunho v1 (7 slides, MARCA, andar fundo). Tema do plano adaptado: sinais do carrossel viram perguntas de posicionamento, com a fala recente do Mosseri como gatilho; 3 rodadas de potência, 3 de copy e 3 de arte"
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
     ],
-    "versao": 1,
-    "slides": 7,
+    "versao": 2,
+    "slides": 6,
     "tema": "Os sinais do carrossel (curtida, envio, 2º slide, salvamento, comentário) lidos como perguntas de marca. Gatilho: Adam Mosseri (Uppbeat, 03/11/2026: envios por alcance são 'provavelmente uma das métricas mais importantes' para criador novo; carrossel pode voltar no feed aberto no 2º slide) e Social Media Today (22/01/2025: curtida pesa um pouco mais com quem segue, envio com quem não segue). 2 das 5 perguntas do checklist MARCA no slide 3; as 5 no direct.",
     "angulo": "crença errada + mecanismo",
     "metodo": "mecanismo único",
@@ -4364,8 +4417,9 @@
     "assinatura": "capa:A-titulo+leque-de-3-capas-reais-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices-sem-grade-escuro | B-1o-e-2o-slide-reais-lado-a-lado-claro | V-sinal×o-que-diz+4-icones-escuro | T-3-testes-linha-claro | M2-cta+folha-do-PDF-real-escuro",
     "notas": {
       "potencia": 7.5,
-      "copy": 8.5,
-      "qualidade": 8.56
+      "copy": 7.91,
+      "qualidade": 8.56,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "rodadas": {
       "potencia": [
@@ -4387,7 +4441,8 @@
     "material": "docs/materiais/01-MARCA_checklist_de_5_perguntas.pdf",
     "metricool": null,
     "instagram_media_id": null,
-    "permalink": null
+    "permalink": null,
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-15-muse-R14",
@@ -5511,9 +5566,9 @@
     "horario": "20:00",
     "formato": "story",
     "slides": 3,
-    "versao": 1,
+    "versao": 2,
     "andar": "meio",
-    "status": "agendado",
+    "status": "rascunho",
     "chama": "2026-12-07-muse-C1",
     "titulo": "Story 20h: avaliação velha não conta (chama o C1)",
     "tema": "A verdade 9 do C1 com o dado da BrightLocal 2026 (EUA), a ação da semana (pedir avaliação aos últimos 5 clientes satisfeitos, com o link pronto) e o CTA VERDADES no post das 18h",
@@ -5525,8 +5580,9 @@
     "assinatura": "story: label-mono+titulo+74%-gigante-azul+fonte-no-rodape-claro | label-mono+titulo-acao-lima-escuro | titulo+celular-com-PDF+cta-azul-claro",
     "notas": {
       "potencia": 7.75,
-      "copy": 8.42,
-      "qualidade": 6.89
+      "copy": 8.62,
+      "qualidade": 6.89,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "rodadas": {
       "potencia": [
@@ -5560,9 +5616,15 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 12/12 20h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
     ],
-    "status_anterior": "rascunho"
+    "status_anterior": "rascunho",
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-09-story-20h-preco",
@@ -5649,11 +5711,12 @@
     "assinatura": "story: label-mono+titulo+proposta-com-carimbo-escuro | titulo+verbete-de-dicionario-claro | titulo+proposta-com-post-it+cta-direct-escuro",
     "notas": {
       "potencia": 6.7,
-      "copy": 8.5,
-      "qualidade": 7.94
+      "copy": 8.16,
+      "qualidade": 7.94,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "status": "rascunho",
-    "versao": 1,
+    "versao": 2,
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
@@ -5663,8 +5726,14 @@
         "em": "2026-12-09T08:10-03:00",
         "por": "criacao",
         "o_que": "criado (3 telas), 11/12 é dia sem reel"
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
-    ]
+    ],
+    "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-13-story-natal-carta",
@@ -5672,7 +5741,7 @@
     "horario": "10:00",
     "formato": "story",
     "slides": 3,
-    "versao": 1,
+    "versao": 2,
     "andar": "meio",
     "status": "rascunho",
     "via": "api",
@@ -5691,8 +5760,9 @@
     "assinatura": "story: label-mono+titulo-2-cores-limao+lista-de-transmissao-5-linhas-escuro | label-mono+titulo-azul+corpo+fonte+envelope-com-carta-claro | conversa-no-topo+label+titulo-limao-embaixo+cta-direct-escuro",
     "notas": {
       "potencia": 8.17,
-      "copy": 8.5,
-      "qualidade": 8.17
+      "copy": 8.56,
+      "qualidade": 8.17,
+      "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
     "rodadas": {
       "potencia": [
@@ -5719,7 +5789,13 @@
         "em": "2026-12-10T07:30-03:00",
         "por": "criação",
         "o_que": "criado: story do dia (A6b); 1 dia sem story (13/12) preenchido; 3 rodadas de revisores independentes"
+      },
+      {
+        "em": "2026-12-10T15:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
       }
-    ]
+    ],
+    "copy_skill": "copythinkers/viral"
   }
 ]
