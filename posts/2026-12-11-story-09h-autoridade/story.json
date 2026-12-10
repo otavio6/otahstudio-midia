@@ -9,7 +9,7 @@
       "title": "O cliente que\n*não fechou* com você\n||saiu sabendo o quê?",
       "pics": [
         {
-          "src": "fotos/reuniao.jpg",
+          "src": "fotos/shark_tank.jpg",
           "x": 80,
           "y": 930,
           "w": 920,
@@ -18,10 +18,10 @@
         },
         {
           "src": "gfx/conversa.png",
-          "x": 195,
-          "y": 1020,
-          "w": 690,
-          "h": 390
+          "x": 104,
+          "y": 1196,
+          "w": 370,
+          "h": 210
         }
       ],
       "foot": [
