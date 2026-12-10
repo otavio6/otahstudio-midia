@@ -1,0 +1,11 @@
+{
+ "peca": "2026-12-13-story-natal-carta",
+ "versao": 1,
+ "revisores": "subagentes separados (ferramenta Agent), cada um só com a peça e a rubrica",
+ "potencia": {"rodada": 1, "ideias": {"A vou pensar esconde objeção": 8.0, "B Natal da Natura: mensagem pessoal": 8.17, "C desculpa mais criativa": 5.5, "D 0 compartilhamentos": 4.83}, "escolhida": "B", "nota": 8.17},
+ "copy": [{"rodada": 1, "media": 8.33, "abaixo_de_8": ["retenção 7,5", "prova 7,5", "impacto 7,5"]}, {"rodada": 2, "media": 8.08, "abaixo_de_8": ["clareza 7,5", "prova 7", "impacto 7,5"]}, {"rodada": 3, "media": 8.5, "resultado": "passa (no limite)"}],
+ "qualidade": [{"rodada": 1, "media": 7.94, "abaixo_de_7": ["novidade 6,5"]}, {"rodada": 2, "media": 7.83, "abaixo_de_7": ["novidade 6"]}, {"rodada": 3, "media": 8.17, "resultado": "não passa (média < 8,5; nenhum critério < 7: novidade 7, leitura 7,5)"}],
+ "depois_da_rodada_3": "ajustes mecânicos pedidos pelo revisor 3, sem nova nota: tiques cinza (um destaque só), +60 px entre a conversa e a etiqueta da tela 3, fonte afastada do envelope, rabiscos longe da aba",
+ "fonte": "https://marcaspelomundo.com.br/anunciantes/natura-resgata-o-afeto-das-cartas-escritas-a-mao-em-campanha-de-natal/ (05/12/2026)",
+ "status_final": "melhor versão: copy 8,5 (passa), arte 8,17 (abaixo da régua de 8,5 depois de 3 rodadas)"
+}

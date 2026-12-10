@@ -5665,5 +5665,61 @@
         "o_que": "criado (3 telas), 11/12 é dia sem reel"
       }
     ]
+  },
+  {
+    "id": "2026-12-13-story-natal-carta",
+    "data": "2026-12-13",
+    "horario": "10:00",
+    "formato": "story",
+    "slides": 3,
+    "versao": 1,
+    "andar": "meio",
+    "status": "rascunho",
+    "via": "api",
+    "enquete": false,
+    "titulo": "Story 10h: mensagem de Natal pra lista inteira? (Natura voltou pra carta)",
+    "tema": "Mensagem de fim de ano: a lista de transmissão com o mesmo 'Boas festas' para 214 clientes × a Natura de 2026, que voltou à carta (papel nas lojas para escrever para quem vai ganhar; o CEO escreveu às consultoras) → 3 linhas para uma pessoa só, citando algo que só vocês dois lembram",
+    "fonte": "https://marcaspelomundo.com.br/anunciantes/natura-resgata-o-afeto-das-cartas-escritas-a-mao-em-campanha-de-natal/ (05/12/2026)",
+    "angulo": "reconhecimento + caso de marca em alta",
+    "metodo": "Hook-Story-Lesson (cena → caso → ação)",
+    "pensamento": "Mando um 'Boas festas' pra lista inteira e pronto.",
+    "gancho": "Sua mensagem de Natal vai pra lista inteira com o mesmo texto?",
+    "ganchos_reserva": [
+      "A Natura voltou pra carta. E você mandou o mesmo 'Boas festas' pra 214 pessoas.",
+      "Quantos clientes do seu ano vão ler o mesmo texto de Natal?"
+    ],
+    "assinatura": "story: label-mono+titulo-2-cores-limao+lista-de-transmissao-5-linhas-escuro | label-mono+titulo-azul+corpo+fonte+envelope-com-carta-claro | conversa-no-topo+label+titulo-limao-embaixo+cta-direct-escuro",
+    "notas": {
+      "potencia": 8.17,
+      "copy": 8.5,
+      "qualidade": 8.17
+    },
+    "rodadas": {
+      "potencia": [
+        8.17
+      ],
+      "copy": [
+        8.33,
+        8.08,
+        8.5
+      ],
+      "qualidade": [
+        7.94,
+        7.83,
+        8.17
+      ]
+    },
+    "chama": null,
+    "obs": "Sem figurinha, sem chama e sem texto de tempo (decisão 5 de 09/12): sai pela API. Natura só citada em texto, sem logo desenhado. Melhor versão: arte 8,17 depois de 3 rodadas (novidade do esqueleto e leitura em 3 s seguraram a nota). Horário pelo Metricool (domingo, pico às 10h).",
+    "metricool": null,
+    "instagram_media_id": null,
+    "permalink": null,
+    "revisoes": [
+      {
+        "em": "2026-12-10T07:30-03:00",
+        "por": "criação",
+        "o_que": "criado: story do dia (A6b); 1 dia sem story (13/12) preenchido; 3 rodadas de revisores independentes"
+      }
+    ]
   }
 ]
