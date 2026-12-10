@@ -840,6 +840,15 @@
         "moldes_marcados": 2,
         "seguidores_lista": "não comparada (403)"
       }
+    },
+    {
+      "id": "criacao-2026-12-10T06:48",
+      "tarefa": "criacao",
+      "inicio": "2026-12-10T06:48:02-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
