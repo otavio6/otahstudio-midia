@@ -821,10 +821,25 @@
       "id": "analise-2026-12-09T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-09T23:18:03-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-09T23:26:17-03:00",
+      "resumo": "Teste 06 (12h01) e C2 (18h01) saíram no horário e o story das 20h ficou segurado pelo campo chama (segue atrasado mesmo com o C2 marcado publicado); 139 seguidores, 0 no dia e 0 com 3 reels que têm a melhor retenção da conta (pulo 55,6% e 58,5% × mediana 65,3%), alcance único da semana −9%, faltam 61 e o ritmo (0,19/dia) não bate a meta em dezembro; a análise fechou o E1 sem teste, abriu o E15 (Otávio manda o Teste 03 a 5 donos de negócio), marcou R15=M13 e R16=M12 e reescreveu decisoes.md; 11 a 16/12 sem reel editado; parcial: lista de seguidores não comparada (otahstudio-brutos sem acesso, 6º dia; add_repo indisponível).",
+      "etapas": {
+        "posts_medidos": 4,
+        "reels_metricool": 7,
+        "seguidores": 139,
+        "ganho_dia": 0,
+        "ganho_semana": 3,
+        "faltam_200": 61,
+        "publicados_conferidos": 2,
+        "stories_segurados": 1,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "experimentos_fechados": 1,
+        "experimentos_abertos": 1,
+        "moldes_marcados": 2,
+        "seguidores_lista": "não comparada (403)"
+      }
     }
   ]
 }

@@ -18,7 +18,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 1. **E1 fechado sem teste; E15 aberto (empurrão da rede no Teste 03).** Dado: 3 reels com a melhor retenção da conta e 0 seguidores, 0 compartilhamentos em todos os reels da conta; o E1 ficou 7 dias sem ação porque era proposta, não pedido de 1 toque. Pedido do E15 vai em 1 linha na mensagem desta noite, abaixo da gravação.
 2. **R15 = M13 e R16 = M12 (contingência do roteirista, no registro).** Dado: os 2 reels do tema "pedido de preço parado no WhatsApp" têm o menor pulo da conta (55,2% e 55,6%; mediana 65,3%) e o Teste 03 é o 2º maior alcance dos 30 dias (80). Base do R15: R1 do olheiro de 09/12 (número próprio "13 cirurgias num mês" até 6 s). M14 vai para a fila de 21/12 (no máximo 2 moldes em teste por semana).
 3. **Story de 12/12 20h (chama o C1) fica como está** (aprovado e congelado). Dado: 2 de 2 stories com `chama` segurados quando nenhuma tarefa roda entre o post e o story (01/12 e 09/12). Mexer no campo derrubaria a aprovação (E10). O Otávio é avisado: em 12/12, perto das 20h30, ele toca "Sair agora" no painel; se não tocar, a análise de 12/12 marca o C1 publicado às ~23h20 e o story sai tarde.
-4. **Story de hoje (C2):** a análise marcou o C2 publicado às 23h20 (fato do painel). O servidor pode soltar o story perto da meia-noite. O texto fala "hoje às 18h": se sair depois de 00h, a análise de 10/12 registra como texto de tempo vencido (regra de 27/11) e o Otávio pode cancelar no painel.
+4. **Story de hoje (C2):** a análise marcou o C2 publicado às 23h20 (fato do painel), mas às 23h26 o painel seguia "atrasado". O story de 01/12 ficou "atrasado" para sempre mesmo depois do registro corrigido: o servidor não tenta de novo sozinho. Este só sai se o Otávio tocar "Sair agora"; o texto diz "hoje às 18h", então depois da meia-noite o certo é deixar como está (regra de texto de tempo de 27/11).
 5. **Nenhum story novo com `chama` nem com texto de tempo** até o servidor usar o próprio estado de publicação (segue de 08/12).
 
 ## Mix de quinta (10/12) a quarta (16/12)
@@ -70,7 +70,7 @@ Fila sem data (entra no 1º horário de reel livre depois de gravado e editado):
 
 **Guardião (10/12, 04h37)**
 - O Roteirista e o Estrategista seguem sem rastro: a contingência da análise segue (`docs/SISTEMA-VIRAL.md` §4).
-- Conferir se o story de 09/12 20h saiu e a que horas (`painel_decisoes`); se saiu depois de 00h, registrar.
+- Conferir se o story de 09/12 20h saiu (`painel_decisoes`); se seguir "atrasado", registrar como não saiu (2º story com `chama` perdido).
 - Conferir que nenhuma das 6 peças aprovadas restantes mudou de versão ou de arquivo.
 
 **Análise (10/12, 23h17)**

@@ -870,7 +870,7 @@
       "quando": "2026-12-09T20:00",
       "estado": "atrasado",
       "erro": "Story segurado: o post ainda não aparece como publicado no registro (painel 23h18)",
-      "acao": "análise marcou o C2 como publicado no registro às 23h20"
+      "acao": "análise marcou o C2 como publicado no registro às 23h20; às 23h26 o painel seguia atrasado (o servidor não tenta de novo sozinho, como em 01/12)"
     }
   ],
   "nao_saiu": [],

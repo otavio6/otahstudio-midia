@@ -7,7 +7,7 @@ Fonte: conector Instagram OTAHSTUDIO (conta do dia e das 2 últimas semanas, Tes
 - Ganho do dia: **0** (139→139). Semana (02/12→09/12): **+3** (136→139). Desde 13/11: **+5** (134→139).
 - Ritmo: 5 seguidores em 26 dias (**0,19 por dia**). Para bater 200 em 31/12 seriam **2,77 por dia** durante 22 dias. **No ritmo atual, a meta não sai em dezembro** (dá ~143 em 31/12).
 - Qual peça trouxe seguidor: **nenhuma**. 3 reels em 2 dias (Teste 03, Teste 01, Teste 06) e o C2: 0 seguidores (C2: `follows` 0; reels: a API não dá follows por reel, mas a conta ficou em 139).
-- **Saíram hoje, no horário:** Teste 06 (12h01) e C2 (18h01). **O story das 20h (chama o C2) ficou segurado** pelo servidor ("o post ainda não aparece como publicado no registro"), como a análise previu ontem. A análise marcou o C2 como publicado às 23h20: o servidor pode soltar o story perto da meia-noite.
+- **Saíram hoje, no horário:** Teste 06 (12h01) e C2 (18h01). **O story das 20h (chama o C2) ficou segurado** pelo servidor ("o post ainda não aparece como publicado no registro"), como a análise previu ontem. A análise marcou o C2 como publicado às 23h20, mas o painel seguiu "atrasado" (23h26): como em 01/12, o servidor não tenta de novo sozinho; só sai com "Sair agora" do Otávio.
 - Alcance do dia (janela da API 08/12 21h → 09/12 21h): **55**. Alcance da semana em **contas únicas**: **137** (03–09/12) contra 151 (26/11–02/12), **−9%**. Visitas ao perfil: 38 contra 43.
 - **Depois de 10/12 não existe reel editado.** 11 a 16/12 ficam sem reel se nada for gravado (0 brutos desde 30/11).
 - Leads: painel **vazio**. Comentários pendentes: **0**. Palavras: o servidor ainda lê a lista antiga (das 15 do plano, só PREÇO); 0 comentários com FOLLOW-UP, MARCA ou PREÇO nos 4 posts do plano.
