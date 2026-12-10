@@ -2367,10 +2367,10 @@
       "qualidade": null,
       "copy_legenda": 8.42
     },
-    "status": "agendado",
+    "status": "publicado",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "18140985442637750",
+    "permalink": "https://www.instagram.com/reel/Dgu2fVfzmP1/",
     "versao": 4,
     "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "video": "video.mp4",
@@ -2420,6 +2420,11 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 4; programado no servidor para 09/12 12h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-09T23:30-03:00",
+        "por": "análise",
+        "o_que": "agendado → publicado (12:01 de 09/12, painel_decisoes e list_recent_media)"
       }
     ],
     "reserva_de": "2026-12-09-muse-R5",
@@ -2432,7 +2437,8 @@
       8.1,
       8.58,
       8.42
-    ]
+    ],
+    "publicado_em": "2026-12-09T12:01-03:00"
   },
   {
     "id": "2026-12-01-teste-04-escada-do-post",
@@ -3855,7 +3861,7 @@
     "plano": "muse-dezembro",
     "codigo": "C2",
     "cta_palavra": "PREÇO",
-    "status": "agendado",
+    "status": "publicado",
     "andar": "meio",
     "obs": "Feito pela criação em 07/12, entregue como melhor versão depois de 3 rodadas: arte 8,13 com uso de imagem 5 (capa com etiqueta desenhada, sem foto nem print real: a sessão não alcança a web e fotos/otavio/ está vazio) e copy 8,40 (clareza e impacto 7,5). Pedido ao Otávio: foto de uma etiqueta de preço de verdade na mão dele, ou print real de uma conversa com 'vi mais barato na internet' (dados borrados), até 08/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Ajustes depois da 3ª rodada estão em notas.json. Motor: D2 ganhou footSize (tamanho da fonte do rodapé).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://sebrae.com.br/content/dam/portal-sebrae/na/midias/documentos/pdfs/ebook_precificacao-mei-contrata-brasil.pdf · https://sebraepr.com.br/comunidade/artigo/como-calcular-preco-de-servico-e-fazer-um-orcamento-profissional",
@@ -3874,6 +3880,11 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 18h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-09T23:30-03:00",
+        "por": "análise",
+        "o_que": "agendado → publicado (18:01 de 09/12, painel_decisoes e list_recent_media)"
       }
     ],
     "versao": 1,
@@ -3912,9 +3923,10 @@
     "foto_pendente": true,
     "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
-    "status_anterior": "rascunho"
+    "instagram_media_id": "18177770323459241",
+    "permalink": "https://www.instagram.com/p/DgvfxaiGOtr/",
+    "status_anterior": "rascunho",
+    "publicado_em": "2026-12-09T18:01-03:00"
   },
   {
     "id": "2026-12-10-muse-R6",
@@ -5575,6 +5587,11 @@
         "em": "2026-12-08T23:27-03:00",
         "por": "análise",
         "o_que": "aprovado pelo Otávio no painel em 08/12 (13h50–13h53) na versão 1; programado no servidor para 09/12 20h. PEÇA CONGELADA: qualquer troca de arquivo ou de versão derruba a aprovação (E10)."
+      },
+      {
+        "em": "2026-12-09T23:30-03:00",
+        "por": "análise",
+        "o_que": "segurado pelo servidor às 20h (o registro ainda não dizia C2 publicado), como previsto na decisão 4 de 08/12; segue 'agendado'. Com o C2 marcado publicado agora, o servidor pode soltar o story perto da meia-noite."
       }
     ],
     "status_anterior": "rascunho"
