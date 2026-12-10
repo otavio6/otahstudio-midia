@@ -4487,8 +4487,15 @@
         "em": "2026-12-09T23:25-03:00",
         "por": "análise (contingência do roteirista)",
         "o_que": "molde e história preenchidos: M12 (um caso só, nomeado na 1ª frase e contado até o desfecho), 2º molde em teste da semana de 14/12; história a pedir ao Otávio. Sem roteiro novo escrito e sem nota."
+      },
+      {
+        "em": "2026-12-10T04:55-03:00",
+        "por": "guardiao",
+        "o_que": "fonte vazia preenchida",
+        "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2); a contingência de 09/12 preencheu molde e historia, não a fonte"
       }
-    ]
+    ],
+    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md, 16/12 12h: julgamento de caso 2); molde M12 do olheiro de 07/12 (@leilahormozi https://www.instagram.com/reel/DgeBa1XuUaw/, @falajoaobranco https://www.instagram.com/reel/DgS_84vxFKQ/, @hormozi https://www.instagram.com/reel/DgifUnQoe43/), só estrutura"
   },
   {
     "id": "2026-12-16-muse-C5",
@@ -4501,7 +4508,16 @@
     "cta_palavra": "VERDADES",
     "status": "roteiro",
     "andar": "meio",
-    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md, 16/12 18h: \"10 verdades duras sobre preço\")",
+    "revisoes": [
+      {
+        "em": "2026-12-10T04:55-03:00",
+        "por": "guardiao",
+        "o_que": "fonte vazia preenchida",
+        "por_que": "peça dos próximos 7 dias sem fonte; a criação produz em 11/12"
+      }
+    ]
   },
   {
     "id": "2026-12-17-muse-R17",
@@ -5556,7 +5572,7 @@
     "slides": 3,
     "versao": 1,
     "andar": "meio",
-    "status": "agendado",
+    "status": "descartado",
     "chama": "2026-12-09-muse-C2",
     "titulo": "Story 20h: última mensagem de preço (chama o C2)",
     "tema": "Teste rápido: a última mensagem de preço só tinha o número? Comparação ✕ 'Fica R$ X.' × ✓ com o que está incluso (exemplo de serviço); chama o C2 das 18h com a miniatura da capa",
@@ -5606,6 +5622,12 @@
         "em": "2026-12-09T23:20-03:00",
         "por": "análise",
         "o_que": "segurado pelo servidor às 20h (o registro ainda não dizia C2 publicado), como previsto na decisão 4 de 08/12; segue 'agendado'. C2 marcado publicado às 23h20; às 23h26 o painel seguia \"atrasado\" (o servidor não tenta de novo sozinho, como em 01/12): só sai com \"Sair agora\" do Otávio."
+      },
+      {
+        "em": "2026-12-10T04:55-03:00",
+        "por": "guardiao",
+        "o_que": "agendado → descartado: segurado às 20h de 09/12 (campo chama) e às 04h50 de 10/12 o painel segue \"atrasado\"; o texto diz \"hoje às 18h\", então não pode mais sair (regra de texto de tempo de 27/11, decisão 4 de 09/12). 2º story com chama perdido (o 1º foi 01/12).",
+        "por_que": "ordem ao Guardião em data/decisoes.md (09/12)"
       }
     ],
     "status_anterior": "rascunho"
