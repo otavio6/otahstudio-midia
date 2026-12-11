@@ -49,6 +49,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 - Gancho visual com pergunta escrita perdeu 73% das pessoas nos primeiros segundos (reel da Black, 25/11).
 - Perguntas escritas não geram resposta.
 - Faltava testar o **conflito ou dado falado no 1º segundo**, em reel de **20 a 35 s**.
+- **Vencedor provisório (análise, 10/12):** a dor do dono **falada na 1ª frase** (pergunta que dói ou acusação gentil: "Quanto de venda você tá perdendo no seu WhatsApp?", "Vive de indicação? Então você depende da memória do cliente.") **+ tela no quadro 0 que repete a dor com outras palavras** deu pulo abaixo da mediana nos 3 reels que usaram (54,9%, 59,3% e 64,4% × 64,85% de 8 reels). Todo roteiro novo traz pelo menos 1 dos 3 ganchos neste tipo. Cai se os 2 próximos reels com ele ficarem acima da mediana de pulo.
 
 **Regras de todo gancho:**
 1. A primeira frase falada já tem o conflito. Nada de "oi", nem de "hoje eu vou falar". Exemplos: "Seu cliente não sabe se você é bom." / "Tem concorrente pior que você cobrando o dobro."

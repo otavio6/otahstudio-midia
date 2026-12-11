@@ -884,10 +884,22 @@
       "id": "analise-2026-12-10T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-10T23:18:07-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-10T23:26:28-03:00",
+      "resumo": "Teste 02 (12h01) e Teste 07 (18h01) saíram no horário e o Otávio reaprovou as 6 peças na v2; 139 seguidores, 0 no dia e 0 com 5 reels em 3 dias, faltam 61; o longo das 12h foi o pior começo da conta (25 em 11 h, 8,8% assistido) e o das 18h segura 15,6 s; a análise declarou o gancho 'dor falada + tela que repete' vencedor provisório (3 reels abaixo da mediana de pulo), pôs o reel forte do dia às 18–19h (E5, 2 de 2 pares), abriu o E16 (selfie de 20 s sem roteiro, porque 3 pedidos de gravação deram 0 brutos) e marcou R17/R18; parcial: lista de seguidores sem acesso ao otahstudio-brutos (7º dia) e pulo de Teste 02/07 ainda fora do Metricool.",
+      "etapas": {
+        "posts_medidos": 6,
+        "seguidores": 139,
+        "publicados_conferidos": 2,
+        "reaprovadas_v2": 6,
+        "agendados_no_registro": 6,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "experimentos_abertos": 1,
+        "gancho_vencedor": 1,
+        "contingencia_roteirista": 2,
+        "brutos_novos": 0
+      }
     }
   ]
 }

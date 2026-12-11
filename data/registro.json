@@ -1965,10 +1965,10 @@
       "qualidade": null,
       "copy_legenda": 8.58
     },
-    "status": "agendado",
+    "status": "publicado",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "18080236754474562",
+    "permalink": "https://www.instagram.com/reel/DgyEg8IIoCG/",
     "versao": 5,
     "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a explicação completa e cenas (v3); revisor de vídeo: rodada 1 = 5; rodada 2 em andamento. No painel para o Otávio ver antes. | 02/12 v4: ajustes da rodada 2 do revisor (5) aplicados; rodada 3 (final) em andamento. | 02/12 v5: rodada 3 do revisor deu 8; D1 a D3 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "video": "video.mp4",
@@ -2567,10 +2567,10 @@
       "qualidade": null,
       "copy_legenda": 8.75
     },
-    "status": "agendado",
+    "status": "publicado",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "17969157669214876",
+    "permalink": "https://www.instagram.com/reel/DgxbVtqh1C1/",
     "versao": 5,
     "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato. | 02/12: refeito como reel normal com a fala completa e cenas (v5); revisor de vídeo: rodada 1 = 4, rodada 2 = 6; rodada 3 (final) em andamento. No painel para o Otávio ver antes. | 02/12 v6: rodada 3 do revisor de vídeo deu 7; D1 a D5 aplicados; lista aberta para o Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
     "video": "video.mp4",
@@ -3689,7 +3689,7 @@
     "plano": "muse-dezembro",
     "codigo": "C1",
     "cta_palavra": "VERDADES",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "meio",
     "obs": "Feito pela criação em 06/12. Arte abaixo do mínimo nas 3 rodadas (uso de imagem 3–4): a capa não tem foto nem print real (regra de 03/12) porque o banco fotos/otavio/ está vazio e esta execução não alcança a web para print. Pedido ao Otávio: foto 1 de docs/FOTO.md (retrato meio-corpo, parede lisa, espaço em cima) até 07/12 12h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Depois da 3ª rodada, sem nova revisão: slide 12 com o celular abaixo do texto, 'slide'→'frase' nos itens 05 e 06, PDF igual ao carrossel. PDF do material VERDADES refeito com as mesmas 10 verdades (engine/materiais/gerar.py).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.brightlocal.com/research/local-consumer-review-survey/ · insights da conta (data/aprendizados.md, 05/12)",
@@ -4127,7 +4127,7 @@
     "plano": "muse-dezembro",
     "codigo": "C3",
     "cta_palavra": "PREÇO",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "meio",
     "obs": "Feito pela criação em 08/12 e entregue como melhor versão depois de 3 rodadas de revisores independentes (detalhe em notas.json). O 'R$ 300 → R$ 18,5 mil' do plano não tinha fonte nem caso real: virou o mesmo orçamento antes e depois, com o dado aberto da Cronoshare. Arte 6,9 com uso de imagem 5 (capa com orçamentos desenhados, sem foto ou print real; a sessão não baixa imagem da web e fotos/otavio/ está vazio). Pedido ao Otávio: foto dele com um orçamento impresso na mão, ou print real de um orçamento dele (dados borrados), até 10/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.cronoshare.com.br/quanto-custa/criar-logotipo · https://www.cronoshare.com.br/quanto-custa/projeto-identidade-visual",
@@ -4397,7 +4397,7 @@
     "plano": "muse-dezembro",
     "codigo": "C4",
     "cta_palavra": "MARCA",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "fundo",
     "obs": "Feito pela criação em 09/12. Capa com slides reais do próprio Otávio (C1, C2, C3), sem números próprios expostos (o revisor de potência vetou 'zero salvamentos' no feed). Sem foto dele: o banco fotos/otavio está vazio.",
     "fonte": "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri · https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/ · plano Muse (docs/PLANO-DEZEMBRO.md)",
@@ -4600,7 +4600,17 @@
     "cta_palavra": "MARCA",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "molde": "controle",
+    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)",
+    "historia": "sem história: pedir ao Otávio um perfil real (dele ou de cliente, com autorização e sem nome) que era bom no serviço e fraco no Instagram, com o print do antes",
+    "revisoes": [
+      {
+        "em": "2026-12-10T23:36-03:00",
+        "por": "analise (contingência do roteirista)",
+        "o_que": "molde controle e história preenchidos (semana de 14/12 já tem M13 e M12 em teste; no máximo 2)"
+      }
+    ]
   },
   {
     "id": "2026-12-17-muse-R18",
@@ -4613,7 +4623,17 @@
     "cta_palavra": "MARGEM",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "molde": "M13",
+    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md); molde M13 (@denerlippert, @garyvee, @alfredosoares)",
+    "historia": "sem história: pedir ao Otávio um caso próprio ou público com os dois números (conta pequena que vende mais que conta grande); faturamento de cliente não pode (regra da marca)",
+    "revisoes": [
+      {
+        "em": "2026-12-10T23:36-03:00",
+        "por": "analise (contingência do roteirista)",
+        "o_que": "molde M13 (o título já é um número em contraste: 2 mil × 200 mil); conta como 2º reel do mesmo teste M13 da semana de 14/12, não como 3º molde"
+      }
+    ]
   },
   {
     "id": "2026-12-18-muse-R19",
@@ -5583,7 +5603,7 @@
     "slides": 3,
     "versao": 2,
     "andar": "meio",
-    "status": "rascunho",
+    "status": "agendado",
     "chama": "2026-12-07-muse-C1",
     "titulo": "Story 20h: avaliação velha não conta (chama o C1)",
     "tema": "A verdade 9 do C1 com o dado da BrightLocal 2026 (EUA), a ação da semana (pedir avaliação aos últimos 5 clientes satisfeitos, com o link pronto) e o CTA VERDADES no post das 18h",
@@ -5735,7 +5755,7 @@
       "qualidade": 7.94,
       "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
-    "status": "rascunho",
+    "status": "agendado",
     "versao": 2,
     "metricool": null,
     "instagram_media_id": null,
@@ -5773,7 +5793,7 @@
     "slides": 3,
     "versao": 2,
     "andar": "meio",
-    "status": "rascunho",
+    "status": "agendado",
     "via": "api",
     "enquete": false,
     "titulo": "Story 10h: mensagem de Natal pra lista inteira? (Natura voltou pra carta)",
