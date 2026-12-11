@@ -80,7 +80,7 @@ O público já viu muito conteúdo de marketing. Promessa genérica não para ni
 - Opinião com convicção, sem arrogância. Pode discordar do mercado.
 - Pode começar frase com "E" ou "Mas".
 - Chamada para seguir só em primeira pessoa e com motivo: "me segue que essa semana eu só falo de preço". Nunca "siga @otaviohenriqve".
-- **Uma promessa de "me segue" por vez** (10/12/2026): todas as peças da semana prometem o mesmo assunto. Em dezembro de 2026: "Me segue que em dezembro eu falo muito de venda e marca." Nada de "eu só falo de X" se a semana tem peças de outro assunto.
+- **Uma promessa de "me segue" por vez** (10/12/2026): todas as peças da semana prometem o mesmo assunto. Em dezembro de 2026: "Me segue que eu conto a história por trás das marcas que você usa." (trocada em 11/12: é o CTA do roteiro de referência da Havaianas, que o Otávio aprovou como "o CTA correto pro tipo de conteúdo"; vale para todo conteúdo de topo. A anterior, "Me segue que em dezembro eu falo muito de venda e marca.", fica só para peças de meio de funil já aprovadas.) Nada de "eu só falo de X" se a semana tem peças de outro assunto.
 
 ### Maldade comercial (regra do Otávio, 30/11)
 
