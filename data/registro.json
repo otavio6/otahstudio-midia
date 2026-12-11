@@ -6129,5 +6129,72 @@
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+  },
+  {
+    "id": "2026-12-g3-baly",
+    "data": null,
+    "horario": null,
+    "formato": "reel",
+    "versao": 1,
+    "titulo": "Reel: o energético que saiu da balada (Baly)",
+    "tema": "Topo · história com segredo guardado: Baly, a garrafa de 2 litros que passou a Red Bull",
+    "fonte": "IstoÉ Dinheiro: em 2009 o mercado de energético era pequeno; energético ligado a casas noturnas e jovens das classes A e B; Baly, empresa familiar catarinense de vinhos e cachaças; lançou em PET de 1 litro porque a fábrica não conseguia enlatar (fala da diretora); depois 2 litros; superou a Red Bull em todos os meses de 2025 e passou a Monster em quatro meses: https://istoedinheiro.com.br/red-bull-energetico-pet-baly | Exame: a virada foi no Carnaval de 2009: https://exame.com/en/the-next-step-for-an-energy-drink-empire-in-brazil-r-30-million-to-grow/ | ABC da Comunicação (Scanntech ScannShare): em 2025 superou a Red Bull em todos os meses e liderou em março, abril, julho e dezembro, à frente da Monster: https://www.abcdacomunicacao.com.br/baly-tadala-bate-recorde-e-vira-o-lancamento-mais-vendido-da-historia/ | IstoÉ Dinheiro (mesma matéria): num primeiro momento a empresa sofreu com um certo preconceito dos consumidores de energético; o PET é 50% do faturamento da companhia com energético; antes o energético ficava 'nos baldinhos com gelo nos camarotes'; hoje toda a linha também tem versão em lata | IstoÉ Dinheiro (mesma matéria): a empresa percebeu depois que havia demanda reprimida no mercado nacional",
+    "andar": "topo",
+    "molde": "M16",
+    "copy_skill": "copythinkers/viral",
+    "gancho": "Em 2025, um energético que nasceu numa empresa de cachaça vendeu mais que a Red Bull no Brasil. Todo mês.",
+    "ganchos_reserva": [
+      "Tem um energético que vendeu mais que a Red Bull no Brasil, e a fábrica dele tinha um problema.",
+      "Tem um energético que você já viu no churrasco, e a fábrica dele tinha um problema."
+    ],
+    "roteiro": {
+      "tela": "PASSOU A RED BULL. TODO MÊS.",
+      "fala": [
+        "Em 2025, um energético que nasceu numa empresa de cachaça vendeu mais que a Red Bull no Brasil. Todo mês.",
+        "E ele começou sem lata.",
+        "Em 2009, energético era coisa de camarote. Ficava no balde de gelo, pra jovem de classe A e B.",
+        "Aí essa empresa familiar de Santa Catarina quis entrar nesse mercado. Só que a fábrica dela não conseguia enlatar.",
+        "Sem lata, como é que você vende energético? Você provavelmente já viu a resposta no churrasco de algum amigo. Sabe qual é?",
+        "Baly. No Carnaval de 2009, ela lançou energético em garrafa PET. Primeiro de um litro, depois de dois.",
+        "Mas, no começo, quem já tomava energético torceu o nariz. Energético em garrafa de refrigerante?",
+        "Até que a Baly olhou pra fora do camarote. E tinha muita gente querendo energético ali. A garrafa foi pro meio da mesa do churrasco, cada um enchendo o seu copo. E aquela garrafa de refrigerante, quanto ela põe no caixa hoje?",
+        "Hoje, metade do que a Baly fatura com energético vem dessa garrafa. E em quatro meses de 2025 a marca foi o energético mais vendido do Brasil, na frente até da Monster.",
+        "E sabe o que é mais curioso? A fábrica que não conseguia fazer lata acabou criando um jeito de tomar energético em turma.",
+        "E no seu negócio? Tem alguma coisa que você não consegue fazer igual ao concorrente grande. Você tá escondendo isso do cliente ou vendendo por causa disso?",
+        "Se quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa."
+      ],
+      "batidas": {
+        "mistério": "0-20 s (falas 1-4)",
+        "pergunta ao público": "20-27 s (fala 5)",
+        "revelação": "27-33 s (fala 6)",
+        "obstáculo": "33-38 s (fala 7)",
+        "virada do obstáculo e pergunta-ponte": "38-52 s (fala 8)",
+        "resultado": "52-62 s (fala 9)",
+        "virada de sentido": "62-69 s (fala 10)",
+        "ponte": "69-78 s (fala 11)",
+        "chamada": "78-85 s (fala 12)"
+      },
+      "tipo": "seguidor",
+      "cena": "Plano médio. Teste do quadro 0: A = garrafa de 2 litros da Baly na mão desde a fala 1; B = mãos vazias, a garrafa entra na fala 6. Na fala 8, servir um copo da garrafa.",
+      "gravacao": "Comprar uma Baly de 2 litros e um copo. Gravar a fala 1 duas vezes (A com a garrafa, B sem). 3 ganchos. Gravar também uma segunda tomada da fala 4 para usar com os ganchos 2 e 3: 'Aí uma empresa familiar de cachaça, lá de Santa Catarina, quis entrar nesse mercado. Só que a fábrica dela não conseguia enlatar.' Na tela da fala 1: 'Scanntech, 2025, em volume'. Na tela da fala 9: 'Scanntech, 2025, em volume · IstoÉ Dinheiro'. ~262 palavras (~85 s)."
+    },
+    "legenda": "Olha que história. Em 2025, um energético que nasceu numa empresa de vinho e cachaça de Santa Catarina vendeu mais que a Red Bull no Brasil em todos os meses, em volume. E ele começou numa fábrica que nem conseguia enlatar.\n\nEra a Baly. Sem lata, ela apostou em garrafa PET no Carnaval de 2009, primeiro de um litro, depois de dois. No começo, quem já tomava energético torceu o nariz. Hoje metade do que ela fatura com energético vem da garrafa, e em quatro meses de 2025 ela vendeu mais que a Monster.\n\nE no seu negócio, o que você não consegue fazer igual ao concorrente grande? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: IstoÉ Dinheiro, Exame, Scanntech (via ABC da Comunicação).\n\n#branding #marketing #posicionamento #baly",
+    "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
+    "status": "roteiro",
+    "lote": "G3",
+    "gravar_em": "2026-12-12",
+    "notas": {
+      "copy": 8.5,
+      "copy_min": 8,
+      "copy_obs": "A5 independente, 7ª rodada (11/12, pedido do Otávio para rodar até passar de 8,5): passa no piso, 8,50, nenhum critério abaixo de 8. Histórico: r2 8,22 · r3 7,48 · r4 8,08 · r5 8,33 · r6 8,40 · r7 8,50. Versão gravada é exatamente a revisada (sem ajuste pós-nota)."
+    },
+    "revisoes": [
+      {
+        "em": "2026-12-11T18:40-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      }
+    ],
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
   }
 ]
