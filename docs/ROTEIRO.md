@@ -65,8 +65,12 @@ Fontes: 32 anos atendendo só as classes C e D e as Havaianas Top monocromática
 ### Regras deste formato
 
 - **Teste da frase.** Leia em voz alta. Toda frase que responde e não deixa pergunta é marcada. Cada marcada vira pergunta-ponte, ganha uma pista nova ou sai do roteiro.
-- **Quadro 0 sem entregar o segredo.** Aqui vale uma exceção à regra "o objeto aparece no quadro 0" do Degrau 3. O nome e o produto só aparecem na revelação. Até lá, o quadro 0 mostra o Otávio falando, com texto de tela do mistério (até 6 palavras, ex.: "32 anos de vergonha"), ou um detalhe que não entrega (sola sem logo, foto antiga desfocada). No carrossel, a revelação fica no slide 3 ou 4, e a capa usa a frase 1 com o personagem escondido.
-- **Duração.** Neste formato o reel pode ir até 90 s (o roteiro de referência tem perto de 220 palavras), desde que nenhuma frase falhe no teste acima. É exceção à regra de 30 a 45 s do Degrau 2. A análise compara tempo médio e % assistido destes reels com a mediana. Se os 3 primeiros ficarem abaixo, o teto volta para 60 s.
+- **Quadro 0: a regra sai do teste** (Otávio, 11/12: "tudo bem mostrar… temos que testar, entende? Qual melhor formato"). Duas versões entram em teste, e o vencedor vira regra:
+  - **A · objeto à mostra:** o produto ou a marca aparece no quadro 0, como manda o Degrau 3 e o M14; a fala ainda guarda o nome até a revelação.
+  - **B · segredo até a revelação:** o quadro 0 mostra o Otávio falando, com texto de tela do mistério (até 6 palavras, ex.: "32 anos de vergonha") ou um detalhe que não entrega; o produto aparece só na revelação.
+  - Como testar: o mesmo roteiro gravado uma vez, com dois começos editados. Um vai no feed e o outro como Trial Reel, alternando qual vai no feed a cada reel. Mede taxa de pulo (decide), tempo médio e % assistido. No carrossel, a mesma ideia vale para a capa (produto na capa × capa só com a frase 1).
+  - Até ter vencedor, os dois valem. Vira regra quando um ganhar em 3 reels ou mais (regra de validação do `docs/EDICAO.md`).
+- **Duração: até 90 s, e quem decide é o teste** (Otávio, 11/12: "o que importa é apenas uma coisa, teste e validação"). Não há teto fixo abaixo de 90 s nem regra de volta automática. A análise noturna compara tempo médio, % assistido e pulo destes reels com a mediana da conta e, quando houver pelo menos 3 em cada faixa, por faixa de duração (até 45 s, 45 a 60 s, 60 a 90 s). Duração entra como `variavel_testada` só depois do quadro 0 ter vencedor: uma variável por vez.
 - **Assunto.** Marca, filme, série ou programa que o público reconhece (regra do rapport). Uma história por roteiro.
 - **Fato x dramatização.** Recurso de narrativa ("o caminho óbvio era…") pode. Ano, número, crise e resultado só com fonte, listada no campo `fontes` do roteiro.
 - **Revisão.** O revisor de copy (A5) dá uma nota a mais: **curiosidade sustentada**. Ele marca cada frase que fecha sem abrir, confere se a revelação vem no tempo certo e se a chamada é de topo. Abaixo de 8, volta.
@@ -100,7 +104,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 1. A primeira frase falada já tem o conflito. Nada de "oi", nem de "hoje eu vou falar". Exemplos: "Seu cliente não sabe se você é bom." / "Tem concorrente pior que você cobrando o dobro."
 2. O texto na tela no quadro 0 diz a mesma ideia com outras palavras (máximo 6 palavras). Funciona sem som.
 3. O loop abre na 2ª frase: a pessoa precisa querer saber o fim.
-4. Tamanho: 30 a 45 s falados, cerca de 95 a 140 palavras (mudou em 02/12: o Otávio pediu a ideia completa, "cortes secos evitando a explicação deixam sem pé nem cabeça", e as referências que estouram, como @abarbaratorres e Thiago Reis, têm reels de 40 a 90 s). Passou de 45 s, corta ideia, não acelera fala. Encurtar tirando explicação é proibido. Exceção: a "História com segredo guardado" (seção acima) pode ir até 90 s.
+4. Tamanho: 30 a 45 s falados, cerca de 95 a 140 palavras (mudou em 02/12: o Otávio pediu a ideia completa, "cortes secos evitando a explicação deixam sem pé nem cabeça", e as referências que estouram, como @abarbaratorres e Thiago Reis, têm reels de 40 a 90 s). Passou de 45 s, corta ideia, não acelera fala. Encurtar tirando explicação é proibido. Exceção: a "História com segredo guardado" (seção acima) pode ir até 90 s, e a duração dela é decidida por teste.
 5. Cada roteiro traz **3 ganchos**, de tipos diferentes. O Otávio grava os 3. O mais forte vai no feed e outro vira Trial Reel quando der.
 
 **Tipos de gancho** (registrar em `registro.json` → `edicao.gancho_tipo`):
@@ -145,7 +149,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 
 **Começo, meio e fim** (regra do Otávio, 29/11): todo roteiro tem gancho, desenvolvimento (cena, tensão e virada) e **uma finalização que chega num lugar**: o princípio conclui o que foi dito e fecha a história, e só depois vem a chamada. Vídeo que termina do nada, ou que pula da virada direto para o CTA, não passa no revisor de copy.
 
-**Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra. Exceção: na "História com segredo guardado" (seção do topo), o objeto só aparece na revelação.
+**Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra. Na "História com segredo guardado" (seção do topo), mostrar o objeto no quadro 0 ou guardar até a revelação está em teste A/B.
 - Em reel: ele grava o gancho segurando o produto de verdade (comprado no mercado). Depois, na tela, o print da matéria com a fonte.
 - Em post: foto do produto feita pelo Otávio, ou foto oficial da sala de imprensa com crédito.
 - Nunca: trecho do filme publicitário da marca (o Instagram pode bloquear ou silenciar por direito autoral), imagem de IA imitando produto ou logo, foto de notícia sem crédito.
