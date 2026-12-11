@@ -900,6 +900,24 @@
         "contingencia_roteirista": 2,
         "brutos_novos": 0
       }
+    },
+    {
+      "id": "olheiro-2026-12-11T05:41",
+      "tarefa": "olheiro",
+      "inicio": "2026-12-11T05:41:00-03:00",
+      "status": "ok",
+      "fim": "2026-12-11T05:53:36-03:00",
+      "resumo": "7 estouros listados (maior fator assistido: @handshakesnhugz Dgd8FvNMMCn, 7,6); 5 vídeos desmontados em 2 pares de conta (@handshakesnhugz 1+1, @eugbrandstrat 2+1), com transcrição por palavra; molde novo M15 (fenômeno do feed no gancho, 2 de 3 × 0 de 2, mesma conta); M1 reforçado (escada que começa pela dor); M9 contra pelo 3º dia; 5 roteiros adaptados (R1 M1 FOLLOW-UP com o caso das 13 cirurgias, R2 M15, R3, R4 lista de fim de ano, R5 M14); 4 contas novas: 1 candidata de formato (@eugbrandstrat), 1 recusada, 2 inválidas; nenhuma promovida; nada a validar (M4 com menos de 48 h). add_repo indisponível: usado o clone da sessão.",
+      "etapas": {
+        "contas_consultadas": 20,
+        "estouros": 7,
+        "desmontados": 5,
+        "moldes_novos": 1,
+        "roteiros_adaptados": 5,
+        "candidatas_novas": 1,
+        "promovidas": 0,
+        "validados": 0
+      }
     }
   ]
 }
