@@ -151,8 +151,7 @@ Efeitos:
 **Opcional, não conta para a nota:**
 - Na tela da fala 7, destacar no print só a linha "queda de 9% nas vendas no Brasil". A manchete começa com "volta ao azul", e isso disputa a atenção.
 
-**Expectativa honesta:** com 1 a 3, linha contínua, prova do tamanho, cena concreta e conformidade podem chegar a 8,5, e clareza e retenção podem chegar a 9. A média ficaria perto de 8,5, no limite. Gancho, ângulo, público, dono e deságua continuam presos em 8 pelo teto estrutural, e não há fato real que tire a peça dele. A decisão de seguir rodando ou publicar a melhor versão e medir é do Otávio. Pela regra do A5, já houve pelo menos 2 reescritas.
-
+**Expectativa honesta:** com 1 a 3, linha contínua, prova do tamanho, cena concreta e conformidade podem chegar a 8,5, e clareza e retenção podem chegar a 9. A média ficaria perto de 8,5, no limite. Gancho, ângulo, público, dono e deságua continuam presos em 8 pelo teto estrutural, e não há fato real que tire a peça dele.
 ## Fontes consultadas pelo revisor
 
 - Propmark, 02/12/2026: https://propmark.com.br/anunciantes/natura-resgata-escrita-a-mao-em-campanha-de-natal-criada-pela-umana-wpp/
