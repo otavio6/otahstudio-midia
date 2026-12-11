@@ -26,6 +26,51 @@ Vale para quem escreve roteiro (tarefa "Roteiros de reel", Parte A da esteira), 
 5. **Imagem que a pessoa reconhece da vida dela.** Além de ter a ver com o assunto, a foto conversa com o que as pessoas consomem e postam: o app aberto, a série, a campanha que está na TV, a notícia do dia, o produto da rotina. Ordem: imagem oficial ou print real com crédito; foto real do Freepik; nunca ilustração genérica no lugar de uma coisa reconhecível.
 6. **Teste antes de mandar para revisão.** Leia em voz alta e marque todo ponto em que a pessoa poderia parar satisfeita antes do fim. Em cada ponto marcado falta um loop: reescreva.
 
+## História com segredo guardado: o nível do jogo (roteiro de referência do Otávio, 11/12/2026)
+
+> "Olha como a gente desenvolveu bem o roteiro e trabalhou a curiosidade, entregou que era Havaianas no momento certo e ficou gerando curiosidade, sempre uma pergunta em aberto, a pessoa querendo ficar no roteiro. E aí depois a gente contou uma história que aconteceu e fechou fazendo o CTA correto pro tipo de conteúdo. É esses tipos de roteiro que eu quero."
+
+Este é o padrão de roteiro de topo de funil (reel e carrossel). Quando o assunto é marca, filme ou cultura pop, o roteirista escreve neste formato. Fora dele, o roteiro precisa justificar por que não usou.
+
+### O roteiro de referência (a régua)
+
+Versão do Otávio, ditada no chat. Os fatos foram conferidos e as correções estão marcadas.
+
+1. "Durante 32 anos, ninguém queria ser visto com esse chinelo." *(Qual chinelo? Por quê?)*
+2. "E não só isso: quem usava esse chinelo era chamado de pobre." *(Ainda sem o nome. A pessoa: qual é o chinelo?)*
+3. "Mas hoje todo mundo usa." *(Contradição: o que aconteceu?)*
+4. "E as vendas desse chinelo só caíam. A empresa por trás dele estava em crise." *(Algo em jogo. Fato: a Alpargatas viveu uma crise financeira grave entre o fim dos anos 80 e os anos 90. A versão falada "quase chegou a falir" é forte demais para o que as fontes dizem.)*
+5. "Você sabe de qual chinelo eu tô falando?" *(O público participa antes da revelação.)*
+6. "Havaianas. Isso mesmo." *(Revelação mais ou menos a 1/3 do roteiro, quando a curiosidade está no pico.)*
+7. "Em 1994, lançaram um chinelo de uma cor só, mais caro, com embalagem nova. Mas quem paga mais por um chinelo de pobre?" *(A resposta abre um problema maior.)*
+8. "O que faltava era convencer quem tinha vergonha. Então colocaram famosos usando Havaianas no dia a dia. E isso deu certo?" *(Pergunta-ponte.)*
+9. "No começo dos anos 2000, já vendia quase 8 milhões de pares por ano fora do Brasil, em 63 países. O chinelo que ninguém queria mostrar virou o chinelo que todo mundo queria ser visto usando." *(Resultado com fato. Substitui o "em 1996 foi um sucesso" da versão falada, que não tem fonte.)*
+10. "E sabe o que é mais intrigante? O chinelo continuou de borracha. O que mudou foi o que ele dizia sobre quem estava usando." *(Virada de sentido: a lição aparece sem a palavra branding.)*
+11. "O seu cliente faz a mesma conta quando olha pra sua marca. Ele se pergunta: quem compra aqui é alguém como eu?" *(Ponte para quem assiste. A pergunta final é sugestão; o Otávio deixou em aberto.)*
+12. "Se quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa." *(Uma chamada só, de topo: seguir.)*
+
+Fontes: 32 anos atendendo só as classes C e D e as Havaianas Top monocromáticas em 1994 (Rodrigues, "Sandálias Havaianas: do Pobre ao Nobre", BOCC); queda contínua no consumo antes de 1994 (dissertação PUC-Rio, 21727); famosos usando no dia a dia (estudo de caso Illinois, Ordonez); crise financeira da Alpargatas no fim dos 80 e nos 90 (TCC UFU, processo de internacionalização); quase 8 milhões de pares por ano no exterior em 63 países (caso UPIS, 141u02ec01, dados do começo dos anos 2000). Conferir de novo antes de gravar.
+
+### A mecânica (o que copiar de todo roteiro assim)
+
+1. **Abre com um fato forte e o personagem escondido.** "Esse chinelo", "essa marca", "esse filme". O fato já tem conflito: vergonha, prejuízo, risco.
+2. **Pistas antes do nome.** De 2 a 3 frases que aumentam o mistério e a aposta sem entregar o nome: um preconceito, uma contradição com hoje, um número, a empresa em perigo. Cada pista deixa a pessoa mais perto de adivinhar, sem conseguir.
+3. **Pergunta ao público e só então a revelação.** "Você sabe de qual ___ eu tô falando?" A pessoa responde na cabeça e fica para conferir. A revelação vem perto de 1/3 do roteiro. Antes disso a curiosidade ainda é fraca; depois, ela cansa.
+4. **Depois do nome, a história anda por perguntas-ponte.** Cada passo responde a anterior e abre outra: "Mas quem pagaria mais por…?", "E isso deu certo?", "E sabe o que é mais intrigante?", "Só que…", "Até que…". Varie: a mesma ponte não aparece duas vezes no roteiro.
+5. **Resultado com fato verificável.** Número, ano ou acontecimento com fonte aberta. Sem fonte, troca o fato ou troca a história.
+6. **Virada de sentido.** O que mudou de verdade, numa frase que dá vontade de mandar para alguém. A palavra "branding" não aparece.
+7. **Ponte para a vida de quem assiste.** Em forma de pergunta que o cliente dela faz, ou de cena dela ("o seu cliente faz a mesma conta…").
+8. **Uma chamada de topo.** Seguir, com o motivo: mais histórias como essa, a série, o próximo capítulo. Nada de "comenta a palavra" neste formato.
+
+### Regras deste formato
+
+- **Teste da frase.** Leia em voz alta. Toda frase que responde e não deixa pergunta é marcada. Cada marcada vira pergunta-ponte, ganha uma pista nova ou sai do roteiro.
+- **Quadro 0 sem entregar o segredo.** Aqui vale uma exceção à regra "o objeto aparece no quadro 0" do Degrau 3. O nome e o produto só aparecem na revelação. Até lá, o quadro 0 mostra o Otávio falando, com texto de tela do mistério (até 6 palavras, ex.: "32 anos de vergonha"), ou um detalhe que não entrega (sola sem logo, foto antiga desfocada). No carrossel, a revelação fica no slide 3 ou 4, e a capa usa a frase 1 com o personagem escondido.
+- **Duração.** Neste formato o reel pode ir até 90 s (o roteiro de referência tem perto de 220 palavras), desde que nenhuma frase falhe no teste acima. É exceção à regra de 30 a 45 s do Degrau 2. A análise compara tempo médio e % assistido destes reels com a mediana. Se os 3 primeiros ficarem abaixo, o teto volta para 60 s.
+- **Assunto.** Marca, filme, série ou programa que o público reconhece (regra do rapport). Uma história por roteiro.
+- **Fato x dramatização.** Recurso de narrativa ("o caminho óbvio era…") pode. Ano, número, crise e resultado só com fonte, listada no campo `fontes` do roteiro.
+- **Revisão.** O revisor de copy (A5) dá uma nota a mais: **curiosidade sustentada**. Ele marca cada frase que fecha sem abrir, confere se a revelação vem no tempo certo e se a chamada é de topo. Abaixo de 8, volta.
+
 ## Para onde a narrativa deságua (regra do Otávio, 04/12)
 
 Todo roteiro termina num dos três desejos que movem compra (Russell Brunson: saúde, riqueza, relacionamentos). Antes de escrever, o roteirista declara o campo `desejo` no registro e o fecho do roteiro tem que entregar esse desejo de forma concreta.
@@ -55,7 +100,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 1. A primeira frase falada já tem o conflito. Nada de "oi", nem de "hoje eu vou falar". Exemplos: "Seu cliente não sabe se você é bom." / "Tem concorrente pior que você cobrando o dobro."
 2. O texto na tela no quadro 0 diz a mesma ideia com outras palavras (máximo 6 palavras). Funciona sem som.
 3. O loop abre na 2ª frase: a pessoa precisa querer saber o fim.
-4. Tamanho: 30 a 45 s falados, cerca de 95 a 140 palavras (mudou em 02/12: o Otávio pediu a ideia completa, "cortes secos evitando a explicação deixam sem pé nem cabeça", e as referências que estouram, como @abarbaratorres e Thiago Reis, têm reels de 40 a 90 s). Passou de 45 s, corta ideia, não acelera fala. Encurtar tirando explicação é proibido.
+4. Tamanho: 30 a 45 s falados, cerca de 95 a 140 palavras (mudou em 02/12: o Otávio pediu a ideia completa, "cortes secos evitando a explicação deixam sem pé nem cabeça", e as referências que estouram, como @abarbaratorres e Thiago Reis, têm reels de 40 a 90 s). Passou de 45 s, corta ideia, não acelera fala. Encurtar tirando explicação é proibido. Exceção: a "História com segredo guardado" (seção acima) pode ir até 90 s.
 5. Cada roteiro traz **3 ganchos**, de tipos diferentes. O Otávio grava os 3. O mais forte vai no feed e outro vira Trial Reel quando der.
 
 **Tipos de gancho** (registrar em `registro.json` → `edicao.gancho_tipo`):
@@ -100,7 +145,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 
 **Começo, meio e fim** (regra do Otávio, 29/11): todo roteiro tem gancho, desenvolvimento (cena, tensão e virada) e **uma finalização que chega num lugar**: o princípio conclui o que foi dito e fecha a história, e só depois vem a chamada. Vídeo que termina do nada, ou que pula da virada direto para o CTA, não passa no revisor de copy.
 
-**Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra.
+**Caso de marca real: o objeto aparece no quadro 0** (Otávio, 28/11). Se o reel ou o post fala de uma marca que todo mundo conhece (Nivea, Coca-Cola…), o primeiro quadro mostra a coisa reconhecível: a latinha, a garrafa de Natal, a fachada. O reconhecimento para o dedo e já cria o vínculo antes da primeira palavra. Exceção: na "História com segredo guardado" (seção do topo), o objeto só aparece na revelação.
 - Em reel: ele grava o gancho segurando o produto de verdade (comprado no mercado). Depois, na tela, o print da matéria com a fonte.
 - Em post: foto do produto feita pelo Otávio, ou foto oficial da sala de imprensa com crédito.
 - Nunca: trecho do filme publicitário da marca (o Instagram pode bloquear ou silenciar por direito autoral), imagem de IA imitando produto ou logo, foto de notícia sem crédito.
