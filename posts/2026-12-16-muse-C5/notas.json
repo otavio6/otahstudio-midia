@@ -1,0 +1,56 @@
+{
+ "potencia": {
+  "nota": 7.67,
+  "por": "revisor A2 independente (subagente)",
+  "obs": "ideia do estudo Esade/JCR (7,67); a capa Doritos sozinha teve 7,0 (notícia de fevereiro); tema fixo do plano"
+ },
+ "copy": {
+  "rodadas": [
+   {
+    "v": 1,
+    "media": 7.64,
+    "resultado": "reprova"
+   },
+   {
+    "v": 2,
+    "media": 8.14,
+    "resultado": "reprova"
+   },
+   {
+    "v": 3,
+    "media": 8.43,
+    "resultado": "reprova por média; nenhum critério abaixo de 8, sem item da seção 7"
+   }
+  ],
+  "final": 8.43,
+  "obs": "ajustes locais da rodada 3 aplicados depois, sem nova nota (limite de 2 reescritas): 'Você respondeu', fontes no slide 2, 'Exemplo.' no slide 8, 'muda pra quem você tá vendendo', DM e PDF de VERDADES atualizados",
+  "por": "revisor A5 independente (subagente)"
+ },
+ "qualidade": {
+  "rodadas": [
+   {
+    "media": 7.38,
+    "rapport": 9,
+    "layout": 8
+   },
+   {
+    "media": 8.13,
+    "rapport": 9,
+    "layout": 8.5
+   },
+   {
+    "media": 8.56,
+    "rapport": 9,
+    "layout": 8.5,
+    "resultado": "passa"
+   }
+  ],
+  "final": 8.56,
+  "por": "revisor A7 independente (subagente)",
+  "pendencias_opcionais": [
+   "slide 7: balões soltos entre título e frase",
+   "slides 4 e 11: vazios",
+   "slide 8: índice 04 com pouco contraste"
+  ]
+ }
+}

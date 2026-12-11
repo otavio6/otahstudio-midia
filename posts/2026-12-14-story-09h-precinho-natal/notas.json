@@ -1,0 +1,45 @@
+{
+ "potencia": {
+  "nota": 7.67,
+  "por": "revisor A2 independente (subagente)"
+ },
+ "copy": {
+  "rodadas": [
+   {
+    "v": 1,
+    "media": 8.55,
+    "resultado": "reprova (dono 7,5)"
+   },
+   {
+    "v": 2,
+    "media": 8.7,
+    "resultado": "passa"
+   }
+  ],
+  "final": 8.7,
+  "por": "revisor A5 independente (subagente)"
+ },
+ "qualidade": {
+  "rodadas": [
+   {
+    "media": 7.22,
+    "rapport": 7,
+    "layout": 7
+   },
+   {
+    "media": 7.72,
+    "rapport": 8,
+    "layout": 8
+   },
+   {
+    "media": 8.0,
+    "rapport": 8.5,
+    "layout": 7.5,
+    "resultado": "reprova: título da tela 3 a 33 px do cabeçalho, tela 3 com ~60 palavras"
+   }
+  ],
+  "final": 8.0,
+  "por": "revisor A7 independente (subagente)"
+ },
+ "situacao": "segurado: não vai ao painel (portão de imagem: layout 7,5 < 8; limite de 2 voltas à construção). Próxima execução pode encurtar a tela 3 e corrigir o respiro e pedir nova revisão."
+}

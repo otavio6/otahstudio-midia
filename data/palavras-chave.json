@@ -56,8 +56,8 @@
    "ativo": true,
    "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
    "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
-   "resposta_publica": "Te mandei na DM, {nome}! É as 10 verdades.",
-   "dm": "Oi, {nome}! Aqui estão as 10 verdades duras sobre marca, para você salvar e mandar para o sócio. Qual delas doeu mais aí?\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+   "resposta_publica": "Te mandei na DM, {nome}! São as verdades de marca e de preço.",
+   "dm": "Oi, {nome}! Aqui estão as 10 verdades duras sobre marca e as 10 sobre preço, pra você salvar e mandar pro sócio. Qual delas doeu mais aí?\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
   },
   {
    "palavra": "HACK",

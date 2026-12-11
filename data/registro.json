@@ -4572,22 +4572,50 @@
     "data": "2026-12-16",
     "horario": "18:00",
     "formato": "carrossel",
-    "titulo": "10 verdades duras sobre preço",
+    "titulo": "C5 · 10 verdades duras sobre preço (Doritos)",
     "plano": "muse-dezembro",
     "codigo": "C5",
     "cta_palavra": "VERDADES",
-    "status": "roteiro",
-    "andar": "meio",
-    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
-    "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md, 16/12 18h: \"10 verdades duras sobre preço\")",
+    "status": "rascunho",
+    "andar": "fundo",
+    "obs": "Material da palavra VERDADES ganhou a 2ª página (10 de preço) no mesmo PDF; DM atualizada em data/palavras-chave.json. Crédito das imagens na arte: foto Daniel Acker/Bloomberg (via InvestNews) e print da InvestNews.",
+    "fonte": "https://marketeer.sapo.pt/apos-criticas-dos-clientes-pepsico-reduz-os-precos-e-muda-de-estrategia-para-recuperar-consumidores/ · https://investnews.com.br/negocios/pepsico-anuncia-corte-de-ate-15-nos-precos-de-lays-e-doritos-para-impulsionar-vendas/ · https://www.cbsnews.com/amp/news/pepsico-cuts-prices-doritos-cheetos-lays-tostitos · https://www.larepublica.co/consumo/a-casi-70-de-los-clientes-les-indigna-mas-que-bajen-la-calidad-a-que-suban-el-precio-4470385",
     "revisoes": [
       {
         "em": "2026-12-10T04:55-03:00",
         "por": "guardiao",
         "o_que": "fonte vazia preenchida",
         "por_que": "peça dos próximos 7 dias sem fonte; a criação produz em 11/12"
+      },
+      {
+        "em": "2026-12-11T08:40-03:00",
+        "por": "criacao",
+        "o_que": "roteiro → rascunho v1 (12 slides, palavra VERDADES); capa com foto real do Doritos; PDF VERDADES com página de preço; revisores A2, A5 e A7 independentes"
       }
-    ]
+    ],
+    "versao": 1,
+    "slides": 12,
+    "tema": "10 verdades duras sobre preço; abre com o caso da dona do Doritos (anos subindo preço, venda caiu, corte de até 15% nos EUA em 2026) e prova com o estudo do Journal of Consumer Research/Esade (68,3% acham injusto piorar a qualidade × 29% subir o preço; com aviso, 66,9% → 21%)",
+    "angulo": "crença errada",
+    "metodo": "lista com prova contada como história (loop até a 10ª)",
+    "pensamento": "Se eu subir o preço, perco cliente; melhor segurar ou dar desconto.",
+    "gancho": "Nos EUA, a dona do Doritos passou anos subindo preço. Em 2026, teve que baixar até 15%.",
+    "ganchos_reserva": [
+      "10 verdades duras sobre preço. A 1ª custou caro pra dona do Doritos.",
+      "Piorar o produto às escondidas parece mais injusto que subir o preço."
+    ],
+    "assinatura": "capa:A-foto-real-marca-no-topo+titulo-caso-embaixo-escura | B-print-real-manchete-claro | D2-placar-2-barras-escala-escuro | R-par-cards-sem-aviso×avisada-claro | MV-mito-riscado-escuro | L-palavra-gigante-Quem?-claro | MS-bolhas-soltas-whatsapp-escuro | J-faixas-anos-reajuste-claro | F-compact+chat-urgencia-escuro | B-chat-segunda-quarta-claro | B-orcamento-brinde-R$0-escuro | M-centro+pdf-claro",
+    "notas": {
+      "potencia": 7.67,
+      "copy": 8.43,
+      "qualidade": 8.56,
+      "copy_obs": "A5 em 3 rodadas (7,64 → 8,14 → 8,43); ajustes locais da rodada 3 aplicados depois, sem nova nota",
+      "qualidade_obs": "A7 em 3 rodadas (7,38 → 8,13 → 8,56); rapport 9, layout 8,5"
+    },
+    "copy_skill": "copythinkers/viral",
+    "metricool": null,
+    "instagram_media_id": null,
+    "permalink": null
   },
   {
     "id": "2026-12-17-muse-R17",
@@ -5852,5 +5880,41 @@
       }
     ],
     "copy_skill": "copythinkers/viral"
+  },
+  {
+    "id": "2026-12-14-story-09h-precinho-natal",
+    "data": "2026-12-14",
+    "horario": "09:00",
+    "formato": "story",
+    "slides": 3,
+    "andar": "meio",
+    "titulo": "Story 09h: “Me faz um precinho? É Natal.” (segurado)",
+    "tema": "Pedido de desconto de fim de ano; resposta com pergunta que faz aparecer a objeção de verdade (maldade comercial do docs/COPY.md) e 3 respostas prontas (pagamento, valor, sócio). Imagem de rapport: filme de Natal da Bauducco no Globoplay.",
+    "fonte": "https://www.meioemensagem.com.br/comunicacao/bauducco-estreia-filme-de-natal-no-globoplay (01/12/2026, imagem de divulgação) · docs/COPY.md seção 6",
+    "angulo": "bolso",
+    "metodo": "cena → pergunta → frases prontas",
+    "pensamento": "Se eu não der desconto no Natal, perco a venda.",
+    "gancho": "“Me faz um precinho? É Natal.”",
+    "assinatura": "story: foto-divulgacao-filme-natal+eyebrow+citacao-limao-escuro | titulo+bolhas-soltas-gigantes-claro | bifurcacao-3-caminhos-mono+cta-direct-escuro",
+    "notas": {
+      "potencia": 7.67,
+      "copy": 8.7,
+      "qualidade": 8.0,
+      "qualidade_obs": "A7 rodada 3: rapport 8,5, layout 7,5 (título da tela 3 a 33 px do cabeçalho; tela 3 com ~60 palavras). Reprova no portão."
+    },
+    "status": "reprovado",
+    "versao": 1,
+    "copy_skill": "copythinkers/viral",
+    "metricool": null,
+    "instagram_media_id": null,
+    "permalink": null,
+    "obs": "Sem figurinha, sem chama e sem texto de tempo da peça. NÃO foi ao painel: arte reprovada no A7 depois de 2 voltas à construção. Para salvar: encurtar as 3 respostas da tela 3 (até 6 palavras), título da tela 3 em y ≥ 425, respiro de 48 px na tela 1, e nova revisão A7.",
+    "revisoes": [
+      {
+        "em": "2026-12-11T08:40-03:00",
+        "por": "criacao",
+        "o_que": "criado e segurado (A7 8,00, layout 7,5)"
+      }
+    ]
   }
 ]

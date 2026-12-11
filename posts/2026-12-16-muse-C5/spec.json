@@ -1,0 +1,210 @@
+{
+ "id": "C5",
+ "series": "2026 · OH/075",
+ "template": "10 verdades duras sobre preço (plano Muse, C5)",
+ "allowCaps": [
+  "VERDADES",
+  "EUA"
+ ],
+ "slides": [
+  {
+   "m": "A",
+   "theme": "dark",
+   "grid": false,
+   "label": "Preço · 10 verdades duras",
+   "title": "Nos EUA, a dona do Doritos passou anos subindo preço. ||Em 2026, teve que baixar até *15%*.",
+   "tsize": 70,
+   "maxw": 920,
+   "top": 700,
+   "body": "É a 1ª de 10 verdades duras sobre preço. A 10ª é o que fazer antes de dar qualquer desconto.",
+   "imgSrc": "fotos/capa_doritos.jpg",
+   "imgX": 80,
+   "imgY": 150,
+   "imgW": 920,
+   "imgH": 483,
+   "imgR": 24
+  },
+  {
+   "m": "B",
+   "theme": "light",
+   "kicker": "Verdade 01",
+   "top": 240,
+   "titleTop": 240,
+   "title": "Subir preço sem parar tem limite. ||O cliente avisa indo embora.",
+   "tsize": 68,
+   "body": "Depois dos aumentos, a venda de salgadinho caiu, e a empresa anunciou o corte pra parar de perder cliente.",
+   "imgSrc": "gfx/print_credito.png",
+   "imgX": 32,
+   "imgY": 600,
+   "imgW": 896,
+   "imgH": 617
+  },
+  {
+   "m": "D2",
+   "theme": "dark",
+   "grid": false,
+   "inline": true,
+   "kicker": "Verdade 02",
+   "title": "Piorar o produto às escondidas parece mais injusto que subir o preço.",
+   "top": 610,
+   "step": 250,
+   "rows": [
+    {
+     "r": "68,3%",
+     "t": "Acham injusto piorar a qualidade pra não subir o preço",
+     "w": 68,
+     "hot": true
+    },
+    {
+     "r": "29%",
+     "t": "Acham injusto só subir o preço",
+     "w": 29
+    }
+   ],
+   "foot": "Estudo no Journal of Consumer Research (Esade), com mais de 17 mil participantes, via La República, 31/08/2026.",
+   "footTop": 1110,
+   "footSize": 22
+  },
+  {
+   "m": "R",
+   "theme": "light",
+   "kicker": "Verdade 03",
+   "label": "Num dos testes do mesmo estudo",
+   "idx": "Quem achou injusto",
+   "a": "Piora sem aviso",
+   "from": "66,9% acharam injusto.",
+   "b": "Piora avisada na embalagem",
+   "to": "21%. Vai mexer no que você entrega? Avisa antes.",
+   "h2": 420
+  },
+  {
+   "m": "MV",
+   "theme": "dark",
+   "kicker": "Verdade 04",
+   "idx": "",
+   "myth": "Ninguém reclama do meu preço, então tá bom.",
+   "truth": "Faz meses que ninguém reclama? ||Você tá cobrando pouco.",
+   "body": "Um “tá caro” de vez em quando é sinal de que o preço tá no lugar.",
+   "splitTop": 600
+  },
+  {
+   "m": "L",
+   "theme": "light",
+   "kicker": "Verdade 05",
+   "title": "Antes de baixar porque acharam caro, olha quem achou.",
+   "big": "Quem?",
+   "bigTop": 610,
+   "bigSize": 300,
+   "body": "É o cliente que você quer atender? Se não for, antes de mexer no preço, muda pra quem você tá vendendo.",
+   "bodyTop": 1040,
+   "grid": false
+  },
+  {
+   "m": "MS",
+   "theme": "dark",
+   "kicker": "Verdade 06",
+   "title": "Se você continua falando depois do preço, ele pede desconto.",
+   "tsize": 56,
+   "imgSrc": "gfx/c5_bolhas.png",
+   "imgX": -2,
+   "imgY": 470,
+   "imgW": 1083,
+   "imgH": 366,
+   "quote": "Falou o número, *para de falar*.",
+   "qSize": 72,
+   "quoteTop": 930,
+   "body": "Quem explica demais depois do preço parece que tá pedindo desculpa."
+  },
+  {
+   "m": "J",
+   "theme": "light",
+   "kicker": "Verdade 07",
+   "title": "Três anos sem reajuste viram um aumento grande ||de uma vez.",
+   "top": 540,
+   "h": 140,
+   "hot": 3,
+   "itSize": 44,
+   "items": [
+    {
+     "t": "2024 · R$ 1.500"
+    },
+    {
+     "t": "2025 · R$ 1.500"
+    },
+    {
+     "t": "2026 · R$ 1.500"
+    },
+    {
+     "t": "2027 · R$ 1.900",
+     "s": "E ele sente os 27% de uma vez."
+    }
+   ],
+   "foot": "Exemplo. Um pouco todo ano, avisado antes, assusta menos.",
+   "footTop": 1120
+  },
+  {
+   "m": "F",
+   "theme": "dark",
+   "compact": true,
+   "kicker": "Verdade 08",
+   "title": "Urgência ||tem preço.",
+   "pairsTop": 430,
+   "pairs": [
+    {
+     "from": "Encaixar o pedido pra amanhã de graça",
+     "to": "Cobrar a taxa de urgência"
+    }
+   ],
+   "imgSrc": "gfx/c5_urg.png",
+   "imgX": -12,
+   "imgY": 700,
+   "imgW": 1104,
+   "imgH": 560,
+   "grid": false
+  },
+  {
+   "m": "B",
+   "theme": "light",
+   "kicker": "Verdade 09",
+   "top": 240,
+   "titleTop": 240,
+   "title": "Antes do número, ||ele já decidiu quanto você vale.",
+   "tsize": 68,
+   "body": "Você respondeu 2 dias depois, por áudio de 4 minutos, com o orçamento numa foto torta. O preço chega e já parece caro.",
+   "imgSrc": "gfx/c5_cena.png",
+   "imgX": 10,
+   "imgY": 560,
+   "imgW": 840,
+   "imgH": 695
+  },
+  {
+   "m": "B",
+   "theme": "dark",
+   "kicker": "Verdade 10",
+   "top": 240,
+   "titleTop": 240,
+   "title": "Antes de dar desconto, oferece um brinde que custa pouco pra você.",
+   "tsize": 68,
+   "imgSrc": "gfx/c5_orc.png",
+   "imgX": -6,
+   "imgY": 640,
+   "imgW": 1091,
+   "imgH": 617
+  },
+  {
+   "m": "M",
+   "theme": "light",
+   "visual": "grid16",
+   "top": 230,
+   "title": "Qual dessas doeu no seu último orçamento?",
+   "tsize": 70,
+   "cta": "Comenta “VERDADES”",
+   "note": "e eu te mando as 10 de preço e as 10 de marca num PDF pra mandar pro sócio.",
+   "imgSrc": "gfx/pdf.png",
+   "imgX": 250,
+   "imgY": 760,
+   "imgW": 580,
+   "imgH": 480
+  }
+ ]
+}

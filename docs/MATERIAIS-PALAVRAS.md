@@ -96,6 +96,8 @@
 ## VERDADES — As 10 verdades duras sobre marca (texto para enviar)
 **Usado em:** C1 (seg 7 dez), C5 (qua 16 dez), C11 (qua 30 dez)
 
+> **Atualizado em 11/12/2026 (criação):** o PDF da palavra tem 2 páginas: as 10 de marca (C1) e as 10 de preço (C5, 16/12). A DM do servidor (`data/palavras-chave.json`) cita as duas. O texto abaixo vale para a página de marca.
+
 **Resposta pública no comentário:**
 > Te mandei na DM, [nome]! São as 10 verdades. 👍
 
