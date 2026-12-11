@@ -918,6 +918,15 @@
         "promovidas": 0,
         "validados": 0
       }
+    },
+    {
+      "id": "criacao-2026-12-11T06:51",
+      "tarefa": "criacao",
+      "inicio": "2026-12-11T06:51:19-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
