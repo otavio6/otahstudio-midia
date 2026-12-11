@@ -6062,5 +6062,72 @@
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+  },
+  {
+    "id": "2026-12-g3-cacau-show",
+    "data": null,
+    "horario": null,
+    "formato": "reel",
+    "versao": 1,
+    "titulo": "Reel: os 2 mil ovos que não existiam (Cacau Show)",
+    "tema": "Topo · história com segredo guardado: Alê Costa vendeu 2 mil ovos antes de ter como fazer",
+    "fonte": "Exame PME: aos 17 anos retomou a Cacau Show que a mãe tinha criado e largado; vendeu 2.000 ovos pequenos; o fornecedor não fazia o tamanho e faltava uma semana; dona Creusa, achada num atacadista, fez tudo em três dias e virou a primeira funcionária; 500 dólares emprestados do tio, pagou e sobraram 500: https://exame.com/pme/o-empreendedor-chocolatra/ | Agência Sebrae (fala do Alê Costa): 'a minha mãe criou a Cacau Show… ela vendia chocolate por catálogo e não conseguia dar conta de tantos pedidos': https://agenciasebrae.com.br/?p=4260 | Conta Azul: a mãe desistiu da venda no fim dos anos 80 e ele retomou aos 17: https://contaazul.com/blog/quem-e-alexandre-costa-6-licoes-para-aprender-com-a-cacau-show/ | InfoMoney: Páscoa de 1988, ovos de 50 g: https://www.infomoney.com.br/?p=183354 | Mercado & Consumo: 4.713 lojas em março de 2026: https://mercadoeconsumo.com.br/04/03/2026/franquias/com-4-713-lojas-cacau-show-mantem-a-lideranca-como-a-maior-franquia-do-pais/ | Exame (fala do Alê): 'Em 1984, minha mãe criou a marca Cacau Show'; 'Minha mãe não conseguiu honrar o compromisso com os clientes'; sobre o fornecedor, 'era tarde demais para achar outro'",
+    "andar": "topo",
+    "molde": "M16",
+    "copy_skill": "copythinkers/viral",
+    "gancho": "Um garoto de 17 anos vendeu 2 mil ovos de Páscoa que não existiam.",
+    "ganchos_reserva": [
+      "Tem dono que recusa pedido grande porque não sabe como vai entregar. Em 1988, um garoto de 17 anos não recusou. Vendeu 2 mil ovos de Páscoa que não existiam. (tela própria: RECUSA PEDIDO GRANDE?)",
+      "Faltava uma semana pra Páscoa, e o fornecedor não fazia o ovo que um garoto de 17 anos já tinha vendido. Dois mil. (com este gancho, a fala 2 sai)"
+    ],
+    "roteiro": {
+      "tela": "2 MIL OVOS SEM FÁBRICA",
+      "fala": [
+        "Um garoto de 17 anos vendeu 2 mil ovos de Páscoa que não existiam.",
+        "Foi em 1988. O fornecedor não fazia ovo daquele tamanho, e faltava uma semana pra Páscoa.",
+        "E isso já tinha derrubado a mãe dele. Ela vendia chocolate por catálogo, não deu conta dos pedidos e largou. Agora era ele, com uma semana.",
+        "Você conhece a marca que esse garoto pegou da mãe. Sabe qual é?",
+        "Cacau Show. E aquele garoto é o Alê Costa.",
+        "E aí? Era tarde demais pra achar outro fornecedor, e os 2 mil ovos já estavam vendidos.",
+        "Ele achou num atacadista uma senhora, a dona Creusa, que tava comprando chocolate pra fazer os ovos da família.",
+        "Ela ouviu o problema e falou que fazia tudo em três dias. Só que faltava dinheiro pra forma e pro chocolate. Ele pegou 500 dólares emprestados com um tio. Se desse errado, ficava devendo pro tio e 2 mil ovos. Sabe quanto sobrou?",
+        "Entregou os 2 mil ovos, pagou o tio e ainda sobraram outros 500 dólares. E a dona Creusa virou a primeira funcionária de uma marca que hoje tem mais de 4 mil lojas.",
+        "E repara numa coisa. A mãe largou porque não cumpriu o que prometeu pros clientes. Ele caiu no mesmo buraco e cumpriu. Pra mim, a marca nasceu ali, numa promessa cumprida.",
+        "Agora pensa no seu negócio. Se amanhã entrasse um pedido do dobro do que você dá conta, pra quem você ligava pra cumprir e não perder essa venda?",
+        "Se quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa."
+      ],
+      "batidas": {
+        "mistério": "0-18 s (falas 1-3)",
+        "pergunta ao público": "18-22 s (fala 4)",
+        "revelação": "22-25 s (fala 5)",
+        "aposta": "25-31 s (fala 6)",
+        "história": "31-51 s (falas 7-8)",
+        "resultado": "51-61 s (fala 9)",
+        "virada de sentido": "61-71 s (fala 10)",
+        "ponte": "71-80 s (fala 11)",
+        "chamada": "80-86 s (fala 12)"
+      },
+      "tipo": "seguidor",
+      "cena": "Plano médio. Teste do quadro 0: A = caixa de bombom da Cacau Show na mão desde a fala 1; B = mãos vazias, a caixa entra na fala 5.",
+      "gravacao": "Gravar a fala 1 duas vezes (A com a caixa, B sem). 3 ganchos. Na tela da fala 9: 'mais de 4 mil lojas'. ~269 palavras (~87 s)."
+    },
+    "legenda": "Em 1988, com 17 anos, ele vendeu 2 mil ovos de Páscoa. Aí descobriu que o fornecedor não fazia aquele ovo, e faltava uma semana.\n\nO negócio tinha sido criado pela mãe dele, que vendia chocolate por catálogo e largou porque não dava conta dos pedidos. Ele assumiu o negócio, achou a dona Creusa num atacadista e ela topou fazer tudo em três dias. Pagou o tio que emprestou 500 dólares e ainda sobraram 500. Era o começo da Cacau Show, hoje com mais de 4 mil lojas.\n\nA mãe largou porque não cumpriu o que prometeu. Ele cumpriu, e pra mim a marca nasceu ali. Se amanhã entrasse um pedido do dobro do que você dá conta, pra quem você ligava? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: Exame, Agência Sebrae, InfoMoney, Mercado & Consumo.\n\n#branding #empreendedorismo #marketing #cacaushow",
+    "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
+    "status": "roteiro",
+    "lote": "G3",
+    "gravar_em": "2026-12-12",
+    "notas": {
+      "copy": 8.52,
+      "copy_min": 8,
+      "copy_obs": "A5 independente, 6ª rodada (11/12, pedido do Otávio para rodar até passar de 8,5): passa com 8,52, nenhum critério abaixo de 8. Histórico: r2 8,25 · r3 7,92 · r4 8,35 · r5 8,48 · r6 8,52. Notas em data/banco-roteiros/g3-rodadas/. Versão gravada é exatamente a revisada (sem ajuste pós-nota)."
+    },
+    "revisoes": [
+      {
+        "em": "2026-12-11T18:10-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      }
+    ],
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
   }
 ]
