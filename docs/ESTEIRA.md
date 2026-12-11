@@ -172,6 +172,7 @@ Dá nota de 0 a 10 em cada critério:
   - uma chamada principal, e a palavra-chave entrega o que a peça ensina (confira `data/palavras-chave.json`);
   - dono: a frase principal não cabe na boca de qualquer concorrente;
   - refação: quando a peça é uma versão nova, compare com a anterior (git) e confira se a frase mais forte do original não se perdeu.
+  - **refação é local** (lição de 11/12/2026: cinco roteiros reescritos inteiros para a 3ª rodada caíram de 8,0–8,25 para 7,5–8,1): na nova versão, o copywriter muda só os trechos que o revisor apontou, com o texto que ele sugeriu sempre que der, e confere cada frase nova contra a fonte antes de enviar. Nada de alongar o roteiro para encaixar o conserto. O revisor da rodada seguinte recebe a versão anterior e a nota anterior (sem o raciocínio do copywriter), para julgar a refação.
 - **critérios de topo e retenção (desde 10/12/2026, `docs/ROTEIRO.md`, seção "Topo de funil que prende"):**
   - conversa: a abertura entra numa conversa que a pessoa já está tendo (cultura pop, app, campanha, notícia, trend, data) ou numa cena que ela viveu; abrir pelo tema ou pelo serviço deixa "gancho" abaixo de 8;
   - loop aberto: o revisor marca cada ponto em que dá para parar satisfeito antes do fim; qualquer ponto marcado antes do último terço deixa "retenção" abaixo de 8;
