@@ -1,75 +1,74 @@
 {
-  "id": "2026-12-13-story-natal-carta",
-  "telas": [
+ "id": "2026-12-13-story-natal-carta",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 430,
+   "size": 74,
+   "label": "Natal das marcas",
+   "title": "Sua mensagem de Natal\nvai pra lista inteira\n||*com o mesmo texto?*",
+   "pics": [
     {
-      "theme": "dark",
-      "top": 430,
-      "size": 74,
-      "label": "Natal das marcas",
-      "title": "Sua mensagem de Natal\nvai pra lista inteira\n||*com o mesmo texto?*",
-      "pics": [
-        {
-          "src": "gfx/lista.png",
-          "x": 40,
-          "y": 830,
-          "w": 1000,
-          "h": 640
-        }
-      ],
-      "foot": [
-        "Branding & Posicionamento",
-        "2026 · OH/074"
-      ],
-      "footTop": 1530
-    },
-    {
-      "theme": "light",
-      "top": 430,
-      "size": 76,
-      "label": "Enquanto isso, na Natura",
-      "title": "Na Natura, o presente\nvai com *carta*.",
-      "body": "Nas lojas tem papel pra escrever\npra quem vai ganhar. Até o CEO\nescreveu pras consultoras.",
-      "pics": [
-        {
-          "src": "fotos/natura_esse.jpg",
-          "x": 80,
-          "y": 960,
-          "w": 920,
-          "h": 518,
-          "r": 28
-        }
-      ],
-      "source": "Fonte: Marcas pelo Mundo, 05/12/2026 · Imagem: Natura/divulgação",
-      "srcTop": 890,
-      "foot": [
-        "Branding & Posicionamento",
-        "2026 · OH/074"
-      ],
-      "footTop": 1530
-    },
-    {
-      "theme": "dark",
-      "top": 1060,
-      "size": 74,
-      "label": "Faz assim",
-      "title": "Três linhas, pra uma\npessoa só, com uma coisa\n*que só vocês dois lembram.*",
-      "pics": [
-        {
-          "src": "gfx/pessoal.png",
-          "x": 40,
-          "y": 410,
-          "w": 1000,
-          "h": 560
-        }
-      ],
-      "cta": "Quem do seu 2026 merece uma assim?\n||Me conta aqui no direct ↓",
-      "ctaTop": 1380,
-      "ctaSize": 42,
-      "foot": [
-        "Branding & Posicionamento",
-        "2026 · OH/074"
-      ],
-      "footTop": 1530
+     "src": "gfx/lista.png",
+     "x": 40,
+     "y": 830,
+     "w": 1000,
+     "h": 640
     }
-  ]
+   ],
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/074"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "light",
+   "top": 430,
+   "size": 76,
+   "label": "Enquanto isso, na Natura",
+   "title": "Na Natura, o presente\nvai com *carta*.",
+   "body": "Nas lojas tem papel pra escrever\npra quem vai ganhar. Até o CEO\nescreveu pras consultoras.",
+   "pics": [
+    {
+     "src": "gfx/carta.png",
+     "x": 40,
+     "y": 950,
+     "w": 1000,
+     "h": 640
+    }
+   ],
+   "source": "Fonte: Marcas pelo Mundo, 05/12/2026",
+   "srcTop": 890,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/074"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 1060,
+   "size": 74,
+   "label": "Faz assim",
+   "title": "Três linhas, pra uma\npessoa só, com uma coisa\n*que só vocês dois lembram.*",
+   "pics": [
+    {
+     "src": "gfx/pessoal.png",
+     "x": 40,
+     "y": 410,
+     "w": 1000,
+     "h": 560
+    }
+   ],
+   "cta": "Quem do seu 2026 merece uma assim?\n||Me conta aqui no direct ↓",
+   "ctaTop": 1380,
+   "ctaSize": 42,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/074"
+   ],
+   "footTop": 1530
+  }
+ ]
 }

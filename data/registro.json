@@ -4156,6 +4156,11 @@
         "em": "2026-12-10T17:55-03:00",
         "por": "chat com o Otávio",
         "o_que": "foto real na arte (Freepik licenciado ou imagem oficial da marca com crédito), margens alinhadas em 80 px"
+      },
+      {
+        "em": "2026-12-11T13:45-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "arte volta exatamente à versão que o Otávio aprovou em 10/12 17h25 (antes do commit df969e2 das fotos do Freepik, que mudou a peça depois da aprovação sem pedir nova aprovação). As artes novas com foto não passaram no revisor visual A7 e ficam fora até passar"
       }
     ],
     "versao": 2,
@@ -5689,6 +5694,11 @@
         "em": "2026-12-10T17:55-03:00",
         "por": "chat com o Otávio",
         "o_que": "foto real na arte (Freepik licenciado ou imagem oficial da marca com crédito), margens alinhadas em 80 px"
+      },
+      {
+        "em": "2026-12-11T13:45-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "arte volta exatamente à versão que o Otávio aprovou em 10/12 17h25 (antes do commit df969e2 das fotos do Freepik, que mudou a peça depois da aprovação sem pedir nova aprovação). As artes novas com foto não passaram no revisor visual A7 e ficam fora até passar"
       }
     ],
     "status_anterior": "rascunho",
@@ -5877,6 +5887,11 @@
         "em": "2026-12-10T17:55-03:00",
         "por": "chat com o Otávio",
         "o_que": "foto real na arte (Freepik licenciado ou imagem oficial da marca com crédito), margens alinhadas em 80 px"
+      },
+      {
+        "em": "2026-12-11T13:45-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "arte volta exatamente à versão que o Otávio aprovou em 10/12 17h25 (antes do commit df969e2 das fotos do Freepik, que mudou a peça depois da aprovação sem pedir nova aprovação). As artes novas com foto não passaram no revisor visual A7 e ficam fora até passar"
       }
     ],
     "copy_skill": "copythinkers/viral"
