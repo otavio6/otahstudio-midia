@@ -923,10 +923,24 @@
       "id": "criacao-2026-12-11T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-11T06:51:19-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-11T07:32:34-03:00",
+      "resumo": "C5 '10 verdades duras sobre preço' (16/12 18h, fundo, 12 slides, capa com foto real do Doritos) no painel como rascunho v1: potência 7,67, copy 8,43 (A5, 3 rodadas, abaixo de 8,5 só na média), arte 8,56 (A7 passa); PDF VERDADES ganhou a página de preço e a DM foi atualizada. Story de 14/12 9h ('precinho de Natal', meio) segurado: copy 8,70, arte 8,00 com layout 7,5 depois de 2 voltas. Pedido do E16 no topo da mensagem. Painel: 0 refazer, 0 ideias, 0 comentários, 0 leads; 0 comentários com palavra nos 6 posts do plano. Esperando o ok do Otávio.",
+      "etapas": {
+        "ideias": 6,
+        "aprovadas_potencia": 2,
+        "pecas": 1,
+        "stories": 1,
+        "stories_segurados": 1,
+        "reels": 0,
+        "rascunhos": 1,
+        "revisoes_copy": 4,
+        "revisoes_arte": 3,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "seguidores": 140,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }
