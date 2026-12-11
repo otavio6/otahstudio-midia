@@ -2,6 +2,8 @@
 
 **Decisão do Otávio (05/12, 11h16):** "vamos utilizar a estratégia dela". Este plano, feito pela Muse (IA da Meta, com acesso à conta), substitui o calendário e a escolha de assuntos do sistema até 31/12. Onde ele conflitar com regras anteriores (ouro como fonte de assunto, IA em 2 de cada 5, reel sem captação), **vale o plano**. Original completo: `/mnt/user-data/uploads/94155922-attachment.txt` (sessão de 05/12) e a cópia privada em `otahstudio-brutos/planos/`.
 
+**Atualização do Otávio (11/12, 13h31):** a Muse passa a ser só matéria-prima ("ela só dá ideias"). O calendário é o do painel e quem executa é a esteira. Os roteiros, os T1–T20 e os PDFs dela entram quando servirem, reescritos nas regras de `docs/COPY.md` e `docs/ROTEIRO.md` (história com segredo guardado, CTA de seguir no topo). A estratégia até 200 seguidores está no doc "Estratégia revista: de 140 a 200 seguidores" (https://claude.ai/artifact/5MjaJcuLfMCvZQZ81PdwFU).
+
 ## Ajustes decididos com o Otávio (05/12)
 - **Sem diagnóstico gratuito por ora** (escolha dele). Todo CTA entrega só o material da palavra-comentário (`docs/MATERIAIS-PALAVRAS.md`). A palavra DIAGNÓSTICO sai; onde o plano usa DIAGNÓSTICO, usar MARCA. A palavra DOR manda só os 3 sinais.
 - **Sem pilar de IA em dezembro** (escolha dele: "só o plano da Muse"; IA fica para janeiro).
