@@ -4993,8 +4993,8 @@
     "cta_palavra": "SINAIS",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "80–90s",
     "roteiro": {
       "tela": "0–3s \"10 SINAIS DE MARCA INVISÍVEL\" | depois, um por vez: \"1. PEDEM PREÇO ANTES DE PERGUNTAR QUEM VOCÊ É\" / \"2. TE CHAMAM DE 'QUEM FAZ POST'\" / \"3. SEU INSTAGRAM PARECE O DO CONCORRENTE\" / \"4. NINGUÉM LEMBRA SEM O LOGO\" / \"5. VOCÊ VIVE DANDO DESCONTO\" / \"6. CLIENTE SOME DEPOIS DO PREÇO\" / \"7. VOCÊ POSTA E NINGUÉM COMENTA\" / \"8. TE INDICAM, MAS NINGUÉM TE PROCURA\" / \"9. O PREÇO É SEMPRE NEGOCIADO\" / \"10. SE SUMIR 30 DIAS, NINGUÉM SENTE FALTA\" | final: \"MARCOU 3? COMENTA SINAIS\".",
@@ -5016,7 +5016,7 @@
     },
     "legenda": "Branding: 10 sinais de que sua marca é invisível. Se você marcou 3, o problema não é cliente — é marca. Comente SINAIS que eu te mando a lista para marcar os seus. #branding #posicionamento #marketing",
     "material": "15-SINAIS_10_sinais_de_marca_invisivel.pdf",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T2",
@@ -5029,8 +5029,8 @@
     "cta_palavra": "MARCA",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "35–45s",
     "roteiro": {
       "tela": "0–3s \"TODO MUNDO CONHECE. NINGUÉM LEMBRA O LOGO.\" | \"1. PELA COR\" / \"2. PELO SOM\" / \"3. PELA FRASE\" | final: \"MARCA NÃO É DESENHO. COMENTA MARCA\".",
@@ -5044,7 +5044,7 @@
     },
     "legenda": "Branding: 3 marcas que todo mundo conhece e ninguém lembra o logo. Você reconhece pela cor, pelo som e pela frase — não pelo desenho. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
     "material": "",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T3",
@@ -5057,8 +5057,8 @@
     "cta_palavra": "PREÇO",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "30–40s",
     "roteiro": {
       "tela": "0–3s \"R$ 50 OU R$ 5 MIL?\" | 12–26s \"O TRABALHO É O MESMO. A MARCA MUDA.\" | final: \"COMENTA PREÇO\".",
@@ -5072,7 +5072,7 @@
     },
     "legenda": "Preço: R$ 50 ou R$ 5 mil pelo mesmo trabalho? O que muda não é o trabalho — é a marca que assina. Comente PREÇO que eu te mando o modelo de mensagem com as 2 opções. #branding #precificacao #marketing",
     "material": "",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T4",
@@ -5085,8 +5085,8 @@
     "cta_palavra": "MARCA",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "25–30s",
     "roteiro": {
       "tela": "0–3s \"POSTAR TODO DIA NÃO CONSTRÓI MARCA\" | 11–22s \"TESE REPETIDA = REFERÊNCIA\" | final: \"COMENTA MARCA\".",
@@ -5100,7 +5100,7 @@
     },
     "legenda": "Branding: postar todo dia não constrói marca. Marca se constrói com posicionamento repetido — a mesma tese, o mesmo público, a mesma promessa. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #marketing #conteudo",
     "material": "",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). Agendado no domingo 20/12, 19h, no lugar do R22."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). Agendado no domingo 20/12, 19h, no lugar do R22. | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T5",
@@ -5113,8 +5113,8 @@
     "cta_palavra": "DOR",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "40–50s",
     "roteiro": {
       "tela": "0–3s \"5 ERROS EM 5 SEGUNDOS\" | um por vez: \"1. BIO NÃO DIZ O QUE VOCÊ FAZ\" / \"2. FOTO QUE NINGUÉM RECONHECE\" / \"3. FEED DE 5 PESSOAS DIFERENTES\" / \"4. PREÇO SEM VALOR\" / \"5. POSTAR SÓ QUANDO LEMBRA\" | final: \"COMENTA DOR\".",
@@ -5131,7 +5131,7 @@
     },
     "legenda": "Branding: 5 erros que fazem você parecer amador em 5 segundos. Corrigir 1 já muda a primeira impressão. Comente DOR que eu te mando os 3 sinais. #branding #marketing #posicionamento",
     "material": "",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T6",
@@ -5144,8 +5144,8 @@
     "cta_palavra": "PREÇO",
     "status": "roteiro",
     "andar": "topo",
-    "lote": "G3",
-    "gravar_em": "2026-12-12",
+    "lote": null,
+    "gravar_em": null,
     "duracao": "30–35s",
     "roteiro": {
       "tela": "0–3s \"COBRAR BARATO NÃO É HUMILDADE. É MEDO.\" | 12–26s \"PREÇO BAIXO = GUERRA DE PREÇO\" | final: \"COMENTA PREÇO\".",
@@ -5159,7 +5159,7 @@
     },
     "legenda": "Preço: se você cobra barato, não é humildade — é medo. Preço baixo não protege, te coloca na guerra de preço. Comente PREÇO que eu te mando o modelo com as 2 opções. #branding #precificacao #marketing",
     "material": "",
-    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12)."
+    "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
   },
   {
     "id": "2026-12-muse-topo-T7",
@@ -5931,5 +5931,136 @@
         "o_que": "criado e segurado (A7 8,00, layout 7,5)"
       }
     ]
+  },
+  {
+    "id": "2026-12-g3-havaianas",
+    "data": null,
+    "horario": null,
+    "formato": "reel",
+    "versao": 1,
+    "titulo": "Reel: o chinelo que ninguém queria mostrar (Havaianas)",
+    "tema": "Topo · história com segredo guardado: Havaianas, de chinelo de pobre a chinelo que todo mundo quer mostrar",
+    "fonte": "Rodrigues, 'Sandálias Havaianas: do Pobre ao Nobre' (BOCC/UBI): 32 anos atendendo só as classes C e D; Havaianas Top monocromáticas em 1994 — https://www.arquivo.bocc.ubi.pt/pag/bocc-rodrigues-sandalias.pdf | PUC-Rio (21727): queda contínua no consumo antes de 1994 — https://www.maxwell.vrac.puc-rio.br/21727/21727_6.PDF | Ordonez, estudo de caso (Illinois): famosos usando Havaianas no dia a dia — https://economics.illinois.edu/system/files/inline-files/Case%20Study%20Havaianas%20and%20Internationalization%20of%20a%20Brazilian%20BRAND%20Eric%20Ordonez.pdf | TCC UFU: crise financeira grave da Alpargatas no fim dos anos 80 e nos 90 — https://repositorio.ufu.br/bitstream/123456789/35691/3/ProcessoInternacionalizacaoAlpargatas.pdf | Caso UPIS 141u02ec01: quase 8 milhões de pares por ano no exterior, em 63 países (começo dos anos 2000) — https://salavirtual.upis.br/plataforma_/101101/141/Unidade02/download/casos/141u02ec01.pdf",
+    "andar": "topo",
+    "molde": "M16",
+    "copy_skill": "copythinkers/viral",
+    "gancho": "Durante 32 anos, ninguém queria ser visto com esse chinelo.",
+    "ganchos_reserva": [
+      "Tem cliente que entra no seu perfil e acha que aquilo não é pra gente como ele.",
+      "Uma marca passou 32 anos sendo chamada de coisa de pobre. Hoje tá no pé de todo mundo."
+    ],
+    "roteiro": {
+      "tela": "32 ANOS DE VERGONHA",
+      "fala": [
+        "Durante 32 anos, ninguém queria ser visto com esse chinelo.",
+        "E tem mais. Quem usava esse chinelo era chamado de pobre.",
+        "Mas hoje todo mundo usa.",
+        "Só que no fim dos anos 80 as vendas desse chinelo despencaram. E a empresa que fazia ele entrou em crise.",
+        "Você sabe de qual chinelo eu tô falando?",
+        "Havaianas. Isso mesmo.",
+        "Em 1994, lançaram um chinelo de uma cor só, mais caro, com embalagem nova. Mas quem paga mais por um chinelo de pobre?",
+        "Faltava convencer quem tinha vergonha. Então colocaram famoso usando Havaianas no dia a dia. E deu certo?",
+        "No começo dos anos 2000, ela já vendia quase 8 milhões de pares por ano fora do Brasil. Em 63 países.",
+        "O chinelo que ninguém queria mostrar virou o chinelo que todo mundo quer ser visto usando.",
+        "E sabe o que é mais intrigante? O chinelo continuou de borracha. O que mudou foi o que ele dizia sobre quem tava usando.",
+        "O seu cliente faz essa mesma pergunta quando olha pra sua marca. Quem compra aqui é alguém como eu?",
+        "Se quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa."
+      ],
+      "batidas": {
+        "mistério": "0-10 s (falas 1-4)",
+        "pergunta ao público": "10-12 s (fala 5)",
+        "revelação": "12-14 s (fala 6)",
+        "história": "14-40 s (falas 7-9)",
+        "virada de sentido": "40-47 s (fala 10)",
+        "ponte": "47-55 s (fala 11)",
+        "chamada": "55-60 s"
+      },
+      "tipo": "seguidor",
+      "cena": "Plano médio, câmera parada, fundo limpo. Quadro 0 em teste: A = você segurando uma Havaianas tradicional (branca e azul) desde a fala 1; B = mãos vazias, o chinelo só aparece na fala 6.",
+      "gravacao": "Gravar a fala 1 duas vezes (A com o chinelo na mão, B sem) e o resto uma vez, com o chinelo entrando na fala 6. Comprar uma Havaianas tradicional antes. 3 ganchos. ~200 palavras (~70 s)."
+    },
+    "legenda": "Durante 32 anos, quem usava esse chinelo era chamado de pobre.\n\nEm 1994 a Havaianas lançou um modelo de uma cor só, mais caro, e colocou famoso usando no dia a dia. A borracha era a mesma. Mudou o que o chinelo dizia sobre quem usava.\n\nO seu cliente faz essa conta quando olha pra sua marca: quem compra aqui é alguém como eu?\n\nMe segue que eu conto a história por trás das marcas que você usa.\n\nFonte: estudos de caso sobre a marca (BOCC, PUC-Rio, UFU, UPIS e Illinois).\n\n#branding #marketing #posicionamento #havaianas",
+    "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
+    "status": "roteiro",
+    "lote": "G3",
+    "gravar_em": "2026-12-12",
+    "notas": {
+      "copy": 8.52,
+      "copy_min": 8,
+      "copy_obs": "A5 independente: rodada 1 (11/12) passa com 8,50; rodada 2 (outro revisor) 8,52 com conformidade 7,5 só por faltar gancho de dor do dono e por dois-pontos de texto escrito. Correções de conformidade aplicadas (gancho reserva de dor, falas 2, 4 e 12), sem nova nota."
+    },
+    "revisoes": [
+      {
+        "em": "2026-12-11T16:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      }
+    ],
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+  },
+  {
+    "id": "2026-12-g3-jobs-18-segundos",
+    "data": null,
+    "horario": null,
+    "formato": "reel",
+    "versao": 1,
+    "titulo": "Reel: os 18 segundos de silêncio do Steve Jobs",
+    "tema": "Topo · história com segredo guardado: a resposta do Jobs em 1992 e o dono que pega tudo da mão da equipe",
+    "fonte": "Benzinga/AOL: pausa de 18 segundos numa sessão de perguntas na MIT Sloan em 1992, quando Jobs era CEO da NeXT; pergunta 'What's the most important thing that you personally learned at Apple, that you're doing at NeXT?'; resposta 'I now take a longer-term view on people' — https://www.benzinga.com/markets/tech/25/09/47779480/steve-jobs-once-paused-for-18-seconds-to-answer-a-students-simple-question-here-is-what-the-apple-co | The Ladders: 'I still have that first instinct to go fix the problem' — https://www.theladders.com/career-advice/what-steve-jobs-1992-mit-speech-can-teach-us-about-work | MIT Sloan: aprendeu a largar a tendência de entrar e consertar o erro dos outros — https://mitsloan.mit.edu/ideas-made-to-matter/steve-jobs-talks-consultants-hiring-and-leaving-apple-unearthed-1992-talk | Open Culture: em 1992 ele tinha 37 anos e dirigia a NeXT, fundada em 1985 depois de ser tirado da Apple — https://www.openculture.com/2018/04/a-young-steve-jobs-teaches-a-class-at-mit-1992.html | The Ladders: 'what do I need to do to help so that the person that's screwing up learns' e 'that's painful sometimes'.",
+    "andar": "topo",
+    "molde": "M16",
+    "copy_skill": "copythinkers/viral",
+    "gancho": "Dezoito segundos. Foi o tempo que um cara ficou calado depois de uma pergunta simples de um aluno.",
+    "ganchos_reserva": [
+      "Dezoito segundos de silêncio pra responder um aluno. E a resposta serve pra todo dono de empresa.",
+      "Quantas vezes hoje você pegou o WhatsApp da mão de quem atende porque era mais rápido?"
+    ],
+    "roteiro": {
+      "tela": "18 SEGUNDOS DE SILÊNCIO",
+      "fala": [
+        "Dezoito segundos. Foi o tempo que um cara ficou calado depois de uma pergunta simples de um aluno.",
+        "Dezoito segundos com todo mundo olhando pra ele. Parece pouco? Conta comigo.",
+        "Era 1992. Ele tinha 37 anos e, sete anos antes, tinha sido tirado da empresa que ele ajudou a fundar.",
+        "E a pergunta foi: o que de mais importante você aprendeu na empresa antiga?",
+        "Você já sabe quem é, né? Steve Jobs. E a empresa que tiraram dele era a Apple.",
+        "E depois de dezoito segundos, sabe do que ele falou?",
+        "De gente. Disse que hoje pensa nas pessoas a longo prazo. E admitiu que o primeiro instinto dele ainda era ir lá e consertar o problema.",
+        "Só que agora ele se perguntava outra coisa: o que eu faço pra essa pessoa que errou aprender? E disse que isso, às vezes, dói.",
+        "Dezoito segundos pra admitir em voz alta que consertar tudo sozinho tinha um preço.",
+        "Agora pensa no seu dia. Quantas vezes hoje você pegou o WhatsApp da mão de quem atende e respondeu o cliente você mesmo, porque era mais rápido?",
+        "Cada vez que você faz isso, o seu negócio fica um pouco mais dependente de você. E aí você não consegue tirar uma semana de folga sem o celular tocar.",
+        "Se quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa."
+      ],
+      "batidas": {
+        "mistério": "0-22 s (falas 1-4, com 2 s de silêncio na fala 2)",
+        "revelação": "22-28 s (fala 5)",
+        "pergunta-ponte": "28-30 s (fala 6)",
+        "resposta": "30-50 s (falas 7-8)",
+        "virada": "50-54 s (fala 9)",
+        "ponte": "54-70 s (falas 10-11)",
+        "chamada": "70-75 s"
+      },
+      "tipo": "seguidor",
+      "cena": "Plano médio, tom calmo. Na fala 2, 2 s de silêncio olhando pra câmera, com contador 1, 2 na tela. Teste do quadro 0: A = foto de arquivo do Jobs jovem na tela; B = só você, a foto entra na fala 5.",
+      "gravacao": "Gravar a fala 1 duas vezes. Na fala 2, 2 s de silêncio de verdade. 3 ganchos. ~210 palavras (~75 s). Imagem: foto de arquivo com crédito, nunca imagem gerada por IA."
+    },
+    "legenda": "Um aluno fez uma pergunta simples e o cara ficou 18 segundos em silêncio.\n\nEra 1992, MIT, e quem respondia era o Steve Jobs, sete anos depois de ser tirado da Apple. Ele falou de gente. O instinto dele ainda era ir lá e consertar o problema, e agora ele se perguntava o que fazer pra pessoa que errou aprender. Disse que às vezes dói.\n\nQuantas vezes hoje você pegou o WhatsApp da mão de quem atende porque era mais rápido?\n\nMe segue que eu conto a história por trás das marcas que você usa.\n\nFontes: MIT Sloan, Benzinga, The Ladders.\n\n#branding #lideranca #empreendedorismo #stevejobs",
+    "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
+    "status": "roteiro",
+    "lote": "G3",
+    "gravar_em": "2026-12-12",
+    "notas": {
+      "copy": 8.5,
+      "copy_min": 8,
+      "copy_obs": "A5 independente, rodada 2 (11/12): passa no limite. Ajustes locais do revisor aplicados depois (fundou → ajudou a fundar, fala 4 enxuta, frase de virada, CTA da referência), sem nova nota."
+    },
+    "revisoes": [
+      {
+        "em": "2026-12-11T16:30-03:00",
+        "por": "chat com o Otávio",
+        "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      }
+    ],
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
   }
 ]
