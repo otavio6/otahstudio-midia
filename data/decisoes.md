@@ -86,6 +86,8 @@ Fila sem data (entra no 1º horário de reel livre depois de gravado e editado):
 - Story de 11/12 09h e C3 (18h): saíram? Medir.
 - Teste 02 (~35 h) e Teste 07 (~29 h); pulo dos dois no Metricool. Veredito do M4, E14 e E5 em 12/12.
 - E16: o pedido saiu? Chegou bruto (`painel_brutos`)?
+- (Guardião, 11/12) **Estrategista:** se não houver commit dele desde as 18h07, aplicar a contingência do estrategista (`docs/SISTEMA-VIRAL.md` §4): placar semanal em código e 1 escolha ao Otávio (E15, E2 ou E16).
+- (Guardião, 11/12) Teste 07 relido às 04h45: 59 de alcance / 83 views (gravado 39/63 com 5,4 h; crescimento, não erro). Teste 02: 27/44. Seguidores 140 (+1 depois da análise).
 
 ## Moldes
 - **Em teste na semana de 07 a 13/12 (no máximo 2):** **M4** (Teste 02 e Teste 07, no ar desde 10/12; parcial: o 02 perde em tempo médio e % assistido, o 07 ganha nos dois; veredito em 12/12 contra as medianas: alcance 57, pulo 64,85%, tempo médio 9,6 s, % assistido 20,6%) e **M11** (R2 e R5 não gravados: sai em 14/12 sem medida).
