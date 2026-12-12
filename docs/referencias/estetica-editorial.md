@@ -40,7 +40,9 @@ Mediana: um corte a cada 2,0 s. Todos passam de 40 s menos um; dois passam de 90
 | Acento vermelho único (R3, R7) | Vermelho de erro #E5484D só como sinal, uma vez por vídeo, como já manda a casa |
 | Sans pequena para a frase corrida | Inter Regular/Medium pequena, minúscula, no centro |
 | Palavra-chave em sans gigante | Inter Display bold gigante, tracking apertado |
-| Palavra-chave em serifa / itálico | **Depende de decisão do Otávio** (hoje a regra é só Inter) |
+| Palavra-chave em serifa / itálico | **Serifa itálica liberada pelo Otávio (12/12)**: Instrument Serif Italic (licença livre OFL) para a palavra de emoção, no lugar do itálico serifado da referência |
+| Exceção tipográfica pontual ("FORGIVENESS" em serifa, "CHEATCODE" em contorno, no R1) | **Cursiva caligráfica da ID do Otávio** (a do carrossel fixado da OTAHSTUDIO, slide 5): no máximo 1 palavra por vídeo, grande, na palavra-tese. Nome do arquivo da fonte: pedir ao Otávio |
+| Ilustração e anotação à mão | **Kids Only** (fonte manuscrita da ID, usada nos fixados: "Confiança gera venda!" dentro de oval rabiscado): setas, notas e comentários ao lado da imagem, nunca a legenda |
 | Pinturas e fotos de arquivo | Só domínio público (pinturas e fotos de antes de 1929, acervos abertos) ou banco licenciado (Freepik pelo Magnific), sempre com crédito |
 | Frames de filme famoso | **Não usar** (direito autoral). Trocar por banco licenciado com cara de cinema, foto própria ou do cliente |
 | Ilustração de traço azul | Traço branco ou lima sobre azul; traço azul sobre branco; traço lima sobre preto |
@@ -52,7 +54,7 @@ Paleta do vídeo nesse estilo: preto #0B0B0C (base), azul #1F4FFF (tela de respi
 
 ## O que conflita com as regras atuais (decisão do Otávio)
 
-1. **Fonte de acento.** O sistema depende de um segundo registro tipográfico. Hoje a casa é só Inter (EDICAO e skill). Opções: (a) manter só Inter e fazer o contraste por peso e escala (Inter Display Black gigante x Inter Regular minúscula); (b) liberar UMA serifa itálica de licença livre (OFL), só para a palavra de emoção, ex.: Instrument Serif ou EB Garamond.
+1. **Fonte de acento: DECIDIDO em 12/12.** O Otávio liberou uma serifa e as fontes que ele já usa no perfil. Sistema: Inter (frase corrida e palavra de ação) + Instrument Serif Italic (palavra de emoção) + cursiva caligráfica da ID (1 palavra-tese por vídeo) + Kids Only (anotações). Antes de usar Kids Only e a cursiva no vídeo, conferir a licença comercial dos arquivos que o Otávio mandar.
 2. **Legenda em CAIXA ALTA palavra por palavra.** A referência usa minúscula pequena + palavra-chave grande. Proposta: um "modo editorial" para reels de história (M16), mantendo a caixa alta nos outros.
 3. **Mais de 2 inserts por ideia.** A esteira hoje pede um recurso por bloco sem repetir; o estilo pede inserts curtos frequentes (1 a cada 2 s). A regra "algo novo a cada 1,5 a 2 s" já cobre; o que muda é que o novo pode ser uma imagem de arquivo, não só motion.
 
