@@ -970,10 +970,22 @@
       "id": "criacao-2026-12-12T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-12T06:51:20-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-12T07:09:47-03:00",
+      "resumo": "Story de 14/12 9h ('Me faz um precinho? É Natal.', meio) refeito e no painel como rascunho v2: copy 8,63 (passa), arte 8,28 com portão de imagem ok (rapport 8,5, layout 9), abaixo de 8,5 na média; story de 15/12 9h (Hering, amigo secreto, meio; foto real da campanha) segurado: potência 8,0, copy 8,65, arte 8,00 com layout 7,5 depois de 2 voltas; sem feed (decisoes.md: C4 e C5 são os 2 da semana); mensagem abriu com a gravação do G3 às 14h (E12), E17, 'Sair agora' 20h30 e fixar o Teste 07; proposta de perfil atualizada. Painel: 0 refazer, 0 ideias, 0 comentários, 0 leads.",
+      "etapas": {
+        "ideias": 7,
+        "aprovadas_potencia": 1,
+        "pecas_feed": 0,
+        "stories": 2,
+        "no_painel": 1,
+        "segurados": 1,
+        "revisoes_independentes": 7,
+        "comentarios": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }
