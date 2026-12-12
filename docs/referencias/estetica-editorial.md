@@ -43,8 +43,8 @@ Mediana: um corte a cada 2,0 s. Todos passam de 40 s menos um; dois passam de 90
 | Palavra-chave em serifa / itálico | **Covered By Your Grace** é a fonte padrão da palavra de ênfase, grande, em lima ("Minha cara é mais covered by grace", Otávio, 12/12, 10h57). Tela aprovada: `docs/referencias/fontes/teste_enfase_covered_APROVADO.png`. A Instrument Serif foi dispensada |
 | Exceção tipográfica pontual ("FORGIVENESS" em serifa, "CHEATCODE" em contorno, no R1) | **Mea Culpa** (OFL, `engine/remotion/public/fonts/MeaCulpa-Regular.ttf`, escolhida pelo Otávio em 12/12): a versão livre da cursiva caligráfica da ID (carrossel fixado da OTAHSTUDIO, slide 5). No máximo 1 palavra por vídeo, grande, na palavra-tese |
 | Ilustração e anotação à mão | **Covered By Your Grace** (OFL, `engine/remotion/public/fonts/CoveredByYourGrace-Regular.ttf`, escolhida pelo Otávio em 12/12): a versão livre da Kids Only dos fixados ("Confiança gera venda!" dentro de oval rabiscado). Setas, notas e comentários ao lado da imagem, nunca a legenda |
-| Pinturas e fotos de arquivo | Só domínio público (pinturas e fotos de antes de 1929, acervos abertos) ou banco licenciado (Freepik pelo Magnific), sempre com crédito |
-| Frames de filme famoso | **Não usar** (direito autoral). Trocar por banco licenciado com cara de cinema, foto própria ou do cliente |
+| Pinturas e fotos de arquivo | Do Pinterest (EDICAO §9), buscando em português e inglês |
+| Frames de filme famoso | **Liberado pelo Otávio (12/12)**: vem do Pinterest, como as outras imagens (EDICAO §9) |
 | Ilustração de traço azul | Traço branco ou lima sobre azul; traço azul sobre branco; traço lima sobre preto |
 | Números gigantes atrás da pessoa (lista) | Inter Display em cinza do preto da marca, atrás do recorte |
 | Texto atrás da pessoa | Já existe no kit (recorte RVM); usar como a referência, 1-2 vezes por vídeo |

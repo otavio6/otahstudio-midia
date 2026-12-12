@@ -225,6 +225,17 @@ A fase atual fica escrita no topo da seção "Vídeo" de `data/aprendizados.md`.
 - **Estética editorial (@arthurcbrooks, 8 reels, decupados em 12/12/2026):** rosto + inserts de arquivo que ilustram a palavra, tela de cor chapada como respiro, dois registros tipográficos, corte a cada ~2 s. Decupagem e tradução para a ID em `docs/referencias/estetica-editorial.md` Fontes do modo editorial (12/12): Inter na frase corrida, minúscula e pequena; **Covered By Your Grace** grande na palavra de ênfase e nas anotações; Mea Culpa opcional, no máximo 1 palavra-tese por vídeo. Vale para os reels de história; os outros seguem a legenda em caixa alta.
 - **@fillrocha (anúncio "Possibilidades infinitas", nov/2026):** edição totalmente estilizada, com um sistema visual coerente. A decupagem do sistema dele (grade, tipografia, movimento, cor, som) entra aqui quando for feita.
 
+## 9. Imagens: Pinterest é a fonte principal (12/12/2026)
+
+Decisão do Otávio: as imagens dos vídeos e carrosséis vêm do Pinterest ("Lá teremos as imagens que procuramos e da melhor maneira possível"). Vale foto, propaganda antiga, filme, marca, cultura pop e pessoas. Ele foi avisado do risco de denúncia de direito autoral e decidiu assim.
+
+- **Buscar em português e em inglês** e ficar com o que gera mais reconhecimento. Marca brasileira pede Brasil (ex.: "mulher comprando chinelo" no lugar de "woman shopping"); marca de fora pede o país dela.
+- **Uma busca por fala do roteiro**, pensando no que a pessoa que assiste reconhece da própria vida (o notebook na mesa da janela para quem trabalha assim).
+- Evitar imagem gerada por IA se passando por foto real (o Pinterest tem muitas): ficar com fotos reais e bem fotografadas.
+- Não usar pobreza de pessoas reais como ilustração de "pobre": preferir o objeto (chinelo gasto) ou a época (rua em P&B).
+- Como baixar: `engine/pinterest/baixar.py` (maior tamanho disponível, `.json` com o link do pin). As imagens vão para `otahstudio-brutos/imagens/<id-do-post>/<fala>/`, nunca para o repositório público.
+- Servidor (painel): `docs/SERVIDOR-pinterest.md`.
+
 ## Regra de corte do Otávio (01/12)
 
 A ideia completa fica. Corta erro, repetição e respiro; nunca a explicação que dá sentido. Começo, meio e fim têm que se entender sem o roteiro. Um reel mais longo com sentido vale mais que um curto "sem pé nem cabeça" (retorno dele nos testes 02 e 07).
