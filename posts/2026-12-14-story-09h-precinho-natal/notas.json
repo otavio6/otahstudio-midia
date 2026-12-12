@@ -14,9 +14,21 @@
     "v": 2,
     "media": 8.7,
     "resultado": "passa"
+   },
+   {
+    "v": 2,
+    "em": "2026-12-12",
+    "media": 8.5,
+    "resultado": "reprova (maldade comercial 7, refação 7: SÓCIO sem hora, VALOR sem 'nesse valor')"
+   },
+   {
+    "v": 3,
+    "em": "2026-12-12",
+    "media": 8.63,
+    "resultado": "passa (nenhum critério abaixo de 8)"
    }
   ],
-  "final": 8.7,
+  "final": 8.63,
   "por": "revisor A5 independente (subagente)"
  },
  "qualidade": {
@@ -36,10 +48,31 @@
     "rapport": 8.5,
     "layout": 7.5,
     "resultado": "reprova: título da tela 3 a 33 px do cabeçalho, tela 3 com ~60 palavras"
+   },
+   {
+    "em": "2026-12-12",
+    "media": 8.0,
+    "rapport": 8,
+    "layout": 7.5,
+    "resultado": "reprova: imagem a 43 px do cabeçalho; conclusão da tela 2 solta e cinza; balões verdes e desiguais"
+   },
+   {
+    "em": "2026-12-12",
+    "media": 8.11,
+    "rapport": 8,
+    "layout": 9,
+    "resultado": "reprova na média: balões de larguras diferentes, conclusão a 110 px, tela 3 com muito texto"
+   },
+   {
+    "em": "2026-12-12",
+    "media": 8.28,
+    "rapport": 8.5,
+    "layout": 9,
+    "resultado": "portão passa (rapport e layout ≥ 8); média abaixo de 8,5: tela 3 com ~47 palavras (leitura 7), conversa lembra assinatura publicada (novidade 7,5)"
    }
   ],
-  "final": 8.0,
+  "final": 8.28,
   "por": "revisor A7 independente (subagente)"
  },
- "situacao": "segurado: não vai ao painel (portão de imagem: layout 7,5 < 8; limite de 2 voltas à construção). Próxima execução pode encurtar a tela 3 e corrigir o respiro e pedir nova revisão."
+ "situacao": "v2 no painel como rascunho (12/12): copy passa (8,63); arte 8,28 com portão de imagem aprovado (rapport 8,5, layout 9), abaixo de 8,5 na média depois do limite de voltas. decisoes.md (11/12): sai se o revisor visual der 8 ou mais."
 }

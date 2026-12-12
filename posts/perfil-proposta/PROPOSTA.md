@@ -1,5 +1,15 @@
 # Perfil @otaviohenriqve · proposta pronta para aplicar no app (criação, 03/12/2026)
 
+## Atualização 12/12 (o que ainda falta, conforme `data/decisoes.md`)
+- **Bio:** feita pelo Otávio em 11/12. Não mexer até o fim da medida do E13 (17/12).
+- **Nome:** trocar para `Otávio Henrique | Branding` (26 caracteres; a busca do Instagram lê o nome).
+- **Fixados:** fixar o **Teste 07** ("qualquer coisa me chama", melhor reel da semana) já. Quando o Havaianas sair, ele entra no lugar; depois, a apresentação contada como história, quando for gravada.
+- **Destaques:** as 3 capas desta pasta (Quem sou, Resultados, Como funciona) estão prontas.
+- **Conferir:** Configurações → Status da conta (elegível para recomendação?).
+- **Seguindo (304):** limpar os primeiros 20 que não têm a ver com marca, marketing ou negócio.
+
+As opções de nome e de fixados abaixo são de 03/12 e ficam só como histórico.
+
 Checklist do curso em `data/decisoes.md` (ainda não aplicado). O Otávio aplica no app; nada aqui é publicado pela esteira.
 
 ## Nome (campo "Nome", entra na busca do Instagram, até 30 caracteres)

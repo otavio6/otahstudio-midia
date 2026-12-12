@@ -5986,32 +5986,36 @@
     "formato": "story",
     "slides": 3,
     "andar": "meio",
-    "titulo": "Story 09h: “Me faz um precinho? É Natal.” (segurado)",
+    "titulo": "Story 09h: “Me faz um precinho? É Natal.”",
     "tema": "Pedido de desconto de fim de ano; resposta com pergunta que faz aparecer a objeção de verdade (maldade comercial do docs/COPY.md) e 3 respostas prontas (pagamento, valor, sócio). Imagem de rapport: filme de Natal da Bauducco no Globoplay.",
     "fonte": "https://www.meioemensagem.com.br/comunicacao/bauducco-estreia-filme-de-natal-no-globoplay (01/12/2026, imagem de divulgação) · docs/COPY.md seção 6",
     "angulo": "bolso",
     "metodo": "cena → pergunta → frases prontas",
     "pensamento": "Se eu não der desconto no Natal, perco a venda.",
     "gancho": "“Me faz um precinho? É Natal.”",
-    "assinatura": "story: foto-divulgacao-filme-natal+eyebrow+citacao-limao-escuro | titulo+bolhas-soltas-gigantes-claro | bifurcacao-3-caminhos-mono+cta-direct-escuro",
+    "assinatura": "story: foto-divulgacao-filme-natal-em-cartao+eyebrow+citacao-limao-escuro | titulo+2-baloes-neutros-espelhados+conclusao-azul-claro | arvore-3-ramos-mono+cta-direct-escuro",
     "notas": {
       "potencia": 7.67,
-      "copy": 8.7,
-      "qualidade": 8.0,
-      "qualidade_obs": "A7 rodada 3: rapport 8,5, layout 7,5 (título da tela 3 a 33 px do cabeçalho; tela 3 com ~60 palavras). Reprova no portão."
+      "copy": 8.63,
+      "qualidade": 8.28
     },
-    "status": "reprovado",
-    "versao": 1,
+    "status": "rascunho",
+    "versao": 2,
     "copy_skill": "copythinkers/viral",
     "metricool": null,
     "instagram_media_id": null,
     "permalink": null,
-    "obs": "Sem figurinha, sem chama e sem texto de tempo da peça. NÃO foi ao painel: arte reprovada no A7 depois de 2 voltas à construção. Para salvar: encurtar as 3 respostas da tela 3 (até 6 palavras), título da tela 3 em y ≥ 425, respiro de 48 px na tela 1, e nova revisão A7.",
+    "obs": "Sem figurinha, sem chama e sem texto de tempo da peça. NÃO foi ao painel: arte reprovada no A7 depois de 2 voltas à construção. Para salvar: encurtar as 3 respostas da tela 3 (até 6 palavras), título da tela 3 em y ≥ 425, respiro de 48 px na tela 1, e nova revisão A7. | 12/12: v2 refeita (tela 1 com 63 px do cabeçalho; tela 2 com balões neutros e conclusão em título; tela 3 com respostas curtas, SÓCIO com hora e VALOR com 'nesse valor'). A5 8,63 passa; A7 8,28 com portão aprovado (rapport 8,5, layout 9). Vai ao painel como rascunho.",
     "revisoes": [
       {
         "em": "2026-12-11T08:40-03:00",
         "por": "criacao",
         "o_que": "criado e segurado (A7 8,00, layout 7,5)"
+      },
+      {
+        "em": "2026-12-12T08:40-03:00",
+        "por": "criacao",
+        "o_que": "v2: refação local da arte e da tela 3; A5 8,63 (passa), A7 8,28 (portão passa); rascunho no painel"
       }
     ]
   },
@@ -6595,5 +6599,48 @@
     },
     "quadro0_variante": "A",
     "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
+  },
+  {
+    "id": "2026-12-15-story-09h-hering-amigo-secreto",
+    "data": "2026-12-15",
+    "horario": "09:00",
+    "formato": "story",
+    "slides": 3,
+    "andar": "meio",
+    "titulo": "Story 09h: o estagiário tirou a chefe (Hering, amigo secreto) (segurado)",
+    "tema": "Campanha de Natal 2026 da Hering ('A Tradição de Acertar no Presente', AlmapBBDO): amigo secreto, o estagiário que tirou a chefe; a pesquisa da marca achou que lá dá pra achar algo que agrade mesmo não sendo bem o estilo de quem ganha. Ponte: todo cliente compra com medo de errar; pergunta do briefing (EDEN, Experiência).",
+    "fonte": "https://mundodomarketing.com.br/hering-aposta-no-humor-e-no-amigo-secreto-para-campanha-de-natal-2026 (01/12/2026; imagem de divulgação, og:image da matéria) · https://marcaspelomundo.com.br/anunciantes/hering-aposta-no-humor-do-amigo-secreto-em-campanha-de-natal-criada-pela-almapbbdo/ (23/11/2026)",
+    "angulo": "identidade",
+    "metodo": "Hook-Story-Lesson",
+    "pensamento": "Meu cliente só quer saber de preço.",
+    "gancho": "Amigo secreto da firma. O estagiário tirou a chefe.",
+    "ganchos_reserva": [
+      "Você também já tirou alguém que mal conhece no amigo secreto?",
+      "A Hering fez o Natal inteiro em cima do medo de errar o presente."
+    ],
+    "assinatura": "story: label-mono+titulo-limao+foto-sangrada-com-credito+linha-cinza-escuro | titulo-gigante-1-palavra-azul+ponte-escura+fonte-no-rodape-claro | olho-2-linhas+titulo-3-linhas-limao+interrogacao-vazada-gigante+cta-direct-escuro",
+    "notas": {
+      "potencia": 8.0,
+      "copy": 8.65,
+      "qualidade": 8.0
+    },
+    "copy_skill": "copythinkers/viral",
+    "status": "reprovado",
+    "versao": 1,
+    "metricool": {
+      "id": 0,
+      "uuid": "",
+      "horario": "2026-12-15T09:00:00"
+    },
+    "instagram_media_id": null,
+    "permalink": null,
+    "obs": "Sem figurinha, sem chama e sem texto de tempo. NÃO foi ao painel: portão de imagem reprovado no A7 (layout 7,5) depois de 2 voltas. Já corrigidos sem revisão: '?' dentro da margem e olho a 40 px do título. Para salvar na criação de 13/12: tela 2 sem os vazios de 284/205 px (título mais alto ou maior, sem quebra manual) e nova revisão A7.",
+    "revisoes": [
+      {
+        "em": "2026-12-12T08:40-03:00",
+        "por": "criacao",
+        "o_que": "criado; A2 8,0; A5 8,65 na 3ª rodada (passa); A7 8,00 (layout 7,5) na 3ª rodada: segurado"
+      }
+    ]
   }
 ]

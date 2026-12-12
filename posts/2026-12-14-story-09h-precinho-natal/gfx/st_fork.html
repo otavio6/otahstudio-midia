@@ -1,0 +1,18 @@
+<html><head><meta charset="utf-8"><style>
+body{margin:0;background:transparent}
+#g{width:1080px;padding:20px 0 30px;position:relative;font-family:Inter;-webkit-font-smoothing:antialiased}
+.chip{margin-left:80px;display:inline-block;border:2px solid #D4FF3A;color:#D4FF3A;border-radius:40px;padding:14px 30px;font:500 34px/1 Inter}
+.tree{margin-left:118px;padding:26px 0 4px 0;position:relative}
+.vl{position:absolute;left:0;top:0;border-left:2px solid rgba(244,244,241,.28)}
+.br{position:relative;padding-left:56px;margin-bottom:46px}
+.br:last-child{margin-bottom:0}
+.br:before{content:"";position:absolute;left:0;top:22px;width:36px;border-top:2px solid rgba(244,244,241,.28)}
+.l{font:400 24px/1 'DejaVu Sans Mono';letter-spacing:.14em;text-transform:uppercase;color:#8C8F94;margin-bottom:14px}
+.q{font:400 40px/1.25 Inter;color:#F4F4F1}
+</style></head><body><div id="g">
+<div class="chip">O que ficou faltando?</div>
+<div class="tree"><div class="vl" id="vl"></div>
+<div class="br"><div class="l">Pagamento</div><div class="q">“Divido em 3, no mesmo valor.”</div></div>
+<div class="br"><div class="l">Valor</div><div class="q">“Até quanto cabe? Te mostro o que dá<br>nesse valor.”</div></div>
+<div class="br"><div class="l">Sócio</div><div class="q">“Falamos nós três amanhã às 10h?”</div></div>
+</div></div><script>const t=document.querySelector(".tree"),b=[...t.querySelectorAll(".br")].pop();document.getElementById("vl").style.height=(b.offsetTop+24)+"px";</script></body></html>

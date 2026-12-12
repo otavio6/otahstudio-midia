@@ -1,0 +1,69 @@
+{
+ "id": "2026-12-15-story-09h-hering-amigo-secreto",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 450,
+   "size": 96,
+   "label": "Amigo secreto da firma",
+   "title": "O estagiário\ntirou *a chefe*.",
+   "pics": [
+    {
+     "src": "gfx/foto.png",
+     "x": 0,
+     "y": 780,
+     "w": 1080,
+     "h": 608
+    }
+   ],
+   "cta": "||A Hering fez o Natal inteiro em cima desse aperto.",
+   "ctaTop": 1440,
+   "ctaSize": 34,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/077"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "light",
+   "top": 650,
+   "size": 88,
+   "title": "Na Hering, dá pra achar\nalgo que *agrade*, mesmo\nnão sendo bem o estilo\nde quem ganha.",
+   "after": {
+    "top": 1120,
+    "size": 56,
+    "title": "Agora troca a Hering\npelo seu negócio."
+   },
+   "source": "O que a pesquisa da Hering achou · Mundo do Marketing, dez. 2026",
+   "srcTop": 1440,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/077"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 450,
+   "size": 72,
+   "eyebrow": "Antes do logo, eu faço 40 perguntas.\nAlgumas são sobre isso:",
+   "title": "Do que o seu cliente\ntem *medo de errar*\nquando compra de você?",
+   "cta": "Me responde aqui no direct ↓",
+   "ctaTop": 1420,
+   "ctaSize": 44,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/077"
+   ],
+   "footTop": 1530,
+   "outline": "?",
+   "outlineRight": true,
+   "outlineR": 92,
+   "outlineTop": 860,
+   "outlineSize": 560,
+   "outlineA": 0.22,
+   "ebGap": 40
+  }
+ ]
+}

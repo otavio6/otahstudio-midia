@@ -3,22 +3,22 @@
  "telas": [
   {
    "theme": "dark",
-   "top": 1060,
-   "size": 88,
+   "top": 1080,
+   "size": 80,
    "eyebrow": "Dezembro tem filme de Natal até de panetone. E tem isto no WhatsApp:",
    "title": "“Me faz um precinho?\n*É Natal*.”",
    "pics": [
     {
-     "src": "fotos/bauducco.jpg",
+     "src": "fotos/bauducco_crop.jpg",
      "x": 80,
-     "y": 420,
+     "y": 440,
      "w": 920,
-     "h": 612,
+     "h": 590,
      "r": 24
     }
    ],
    "cta": "||Antes de dar desconto, olha a próxima.",
-   "ctaTop": 1400,
+   "ctaTop": 1422,
    "ctaSize": 38,
    "foot": [
     "Branding & Posicionamento",
@@ -34,37 +34,39 @@
    "pics": [
     {
      "src": "gfx/st_big.png",
-     "x": -2,
-     "y": 720,
-     "w": 1083,
-     "h": 512
+     "x": 0,
+     "y": 690,
+     "w": 1080,
+     "h": 450
     }
    ],
-   "cta": "||“Precinho” é objeção pela metade.",
-   "ctaTop": 1290,
-   "ctaSize": 42,
    "foot": [
     "Branding & Posicionamento",
     "2026 · OH/076"
    ],
-   "footTop": 1530
+   "footTop": 1530,
+   "after": {
+    "top": 1185,
+    "size": 60,
+    "title": "“Precinho” é objeção\n*pela metade*."
+   }
   },
   {
    "theme": "dark",
-   "top": 400,
+   "top": 450,
    "size": 68,
    "title": "Aí você responde\no que ele disse:",
    "pics": [
     {
      "src": "gfx/st_fork.png",
      "x": 0,
-     "y": 600,
+     "y": 650,
      "w": 1080,
-     "h": 642
+     "h": 552
     }
    ],
    "cta": "Me conta no direct:\n||qual pedido você mais ouve em dezembro? ↓",
-   "ctaTop": 1300,
+   "ctaTop": 1272,
    "ctaSize": 42,
    "foot": [
     "Branding & Posicionamento",

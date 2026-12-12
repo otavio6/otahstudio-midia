@@ -1,0 +1,60 @@
+{
+ "potencia": {
+  "nota": 8.0,
+  "por": "revisor A2 independente (subagente)",
+  "criterios": {
+   "relevancia": 8,
+   "timing": 9,
+   "ponte": 8,
+   "compartilhamento": 7,
+   "angulo_novo": 7,
+   "risco": 9
+  }
+ },
+ "copy": {
+  "rodadas": [
+   {
+    "v": 1,
+    "media": 8.35,
+    "resultado": "reprova (retenção, prova e credibilidade, prova do tamanho, dono 7,5)"
+   },
+   {
+    "v": 2,
+    "media": 8.55,
+    "resultado": "reprova (prova 7,5: 'mesmo sem ser o estilo' maior que a fonte)"
+   },
+   {
+    "v": 3,
+    "media": 8.65,
+    "resultado": "passa"
+   }
+  ],
+  "final": 8.65,
+  "por": "revisor A5 independente (subagente)"
+ },
+ "qualidade": {
+  "rodadas": [
+   {
+    "media": 8.06,
+    "rapport": 9,
+    "layout": 9,
+    "resultado": "reprova: novidade 5 (tela 1 igual à do story de 14/12; card e bolhas repetiam assinaturas)"
+   },
+   {
+    "media": 8.06,
+    "rapport": 9,
+    "layout": 8.5,
+    "resultado": "reprova: novidade 6,5, leitura 7, respiro de 47 px"
+   },
+   {
+    "media": 8.0,
+    "rapport": 9,
+    "layout": 7.5,
+    "resultado": "reprova: '?' da tela 3 a 66 px da borda; olho a 43 px do título; tela 2 com vazios de 284 e 205 px"
+   }
+  ],
+  "final": 8.0,
+  "por": "revisor A7 independente (subagente)"
+ },
+ "situacao": "segurado (12/12): portão de imagem reprovado (layout 7,5) depois de 2 voltas à construção; não vai ao painel. Já corrigido depois da 3ª nota, sem revisão: '?' para dentro da margem (outlineR 92) e olho a 40 px do título (ebGap). Falta: tela 2 sem os vazios (título maior ou mais alto, sem quebras manuais) e nova revisão A7 na próxima execução (13/12), antes de 15/12 9h."
+}
