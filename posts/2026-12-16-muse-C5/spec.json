@@ -12,11 +12,11 @@
    "theme": "dark",
    "grid": false,
    "label": "Preço · 10 verdades duras",
-   "title": "Nos EUA, a dona do Doritos passou anos subindo preço. ||Em 2026, teve que baixar até *15%*.",
+   "title": "Até o Doritos teve que *baixar* o preço.",
    "tsize": 70,
    "maxw": 920,
    "top": 700,
-   "body": "É a 1ª de 10 verdades duras sobre preço. A 10ª é o que fazer antes de dar qualquer desconto.",
+   "body": "Nos EUA, a dona da marca passou anos subindo preço. Em 2026, cortou até 15%. É a 1ª de 10 verdades duras sobre preço.",
    "imgSrc": "fotos/capa_doritos.jpg",
    "imgX": 80,
    "imgY": 150,
@@ -97,7 +97,13 @@
    "bigSize": 300,
    "body": "É o cliente que você quer atender? Se não for, antes de mexer no preço, muda pra quem você tá vendendo.",
    "bodyTop": 1040,
-   "grid": false
+   "grid": false,
+   "imgSrc": "fotos/s06p.jpg",
+   "imgX": 790,
+   "imgY": 170,
+   "imgW": 210,
+   "imgH": 280,
+   "imgR": 20
   },
   {
    "m": "MS",
@@ -178,18 +184,24 @@
    "imgH": 695
   },
   {
-   "m": "B",
+   "m": "V",
    "theme": "dark",
    "kicker": "Verdade 10",
-   "top": 240,
-   "titleTop": 240,
    "title": "Antes de dar desconto, oferece um brinde que custa pouco pra você.",
-   "tsize": 68,
-   "imgSrc": "gfx/c5_orc.png",
-   "imgX": -6,
-   "imgY": 640,
-   "imgW": 1091,
-   "imgH": 617
+   "tsize": 64,
+   "a": "Desconto de 10%",
+   "b": "Com brinde",
+   "listTop": 640,
+   "rows": [
+    [
+     "R$ 1.620",
+     "R$ 1.800"
+    ],
+    [
+     "Sem extra",
+     "Revisão em 30 dias, de brinde"
+    ]
+   ]
   },
   {
    "m": "M",
