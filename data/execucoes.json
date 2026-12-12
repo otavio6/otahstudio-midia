@@ -965,6 +965,15 @@
         "brutos_novos": 0,
         "contingencia_estrategista": 1
       }
+    },
+    {
+      "id": "criacao-2026-12-12T06:51",
+      "tarefa": "criacao",
+      "inicio": "2026-12-12T06:51:20-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
