@@ -4,7 +4,15 @@ Para quem mexe no servidor do Instagram (MCP `Instagram OTAHSTUDIO`, painel ig.o
 
 ## Para que serve (e o limite)
 
-O Pinterest entra como **direção visual**: o Otávio salva pins numa pasta e o sistema lê essa pasta para montar o painel de referência de cada peça. O Pinterest não dá direito de uso sobre as imagens (a maioria dos pins é repostagem). **Nenhuma imagem do Pinterest vai para um post.** A imagem final vem de banco licenciado (Unsplash, Freepik pelo Magnific), de foto própria ou do autor original com autorização, com crédito.
+O Otávio quer **baixar as imagens do Pinterest para usar nos carrosséis e vídeos** ("Quero as imagens de lá", 12/12, 12h29). O Pinterest não dá direito de uso sobre as imagens: a maioria dos pins é repostagem de foto de terceiros. Então cada imagem baixada recebe um **selo de licença** a partir da origem do pin, e o Otávio decide o que entra no post sabendo o risco (denúncia de direito autoral → post removido e aviso na conta; anúncio pago reprovado).
+
+| Selo | Quando | Uso |
+|---|---|---|
+| `livre` | Origem é Unsplash, Pexels, Pixabay, domínio público ou acervo aberto | Baixar **da origem** (melhor qualidade e licença clara), com crédito na legenda quando a licença pedir |
+| `banco` | Origem é Freepik ou outro banco que o Otávio assina | Baixar pelo banco (Magnific), com o custo avisado antes |
+| `propria` | Foto do Otávio, de cliente ou da OTAHSTUDIO | Usar à vontade |
+| `autor` | Origem é o site/perfil de um fotógrafo ou marca | Pedir autorização ao autor (o sistema rascunha a mensagem; o Otávio envia) |
+| `sem_licenca` | Origem desconhecida ou só o próprio Pinterest | Fica marcado em vermelho no painel. Só entra num post se o Otávio disser "uso mesmo assim" naquela imagem; nunca em anúncio pago |
 
 ## Por que a API oficial (e não os MCPs do GitHub)
 
@@ -27,11 +35,12 @@ O Pinterest entra como **direção visual**: o Otávio salva pins numa pasta e o
 | `pinterest_pastas` | Lista as pastas do Otávio (id, nome, nº de pins) | `GET /v5/boards` |
 | `pinterest_pins` | Pins de uma pasta (ou seção): id, título, descrição, link de origem, URL da imagem no maior tamanho, data em que foi salvo. Paginado | `GET /v5/boards/{id}/pins` |
 | `pinterest_buscar_meus` | Busca por palavra nos pins do próprio Otávio | `GET /v5/search/pins` |
-| `pinterest_referencia` | Baixa a imagem de um pin para `otahstudio-brutos/referencias/<id-do-post>/` (repositório **privado**) com um `.json` ao lado: link do pin, link de origem, autor se houver, data, e `"uso": "so_referencia"` | `GET /v5/pins/{id}` + download da `media.images` |
+| `pinterest_baixar` | Baixa a imagem de um pin (da **origem** quando o selo for `livre`, senão o maior tamanho do pin) para `otahstudio-brutos/imagens/<id-do-post>/` (repositório **privado**) com um `.json` ao lado: link do pin, link de origem, autor, selo de licença, crédito a usar e data | `GET /v5/pins/{id}` + `link` de origem + download |
 
 Regras:
 - Só leitura por padrão. Criar pasta ou salvar pin só com os escopos de escrita e com pedido do Otávio.
-- Nada do Pinterest vai para o repositório público `otahstudio-midia`.
+- Nada do Pinterest vai para o repositório público `otahstudio-midia` antes de virar post aprovado; o arquivo do post leva o crédito do `.json`.
+- O selo vai junto da imagem até a aprovação: o card do post no painel mostra o selo de cada imagem usada.
 - Respeitar o limite de chamadas da API (esperar e repetir quando vier 429).
 
 ## 3. Painel
@@ -43,5 +52,5 @@ Regras:
 ## Como testar antes de valer
 
 1. Conectar a conta, listar as pastas e ler 10 pins de uma pasta.
-2. Rodar `pinterest_referencia` num pin e conferir que o arquivo caiu no repositório privado, com o `.json`.
+2. Rodar `pinterest_baixar` num pin de origem Unsplash e num sem origem; conferir os selos `livre` e `sem_licenca` e conferir que o arquivo caiu no repositório privado, com o `.json`.
 3. Ligar um pin a um post de teste pelo botão **Usar em…** e conferir o campo no registro.
