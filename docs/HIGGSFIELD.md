@@ -5,7 +5,7 @@ Pedido do Otávio (11-12/12/2026): prever o quanto um reel vai viralizar antes d
 ## Regras do Otávio (valem sempre)
 
 - Nunca pedir senha, chave ou código no chat. Login só pela tela do Higgsfield.
-- **Conferir o custo antes da primeira análise** e dizer ao Otávio. Pela página oficial, o Virality Predictor é dos planos pagos e não gasta créditos; tem limite diário que não sobe com o plano; está em beta. Não está confirmado se o teste grátis de 3 dias do conector inclui o Predictor.
+- **Conferir o custo antes da primeira análise** e dizer ao Otávio. Pela página oficial, o Virality Predictor é dos planos pagos e não gasta créditos; tem limite diário que não sobe com o plano; está em beta. Testado em 12/12/2026: no plano gratuito o Predictor recusa ("Requires basic plan or higher"); o Otávio assinou o **Starter** às 13h47 e o Predictor aceitou o job de teste sem descontar crédito (210 antes e depois do envio). O "teste grátis de 3 dias" do conector vira assinatura Ultra (US$ 79 e depois US$ 129/mês) se não for cancelado: não usar.
 - **Nada em lote sem o ok dele.** Rodar 1 clipe de teste, mostrar o resultado e o custo, e só então pedir ok para o resto.
 - Pagamento e assinatura são com ele.
 - A nota é uma estimativa da ferramenta, não garantia. Quem fez o vídeo não dá nota ao vídeo (CLAUDE.md); a nota do Predictor é da ferramenta e é reportada como dela.
