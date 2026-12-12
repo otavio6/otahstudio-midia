@@ -98,6 +98,8 @@ Atualizado em 12/12/2026 pelo Otávio ("podemos fazer fundo lima com texto preto
   - fundo lima chapado → preto (17:1);
   - fundo azul #1F4FFF chapado → branco (5,8:1) ou lima (5,0:1); preto no azul só em texto grande (3,4:1);
   - fundo branco ou branco-gelo #F2F2EE → azul (5,2 a 5,8:1) ou preto.
+- **Hierarquia das telas chapadas (Otávio, 12/12, 12h14):** a maioria em **fundo branco** com texto e traço pretos, e o lima entrando como forma (marca-texto atrás da anotação, preenchimento de diagrama, pílula); ou **fundo lima** com texto e traço pretos, e o branco entrando como forma. Azul e branco ficam secundários. Lima sobre branco e branco sobre lima dão 1,2:1: nunca como texto nem como traço fino, só como área cheia com texto preto em cima. Testes aprovados para comparação: `docs/referencias/fontes/teste_desenho_branco.png` e `teste_desenho_lima.png`.
+- **Azul da ID: em conferência.** O #1F4FFF veio do sistema de carrosséis; o azul medido no carrossel fixado da OTAHSTUDIO é ~#0050FF (mais puro e vibrante; branco nele dá 5,85:1, lima 5,06:1). O Otávio achou o #1F4FFF claro e pouco vibrante: usar #0050FF no vídeo até ele confirmar o hex oficial.
 - **A cor sai do fundo, não do gosto.** Antes de colocar um texto ou elemento, meça a luminância do que está atrás dele. O lima nunca entra em fundo claro, porque some.
 - O contraste mínimo é 4,5:1 para texto pequeno e 3:1 para texto grande. Se o fundo varia (parede, rosto, mão) e nenhuma cor passa, **o texto muda de lugar** (ou de tempo, ou uma tela chapada da marca entra atrás). Nunca se resolve com contorno ou sombra.
 - Num mesmo vídeo, no máximo duas cores de texto sobre o rosto (ex.: branco na frase corrida e lima na palavra-chave); as telas chapadas seguem os pares acima.

@@ -20,7 +20,7 @@ Mediana: um corte a cada 2,0 s. Todos passam de 40 s menos um; dois passam de 90
 ## O sistema (o que aparece em pelo menos 3 dos 8)
 
 1. **Rosto + inserts que ilustram a palavra.** O rosto (podcast ou close) carrega a fala; a cada frase importante entra uma imagem que mostra o que está sendo dito: foto de arquivo P&B, pintura clássica, frame de cinema, ilustração. O insert dura o tempo da palavra-chave (0,5 a 2 s) e volta pro rosto. Em 2 dos 8 não há rosto: só locução sobre imagens.
-2. **Uma cor de marca chapada como "tela de respiro".** Azul-klein chapado com textura de papel/grão (R2, R3, R4, R7), com texto curto no centro ou uma ilustração de traço. Volta várias vezes no vídeo e vira a assinatura.
+2. **Uma cor de marca chapada como "tela de respiro".** Azul-klein chapado com textura de papel/grão (R2, R3, R4, R7), com texto curto no centro ou uma ilustração de traço. Volta várias vezes no vídeo e vira a assinatura. **Na ID do Otávio (12/12): a tela de respiro principal é branca ou lima; o azul fica secundário (ver EDICAO §3).**
 3. **Dois pesos de tipografia com papel fixo.** Sans pequena e discreta para a frase corrida; a palavra-chave entra GRANDE e em outro registro: serifa editorial (R2, R3, R7), serifa itálica para emoção (R5, R6, R8) ou sans bold gigante (R1, R4, R6). Contraste de escala de 5x a 10x entre a palavra e o resto.
 4. **Palavra por palavra, no tempo da fala.** O texto monta no ritmo da voz; a palavra forte cai exatamente na sílaba tônica. Em R1 as palavras se espalham pelo quadro.
 5. **Texto atrás da pessoa** (recorte) em R1, R2 e R6: a palavra fica entre o fundo e o corpo, criando profundidade.
