@@ -6082,6 +6082,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-13 19:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. fixar no perfil quando sair (estratégia revista)"
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6089,7 +6095,8 @@
       "data": "2026-12-13",
       "horario": "19:00"
     },
-    "quadro0_variante": "A (objeto à mostra no quadro 0)"
+    "quadro0_variante": "A (objeto à mostra no quadro 0)",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-jobs-18-segundos",
@@ -6157,6 +6164,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-14 12:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. C4 às 18h no mesmo dia"
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6164,7 +6177,8 @@
       "data": "2026-12-14",
       "horario": "12:00"
     },
-    "quadro0_variante": "B (segredo guardado até a revelação)"
+    "quadro0_variante": "B (segredo guardado até a revelação)",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-cacau-show",
@@ -6234,6 +6248,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-16 12:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. C5 às 18h no mesmo dia"
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6241,7 +6261,8 @@
       "data": "2026-12-16",
       "horario": "12:00"
     },
-    "quadro0_variante": "B"
+    "quadro0_variante": "B",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-baly",
@@ -6311,6 +6332,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-19 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote."
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6318,7 +6345,8 @@
       "data": "2026-12-19",
       "horario": "18:00"
     },
-    "quadro0_variante": "A"
+    "quadro0_variante": "A",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-coca-papai-noel",
@@ -6384,6 +6412,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-15 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. Natal: antes de 25/12"
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6391,7 +6425,8 @@
       "data": "2026-12-15",
       "horario": "18:00"
     },
-    "quadro0_variante": "A"
+    "quadro0_variante": "A",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-nike-just-do-it",
@@ -6462,6 +6497,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-18 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote."
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6469,7 +6510,8 @@
       "data": "2026-12-18",
       "horario": "18:00"
     },
-    "quadro0_variante": "B"
+    "quadro0_variante": "B",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   },
   {
     "id": "2026-12-g3-natura-carta",
@@ -6538,6 +6580,12 @@
         "em": "2026-12-11T23:45-03:00",
         "por": "análise",
         "o_que": "Horário previsto 2026-12-17 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. Natal: antes de 25/12; quinta é o pico (18–21h)"
+      },
+      {
+        "em": "2026-12-12T04:50-03:00",
+        "por": "guardião",
+        "o_que": "campo historia preenchido (estava vazio)",
+        "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
       }
     ],
     "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6545,6 +6593,7 @@
       "data": "2026-12-17",
       "horario": "18:00"
     },
-    "quadro0_variante": "A"
+    "quadro0_variante": "A",
+    "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
   }
 ]
