@@ -66,6 +66,13 @@ Nada de "vou ver e editar". O vídeo passa por etapas na ordem abaixo, e **depoi
 - Exporta (H.264, SDR bt709, 1080×1920, **na mesma taxa de quadros do bruto**: gravou em 24, sai em 24), gera a capa e confere no tamanho do celular.
 - **Revisão final (agente revisor separado, `docs/REVISOR.md`):** assiste do começo ao fim e dá a nota geral. **Só passa com 9 ou 10**, junto com a frase: "este vídeo está pronto para cumprir o propósito dele". Só então ele vai para o Otávio aprovar. Abaixo de 9, volta para a etapa que puxou a nota para baixo.
 
+### Virality Predictor em todo vídeo (Otávio, 12/12/2026: "Sempre usar o virality predictor nos vídeos, ok?")
+Passo fixo, pelo conector Higgsfield (plano Starter, não gasta crédito; procedimento em `docs/HIGGSFIELD.md`):
+- **Na etapa 3 (corte), antes de escolher o gancho:** corta os primeiros 15 s de cada tomada de gancho e roda o Predictor em todas. A nota de gancho e a retenção entram na escolha, junto com o critério do editor. Já está autorizado pelo Otávio rodar em todas as tomadas de cada vídeo, sem pedir ok a cada vez.
+- **Na etapa 7, antes de mandar ao Otávio:** roda nos primeiros 15 s do corte final. A mensagem ao Otávio leva a nota de viralização, a do gancho e a retenção, sempre como "nota do Predictor" (é estimativa da ferramenta, não substitui a nota do revisor nem garante resultado).
+- Tudo vai para `otahstudio-brutos/previsoes-virais.md`; depois de publicado, anotar as visualizações reais (24 h e 7 dias) para ver se a ferramenta acerta.
+- Se o Predictor estiver fora do ar ou bater o limite diário, a esteira segue e avisa o Otávio em 1 linha.
+
 Regras da esteira:
 - Uma etapa não começa sem o arquivo e a nota aprovada da anterior. Se faltar dado (transcrição, por exemplo), ela para e avisa. Ela não inventa.
 - Cada agente só mexe no que é dele. O montador não muda cor, o colorista não corta.
