@@ -220,7 +220,7 @@ A fase atual fica escrita no topo da seção "Vídeo" de `data/aprendizados.md`.
 
 ## 8. Referências
 
-- **Estética editorial (@arthurcbrooks, 8 reels, decupados em 12/12/2026):** rosto + inserts de arquivo que ilustram a palavra, tela de cor chapada como respiro, dois registros tipográficos, corte a cada ~2 s. Decupagem e tradução para a ID em `docs/referencias/estetica-editorial.md` (decisões de fonte e legenda pendentes com o Otávio).
+- **Estética editorial (@arthurcbrooks, 8 reels, decupados em 12/12/2026):** rosto + inserts de arquivo que ilustram a palavra, tela de cor chapada como respiro, dois registros tipográficos, corte a cada ~2 s. Decupagem e tradução para a ID em `docs/referencias/estetica-editorial.md` Fontes do modo editorial (12/12): Inter na frase corrida, minúscula e pequena; **Covered By Your Grace** grande na palavra de ênfase e nas anotações; Mea Culpa opcional, no máximo 1 palavra-tese por vídeo. Vale para os reels de história; os outros seguem a legenda em caixa alta.
 - **@fillrocha (anúncio "Possibilidades infinitas", nov/2026):** edição totalmente estilizada, com um sistema visual coerente. A decupagem do sistema dele (grade, tipografia, movimento, cor, som) entra aqui quando for feita.
 
 ## Regra de corte do Otávio (01/12)
