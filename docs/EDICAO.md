@@ -90,10 +90,18 @@ Regras da esteira:
 
 ## 3. Regras de cor (identidade do Otávio)
 
-- **Texto só em duas cores: preto (#0B0B0C) ou verde-lima (#D4FF3A).** Nada de branco, de terceira cor, de contorno ou de sombra. É a identidade dele: não tem outra forma.
-- **A cor sai do fundo, não do gosto.** Antes de colocar um texto ou elemento, meça a luminância do que está atrás dele.
-- **Fundo claro:** preto. **Fundo escuro:** lima. O lima nunca entra em fundo claro, porque some.
-- O contraste mínimo é 4,5:1 para texto pequeno e 3:1 para texto grande. Se o fundo varia (parede, rosto, mão) e nenhuma das duas passa, **o texto muda de lugar** (ou de tempo, ou o fundo da marca entra atrás). Nunca se resolve com contorno ou sombra.
+Atualizado em 12/12/2026 pelo Otávio ("podemos fazer fundo lima com texto preto e usar branco também... Ou branco com azul... Temos essa liberdade"). Antes era só preto ou lima.
+
+- **Cores de texto liberadas:** preto #0B0B0C, lima #D4FF3A, branco #FFFFFF e azul da marca #1F4FFF. Nenhuma outra. Nada de contorno nem de sombra.
+- **Pares fundo → texto (contraste medido):**
+  - fundo preto ou escuro → lima (17:1) ou branco;
+  - fundo lima chapado → preto (17:1);
+  - fundo azul #1F4FFF chapado → branco (5,8:1) ou lima (5,0:1); preto no azul só em texto grande (3,4:1);
+  - fundo branco ou branco-gelo #F2F2EE → azul (5,2 a 5,8:1) ou preto.
+- **A cor sai do fundo, não do gosto.** Antes de colocar um texto ou elemento, meça a luminância do que está atrás dele. O lima nunca entra em fundo claro, porque some.
+- O contraste mínimo é 4,5:1 para texto pequeno e 3:1 para texto grande. Se o fundo varia (parede, rosto, mão) e nenhuma cor passa, **o texto muda de lugar** (ou de tempo, ou uma tela chapada da marca entra atrás). Nunca se resolve com contorno ou sombra.
+- Num mesmo vídeo, no máximo duas cores de texto sobre o rosto (ex.: branco na frase corrida e lima na palavra-chave); as telas chapadas seguem os pares acima.
+- Vermelho #E5484D só como sinal de erro, nunca na legenda corrida.
 - Vale para legenda, títulos, rótulos, mira e cartela final.
 
 ## 4. Movimento e ritmo
