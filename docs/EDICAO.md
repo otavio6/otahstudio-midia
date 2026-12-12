@@ -212,6 +212,7 @@ A fase atual fica escrita no topo da seção "Vídeo" de `data/aprendizados.md`.
 
 ## 8. Referências
 
+- **Estética editorial (@arthurcbrooks, 8 reels, decupados em 12/12/2026):** rosto + inserts de arquivo que ilustram a palavra, tela de cor chapada como respiro, dois registros tipográficos, corte a cada ~2 s. Decupagem e tradução para a ID em `docs/referencias/estetica-editorial.md` (decisões de fonte e legenda pendentes com o Otávio).
 - **@fillrocha (anúncio "Possibilidades infinitas", nov/2026):** edição totalmente estilizada, com um sistema visual coerente. A decupagem do sistema dele (grade, tipografia, movimento, cor, som) entra aqui quando for feita.
 
 ## Regra de corte do Otávio (01/12)
