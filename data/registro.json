@@ -3540,8 +3540,8 @@
   },
   {
     "id": "2026-12-06-muse-R10",
-    "data": "2026-12-13",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "Eu sou o Otávio (apresentação, fixar)",
     "plano": "muse-dezembro",
@@ -3581,6 +3581,11 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-13 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "data_anterior": "2026-12-06 12:00",
@@ -3589,8 +3594,8 @@
   },
   {
     "id": "2026-12-06-muse-R1",
-    "data": "2026-12-13",
-    "horario": "19:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "Sua marca seria lembrada sem o logo?",
     "plano": "muse-dezembro",
@@ -3630,6 +3635,11 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-13 19:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "data_anterior": "2026-12-06 19:00",
@@ -4081,8 +4091,8 @@
   },
   {
     "id": "2026-12-11-muse-R8",
-    "data": "2026-12-11",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "A paciente mais feliz nunca avaliou você",
     "plano": "muse-dezembro",
@@ -4113,6 +4123,11 @@
         "em": "2026-12-07T23:40-03:00",
         "por": "análise",
         "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-11 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "molde": "controle",
@@ -4127,7 +4142,7 @@
     "plano": "muse-dezembro",
     "codigo": "C3",
     "cta_palavra": "PREÇO",
-    "status": "agendado",
+    "status": "publicado",
     "andar": "meio",
     "obs": "Feito pela criação em 08/12 e entregue como melhor versão depois de 3 rodadas de revisores independentes (detalhe em notas.json). O 'R$ 300 → R$ 18,5 mil' do plano não tinha fonte nem caso real: virou o mesmo orçamento antes e depois, com o dado aberto da Cronoshare. Arte 6,9 com uso de imagem 5 (capa com orçamentos desenhados, sem foto ou print real; a sessão não baixa imagem da web e fotos/otavio/ está vazio). Pedido ao Otávio: foto dele com um orçamento impresso na mão, ou print real de um orçamento dele (dados borrados), até 10/12 18h; com a foto, a capa troca (versão 2, peça ainda não aprovada).",
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.cronoshare.com.br/quanto-custa/criar-logotipo · https://www.cronoshare.com.br/quanto-custa/projeto-identidade-visual",
@@ -4200,15 +4215,15 @@
     "foto_pendente": true,
     "material": "docs/materiais/02-PRECO_modelo_de_mensagem_com_2_opcoes.pdf",
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "17960289759273506",
+    "permalink": "https://www.instagram.com/p/Dg0pXecmGwz/",
     "status_anterior": "rascunho",
     "copy_skill": "copythinkers/viral"
   },
   {
     "id": "2026-12-12-muse-R9",
-    "data": "2026-12-12",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "Abri meus números pequenos: o que 138 seguidores geram",
     "plano": "muse-dezembro",
@@ -4249,6 +4264,11 @@
         "em": "2026-12-08T04:50-03:00",
         "por": "guardiao",
         "o_que": "legenda_muse ainda oferecia o diagnóstico gratuito que o plano tirou (docs/PLANO-DEZEMBRO.md, ajustes de 05/12); a análise de 07/12 trocou só o CTA do roteiro. Antes: \"Comente DIAGNÓSTICO que eu te mando o diagnóstico gratuito de marca.\" Depois: \"Comente MARCA que eu te mando o checklist de 5 perguntas para saber se a sua marca tem posicionamento.\" (igual ao CTA já trocado). Só essa frase mudou."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-12 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "molde": "controle",
@@ -4346,8 +4366,8 @@
   },
   {
     "id": "2026-12-14-muse-R13",
-    "data": "2026-12-14",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "O superpoder de quem constrói marca é ouvir, não falar",
     "plano": "muse-dezembro",
@@ -4389,6 +4409,11 @@
         "em": "2026-12-08T04:50-03:00",
         "por": "guardiao",
         "o_que": "fonte vazio → \"plano Muse (docs/PLANO-DEZEMBRO.md)\", como os outros roteiros do plano."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-14 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)"
@@ -4466,8 +4491,8 @@
   },
   {
     "id": "2026-12-15-muse-R14",
-    "data": "2026-12-15",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "Por que eu faço carrossel se Reels entrega mais?",
     "plano": "muse-dezembro",
@@ -4505,14 +4530,19 @@
         "em": "2026-12-09T08:10-03:00",
         "por": "criacao",
         "o_que": "aviso: o C4 (14/12 18h) fala de carrossel e sinais do Instagram com a fala do Mosseri. Ao reescrever o R14 (15/12), não usar Mosseri, envios nem '2º slide'; o ângulo dos números da própria conta continua livre."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-15 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md); reescrever por originalidade (tema de reel da Camila Vidal) com os números da própria conta"
   },
   {
     "id": "2026-12-15-muse-R15",
-    "data": "2026-12-15",
-    "horario": "18:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "variação do vencedor da semana 1",
     "plano": "muse-dezembro",
@@ -4539,14 +4569,19 @@
         "em": "2026-12-09T23:25-03:00",
         "por": "análise (contingência do roteirista)",
         "o_que": "molde controle → M13 (número próprio em contraste até 7 s: '13 cirurgias num mês'), 1 dos 2 moldes em teste da semana de 14/12. Base: R1 do olheiro de 09/12. Dado: os 2 reels do tema 'pedido de preço parado no WhatsApp' têm o menor pulo da conta (Teste 03 55,6%, orçamento 55,2%; mediana 65,3%) e o Teste 03 é o maior alcance da semana (80). Sem roteiro novo escrito e sem nota."
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-15 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "fonte": "da casa: variação do Teste 03 (2026-12-01-teste-03-venda-parada-no-whatsapp, https://www.instagram.com/reel/DgseXCtqZbk/), decisão 5 de data/decisoes.md (08/12) · base sugerida: R1 do olheiro de 09/12 ('Quanto vale uma mensagem esquecida no WhatsApp?', estrutura de @falajoaobranco https://www.instagram.com/reel/Dgr8IS5x-ds/)"
   },
   {
     "id": "2026-12-16-muse-R16",
-    "data": "2026-12-16",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "julgamento de caso 2: marca local que todo mundo conhece",
     "plano": "muse-dezembro",
@@ -4568,6 +4603,11 @@
         "por": "guardiao",
         "o_que": "fonte vazia preenchida",
         "por_que": "todo roteiro dos próximos 7 dias declara fonte (SISTEMA-VIRAL §2); a contingência de 09/12 preencheu molde e historia, não a fonte"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-16 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ],
     "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md, 16/12 12h: julgamento de caso 2); molde M12 do olheiro de 07/12 (@leilahormozi https://www.instagram.com/reel/DgeBa1XuUaw/, @falajoaobranco https://www.instagram.com/reel/DgS_84vxFKQ/, @hormozi https://www.instagram.com/reel/DgifUnQoe43/), só estrutura"
@@ -4581,7 +4621,7 @@
     "plano": "muse-dezembro",
     "codigo": "C5",
     "cta_palavra": "VERDADES",
-    "status": "rascunho",
+    "status": "agendado",
     "andar": "fundo",
     "obs": "Material da palavra VERDADES ganhou a 2ª página (10 de preço) no mesmo PDF; DM atualizada em data/palavras-chave.json. Crédito das imagens na arte: foto Daniel Acker/Bloomberg (via InvestNews) e print da InvestNews.",
     "fonte": "https://marketeer.sapo.pt/apos-criticas-dos-clientes-pepsico-reduz-os-precos-e-muda-de-estrategia-para-recuperar-consumidores/ · https://investnews.com.br/negocios/pepsico-anuncia-corte-de-ate-15-nos-precos-de-lays-e-doritos-para-impulsionar-vendas/ · https://www.cbsnews.com/amp/news/pepsico-cuts-prices-doritos-cheetos-lays-tostitos · https://www.larepublica.co/consumo/a-casi-70-de-los-clientes-les-indigna-mas-que-bajen-la-calidad-a-que-suban-el-precio-4470385",
@@ -4596,6 +4636,11 @@
         "em": "2026-12-11T08:40-03:00",
         "por": "criacao",
         "o_que": "roteiro → rascunho v1 (12 slides, palavra VERDADES); capa com foto real do Doritos; PDF VERDADES com página de preço; revisores A2, A5 e A7 independentes"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Aprovado pelo Otávio no painel em 11/12 13h12 (v1); programado no servidor para 16/12 18h. Congelado: qualquer troca vira pergunta ao Otávio (E10)."
       }
     ],
     "versao": 1,
@@ -4624,8 +4669,8 @@
   },
   {
     "id": "2026-12-17-muse-R17",
-    "data": "2026-12-17",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "Seu Instagram parece medíocre, mesmo com um trabalho excelente?",
     "plano": "muse-dezembro",
@@ -4642,13 +4687,18 @@
         "em": "2026-12-10T23:36-03:00",
         "por": "analise (contingência do roteirista)",
         "o_que": "molde controle e história preenchidos (semana de 14/12 já tem M13 e M12 em teste; no máximo 2)"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-17 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ]
   },
   {
     "id": "2026-12-17-muse-R18",
-    "data": "2026-12-17",
-    "horario": "18:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "2 mil seguidores podem faturar mais que 200 mil. O que muda é o lead.",
     "plano": "muse-dezembro",
@@ -4665,13 +4715,18 @@
         "em": "2026-12-10T23:36-03:00",
         "por": "analise (contingência do roteirista)",
         "o_que": "molde M13 (o título já é um número em contraste: 2 mil × 200 mil); conta como 2º reel do mesmo teste M13 da semana de 14/12, não como 3º molde"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-17 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
       }
     ]
   },
   {
     "id": "2026-12-18-muse-R19",
-    "data": "2026-12-18",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "O que eu mostro da minha vida e o que eu nunca mostro — e por quê",
     "plano": "muse-dezembro",
@@ -4679,12 +4734,19 @@
     "cta_palavra": "MARCA",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "revisoes": [
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-18 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+      }
+    ]
   },
   {
     "id": "2026-12-18-muse-C6",
-    "data": "2026-12-18",
-    "horario": "18:00",
+    "data": null,
+    "horario": null,
     "formato": "carrossel",
     "titulo": "Captação x follow-up: onde a marca perde cliente sem perceber",
     "plano": "muse-dezembro",
@@ -4692,12 +4754,19 @@
     "cta_palavra": "FOLLOW-UP",
     "status": "roteiro",
     "andar": "meio",
-    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+    "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+    "revisoes": [
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-18 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+      }
+    ]
   },
   {
     "id": "2026-12-19-muse-R20",
-    "data": "2026-12-19",
-    "horario": "12:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "3 ideias de campanha para a sua marca ainda este mês",
     "plano": "muse-dezembro",
@@ -4705,12 +4774,19 @@
     "cta_palavra": "CAMPANHA",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "revisoes": [
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-19 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+      }
+    ]
   },
   {
     "id": "2026-12-19-muse-R21",
-    "data": "2026-12-19",
-    "horario": "18:00",
+    "data": null,
+    "horario": null,
     "formato": "reel",
     "titulo": "O gancho que mais dá alcance é a pergunta — e eu provo",
     "plano": "muse-dezembro",
@@ -4718,7 +4794,14 @@
     "cta_palavra": "MARCA",
     "status": "roteiro",
     "andar": "topo",
-    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+    "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+    "revisoes": [
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Tirado do calendário (2026-12-19 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+      }
+    ]
   },
   {
     "id": "2026-12-20-muse-R22",
@@ -5793,11 +5876,11 @@
       "qualidade": 7.94,
       "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
     },
-    "status": "agendado",
+    "status": "publicado",
     "versao": 2,
     "metricool": null,
-    "instagram_media_id": null,
-    "permalink": null,
+    "instagram_media_id": "17923228575468230",
+    "permalink": "https://www.instagram.com/stories/otaviohenriqve/4049771937542719499",
     "obs": "Sem figurinha, sem chama e sem texto de tempo (decisoes.md 09/12). Melhor versão: potência e arte abaixo da régua (detalhe em notas.json).",
     "revisoes": [
       {
@@ -5994,9 +6077,19 @@
         "em": "2026-12-11T16:30-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-13 19:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. fixar no perfil quando sair (estratégia revista)"
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-13",
+      "horario": "19:00"
+    },
+    "quadro0_variante": "A (objeto à mostra no quadro 0)"
   },
   {
     "id": "2026-12-g3-jobs-18-segundos",
@@ -6059,9 +6152,19 @@
         "em": "2026-12-11T16:30-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-14 12:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. C4 às 18h no mesmo dia"
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-14",
+      "horario": "12:00"
+    },
+    "quadro0_variante": "B (segredo guardado até a revelação)"
   },
   {
     "id": "2026-12-g3-cacau-show",
@@ -6126,9 +6229,19 @@
         "em": "2026-12-11T18:10-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-16 12:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. C5 às 18h no mesmo dia"
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-16",
+      "horario": "12:00"
+    },
+    "quadro0_variante": "B"
   },
   {
     "id": "2026-12-g3-baly",
@@ -6193,9 +6306,19 @@
         "em": "2026-12-11T18:40-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-19 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote."
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-19",
+      "horario": "18:00"
+    },
+    "quadro0_variante": "A"
   },
   {
     "id": "2026-12-g3-coca-papai-noel",
@@ -6256,9 +6379,19 @@
         "em": "2026-12-11T19:20-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-15 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. Natal: antes de 25/12"
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-15",
+      "horario": "18:00"
+    },
+    "quadro0_variante": "A"
   },
   {
     "id": "2026-12-g3-nike-just-do-it",
@@ -6324,9 +6457,19 @@
         "em": "2026-12-11T19:50-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-18 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante B — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote."
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-18",
+      "horario": "18:00"
+    },
+    "quadro0_variante": "B"
   },
   {
     "id": "2026-12-g3-natura-carta",
@@ -6390,8 +6533,18 @@
         "em": "2026-12-11T20:30-03:00",
         "por": "chat com o Otávio",
         "o_que": "roteiro novo para a gravação de 12/12 (estratégia revista até 200 seguidores; formato história com segredo guardado / conversa da semana / venda no WhatsApp em cena), escrito com a skill CopyThinkers e revisado pelo A5 independente"
+      },
+      {
+        "em": "2026-12-11T23:45-03:00",
+        "por": "análise",
+        "o_que": "Horário previsto 2026-12-17 18:00 (ordem da análise em decisoes.md de 11/12: 1 reel por dia, o do dia no horário de 18–19h quando não há feed às 18h, E5 fechado a favor das 18h; Natal antes de 25/12). Quadro 0: variante A — abaixo de 200 não há Trial Reel (erro 2207081), então o A/B alterna A e B entre os 7 reels do lote. Natal: antes de 25/12; quinta é o pico (18–21h)"
       }
     ],
-    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores')."
+    "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
+    "slot_previsto": {
+      "data": "2026-12-17",
+      "horario": "18:00"
+    },
+    "quadro0_variante": "A"
   }
 ]

@@ -946,10 +946,25 @@
       "id": "analise-2026-12-11T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-11T23:18:03-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-11T23:25:59-03:00",
+      "resumo": "Story 09h e C3 (18h01) saíram no horário e o C5 foi aprovado para 16/12; 140 seguidores (0 no dia, +2 na semana, faltam 60) e o Teste 07 virou o melhor reel da semana (84 em 29 h, pulo 54,3%); a análise pôs o lote G3 (gravação 12/12 14h) nos reels de 13 a 19/12, fechou E5 (reel às 18–19h vira regra), E12 (pedido de 1 peça vira regra) e E14 (curto não alcança mais), trocou o A/B de quadro 0 por alternância no feed (Trial Reel bloqueado abaixo de 200, E18), registrou o pago de R$ 100 (E17) e fez o placar semanal pela contingência do estrategista; parcial: lista de seguidores sem acesso ao otahstudio-brutos (8º dia, GitHub 403) e add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "posts_medidos": 8,
+        "seguidores": 140,
+        "publicados_conferidos": 2,
+        "aprovadas_novas": 1,
+        "agendados_no_registro": 1,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "experimentos_fechados": 3,
+        "experimentos_registrados": 2,
+        "regras_novas": 3,
+        "roteiros_para_fila": 14,
+        "g3_com_horario": 7,
+        "brutos_novos": 0,
+        "contingencia_estrategista": 1
+      }
     }
   ]
 }

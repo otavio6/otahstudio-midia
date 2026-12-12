@@ -86,6 +86,7 @@
 ### 6.6 Horários de partida (Brasília, até os Insights mandarem)
 
 - Feed: 12h e 18h–19h, segunda a sábado; domingo 19h–21h (teste).
+- **Reel do dia às 18h–19h** (análise, 11/12, E5 fechado): 3 reels às 18h (54, 84, 87 de alcance) × 3 às 12h (48, 31, 58), mediana 84 × 48, e 2 de 2 pares na mesma idade a favor das 18h. O reel vai às 12h só quando o dia já tem feed às 18h ou um 2º reel.
 - Stories: 09h, 15h, 20h.
 - Ajustar na semana 2 pelos Most active times da conta (picos atuais: quinta 18h–21h, terça 18h–21h, sexta 12h–15h).
 
