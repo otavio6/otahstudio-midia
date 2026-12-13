@@ -1011,6 +1011,15 @@
         "moldes_veredito": 1,
         "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
       }
+    },
+    {
+      "id": "criacao-2026-12-13T06:52",
+      "tarefa": "criacao",
+      "inicio": "2026-12-13T06:52:11-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
