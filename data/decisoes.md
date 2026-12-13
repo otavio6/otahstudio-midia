@@ -83,6 +83,8 @@ Se o Havaianas não chegar a tempo de 15/12, a Coca (Natal) passa à frente no 1
 - Chegou bruto (`painel_brutos`)? Se sim, o Havaianas confirma 15/12 18h.
 - C5 v3 foi aprovada no painel (versão do painel = versão do registro)?
 - E17: o Otávio ligou o pago?
+- **(Guardião, 13/12 04h50) E16 sem dono no prazo:** o E16 vence em 14/12 e diz que "o estrategista leva ao Otávio a troca do formato de topo", mas o Estrategista não deixa rastro desde a criação (e a contingência da análise só cobre a sexta). Então **a análise de 14/12 fecha o E16** (0 de 3 pedidos → deu errado) e põe na mensagem ao Otávio, em 1 linha, a escolha: "reel sem rosto montado pela edição (imagem de marca real + voz sua em áudio de 1 min) a partir de 16/12, ou segue esperando a gravação?". Não abre experimento novo por isso.
+- **(Guardião, 13/12) Conflito de slot a resolver:** `2026-12-21-muse-C7` está no registro com data 21/12 18h (status `roteiro`), o mesmo horário que a decisão 3 reserva para o C1 v3 na semana de 21/12, e a Muse é só matéria-prima (Otávio, 11/12). Tire a data do C7 ou do C1, com o motivo em `revisoes[]`.
 
 ## Moldes
 - **Em teste na semana de 14/12 (no máximo 2):** **M16** (os 7 reels do G3, quadro 0 A/B pelo E18) e **M4** (3º reel, cena de WhatsApp, no lote de 22/12). Os dois dependem de gravação.
