@@ -56,5 +56,27 @@
   "final": 8.0,
   "por": "revisor A7 independente (subagente)"
  },
- "situacao": "segurado (12/12): portão de imagem reprovado (layout 7,5) depois de 2 voltas à construção; não vai ao painel. Já corrigido depois da 3ª nota, sem revisão: '?' para dentro da margem (outlineR 92) e olho a 40 px do título (ebGap). Falta: tela 2 sem os vazios (título maior ou mais alto, sem quebras manuais) e nova revisão A7 na próxima execução (13/12), antes de 15/12 9h."
+ "situacao": "13/12: v2 de layout, portão aprovado (rapport 9, layout 8), média 8,33; vai ao painel como rascunho (mesmo critério do story de 14/12).",
+ "qualidade_v2": {
+  "por": "revisor A7 independente (subagente)",
+  "rodadas": [
+   {
+    "media": 8.22,
+    "rapport": 9,
+    "layout": 7.5
+   },
+   {
+    "media": 8.33,
+    "rapport": 9,
+    "layout": 8
+   },
+   {
+    "media": 8.33,
+    "rapport": 9,
+    "layout": 8
+   }
+  ],
+  "final": 8.33,
+  "portao": "passa"
+ }
 }

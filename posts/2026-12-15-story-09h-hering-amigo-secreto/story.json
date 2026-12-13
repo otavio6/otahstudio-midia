@@ -3,7 +3,7 @@
  "telas": [
   {
    "theme": "dark",
-   "top": 450,
+   "top": 439,
    "size": 96,
    "label": "Amigo secreto da firma",
    "title": "O estagiário\ntirou *a chefe*.",
@@ -11,13 +11,13 @@
     {
      "src": "gfx/foto.png",
      "x": 0,
-     "y": 780,
+     "y": 758,
      "w": 1080,
      "h": 608
     }
    ],
    "cta": "||A Hering fez o Natal inteiro em cima desse aperto.",
-   "ctaTop": 1440,
+   "ctaTop": 1429,
    "ctaSize": 34,
    "foot": [
     "Branding & Posicionamento",
@@ -27,30 +27,33 @@
   },
   {
    "theme": "light",
-   "top": 650,
-   "size": 88,
-   "title": "Na Hering, dá pra achar\nalgo que *agrade*, mesmo\nnão sendo bem o estilo\nde quem ganha.",
+   "top": 481,
+   "size": 100,
+   "title": "Na Hering, dá pra achar algo que *agrade*, mesmo não sendo bem o estilo de quem ganha.",
    "after": {
-    "top": 1120,
-    "size": 56,
-    "title": "Agora troca a Hering\npelo seu negócio."
+    "top": 1114,
+    "size": 72,
+    "title": "Agora troca a Hering pelo seu negócio.",
+    "lh": 1.12
    },
-   "source": "O que a pesquisa da Hering achou · Mundo do Marketing, dez. 2026",
-   "srcTop": 1440,
+   "source": "Pesquisa da Hering · Mundo do Marketing, dez. 2026",
+   "srcTop": 1390,
    "foot": [
     "Branding & Posicionamento",
     "2026 · OH/077"
    ],
-   "footTop": 1530
+   "footTop": 1530,
+   "srcSize": 26,
+   "srcColor": "#55585E"
   },
   {
    "theme": "dark",
    "top": 450,
-   "size": 72,
+   "size": 88,
    "eyebrow": "Antes do logo, eu faço 40 perguntas.\nAlgumas são sobre isso:",
    "title": "Do que o seu cliente\ntem *medo de errar*\nquando compra de você?",
    "cta": "Me responde aqui no direct ↓",
-   "ctaTop": 1420,
+   "ctaTop": 1290,
    "ctaSize": 44,
    "foot": [
     "Branding & Posicionamento",
@@ -60,10 +63,10 @@
    "outline": "?",
    "outlineRight": true,
    "outlineR": 92,
-   "outlineTop": 860,
-   "outlineSize": 560,
+   "outlineTop": 960,
+   "outlineSize": 480,
    "outlineA": 0.22,
-   "ebGap": 40
+   "ebGap": 52
   }
  ]
 }

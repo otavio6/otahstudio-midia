@@ -52,5 +52,41 @@
    "slides 4 e 11: vazios",
    "slide 8: índice 04 com pouco contraste"
   ]
+ },
+ "v3_2026-12-13": {
+  "copy": {
+   "por": "revisor A5 independente (subagente)",
+   "rodadas": [
+    {
+     "media": 8.42,
+     "resultado": "reprova (média)"
+    },
+    {
+     "media": 8.44,
+     "resultado": "reprova (média); correções de concordância e rótulo aplicadas depois, sem nova nota"
+    }
+   ]
+  },
+  "qualidade": {
+   "por": "revisor A7 independente (subagente)",
+   "rodadas": [
+    {
+     "media": 8.0,
+     "rapport": 8.5,
+     "layout": 7.5
+    },
+    {
+     "media": 7.8,
+     "rapport": 8,
+     "layout": 7.5
+    },
+    {
+     "media": 7.9,
+     "rapport": 8,
+     "layout": 7.5
+    }
+   ],
+   "resultado": "reprova no portão: segurada, fora do painel"
+  }
  }
 }
