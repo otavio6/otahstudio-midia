@@ -991,10 +991,26 @@
       "id": "analise-2026-12-12T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-12T23:18:00-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-12T23:24:55-03:00",
+      "resumo": "O C1 aprovado não saiu às 18h (12 slides; o servidor aceita até 10) e o story das 20h ficou segurado; o C5 de 16/12 tem o mesmo problema e a aprovação presa na v1, então a análise mandou refazer em v3 com até 10 slides e pedir ok até 15/12 18h; a gravação do G3 não aconteceu (0 brutos), o lote andou 2 dias (Havaianas 15/12 18h) e o pedido caiu para 1 roteiro; 139 seguidores (−1 no dia, +2 na semana, faltam 61); M4 com 48 h: Teste 07 vence, Teste 02 perde; E11 fechado; regra dos 10 slides no ESTEIRA A6 e no Guardião; parcial: lista de seguidores sem acesso ao otahstudio-brutos (9º dia, GitHub 403) e add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "posts_medidos": 6,
+        "seguidores": 139,
+        "ganho_dia": -1,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 2,
+        "riscos_achados": 1,
+        "agendados_conferidos": 3,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "experimentos_atualizados": 11,
+        "experimentos_fechados": 1,
+        "moldes_veredito": 1,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }

@@ -102,6 +102,7 @@ Pedido do Otávio (02/12): um agente que vê se o sistema está rodando certo, s
 4. **A estratégia:** olha a tendência (seguidores, alcance de quem não segue, seguidores por peça) dos últimos 7 e 14 dias. Se a meta não está andando no ritmo necessário, diz com franqueza "essa estratégia não está dando certo" e muda: abre experimento novo, troca o mix ou os moldes em `decisoes.md`, e explica o porquê.
 5. **Fidelidade ao Otávio:** as correções dele viraram regra (`visoes-do-otavio.md`)? Alguma etapa está fazendo o que ele já disse para não fazer?
 6. **Foto nos carrosséis (regra de 03/12):** todo carrossel dos próximos 7 dias tem foto ou print real na capa (`docs/FOTO.md`)? O que não tiver vai para o relatório e o pedido de foto vai para o Otávio.
+7. **Limites do servidor (análise, 12/12):** todo carrossel dos próximos 7 dias tem de 2 a 10 slides (campo `slides`) e toda peça programada tem a mesma `versao` no registro e no painel (`painel_decisoes`). O C1 aprovado caiu em 12/12 18h por ter 12 slides; o C5 tinha o mesmo problema e ainda a aprovação presa na v1.
 
 **O que ele pode fazer sozinho:**
 - corrigir documentos e arquivos de dados (com data e motivo);

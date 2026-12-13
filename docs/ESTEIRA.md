@@ -188,6 +188,7 @@ Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo
 
 ### A6 · Construção
 **Carrossel e estático (designer):**
+- **Carrossel tem de 2 a 10 slides, sem exceção** (análise, 12/12): o servidor recusa acima de 10 na hora de postar ("O carrossel precisa ter de 2 a 10 slides", limite em `docs/SERVIDOR-carrossel-video.md`), e o plano de dezembro pede 7 a 10. Foi assim que o C1, aprovado, não saiu em 12/12 18h com 12 slides. "10 verdades" cabem em 10 slides (capa com a 1ª verdade ou 2 verdades por slide; a chamada pode ir no último slide junto com a 10ª ou na legenda). Confira o campo `slides` do registro antes de mandar ao painel; o Guardião confere todo carrossel dos próximos 7 dias.
 - Siga a skill `carrossel-otaviohenriqve`. **O motor atualizado fica em `engine/` deste repositório** (template.html, render.js, brand.json, avatar.jpg): renderize com `node engine/render.js posts/<pasta>`, onde a pasta tem o `spec.json`. Os specs de exemplo dos templates T01–T20 estão no artifact https://claude.ai/artifact/677Q3YrBAmPzCAKSZ5dQsz, mas o motor de lá é antigo. A saída é 1080×1350.
 - Recursos novos do motor (21/11):
   - `"grid": false` em U, D2, T, V e F;

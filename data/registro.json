@@ -3692,14 +3692,14 @@
  },
  {
   "id": "2026-12-07-muse-C1",
-  "data": "2026-12-12",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "C1 · 10 verdades duras sobre marca",
   "plano": "muse-dezembro",
   "codigo": "C1",
   "cta_palavra": "VERDADES",
-  "status": "agendado",
+  "status": "reserva",
   "andar": "meio",
   "obs": "Feito pela criação em 06/12. Arte abaixo do mínimo nas 3 rodadas (uso de imagem 3–4): a capa não tem foto nem print real (regra de 03/12) porque o banco fotos/otavio/ está vazio e esta execução não alcança a web para print. Pedido ao Otávio: foto 1 de docs/FOTO.md (retrato meio-corpo, parede lisa, espaço em cima) até 07/12 12h; com a foto, a capa troca (versão 2, peça ainda não aprovada). Depois da 3ª rodada, sem nova revisão: slide 12 com o celular abaixo do texto, 'slide'→'frase' nos itens 05 e 06, PDF igual ao carrossel. PDF do material VERDADES refeito com as mesmas 10 verdades (engine/materiais/gerar.py).",
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md) · https://www.brightlocal.com/research/local-consumer-review-survey/ · insights da conta (data/aprendizados.md, 05/12)",
@@ -3738,6 +3738,11 @@
     "em": "2026-12-10T19:30-03:00",
     "por": "chat com o Otávio",
     "o_que": "capa trocada: foto oficial do prédio com a marca nova da Caixa (crédito Caixa/divulgação) + legenda do custo R$ 3,5 mi (Economic News Brasil, 09/11/2026, confirmado); revisor visual A7 independente: rapport 8, layout 8, passa"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "não saiu em 12/12 18h (12 slides; o servidor e o plano pedem até 10). Vai para a fila sem data: a criação refaz em até 10 slides (versão nova, precisa de aprovação nova) para a semana de 21/12, porque 14–20/12 já tem os 2 carrosséis da semana (C4 e C5)."
    }
   ],
   "versao": 2,
@@ -3777,9 +3782,10 @@
   },
   "foto_pendente": true,
   "material": "docs/materiais/06-VERDADES_as_10_verdades_duras_sobre_marca.pdf",
-  "data_anterior": "2026-12-07 18:00",
+  "data_anterior": "2026-12-12 18:00",
   "status_anterior": "rascunho",
-  "copy_skill": "copythinkers/viral"
+  "copy_skill": "copythinkers/viral",
+  "erro_publicacao": "12/12 18h: servidor recusou ('O carrossel precisa ter de 2 a 10 slides'); o C1 tem 12. Aprovação da v2 no painel continua lá, mas a peça não sai como está."
  },
  {
   "id": "2026-12-08-muse-R3",
@@ -4641,6 +4647,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Aprovado pelo Otávio no painel em 11/12 13h12 (v1); programado no servidor para 16/12 18h. Congelado: qualquer troca vira pergunta ao Otávio (E10)."
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "risco achado pela análise: 12 slides (o C1 caiu por isso hoje) e aprovação do painel na v1. Ordem à criação de 13/12: v3 com até 10 slides e pedido de 1 peça ao Otávio com prazo 15/12 18h. Sem ok até lá, sai do dia 16/12 e vai para a fila."
    }
   ],
   "versao": 2,
@@ -4666,7 +4677,8 @@
   "copy_skill": "copythinkers/viral",
   "metricool": null,
   "instagram_media_id": null,
-  "permalink": null
+  "permalink": null,
+  "alerta": "Vai ser recusado em 16/12 18h se nada mudar: 12 slides (limite do servidor 2 a 10, mesmo erro do C1) e o painel guarda a aprovação da v1 (11/12) com o registro na v2. Precisa de v3 com até 10 slides e aprovação nova no painel até 15/12 18h (E10)."
  },
  {
   "id": "2026-12-17-muse-R17",
@@ -4821,8 +4833,8 @@
  },
  {
   "id": "2026-12-21-muse-R23",
-  "data": "2026-12-21",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "julgamento de caso 3: marca nacional polêmica",
   "plano": "muse-dezembro",
@@ -4830,7 +4842,15 @@
   "cta_palavra": "CASO",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-21 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "horário passou para um reel do lote G3 (gravação de 12/12 não aconteceu e o lote andou 2 dias). Fica na fila sem data, como matéria-prima (decisão do Otávio de 11/12: o calendário é o do painel)."
+   }
+  ]
  },
  {
   "id": "2026-12-21-muse-C7",
@@ -5160,8 +5180,8 @@
  },
  {
   "id": "2026-12-muse-topo-T4",
-  "data": "2026-12-20",
-  "horario": "19:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Postar todo dia não constrói marca",
   "plano": "muse-topo-de-funil",
@@ -5184,7 +5204,15 @@
   },
   "legenda": "Branding: postar todo dia não constrói marca. Marca se constrói com posicionamento repetido — a mesma tese, o mesmo público, a mesma promessa. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #marketing #conteudo",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). Agendado no domingo 20/12, 19h, no lugar do R22. | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). Agendado no domingo 20/12, 19h, no lugar do R22. | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "data_anterior": "2026-12-20 19:00",
+  "revisoes": [
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "horário passou para um reel do lote G3 (gravação de 12/12 não aconteceu e o lote andou 2 dias). Fica na fila sem data, como matéria-prima (decisão do Otávio de 11/12: o calendário é o do painel)."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T5",
@@ -5714,13 +5742,13 @@
  },
  {
   "id": "2026-12-07-story-20h-verdades",
-  "data": "2026-12-12",
-  "horario": "20:00",
+  "data": null,
+  "horario": null,
   "formato": "story",
   "slides": 3,
   "versao": 2,
   "andar": "meio",
-  "status": "agendado",
+  "status": "reserva",
   "chama": "2026-12-07-muse-C1",
   "titulo": "Story 20h: avaliação velha não conta (chama o C1)",
   "tema": "A verdade 9 do C1 com o dado da BrightLocal 2026 (EUA), a ação da semana (pedir avaliação aos últimos 5 clientes satisfeitos, com o link pronto) e o CTA VERDADES no post das 18h",
@@ -5757,7 +5785,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "data_anterior": "2026-12-07 20:00",
+  "data_anterior": "2026-12-12 20:00",
   "revisoes": [
    {
     "em": "2026-12-07T23:40-03:00",
@@ -5783,10 +5811,16 @@
     "em": "2026-12-11T13:45-03:00",
     "por": "chat com o Otávio",
     "o_que": "arte volta exatamente à versão que o Otávio aprovou em 10/12 17h25 (antes do commit df969e2 das fotos do Freepik, que mudou a peça depois da aprovação sem pedir nova aprovação). As artes novas com foto não passaram no revisor visual A7 e ficam fora até passar"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "segurado em 12/12 20h porque o C1 não saiu. Anda junto com o C1. Quando o C1 ganhar data nova, a criação sobe a versão deste story (a aprovação antiga cai e ele não dispara sozinho no dia em que o C1 sair)."
    }
   ],
   "status_anterior": "rascunho",
-  "copy_skill": "copythinkers/viral"
+  "copy_skill": "copythinkers/viral",
+  "erro_publicacao": "12/12 20h: segurado pelo servidor (chama o C1, que não saiu)."
  },
  {
   "id": "2026-12-09-story-20h-preco",
@@ -6071,7 +6105,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.52,
    "copy_min": 8,
@@ -6093,12 +6127,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-13 19:00 → 2026-12-15 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-13",
-   "horario": "19:00"
+   "data": "2026-12-15",
+   "horario": "18:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A (objeto à mostra no quadro 0)",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6153,7 +6193,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.5,
    "copy_min": 8,
@@ -6175,12 +6215,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-14 12:00 → 2026-12-16 12:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-14",
-   "horario": "12:00"
+   "data": "2026-12-16",
+   "horario": "12:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B (segredo guardado até a revelação)",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6237,7 +6283,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.52,
    "copy_min": 8,
@@ -6259,12 +6305,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-16 12:00 → 2026-12-18 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-16",
-   "horario": "12:00"
+   "data": "2026-12-18",
+   "horario": "18:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6321,7 +6373,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.5,
    "copy_min": 8,
@@ -6343,12 +6395,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-19 18:00 → 2026-12-21 12:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-19",
-   "horario": "18:00"
+   "data": "2026-12-21",
+   "horario": "12:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6401,7 +6459,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.54,
    "copy_min": 8,
@@ -6423,12 +6481,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-15 18:00 → 2026-12-17 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-15",
-   "horario": "18:00"
+   "data": "2026-12-17",
+   "horario": "18:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6486,7 +6550,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.5,
    "copy_min": 8,
@@ -6508,12 +6572,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-18 18:00 → 2026-12-20 19:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-18",
-   "horario": "18:00"
+   "data": "2026-12-20",
+   "horario": "19:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
@@ -6569,7 +6639,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "2026-12-12",
+  "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
    "copy": 8.52,
    "copy_min": 8,
@@ -6591,12 +6661,18 @@
     "por": "guardião",
     "o_que": "campo historia preenchido (estava vazio)",
     "por_que": "SISTEMA-VIRAL §2.3: todo roteiro declara historia; o roteiro do G3 é caso público de marca com fonte no campo fonte"
+   },
+   {
+    "em": "2026-12-12T23:35-03:00",
+    "por": "análise 12/12",
+    "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-17 18:00 → 2026-12-19 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-17",
-   "horario": "18:00"
+   "data": "2026-12-19",
+   "horario": "18:00",
+   "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",
   "historia": "caso público com fonte aberta (campo fonte); sem história do Otávio"
