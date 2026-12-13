@@ -1016,10 +1016,24 @@
       "id": "criacao-2026-12-13T06:52",
       "tarefa": "criacao",
       "inicio": "2026-12-13T06:52:11-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-13T07:14:07-03:00",
+      "resumo": "Story 15/12 9h (Hering) refeito só no layout e no painel como rascunho v2 (A7 8,33, portão ok, abaixo de 8,5 na média); C5 v3 em 10 slides feita mas SEGURADA (A7 7,9 com layout 7,5 em 3 rodadas; A5 8,44), fora do painel: a criação de 14/12 conserta e passa em revisor novo, prazo 15/12 18h; mensagem com o pedido de gravação do Havaianas no topo, story 14/12 em pedido de 1 toque, E17 e perfil em 1 linha. Radar com 2 buscas, sem story novo para 16/12. 0 comentários, 0 leads, 0 brutos, 0 ideias novas. Repositório otahstudio-brutos sem acesso nesta tarefa (foto do slide 5 do C5 recortada do render anterior).",
+      "etapas": {
+        "ideias_painel": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "pecas_refeitas": 2,
+        "no_painel": 1,
+        "seguradas": 1,
+        "revisores": {
+          "A5": 2,
+          "A7": 6
+        },
+        "reels": 0,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }
