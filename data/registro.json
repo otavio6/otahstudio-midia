@@ -4878,8 +4878,8 @@
  },
  {
   "id": "2026-12-21-muse-C7",
-  "data": "2026-12-21",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "O teste de 2 minutos: outra pessoa acha o preço do seu serviço?",
   "plano": "muse-dezembro",
@@ -4887,7 +4887,14 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "revisoes": [
+   {
+    "em": "2026-12-13T23:30-03:00",
+    "por": "análise 13/12",
+    "o_que": "data tirada (2026-12-21 18:00 → sem data): o slot de 21/12 18h é do C1 v3 (decisão 3 de 12/12: peça já aprovada pelo Otávio uma vez, só precisa caber em 10 slides); a Muse é matéria-prima (Otávio, 11/12). O C7 volta à fila sem data."
+   }
+  ]
  },
  {
   "id": "2026-12-22-muse-R24",
@@ -5973,7 +5980,7 @@
   "slides": 3,
   "versao": 2,
   "andar": "meio",
-  "status": "agendado",
+  "status": "publicado",
   "via": "api",
   "enquete": false,
   "titulo": "Story 10h: mensagem de Natal pra lista inteira? (Natura voltou pra carta)",
@@ -6012,8 +6019,8 @@
   "chama": null,
   "obs": "Sem figurinha, sem chama e sem texto de tempo (decisão 5 de 09/12): sai pela API. Natura só citada em texto, sem logo desenhado. Melhor versão: arte 8,17 depois de 3 rodadas (novidade do esqueleto e leitura em 3 s seguraram a nota). Horário pelo Metricool (domingo, pico às 10h).",
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "17876560629642990",
+  "permalink": "https://www.instagram.com/stories/otaviohenriqve/4051251864514894774",
   "revisoes": [
    {
     "em": "2026-12-10T07:30-03:00",
@@ -6034,6 +6041,11 @@
     "em": "2026-12-11T13:45-03:00",
     "por": "chat com o Otávio",
     "o_que": "arte volta exatamente à versão que o Otávio aprovou em 10/12 17h25 (antes do commit df969e2 das fotos do Freepik, que mudou a peça depois da aprovação sem pedir nova aprovação). As artes novas com foto não passaram no revisor visual A7 e ficam fora até passar"
+   },
+   {
+    "em": "2026-12-13T23:30-03:00",
+    "por": "análise 13/12",
+    "o_que": "publicado às 10h01 (painel_decisoes); métricas sem leitura hoje (API da Meta com 'fetch failed')"
    }
   ],
   "copy_skill": "copythinkers/viral"

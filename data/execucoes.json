@@ -1039,10 +1039,21 @@
       "id": "analise-2026-12-13T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-13T23:18:06-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-13T23:25:22-03:00",
+      "resumo": "Story 10h saiu e o C4 (14/12 18h) segue certo, mas a API da Meta pelo conector deu 'fetch failed' a noite toda (dados de peça vieram do Metricool; seguidores 139 às 04h45, sem leitura noturna; comentários e directs sem leitura), o que põe o C4 em risco; 0 brutos (14 dias), Teste 07 parou em 90; a análise tirou a data do C7, manteve o prazo do C5 (15/12 18h) e deixou o fechamento do E16 para 14/12; otahstudio-brutos segue sem acesso (403).",
+      "etapas": {
+        "posts_medidos": 22,
+        "seguidores": 139,
+        "publicados_conferidos": 1,
+        "reels_novos": 0,
+        "brutos_novos": 0,
+        "leads": 0,
+        "fonte": "Metricool (conector Instagram: painel ok, API da Meta com fetch failed)",
+        "experimentos_atualizados": 10,
+        "experimentos_fechados": 0,
+        "moldes_venceram_ou_cairam": 0
+      }
     }
   ]
 }
