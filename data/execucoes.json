@@ -1054,6 +1054,15 @@
         "experimentos_fechados": 0,
         "moldes_venceram_ou_cairam": 0
       }
+    },
+    {
+      "id": "criacao-2026-12-15T06:52",
+      "tarefa": "criacao",
+      "inicio": "2026-12-15T06:52:15-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
