@@ -4,6 +4,11 @@ O olheiro procura 3 a 5 contas novas por dia, fora da lista de `contas.md`: @ ma
 
 | Encontrada em | @ | Como achou | Passa no crivo? | Estouros aproveitáveis (data · fator) | Status |
 |---|---|---|---|---|---|
+| 2026-12-15 | dainwalker | lista https://influencersworship.com/marketing_instagram_influencers/ (15/12): construção de marca | **não avaliada** (servidor fora do ar; só a bio resumida na lista) | — | a consultar |
+| 2026-12-15 | ericosiu | lista https://influencersworship.com/marketing_instagram_influencers/ (15/12): dono de agência de marketing | **não avaliada** (servidor fora do ar; só a bio resumida na lista) | — | a consultar |
+| 2026-12-15 | marketingharry | lista https://influencersworship.com/marketing_instagram_influencers/ (15/12): presença social e conteúdo para negócio | **não avaliada** (servidor fora do ar; só a bio resumida na lista) | — | a consultar |
+| 2026-12-15 | imdanielaqueiroz | lista https://influencersworship.com/marketing_instagram_influencers/ (15/12): crescimento orgânico e vendas para empresas | **não avaliada** (servidor fora do ar; só a bio resumida na lista) | — | a consultar |
+| 2026-12-15 | thesocialista_ | lista https://influencersworship.com/marketing_instagram_influencers/ (15/12): captação de clientes para negócio de serviço | **não avaliada** (servidor fora do ar; só a bio resumida na lista) | — | a consultar |
 | 2026-12-13 | patrickkh0 | citado sem "@" na legenda do estouro DgGwCL0MHsg do @eugbrandstrat | **não passa** (itens 1 e 2): perfil pessoal de estudante, 3.911 seguidores, fotos de viagem; nenhum reel | 4,76 em DW8WqnzEWNY (texto sobre a Ásia, abril) | recusada |
 | 2026-12-13 | charliejamessmith | citado na legenda do @eugbrandstrat (diretor de marca da Loewe) | a API respondeu "Invalid user id" | — | não consultável |
 | 2026-12-13 | rafaelrez | busca de criadores de marketing em português | a API respondeu "Invalid user id" | — | não consultável |
