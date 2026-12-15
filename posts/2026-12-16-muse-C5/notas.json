@@ -88,5 +88,46 @@
    ],
    "resultado": "reprova no portão: segurada, fora do painel"
   }
+ },
+ "v3_2026-12-15": {
+  "copy": {
+   "por": "revisor A5 independente (subagente)",
+   "rodadas": [
+    {
+     "media": 8.5,
+     "resultado": "reprova (chamada única 7,5)"
+    },
+    {
+     "media": 8.53,
+     "resultado": "passa"
+    }
+   ]
+  },
+  "qualidade": {
+   "por": "revisor A7 independente (subagente novo a cada rodada)",
+   "rodadas": [
+    {
+     "media": 8.33,
+     "rapport": 9,
+     "layout": 7
+    },
+    {
+     "media": 8.44,
+     "rapport": 9,
+     "layout": 8
+    },
+    {
+     "media": 8.69,
+     "rapport": 9,
+     "layout": 8.5
+    },
+    {
+     "media": 8.69,
+     "rapport": 8.8,
+     "layout": 8.7,
+     "resultado": "passa"
+    }
+   ]
+  }
  }
 }

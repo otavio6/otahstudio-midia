@@ -1059,10 +1059,27 @@
       "id": "criacao-2026-12-15T06:52",
       "tarefa": "criacao",
       "inicio": "2026-12-15T06:52:15-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-15T07:15:07-03:00",
+      "resumo": "Servidor do painel ainda sem conexão de saída (fetch failed): nada é publicado até reiniciar. C5 v3 consertado e liberado como rascunho (A5 8,53; A7 8,69; portão 8,8/8,7), esperando ok até 15/12 18h; story novo de 17/12 ('sabor concorrente') SEGURADO (copy 8,74; arte 8,28, rapport 7,5 na 3ª rodada), fora do painel; story Hering passou de 9h para 20h de hoje; C4 segue hoje 18h se o servidor voltar e ele aprovar. Sem feed novo (C4 e C5 são os 2 da semana). Comentários, directs e leads sem leitura. Palavra VERDADES fora da lista que o servidor lê. add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "ideias": 7,
+        "aprovadas_potencia": 1,
+        "pecas_refeitas": 1,
+        "stories_criados": 1,
+        "no_painel": 1,
+        "segurados": 1,
+        "revisores": {
+          "A2": 1,
+          "A5": 4,
+          "A7": 7
+        },
+        "brutos_novos": 0,
+        "ideias_painel": 0,
+        "comentarios": null,
+        "leads_novos": null,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }

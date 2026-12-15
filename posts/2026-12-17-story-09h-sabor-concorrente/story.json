@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-17-story-09h-sabor-concorrente",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 1004,
+   "size": 104,
+   "title": "Sua bio tá com\n*sabor concorrente*?",
+   "pics": [
+    {
+     "src": "gfx/print.png",
+     "x": 80,
+     "y": 432,
+     "w": 920,
+     "h": 447
+    }
+   ],
+   "source": "Trechos: CNN Brasil, 09/12/2026",
+   "srcTop": 903,
+   "srcSize": 24,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/078"
+   ],
+   "footTop": 1530,
+   "cta": "Põe o nome do concorrente nela.\n||Se servir igual, tá.",
+   "ctaTop": 1280,
+   "ctaSize": 46
+  },
+  {
+   "theme": "light",
+   "top": 480,
+   "size": 64,
+   "title": "Sua próxima bio tá no WhatsApp.",
+   "pics": [
+    {
+     "src": "gfx/bio.png",
+     "x": 0,
+     "y": 640,
+     "w": 1080,
+     "h": 860
+    }
+   ],
+   "foot": [
+    "Exemplo",
+    "2026 · OH/078"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 440,
+   "size": 104,
+   "title": "Qual *elogio* você\nmais ouviu em 2026?",
+   "cta": "Cola aqui no direct.\nPode ser a sua bio nova ↓",
+   "ctaTop": 1170,
+   "ctaSize": 62,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/078"
+   ],
+   "footTop": 1530,
+   "after": {
+    "top": 780,
+    "size": 50,
+    "title": "Procura no WhatsApp:",
+    "lh": 1.15
+   },
+   "pics": [
+    {
+     "src": "gfx/busca.png",
+     "x": 80,
+     "y": 870,
+     "w": 920,
+     "h": 150
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "potencia": {
+  "nota": 7.5,
+  "por": "revisor A2 independente"
+ },
+ "copy": {
+  "por": "revisor A5 independente",
+  "rodadas": [
+   8.38,
+   8.64,
+   8.74
+  ],
+  "resultado": "passa"
+ },
+ "qualidade": {
+  "por": "revisor A7 independente",
+  "rodadas": [
+   {
+    "media": 8.2,
+    "rapport": 8,
+    "layout": 8.5
+   },
+   {
+    "media": 8.33,
+    "rapport": 8,
+    "layout": 8.5
+   },
+   {
+    "media": 8.28,
+    "rapport": 7.5,
+    "layout": 9,
+    "resultado": "reprova"
+   }
+  ],
+  "obs": "arte atual corrigida depois da 3ª rodada, sem nota nova"
+ }
+}

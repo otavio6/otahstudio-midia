@@ -120,12 +120,12 @@ let SEED=1;function rnd(){SEED=(SEED*16807)%2147483647;return (SEED-1)/214748364
 const M={
  // A · capa: label + título grande + visual + seta
  A:(s)=>`${s.visual?V[s.visual](s.vopt||{}):''}${s.grid!==false?gridlines():''}
-  <div class="blk" style="top:${s.top??228}px"><div class="label" style="margin-bottom:36px">${esc(s.label||'')}</div><div class="hc" style="max-width:${s.maxw??900}px${s.tsize?`;font-size:${s.tsize}px`:''}">${rich(s.title,'mut',s.glue!==false)}</div>${s.body?`<div class="bd" style="margin-top:36px">${richB(s.body)}</div>`:''}</div>
-  ${s.swipe!==false?'<div class="swipe">→</div>':''}`,
+  <div class="blk" style="top:${s.top??228}px"><div class="label" style="margin-bottom:36px">${esc(s.label||'')}</div><div class="hc" style="max-width:${s.maxw??900}px${s.tsize?`;font-size:${s.tsize}px`:''}">${rich(s.title,'mut',s.glue!==false)}</div>${s.body?`<div class="bd" style="margin-top:${s.bodyGap??36}px;max-width:${s.bodyMax??780}px">${richB(s.body)}</div>`:''}</div>
+  ${s.swipe!==false?`<div class="swipe" style="${s.swipeB?`bottom:${s.swipeB}px`:''}">→</div>`:''}`,
  // B · texto: olho + título + apoio
  B:(s)=>`${s.visual?V[s.visual](s.vopt||{}):''}${s.grid?gridlines():''}
   <div class="blk" style="top:${s.top??250}px">${s.eyebrow?`<div class="eb" style="max-width:760px">${richB(s.eyebrow)}</div>`:''}</div>
-  <div class="blk" style="top:${s.titleTop??560}px"><div class="h1" style="max-width:${s.maxw??900}px">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin-top:40px">${richB(s.body)}</div>`:''}</div>`,
+  <div class="blk" style="top:${s.titleTop??560}px"><div class="h1" style="max-width:${s.maxw??900}px">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin-top:${s.bodyGap??40}px;max-width:${s.bodyMax??780}px">${richB(s.body)}</div>`:''}</div>`,
  // C · card flutuante
  C:(s)=>`${V.glow({x:20,y:15,a:.18})}${V.glow({x:90,y:95,a:.14})}${s.grid===false?"":gridlines()}
   <div class="card ${s.cardDark?'':'white'}" style="left:80px;right:80px;top:${s.top??230}px;bottom:${s.bottom??230}px;padding:72px;${s.cardDark?'background:#1A1A1C;border:1.5px solid rgba(255,255,255,.08);box-shadow:none;':''}">
@@ -139,7 +139,7 @@ const M={
  // F · em vez de / tente
  F:(s)=>`${s.grid!==false?gridlines():''}
   <div class="blk" style="top:240px"><div class="h2" style="max-width:860px">${rich(s.title)}</div></div>
-  ${s.compact?`<div class="blk" style="top:${s.pairsTop??520}px">${(s.pairs||[]).map(p=>`<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:34px 0;border-top:1.5px solid ${LN()}"><div><div class="label" style="margin-bottom:14px;color:var(--neg)">✕ &nbsp;Em vez de</div><div class="h3 mut" style="font-size:42px">${rich(p.from)}</div></div><div><div class="label" style="margin-bottom:14px;color:var(--accent)">✓ &nbsp;Tente</div><div class="h3" style="font-size:46px">${rich(p.to)}</div></div></div>`).join('')}</div>`:''}
+  ${s.compact?`<div class="blk" style="top:${s.pairsTop??520}px">${(s.pairs||[]).map(p=>`<div style="display:grid;grid-template-columns:1fr 1fr;column-gap:40px;padding:34px 0;border-top:1.5px solid ${LN()}"><div><div class="label" style="margin-bottom:14px;color:var(--neg)">✕ &nbsp;Em vez de</div><div class="h3 mut" style="font-size:${s.pairSize??42}px">${rich(p.from)}</div></div><div><div class="label" style="margin-bottom:14px;color:var(--accent)">✓ &nbsp;Tente</div><div class="h3" style="font-size:${s.pairSize??46}px">${rich(p.to)}</div></div></div>`).join('')}</div>`:''}
   ${(s.compact?[]:(s.pairs||[])).map((p,k)=>{const y=(s.pairsTop??620)+k*300;return `<div class="blk" style="top:${y}px">
    <div class="label" style="margin-bottom:16px;color:var(--neg)">✕ &nbsp;Em vez de</div><div class="h3 mut" style="font-size:54px">“${esc(p.from)}”</div>
    <div class="label" style="margin:56px 0 16px">✓ &nbsp;Tente</div><div class="h3" style="font-size:68px;line-height:1.08">“${rich(p.to)}”</div></div>`;}).join('')}`,
@@ -154,7 +154,7 @@ const M={
  L:(s)=>`${V.glow({x:100,y:60,a:.25})}${s.grid===false?'':gridlines()}
   <div class="blk" style="top:250px"><div class="h2" style="max-width:820px">${rich(s.title)}</div></div>
   <div style="position:absolute;left:66px;top:${s.bigTop??560}px;font:500 ${s.bigSize??330}px/.86 var(--display);letter-spacing:-.06em;white-space:nowrap;color:var(--accent)">${esc(s.big)}</div>
-  ${s.body?`<div class="blk" style="top:${s.bodyTop??1000}px"><div class="bd">${richB(s.body)}</div></div>`:''}`,
+  ${s.body?`<div class="blk" style="top:${s.bodyTop??1000}px"><div class="bd" style="${s.bodyMax?`max-width:${s.bodyMax}px`:''}">${richB(s.body)}</div></div>`:''}`,
  // M · fechamento + CTA
  M:(s)=>`${s.visual?V[s.visual](s.vopt||{}):''}${V.glow({x:50,y:55,a:.2})}
   <div class="blk" style="top:${s.top??330}px;text-align:center"><div class="h1" style="margin:0 auto;max-width:880px">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin:40px auto 0;max-width:760px">${richB(s.body)}</div>`:''}
@@ -184,7 +184,7 @@ Object.assign(V,{
 Object.assign(M,{
  // MS · mensagem pronta: título + imagem (imgSrc) + citação grande + dica
  MS:(s)=>`<div class="blk" style="top:${s.top??230}px"><div class="h2" style="font-size:${s.tsize??62}px;max-width:900px">${rich(s.title)}</div></div>
-  <div class="blk" style="top:${s.quoteTop??800}px"><div class="h3" style="font-size:${s.qSize??48}px;line-height:1.12;max-width:900px">${rich(s.quote||'')}</div>${s.body?`<div class="bd" style="margin-top:26px;font-size:28px">${richB(s.body)}</div>`:''}</div>`,
+  <div class="blk" style="top:${s.quoteTop??800}px"><div class="h3" style="font-size:${s.qSize??48}px;line-height:1.12;max-width:900px">${rich(s.quote||'')}</div>${s.body?`<div class="bd" style="margin-top:${s.bodyGap??26}px;font-size:${s.bodySize??28}px">${richB(s.body)}</div>`:''}</div>`,
  // X · capa com foto cheia
  X:(s)=>`${PH(s.photo,s.phLabel,'inset:0',{ly:'30%'})}${shade('top',.94)}<div style="position:absolute;left:0;right:0;top:0;height:260px;background:linear-gradient(rgba(11,11,12,.62),rgba(11,11,12,0))"></div>
   <div class="blk" style="top:${s.top??820}px"><div class="label" style="margin-bottom:28px;color:var(--inkD);opacity:.75">${esc(s.label||'')}</div><div class="hc" style="max-width:${s.maxw??900}px;color:var(--inkD)">${rich(s.title)}</div>${s.body?`<div class="bd" style="margin-top:28px">${richB(s.body)}</div>`:''}</div>${s.swipe!==false?'<div class="swipe" style="color:var(--inkD)">→</div>':''}`,
@@ -199,14 +199,14 @@ Object.assign(M,{
   <div style="position:absolute;left:80px;right:${s.lineToLast?1080-(80+(n-1)*cw)-16:80}px;top:${y}px;height:2px;background:${THEME==='light'?'rgba(17,18,20,.18)':'rgba(255,255,255,.18)'}"></div>
   ${pts.map((p,k)=>{const x=80+k*cw;const d=p.hot?32:20;return `<div style="position:absolute;left:${x}px;top:${y-d/2+1}px;width:${d}px;height:${d}px;border-radius:50%;background:${p.hot?'var(--accent)':THEME==='light'?'#111214':'#F4F4F1'}"></div>
    <div style="position:absolute;left:${x}px;width:${cw-16}px;top:${y-100}px;font:400 50px/1 var(--display);letter-spacing:-.03em;white-space:nowrap">${p.hot&&THEME==='light'?`<span class="acc">${esc(p.y)}</span>`:esc(p.y)}</div>
-   <div class="bd" style="position:absolute;left:${x}px;width:${cw-24}px;top:${y+46}px;font-size:${s.ptSize??27}px;line-height:1.35">${richB(p.t)}</div>`;}).join('')}
+   <div class="bd" style="position:absolute;left:${x}px;width:${cw-24}px;top:${y+(s.ptGap??46)}px;font-size:${s.ptSize??27}px;line-height:1.35">${richB(p.t)}</div>`;}).join('')}
   ${s.foot?`<div class="blk" style="top:${s.footTop??1060}px"><div class="h3" style="font-size:${s.footSize??44}px">${rich(s.foot)}</div></div>`:''}`;},
  // V · antes × depois em colunas
  V:(s)=>`${s.grid!==false?gridlines():''}<div class="blk" style="top:240px"><div class="h2" style="max-width:880px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.listTop??560}px;display:grid;grid-template-columns:420px 80px 420px">
-   <div class="label">${esc(s.a||'Antes')}</div><div></div><div class="label">${esc(s.b||'Depois')}</div>
-   ${(s.rows||[]).map(([a,b])=>`<div class="h3 mut" style="font-size:50px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${esc(a)}</div><div style="font:300 44px/1 var(--text);padding-top:46px;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}" class="mut">→</div><div class="h3" style="font-size:50px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${rich(b)}</div>`).join('')}</div>
-  ${s.foot?`<div class="blk" style="top:${s.footTop??1080}px"><div class="bd">${richB(s.foot)}</div></div>`:''}`,
+   <div class="label" style="padding-bottom:${s.labGap??0}px">${esc(s.a||'Antes')}</div><div></div><div class="label">${esc(s.b||'Depois')}</div>
+   ${(s.rows||[]).map(([a,b])=>`<div class="h3 mut" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${esc(a)}</div><div style="font:300 44px/1 var(--text);padding-top:46px;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}" class="mut">→</div><div class="h3" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${rich(b)}</div>`).join('')}</div>
+  ${s.foot?`<div class="blk" style="top:${s.footTop??1080}px"><div class="bd" style="font-size:${s.footSize??30}px;max-width:900px">${richB(s.foot)}</div></div>`:''}`,
  // R · par repetível (o serviço × o resultado)
  R:(s)=>`${V.glow({x:90,y:90,a:.16})}<div class="blk" style="top:230px;display:flex;justify-content:space-between;align-items:baseline"><div class="label">${esc(s.label||'')}</div><div class="label">${esc(s.idx||'')}</div></div>
   <div class="card glass" style="left:80px;right:80px;top:300px;height:300px;padding:56px"><div class="label" style="margin-bottom:22px">${esc(s.a||'O serviço')}</div><div class="h3 mut" style="font-size:54px">${rich(s.from)}</div></div>
@@ -248,7 +248,7 @@ Object.assign(M,{
   <div class="blk" style="top:${(s.bandTop??560)+(s.bandH??320)+60}px"><div class="h1 ${s.bMut?'mut':''}" style="max-width:900px">${rich(s.b)}</div></div>${s.swipe?'<div class="swipe">→</div>':''}`,
  // J · faixas empilhadas
  J:(s)=>`<div class="blk" style="top:240px"><div class="h2" style="max-width:880px">${rich(s.title)}</div></div>
-  ${(s.items||[]).map((it,k)=>{const y=(s.top??520)+k*(s.h??220);const hot=k===(s.hot??-1);return `<div style="position:absolute;left:0;right:0;top:${y}px;height:${(s.h??220)-14}px;background:${hot?'var(--accent)':THEME==='light'?'#FFFFFF':'#141416'};${hot?'color:var(--onacc)':''};display:grid;grid-template-columns:200px 1fr;align-items:center;padding:0 80px"><div class="label" style="${hot?'color:inherit;opacity:.7':''}">${String(k+1).padStart(2,'0')}</div><div><div class="h3" style="font-size:${s.itSize??48}px">${esc(it.t)}</div>${it.s?`<div style="font:400 25px/1.35 var(--text);margin-top:10px;${hot?'opacity:.85':''}" class="${hot?'':'mut'}">${esc(it.s)}</div>`:''}</div></div>`;}).join('')}
+  ${(s.items||[]).map((it,k)=>{const y=(s.top??520)+k*(s.h??220);const hot=k===(s.hot??-1);return `<div style="position:absolute;left:0;right:0;top:${y}px;height:${(s.h??220)-14}px;background:${hot?'var(--accent)':THEME==='light'?'#FFFFFF':(s.itBg||'#141416')};${hot?'color:var(--onacc)':''};display:grid;grid-template-columns:200px 1fr;align-items:center;padding:0 80px"><div class="label" style="${hot?'color:inherit;opacity:.7':''}">${it.y?`<span style="font:400 ${s.itSize??48}px/1 var(--display);letter-spacing:-.02em">${esc(it.y)}</span>`:String(k+1).padStart(2,'0')}</div><div><div class="h3" style="font-size:${s.itSize??48}px">${esc(it.t)}</div>${it.s?`<div style="font:400 25px/1.35 var(--text);margin-top:10px;${hot?'opacity:.85':''}" class="${hot?'':'mut'}">${esc(it.s)}</div>`:''}</div>${it.r?`<div style="position:absolute;right:80px;top:0;bottom:0;display:flex;align-items:center;font:400 ${s.rSize??84}px/1 var(--display);letter-spacing:-.04em">${esc(it.r)}</div>`:''}</div>`;}).join('')}
   ${s.foot?`<div class="mut" style="position:absolute;left:80px;right:80px;top:${s.footTop??1150}px;font:400 22px/1.45 var(--text)">${esc(s.foot)}</div>`:''}`,
  // O · pôster com índices
  O:(s)=>`${V.grid16({cols:6,a:THEME==='light'?.07:.06,mw:200,mh:200})}
@@ -267,7 +267,7 @@ Object.assign(M,{
  // D2 · placar
  D2:(s)=>`${s.grid!==false?gridlines():''}<div class="blk" style="top:240px"><div class="h2" style="max-width:880px;${s.tsize?`font-size:${s.tsize}px`:''}">${rich(s.title)}</div></div>
   ${(s.rows||[]).map((r,k)=>{const y=r.y??((s.top??560)+k*(s.step??200));if(s.inline)return `<div class="blk" style="top:${y}px"><div style="display:flex;align-items:baseline;gap:28px"><span style="font:400 54px/1 var(--display);letter-spacing:-.03em;min-width:150px">${esc(r.r)}</span><span style="font:400 30px/1.2 var(--text)">${richB(r.t)}</span></div><div style="height:14px;border-radius:7px;background:${THEME==='light'?'rgba(17,18,20,.08)':'rgba(255,255,255,.08)'};margin-top:16px"><div style="height:100%;width:${r.w}%;border-radius:7px;background:${r.hot?'var(--accent)':THEME==='light'?'#111214':'#F4F4F1'}"></div></div></div>`;return `<div class="blk" style="top:${y}px"><div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font:400 54px/1 var(--display);letter-spacing:-.03em">${esc(r.r)}</span><span class="label">${esc(r.tag)}</span></div><div style="height:14px;border-radius:7px;background:${THEME==='light'?'rgba(17,18,20,.08)':'rgba(255,255,255,.08)'};margin:22px 0 18px"><div style="height:100%;width:${r.w}%;border-radius:7px;background:${r.hot?'var(--accent)':THEME==='light'?'#111214':'#F4F4F1'}"></div></div><div class="bd" style="font-size:26px">${richB(r.t)}</div></div>`;}).join('')}
-  ${s.mid?`<div class="blk" style="top:${s.midTop??820}px"><div class="h3" style="font-size:${s.midSize??48}px;max-width:880px">${rich(s.mid)}</div></div>`:''}
+  ${s.mid?`<div class="blk" style="top:${s.midTop??820}px">${s.midLabel?`<div class="label" style="margin-bottom:${s.midGap??18}px">${esc(s.midLabel)}</div>`:''}<div class="h3" style="font-size:${s.midSize??48}px;max-width:880px">${rich(s.mid)}</div></div>`:''}
   ${s.foot?`<div class="label" style="position:absolute;left:80px;right:80px;top:${s.footTop??1150}px;text-transform:none;letter-spacing:.02em;font-size:${s.footSize??18}px;line-height:1.45">${esc(s.foot)}</div>`:''}`,
  // M2 · fechamento alinhado à esquerda com ícone
  M2:(s)=>`${s.visual?V[s.visual](s.vopt||{}):''}${V.glow({x:85,y:80,a:.2})}
@@ -314,9 +314,9 @@ Object.assign(M,{
  MV0:(s)=>`${V.glow({x:85,y:85,a:.18})}<div class="blk" style="top:230px"><div class="label" style="margin-bottom:34px">${esc(s.label||'')}</div><div class="hc" style="max-width:900px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.vTop??760}px"><div style="font:400 150px/1 var(--display);letter-spacing:-.05em;color:var(--mutD);text-decoration:line-through;text-decoration-thickness:8px;text-decoration-color:var(--neg)">Mito</div><div style="font:400 150px/1 var(--display);letter-spacing:-.05em;color:var(--accent);margin-top:10px">Verdade</div></div><div class="swipe">→</div>`,
  // MV · um mito, uma verdade
- MV:(s)=>`<div class="blk" style="top:230px;display:flex;justify-content:space-between"><div class="label" style="color:var(--neg)">✕ &nbsp;Mito ${esc(s.idx||'')}</div><div class="label">${esc(s.prog||'')}</div></div>
-  <div class="blk" style="top:300px"><div class="h2 mut" style="text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:var(--neg);max-width:880px">${esc(s.myth)}</div></div>
-  <div class="blk" style="top:${s.splitTop??640}px;border-top:1.5px solid ${LN()};padding-top:56px"><div class="label" style="margin-bottom:22px;color:var(--accent)">✓ &nbsp;Verdade</div><div class="h1" style="max-width:900px">${rich(s.truth)}</div>${s.body?`<div class="bd" style="margin-top:34px">${richB(s.body)}</div>`:''}</div>`,
+ MV:(s)=>`<div class="blk" style="top:${s.labelTop??230}px;display:flex;justify-content:space-between"><div class="label" style="color:var(--neg)">✕ &nbsp;Mito ${esc(s.idx||'')}</div><div class="label">${esc(s.prog||'')}</div></div>
+  <div class="blk" style="top:${s.mythTop??300}px"><div class="h2 mut" style="text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:var(--neg);max-width:880px">${esc(s.myth)}</div></div>
+  <div class="blk" style="top:${s.splitTop??640}px;border-top:1.5px solid ${LN()};padding-top:56px"><div class="label" style="margin-bottom:22px;color:var(--accent)">✓ &nbsp;Verdade</div><div class="h1" style="max-width:900px${s.truthSize?`;font-size:${s.truthSize}px`:''}">${rich(s.truth)}</div>${s.body?`<div class="bd" style="margin-top:${s.bodyGap??34}px">${richB(s.body)}</div>`:''}</div>`,
  // G0 · capa de dicionário
  G0:(s)=>`<div class="blk" style="top:230px"><div class="label" style="margin-bottom:34px">${esc(s.label||'')}</div><div class="hc" style="max-width:900px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.listTop??800}px">${(s.entries||[]).map((e,k)=>`<div style="display:flex;align-items:baseline;gap:16px;padding:18px 0;border-top:1.5px solid ${LN()}"><span style="font:400 40px/1 var(--display);letter-spacing:-.02em">${esc(e)}</span><span style="flex:1;border-bottom:2px dotted ${LN()};transform:translateY(-8px)"></span><span class="label">p. ${String(k+2).padStart(2,'0')}</span></div>`).join('')}</div><div class="swipe">→</div>`,
@@ -418,7 +418,7 @@ Object.assign(V,{
 });
 
 function renderSlide(i){const s=SPEC.slides[i],n=SPEC.slides.length;const theme=s.theme||'dark';THEME=theme;
- document.getElementById('stage').innerHTML=`<div class="slide ${theme}" id="slide" style="${vars()}">${M[s.m](s)}${s.kicker?`<div class="label" style="position:absolute;left:80px;top:${s.kickerTop??172}px">${esc(s.kicker)}</div>`:''}${s.imgSrc?`<div class="phb" style="left:${s.imgX??80}px;top:${s.imgY??600}px;width:${s.imgW??920}px;height:${s.imgH??300}px;border-radius:${s.imgR??0}px;background-color:transparent;background-image:url('${s.imgSrc}')"></div>${s.imgCap?`<div class="label" style="position:absolute;left:${s.imgX??80}px;width:${s.imgW??920}px;top:${(s.imgY??600)+(s.imgH??300)+12}px;text-transform:none;letter-spacing:.02em;font-size:18px;white-space:nowrap">${esc(s.imgCap)}</div>`:''}`:''}${s.chrome===false?'':header(i,n,s)+footer()}${GRAIN}</div>`;
+ document.getElementById('stage').innerHTML=`<div class="slide ${theme}" id="slide" style="${vars()}">${M[s.m](s)}${s.kicker?`<div class="label" style="position:absolute;left:80px;top:${s.kickerTop??172}px">${esc(s.kicker)}</div>`:''}${s.imgSrc?`<div class="phb" style="left:${s.imgX??80}px;top:${s.imgY??600}px;width:${s.imgW??920}px;height:${s.imgH??300}px;border-radius:${s.imgR??0}px;background-color:transparent;background-image:url('${s.imgSrc}')"></div>${s.imgCap?`<div class="label" style="position:absolute;left:${s.imgX??80}px;width:${s.imgW??920}px;top:${(s.imgY??600)+(s.imgH??300)+12}px;text-transform:none;letter-spacing:.02em;font-size:18px;white-space:nowrap">${esc(s.imgCap)}</div>`:''}`:''}${s.cred?`<div class="label" style="position:absolute;left:80px;right:80px;top:${s.credTop??1180}px;text-transform:none;letter-spacing:.02em;font-size:${s.credSize??19}px;line-height:1.45">${esc(s.cred).replace(/\n/g,'<br>')}</div>`:''}${s.chrome===false?'':header(i,n,s)+footer()}${GRAIN}</div>`;
  if(s.tsize){const h=document.querySelector('#slide .hc,#slide .hp,#slide .h1,#slide .h2');if(h)h.style.fontSize=s.tsize+'px';}}
 window.boot=(brand,spec)=>{B=brand;SPEC=spec;return spec.slides.length;};
 window.renderSlide=renderSlide;

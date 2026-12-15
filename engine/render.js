@@ -33,6 +33,7 @@ function lintSpec(spec){
   const dir = path.resolve(process.argv[2]);
   const brand = JSON.parse(fs.readFileSync(path.join(__dirname, 'brand.json'), 'utf8'));
   const spec = JSON.parse(fs.readFileSync(path.join(dir, 'spec.json'), 'utf8'));
+  if (spec.colors) brand.colors = { ...brand.colors, ...spec.colors }; // ajuste de cor só desta peça
   global.ALLOWCAPS = spec.allowCaps || [];
   const qa = lintSpec(spec);
   for (const ext of ['jpg','jpeg','png','webp']) { const af = path.join(__dirname, 'avatar.' + ext); if (fs.existsSync(af)) { brand.avatar = 'data:image/' + (ext==='jpg'?'jpeg':ext) + ';base64,' + fs.readFileSync(af).toString('base64'); break; } }
