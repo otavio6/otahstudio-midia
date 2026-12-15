@@ -103,6 +103,7 @@ Pedido do Otávio (02/12): um agente que vê se o sistema está rodando certo, s
 5. **Fidelidade ao Otávio:** as correções dele viraram regra (`visoes-do-otavio.md`)? Alguma etapa está fazendo o que ele já disse para não fazer?
 6. **Foto nos carrosséis (regra de 03/12):** todo carrossel dos próximos 7 dias tem foto ou print real na capa (`docs/FOTO.md`)? O que não tiver vai para o relatório e o pedido de foto vai para o Otávio.
 7. **Limites do servidor (análise, 12/12):** todo carrossel dos próximos 7 dias tem de 2 a 10 slides (campo `slides`) e toda peça programada tem a mesma `versao` no registro e no painel (`painel_decisoes`). O C1 aprovado caiu em 12/12 18h por ter 12 slides; o C5 tinha o mesmo problema e ainda a aprovação presa na v1.
+8. **Falha coletiva (Guardião, 15/12):** se várias tarefas falharem no mesmo dia, leia o `failure_reason` em `list_triggers` antes de mexer em prompt (em 14/12 foi limite de uso). Se o conector der "fetch failed", veja em `painel_decisoes` se outro destino (GitHub) também falhou: dois destinos fora apontam para a rede do servidor, e não para o acesso do Instagram. Se a análise não rodou, atualize `decisoes.md` para o dia.
 
 **O que ele pode fazer sozinho:**
 - corrigir documentos e arquivos de dados (com data e motivo);

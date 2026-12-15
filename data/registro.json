@@ -4426,14 +4426,14 @@
  },
  {
   "id": "2026-12-14-muse-C4",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "horario": "18:00",
   "formato": "carrossel",
   "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
   "plano": "muse-dezembro",
   "codigo": "C4",
   "cta_palavra": "MARCA",
-  "status": "agendado",
+  "status": "rascunho",
   "andar": "fundo",
   "obs": "Feito pela criação em 09/12. Capa com slides reais do próprio Otávio (C1, C2, C3), sem números próprios expostos (o revisor de potência vetou 'zero salvamentos' no feed). Sem foto dele: o banco fotos/otavio está vazio.",
   "fonte": "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri · https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/ · plano Muse (docs/PLANO-DEZEMBRO.md)",
@@ -4452,6 +4452,11 @@
     "em": "2026-12-10T15:30-03:00",
     "por": "chat com o Otávio",
     "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer ; precisa de novo Aprovar no painel"
+   },
+   {
+    "em": "2026-12-15T05:00-03:00",
+    "por": "guardiao",
+    "o_que": "não saiu em 14/12 18h (erro do servidor: não conseguiu ler o registro no GitHub). agendado → rascunho, 2026-12-14 18:00 → 2026-12-15 18:00, mesma versão 2: só sai se o servidor voltar e o Otávio aprovar de novo no painel."
    }
   ],
   "versao": 2,
@@ -4493,7 +4498,10 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "copy_skill": "copythinkers/viral"
+  "copy_skill": "copythinkers/viral",
+  "data_anterior": "2026-12-14 18:00",
+  "status_anterior": "agendado",
+  "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'"
  },
  {
   "id": "2026-12-15-muse-R14",
@@ -6052,7 +6060,7 @@
  },
  {
   "id": "2026-12-14-story-09h-precinho-natal",
-  "data": "2026-12-14",
+  "data": "2026-12-16",
   "horario": "09:00",
   "formato": "story",
   "slides": 3,
@@ -6087,8 +6095,14 @@
     "em": "2026-12-12T08:40-03:00",
     "por": "criacao",
     "o_que": "v2: refação local da arte e da tela 3; A5 8,63 (passa), A7 8,28 (portão passa); rascunho no painel"
+   },
+   {
+    "em": "2026-12-15T05:00-03:00",
+    "por": "guardiao",
+    "o_que": "passou de 14/12 9h sem aprovação: 2026-12-14 09:00 → 2026-12-16 09:00 (dia sem story). Versão igual, segue esperando o ok."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-14 09:00"
  },
  {
   "id": "2026-12-g3-havaianas",
@@ -6168,11 +6182,16 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-13 19:00 → 2026-12-15 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T05:00-03:00",
+    "por": "guardiao",
+    "o_que": "0 brutos até 14/12 12h: slot 2026-12-15 18:00 → 2026-12-17 18:00."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
@@ -6256,12 +6275,17 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-14 12:00 → 2026-12-16 12:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T05:00-03:00",
+    "por": "guardiao",
+    "o_que": "perdeu o horário de 2026-12-16 12:00 para a Coca (Natal): vai para o 1º horário de reel livre depois do Baly (21/12)."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-16",
-   "horario": "12:00",
+   "data": null,
+   "horario": null,
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B (segredo guardado até a revelação)",
@@ -6522,12 +6546,17 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-15 18:00 → 2026-12-17 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T05:00-03:00",
+    "por": "guardiao",
+    "o_que": "0 brutos até 14/12 12h: slot 2026-12-17 18:00 → 2026-12-16 12:00 (regra de decisoes.md: sem o Havaianas a tempo, a Coca passa à frente por causa do Natal)."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-17",
-   "horario": "18:00",
+   "data": "2026-12-16",
+   "horario": "12:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",

@@ -8,6 +8,20 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 **Atualizado em 13/12/2026 pela análise (23h45)** (base: `data/performance/2026-12-13.json`, `data/aprendizados.md` de hoje, painel às 23h18; **a API da Meta pelo conector deu "fetch failed" a noite toda**, números de peça do Metricool). Vale para segunda, 14/12, e segue valendo até a próxima análise.
 
+## ATUALIZAÇÃO DO GUARDIÃO · 15/12, 5h (vale sobre o que estiver diferente abaixo)
+Motivo: a análise de 14/12 não rodou (limite de uso do Claude atingido, 23h17), então este arquivo ficou parado em 13/12.
+
+1. **O servidor do painel está sem conexão de saída.** Dado: toda leitura da Meta dá "fetch failed" desde 13/12 23h18 (conferido de novo em 15/12 ~4h45) e, às 18h de 14/12, ele também não conseguiu ler o registro no GitHub. São dois destinos diferentes: a causa provável é a rede do servidor, e não o acesso do Instagram (inferência, só o servidor confirma). **Enquanto não voltar, nada é publicado.** Precisa do Otávio: reiniciar o servidor.
+2. **C4 não saiu em 14/12 18h.** Vai para 15/12 18h (horário de reel sem bruto), mesma v2, como rascunho: depende do servidor e de um novo Aprovar. Se não sair hoje, a análise dá outra data.
+3. **C5:** o prazo de 15/12 18h e a regra da decisão 3 ficam. A aprovação da v1 segue programada no painel para 16/12 18h e não casa com a v3 do registro.
+4. **Reels:** 0 brutos até 14/12 12h. Havaianas perde 15/12 e vai para 17/12 18h; a Coca passa à frente, 16/12 12h (bruto até 15/12 12h); Jobs vai para depois do Baly. Se só um for gravado, ele ocupa o 1º horário livre.
+5. **E16 fechado (deu errado: 0 vídeos em 3 pedidos).** A escolha "reel sem rosto com a voz dele × 1 sessão fixa de gravação por semana" foi ao Otávio pelo Guardião em 15/12. Sem resposta, nenhum formato novo começa.
+6. **Story do precinho** (14/12 9h, sem aprovação) vai para 16/12 9h. O da Hering (15/12 9h) segue esperando o ok.
+
+**Criação (15/12):** confira `account_overview` primeiro. Se der "fetch failed", o topo da mensagem é o servidor, e não o pedido de gravação. Não peça reconexão do Instagram antes de o servidor ser reiniciado. O pedido de gravação do dia passa a ser a Coca, até 12h. As ordens de 14/12 sobre o C5 valem para hoje.
+**Olheiro (15/12):** 14/12 ficou sem relatório; as prioridades de 14/12 abaixo valem para hoje.
+**Análise (15/12):** recupere 13 e 14/12 (seguidores, alcance, story de 13/12); o Metricool já tem a linha de 13/12 (140 seguidores, 28 de alcance), a de 14/12 ainda não. Confira C4 e C5, feche E8 e E15 no prazo (16/12) e resolva os itens da Muse com data a partir de 22/12 (R24 e R25 em 22/12), que contrariam a decisão de 11/12.
+
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **139** (04h45; sem leitura noturna), +2 na semana, +5 desde 13/11. Faltam **61**: **3,4 por dia** de 14 a 31/12; ritmo dos últimos 7 dias, **0,29**.
 - Meta da semana da estratégia (145 até 13/12): **não saiu.** Próxima: **160 até 20/12** (checkpoint em 18/12: abaixo de 150, dobrar o formato que venceu e rever o pago). Remarcar a meta 1 para 31/01 (proposta do Guardião, 13/12) é decisão do Otávio.
@@ -27,15 +41,15 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 | Data | Horário | Formato | Peça | Quadro 0 | Situação | Por quê (dado) |
 |---|---|---|---|---|---|---|
-| 14/12 seg | 09h | story | "Me faz um precinho? É Natal." | — | rascunho v2, **sem aprovação**: pedido de 1 peça na mensagem da criação | story todo dia |
-| 14/12 seg | 18h | carrossel | **C4 "posta toda semana e só a mesma turma curte?"** | — | **aprovado, programado** (6 slides, v2 = v2) | depende da API da Meta voltar (decisão 1) |
+| 16/12 qua (era 14/12) | 09h | story | "Me faz um precinho? É Natal." | — | rascunho v2, **sem aprovação**: pedido de 1 peça na mensagem da criação | story todo dia |
+| 15/12 ter (era 14/12) | 18h | carrossel | **C4 "posta toda semana e só a mesma turma curte?"** | — | **não saiu em 14/12 (erro do servidor); precisa de novo Aprovar** (6 slides, v2) | depende da API da Meta voltar (decisão 1) |
 | 14/12 seg | — | pago | **E17 no Teste 07** (o Otávio liga no app) | — | esperando ele | decisão 4 |
 | 14/12 seg | — | reel | **nenhum** | — | 0 brutos | 4º dia sem reel |
 | 15/12 ter | 09h | story | Hering, amigo secreto | — | rascunho v2 (A7 8,33): pedido de 1 peça na criação de 15/12 | story todo dia |
-| 15/12 ter | 18h | reel | **G3 Havaianas** (vai fixado) | A | **só se o bruto chegar até 14/12 12h** | terça 18–21h é pico |
-| 16/12 qua | 12h | reel | **G3 Jobs, 18 segundos** | B | se gravado | feed às 18h (regra do E5) |
+| 15/12 ter | — | reel | **nenhum** | — | 0 brutos até 14/12 12h | 5º dia sem reel |
+| 16/12 qua | 12h | reel | **G3 Coca-Cola, Papai Noel** | A | se o bruto chegar até 15/12 12h | feed às 18h (regra do E5) |
 | 16/12 qua | 18h | carrossel | **C5 v3 (10 slides)** | — | **aprovar até 15/12 18h**, senão vai para a reserva | decisão 3 |
-| 17/12 qui | 18h | reel | **G3 Coca-Cola, Papai Noel** | A | se gravado | Natal; quinta 18–21h é o maior pico |
+| 17/12 qui | 18h | reel | **G3 Havaianas** (vai fixado) | A | se gravado | quinta 18–21h é o maior pico |
 | 18/12 sex | 18h | reel | **G3 Cacau Show, os 2 mil ovos** | B | se gravado | — |
 | 19/12 sáb | 18h | reel | **G3 Natura, a carta** | A | se gravado | Natal antes de 25/12 |
 | 20/12 dom | 19h | reel | **G3 Nike, Just Do It** | B | se gravado | domingo 19–21h é o horário de teste do plano |
@@ -92,7 +106,7 @@ Cada reel do G3 só vale se o bruto chegar até a véspera às 12h; senão anda 
 
 ## Experimentos ativos (detalhe em `data/experimentos.md`)
 - **E17 (pago, R$ 100):** Teste 07 a partir de 14/12 (o orgânico parou em 90). Precisa do Otávio. Prazo 23/12.
-- **E16 (gravação sem roteiro):** 0 vídeos em 3 pedidos. Fecha em 14/12 (análise).
+- **E16 (gravação sem roteiro): fechado em 15/12** (Guardião): 0 vídeos em 3 pedidos, deu errado. Escolha levada ao Otávio.
 - **E18 (quadro 0 A × B no feed):** começa com o Havaianas, se gravado. Prazo 26/12.
 - **E15:** 5 envios do Otávio (Teste 07). Sem ok há 5 dias. Prazo 16/12.
 - **E13:** bio aplicada em 11/12; 11–12/12: 14 visitas, −1 seguidor (base 0,6 por 10); 13/12 sem leitura. Até 17/12.
