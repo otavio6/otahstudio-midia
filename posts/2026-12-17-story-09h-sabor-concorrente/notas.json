@@ -33,5 +33,15 @@
    }
   ],
   "obs": "arte atual corrigida depois da 3ª rodada, sem nota nova"
+ },
+ "rodada_16_12": {
+  "potencia": 7.5,
+  "copy": 8.62,
+  "qualidade": 8.57,
+  "portao": {
+   "rapport": 8.4,
+   "layout": 8.5
+  },
+  "qualidade_obs": "revisores independentes em 16/12: arte 8,17 (reprova) → 8,33 (reprova) → 8,57 (passa); copy 8,41 → 8,62 (passa). Depois da nota, só 2 acertos de alinhamento na tela 2 pedidos por ele (seta 9 px, realce 6 px)."
  }
 }

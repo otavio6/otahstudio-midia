@@ -1,0 +1,16 @@
+[
+ {
+  "etapa": "final",
+  "versao": "r1",
+  "nota": 5,
+  "decisao": "refaz",
+  "revisor": "agente separado"
+ },
+ {
+  "etapa": "final",
+  "versao": "r2",
+  "nota": 9,
+  "decisao": "passa",
+  "revisor": "agente separado"
+ }
+]

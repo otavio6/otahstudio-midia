@@ -75,6 +75,7 @@ html,body{background:#333}
 .dark .row .tx small{color:var(--mutD)} .light .row .tx small{color:var(--mutL)}
 /* grão */
 .grain{position:absolute;inset:0;pointer-events:none;z-index:8;opacity:.09;mix-blend-mode:overlay}
+.vinv{color:var(--inkD)}
 .swipe{position:absolute;right:80px;bottom:128px;font:300 54px/1 var(--text);z-index:6}
 .phb{position:absolute;background:#141416 center/cover no-repeat;overflow:hidden}
 .phb.empty{background:repeating-linear-gradient(135deg,rgba(255,255,255,.035) 0 2px,transparent 2px 16px),#161618;outline:2px dashed rgba(255,255,255,.16);outline-offset:-14px}
@@ -205,7 +206,7 @@ Object.assign(M,{
  V:(s)=>`${s.grid!==false?gridlines():''}<div class="blk" style="top:240px"><div class="h2" style="max-width:880px">${rich(s.title)}</div></div>
   <div class="blk" style="top:${s.listTop??560}px;display:grid;grid-template-columns:420px 80px 420px">
    <div class="label" style="padding-bottom:${s.labGap??0}px">${esc(s.a||'Antes')}</div><div></div><div class="label">${esc(s.b||'Depois')}</div>
-   ${(s.rows||[]).map(([a,b])=>`<div class="h3 mut" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${esc(a)}</div><div style="font:300 44px/1 var(--text);padding-top:46px;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}" class="mut">→</div><div class="h3" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${rich(b)}</div>`).join('')}</div>
+   ${(s.rows||[]).map(([a,b])=>`<div class="h3 mut" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}">${esc(a)}</div><div style="font:300 44px/1 var(--text);padding-top:46px;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}" class="mut">→</div><div class="h3" style="font-size:${s.rowSize??50}px;padding:40px 0;border-top:1.5px solid ${THEME==='light'?'rgba(17,18,20,.12)':'rgba(255,255,255,.12)'}${s.inv?';color:var(--mutD)':''}">${s.inv?rich(b,'vinv'):rich(b)}</div>`).join('')}</div>
   ${s.foot?`<div class="blk" style="top:${s.footTop??1080}px"><div class="bd" style="font-size:${s.footSize??30}px;max-width:900px">${richB(s.foot)}</div></div>`:''}`,
  // R · par repetível (o serviço × o resultado)
  R:(s)=>`${V.glow({x:90,y:90,a:.16})}<div class="blk" style="top:230px;display:flex;justify-content:space-between;align-items:baseline"><div class="label">${esc(s.label||'')}</div><div class="label">${esc(s.idx||'')}</div></div>

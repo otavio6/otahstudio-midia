@@ -1,0 +1,17 @@
+{
+ "copy": 8.55,
+ "qualidade": 9,
+ "copy_obs": "A5 independente, 16/12: título, legenda e cartela. 2 acréscimos opcionais sugeridos por ele entraram na legenda depois da nota.",
+ "qualidade_obs": "revisor de vídeo independente: rodada 1 nota 5 (sobrava a sílaba 'pal' de 'principal' no começo), rodada 2 nota 9 em todos os critérios",
+ "predictor": {
+  "ferramenta": "Virality Predictor (Higgsfield)",
+  "viralizacao": 56,
+  "gancho": 37,
+  "retencao": 77,
+  "trecho": "15 s iniciais do corte final",
+  "job": "c523ccbb-f3c2-446f-a052-2381ff5ee5cd",
+  "creditos": 0,
+  "em": "2026-12-16T07:43-03:00",
+  "obs": "nota da ferramenta, estimativa. Registrada aqui porque otahstudio-brutos (previsoes-virais.md) não está liberado nesta tarefa."
+ }
+}

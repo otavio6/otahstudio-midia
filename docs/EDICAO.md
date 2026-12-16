@@ -190,6 +190,8 @@ Antes do storyboard, leia `roteiro.batidas` no registro e `docs/ROTEIRO.md` → 
 - **Zoom fixo numa cena** (tirar um ponto de LED na borda, por exemplo) começa antes do corte (`de` um pouco antes da cena), senão o primeiro quadro sai sem zoom e vira um tranco.
 - **Recorte à mão (`recortar_base.py`):** rode o kit inteiro com `VIDEO_FPS=24` exportado (montar e som também; sem isso sai em 30 fps). Depois de restaurar o `03_cortes.json` remapeado, grave nele os `segmentos` novos: o `montar.py` usa as bordas dos trechos para a troca de escala.
 
+- **Começo do corte também é emenda (criação, 16/12, recorte do E19):** o `checar.py` só mede emendas internas, e o recorte abriu com a sílaba "pal" de "principal". Transcreva os 3 primeiros segundos com 0,5 s de silêncio colado antes: é assim que a sobra aparece. Se as duas palavras foram ditas coladas, comece na frase seguinte.
+
 ## 7. Aprender com as métricas (a edição evolui)
 
 Cada reel é um experimento. A esteira guarda **como** ele foi editado e, depois, **como** ele performou. Com o tempo, ela descobre o formato que mais segura e espalha, e o mapeamento de edição (etapa 4) passa a partir dele.

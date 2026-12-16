@@ -4433,7 +4433,7 @@
   "plano": "muse-dezembro",
   "codigo": "C4",
   "cta_palavra": "MARCA",
-  "status": "rascunho",
+  "status": "em_espera",
   "andar": "fundo",
   "obs": "Feito pela criação em 09/12. Capa com slides reais do próprio Otávio (C1, C2, C3), sem números próprios expostos (o revisor de potência vetou 'zero salvamentos' no feed). Sem foto dele: o banco fotos/otavio está vazio.",
   "fonte": "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri · https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/ · plano Muse (docs/PLANO-DEZEMBRO.md)",
@@ -4462,9 +4462,14 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "2026-12-15 18:00 → 2026-12-18 12:00. Sem nova aprovação até 15/12 18h. Mesma versão 2. Às 12h para deixar as 18h livres para reel. O pedido de ok vai em 17/12, depois do C5 (uma peça por pedido, E12)."
+   },
+   {
+    "em": "2026-12-16T07:43-03:00",
+    "por": "criacao",
+    "o_que": "ordem 9 de decisoes.md: a v2 reprovou em copy nova (8,15) e virou v3. Slide 4 reescrito para mostrar o que falta, fonte no slide 3, legenda sem exagerar o peso do envio, capa com a foto do Doritos. Segurada na arte; limite de 2 voltas atingido."
    }
   ],
-  "versao": 2,
+  "versao": 3,
   "slides": 6,
   "tema": "Os sinais do carrossel (curtida, envio, 2º slide, salvamento, comentário) lidos como perguntas de marca. Gatilho: Adam Mosseri (Uppbeat, 03/11/2026: envios por alcance são 'provavelmente uma das métricas mais importantes' para criador novo; carrossel pode voltar no feed aberto no 2º slide) e Social Media Today (22/01/2025: curtida pesa um pouco mais com quem segue, envio com quem não segue). 2 das 5 perguntas do checklist MARCA no slide 3; as 5 no direct.",
   "angulo": "crença errada + mecanismo",
@@ -4475,12 +4480,17 @@
    "Gente nova chega pelo direct dos outros.",
    "O seu carrossel já está dizendo o que falta na sua marca."
   ],
-  "assinatura": "capa:A-titulo+leque-de-3-capas-reais-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices-sem-grade-escuro | B-1o-e-2o-slide-reais-lado-a-lado-claro | V-sinal×o-que-diz+4-icones-escuro | T-3-testes-linha-claro | M2-cta+folha-do-PDF-real-escuro",
+  "assinatura": "capa:A-titulo+leque-de-3-posts-reais-com-foto-Doritos+barra-4-sinais-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices+icones-escuro | V-ninguem-salvou×faltou-pensar+4-icones-escuro | T-3-testes-linha-claro | M2-cta+folha-do-PDF-larga-escuro",
   "notas": {
    "potencia": 7.5,
-   "copy": 7.91,
-   "qualidade": 8.56,
-   "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
+   "copy": 8.6,
+   "qualidade": 8.44,
+   "portao": {
+    "rapport": 7.5,
+    "layout": 8.7
+   },
+   "copy_obs": "v3, A5 independente 16/12: a v2 levou 8,15 (reprova) → 8,43 → 8,47 → 8,60 (passa, nenhum abaixo de 8)",
+   "qualidade_obs": "v3, A7 independente 16/12: 7,75 → 7,56 → 8,44 com rapport 7,5: reprova por 0,06 na média e pelo portão. Versão atual corrigida depois da 3ª rodada (barra dos 4 sinais junto do post do Doritos, frase de apoio ligando a foto, crédito sem duplicata), SEM nota nova."
   },
   "rodadas": {
    "potencia": [
@@ -4506,7 +4516,8 @@
   "copy_skill": "copythinkers/viral",
   "data_anterior": "2026-12-15 18:00",
   "status_anterior": "agendado",
-  "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'"
+  "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'",
+  "alerta": "Para a criação de 17/12: revisor A7 novo. Se passar, rascunho no painel para 18/12 12h, com pedido de ok em 17/12. A capa mostra o C5: só sai depois do C5. O PDF da palavra MARCA ainda traz 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento')."
  },
  {
   "id": "2026-12-15-muse-R14",
@@ -6749,6 +6760,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-16 12:00 → 2026-12-17 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
+   },
+   {
+    "em": "2026-12-16T07:43-03:00",
+    "por": "criacao",
+    "o_que": "gancho de atualidade para a legenda ou o story, sem mexer na fala: em 14/12/2026 saiu que a Coca voltou a filmar o Natal com atores reais depois de 2 anos de IA (https://www.publicitarioscriativos.com/apos-dois-anos-coca-cola-troca-inteligencia-artificial-por-atores-reais-em-campanha-de-natal/)"
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -7024,20 +7040,24 @@
    "Sua próxima bio já tá no seu WhatsApp.",
    "Qual elogio você mais ouviu em 2026?"
   ],
-  "assinatura": "story: print-cnn-marcador-limao+titulo-2-cores-escuro | titulo-pequeno+balao-marcador+bio-nova-azul-claro | titulo+campo-de-busca+cta-direct-escuro",
+  "assinatura": "story: recorte-cnn-1-linha-marcador-limao+titulo-2-cores-escuro | balao-cliente+seta+cartao-de-perfil-com-bio-azul-claro | titulo+campo-de-busca+cta-direct-grande-escuro",
   "notas": {
    "potencia": 7.5,
-   "copy": 8.74,
-   "qualidade": 8.28,
-   "qualidade_obs": "A7 independente em 3 rodadas: 8,20 → 8,33 → 8,28; a última reprovou no portão (rapport 7,5; layout 9). Versão atual corrigida depois da 3ª rodada, SEM nota nova."
+   "copy": 8.62,
+   "qualidade": 8.57,
+   "portao": {
+    "rapport": 8.4,
+    "layout": 8.5
+   },
+   "qualidade_obs": "revisores independentes em 16/12: arte 8,17 (reprova) → 8,33 (reprova) → 8,57 (passa); copy 8,41 → 8,62 (passa). Depois da nota, só 2 acertos de alinhamento na tela 2 pedidos por ele (seta 9 px, realce 6 px)."
   },
   "copy_skill": "copythinkers/viral",
-  "status": "em_espera",
-  "versao": 1,
+  "status": "rascunho",
+  "versao": 2,
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "NÃO foi ao painel: limite de 2 voltas à construção atingido. Já corrigido sem revisão: print da CNN com fundo branco original e manchete, lima só no marcador; textos das telas 2 e 3 encurtados com as frases sugeridas pelo A5. Para a criação de 16/12: revisor A7 novo e conferência do A5; se passar, vai ao painel para 17/12 9h. Sem figurinha, sem chama, sem texto de tempo.",
+  "obs": "v2 de 16/12: leitura mais curta nas 3 telas, bio dentro de um cartão de perfil, chamada com motivo. Sem figurinha, sem chama, sem texto de tempo.",
   "revisoes": [
    {
     "em": "2026-12-15T07:20-03:00",
@@ -7048,8 +7068,158 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "2026-12-17 09:00 → 2026-12-18 20:00. 17/12 ficou com o story da Hering, que já passou no revisor. Este ainda precisa de revisor A7 novo antes de ir ao painel."
+   },
+   {
+    "em": "2026-12-16T07:43-03:00",
+    "por": "criacao",
+    "o_que": "v2 refeita e aprovada pelos revisores; em_espera → rascunho no painel, 18/12 20h"
    }
   ],
   "data_anterior": "2026-12-17 09:00"
+ },
+ {
+  "id": "2026-12-17-reel-venda-esquecida",
+  "data": "2026-12-17",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: tem venda esquecida no seu WhatsApp (recorte)",
+  "tema": "Recorte do reel de 28/11 (WhatsApp do atendimento), com outro começo, outro título e cartela nova: o dono pensa em anúncio enquanto quem pediu o valor nos últimos 30 dias espera resposta",
+  "fonte": "posts/2026-11-28-reel-orcamento-parado/reel.mp4 (27,08 s até o fim) · https://www.instagram.com/reel/DgSUFMRBz8f/",
+  "recorte_de": "2026-11-28-reel-orcamento-parado",
+  "experimento": "E19",
+  "andar": "topo",
+  "molde": "controle",
+  "historia": "sem história: passo prático com frase pronta",
+  "angulo": "bolso",
+  "metodo": "PAS",
+  "pensamento": "Semana fraca: preciso fazer um anúncio.",
+  "gancho": "Cadê lead? Onde tem anúncio?",
+  "roteiro": {
+   "tela": "TEM VENDA ESQUECIDA NO SEU WHATSAPP",
+   "fala": [
+    "cadê a lead?",
+    "Onde tem anúncio?",
+    "Meu Deus, preciso fazer alguma coisa para entrar a lead.",
+    "Mas faz uma coisa, pega seus últimos 30 dias, entra em cada mensagem de uma pessoa que pediu o valor e fala assim, Ei fulano, Ei fulano.",
+    "Ficou alguma dúvida, vi que você pediu o valor, posso te ajudar?",
+    "E faz um follow -up nessas pessoas.",
+    "Vê se você não consegue captar uma venda disso."
+   ],
+   "tipo": "seguidor"
+  },
+  "assinatura": "reel",
+  "desejo": "riqueza",
+  "copy_skill": "copythinkers/viral",
+  "notas": {
+   "copy": 8.55,
+   "qualidade": 9,
+   "copy_obs": "A5 independente, 16/12: título, legenda e cartela. 2 acréscimos opcionais sugeridos por ele entraram na legenda depois da nota.",
+   "qualidade_obs": "revisor de vídeo independente: rodada 1 nota 5 (sobrava a sílaba 'pal' de 'principal' no começo), rodada 2 nota 9 em todos os critérios",
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 56,
+    "gancho": 37,
+    "retencao": 77,
+    "trecho": "15 s iniciais do corte final",
+    "job": "c523ccbb-f3c2-446f-a052-2381ff5ee5cd",
+    "creditos": 0,
+    "em": "2026-12-16T07:43-03:00",
+    "obs": "nota da ferramenta, estimativa. Registrada aqui porque otahstudio-brutos (previsoes-virais.md) não está liberado nesta tarefa."
+   }
+  },
+  "status": "rascunho",
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "ficha": {
+   "edicao": {
+    "gancho": {
+     "tipo": "acusação gentil",
+     "texto_tela": "TEM VENDA ESQUECIDA NO SEU WHATSAPP",
+     "primeira_frase": "Cadê lead? Onde tem anúncio?",
+     "visual": "cartão lima + sublinhado",
+     "duracao_s": 2.46
+    },
+    "gancho_tipo": "acusação gentil",
+    "duracao_s": 25.1,
+    "tecnicas": [
+     "balões de pensamento",
+     "calendário de 30 dias",
+     "mensagem digitada",
+     "cartela final"
+    ],
+    "som": "mesmo áudio do reel de origem, 1 corte no começo, -13,8 LUFS",
+    "cta": "seguir",
+    "variavel_testada": "recorte (outro começo e outro título)",
+    "trial_reel": false
+   }
+  },
+  "obs": "Se a gravação da Coca chegar até 16/12 12h, a Coca fica com 17/12 18h e este passa para 18/12 18h. Para o Otávio ouvir: 0 a 0,5 s ('cadê' curto) e 12,2 a 14,2 s ('ei, fulano' dito 2 vezes, igual ao reel de origem).",
+  "revisoes": [
+   {
+    "em": "2026-12-16T07:43-03:00",
+    "por": "criacao",
+    "o_que": "montado a partir do reel.mp4 publicado (bruto sem acesso nesta tarefa). Início em 27,08 s da origem, e não em 25,5 s: antes disso 'principal' e 'às vezes' foram ditos colados e sobrava pedaço de palavra."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-roteiro-depois-das-festas",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: “depois das festas a gente vê”",
+  "tema": "Cena de venda no WhatsApp: o cliente adia para depois das festas e o dono responde 'combinado'. Duas mensagens prontas: a da data e a da objeção.",
+  "fonte": "olheiro 15/12, R3 · molde de @thiagoreis https://www.instagram.com/reel/DgSmwfBJRg3/ e do nosso Teste 07 (2026-12-10)",
+  "andar": "topo",
+  "molde": "M4",
+  "historia": "sem história: a cena vale sem caso; pedir ao Otávio uma conversa real desta semana, com o nome coberto",
+  "angulo": "bolso",
+  "metodo": "Hook-Story-Lesson",
+  "desejo": "riqueza + saúde",
+  "pensamento": "Ele disse que volta depois das festas, vou esperar.",
+  "gancho": "Seu cliente falou \"depois das festas a gente vê\", e você respondeu \"combinado\".",
+  "ganchos_reserva": [
+   "O cliente falou \"depois das festas a gente vê\". Quantas vendas você já perdeu respondendo \"combinado\"?",
+   "Tem uma frase que some com venda todo fim de ano: \"depois das festas a gente vê\"."
+  ],
+  "roteiro": {
+   "tela": "A VENDA QUE SOME EM JANEIRO",
+   "fala": [
+    "Seu cliente falou \"depois das festas a gente vê\", e você respondeu \"combinado\".",
+    "Cara, essa venda acabou de sumir.",
+    "Em janeiro ele volta com IPVA, matrícula, mala pra desfazer, e você com vergonha de chamar.",
+    "Só que tem gente que escuta isso e entra em janeiro com horário marcado. Com duas mensagens. Sabe quais?",
+    "\"Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?\"",
+    "E se ele fugir da data, vem a segunda: \"o que ficou faltando pra você?\" Aí aparece o motivo de verdade.",
+    "Procura \"depois das festas\" no calendário. Não existe. Quem põe a data é você.",
+    "Digita \"festas\" na busca do WhatsApp e manda a primeira pra cada um, hoje. Aí você descansa sem conversa parada na cabeça.",
+    "Me segue que eu conto mais conversa de venda como essa."
+   ],
+   "batidas": "gancho 0–4 s · cena 4–11 s · tensão 11–17 s · virada (a resposta pronta) 17–24 s · desdobramento 24–31 s · princípio 31–36 s · ação 36–42 s · chamada 42–45 s",
+   "cena": "Falado para a câmera, celular na mão. Atrás do título, print de conversa genérica com a última mensagem 'depois das festas a gente vê'. Durante a fala 7, texto de tela: tira o 'claro' e troca o dia e a hora de cada um.",
+   "gravacao": "~140 palavras, até 45 s. Usando um gancho de reserva, pular a frase 1 e abrir a 2 com 'Em janeiro o cliente volta'. Perde a validade por volta de 30/12.",
+   "tipo": "seguidor"
+  },
+  "assinatura": "reel",
+  "copy_skill": "copythinkers/viral",
+  "notas": {
+   "copy": 8.63,
+   "copy_obs": "A5 independente, 16/12: 8,55 (reprova por retenção e duração) → 8,63 (passa, nenhum abaixo de 8)"
+  },
+  "status": "roteiro",
+  "gravar_em": "próximo da fila, depois da Coca",
+  "obs": "05/01/2027 é terça e 07/01 é quinta (conferido). A promessa do 'me segue' é de conversa de venda, exceção à promessa única do docs/COPY.md §6, porque combina com o assunto.",
+  "revisoes": [
+   {
+    "em": "2026-12-16T07:43-03:00",
+    "por": "criacao",
+    "o_que": "R3 do olheiro de 15/12 escrito como roteiro completo e revisado (ordem 5 de decisoes.md)"
+   }
+  ]
  }
 ]

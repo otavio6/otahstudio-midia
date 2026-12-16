@@ -1,0 +1,20 @@
+{
+ "revisor": "agente separado", "rodada": 2, "peca": "final.mp4 (25,125 s)",
+ "rodada_anterior": [
+  {"id": "D1", "status": "resolvido", "evidencia": "O som começa em -38 a -35 dBFS por 30 ms e a voz entra em 0,03 s (-20, depois -14 dBFS). Nenhuma sílaba de 'principal' sobrou. Com 0,5 s de silêncio antes, Whisper small e medium leem 'Cadê Lid/Lidia, onde tem anúncio?' em 0 a 3 s. Som alinhado à origem (desvio abaixo de 0,1 ms). 'CADÊ LEAD?' no quadro 0."},
+  {"id": "D2", "status": "resolvido", "evidencia": "Título até o quadro 58; balão entra no quadro 59 (2,46 s) e 'preciso' é dito em 2,52 s. 'MEU DEUS' do quadro 49 (2,04 s) ao 63. Bolinhas do balão antigo removidas sem rastro: variação entre quadros 13,1 no remendo contra 12,5 ao lado; nitidez 24,0 contra 23,1."},
+  {"id": "D3", "status": "resolvido", "evidencia": "Sublinhado nasce por volta de 0,46 s, fora do quadro 0. Cartão de x=90 a 989, texto com margem de cerca de 135 px."},
+  {"id": "D4", "status": "para_otavio, procede", "evidencia": "Igual à origem aprovada; era 'ouvir', não derruba nota."}
+ ],
+ "notas": {"1. Áudio": 9, "2. Imagem": 9, "3. Corte": 9, "4. A edição explica": 9, "5. Variedade": 9, "6. Composição": 9, "7. Identidade": 9, "8. Nível da referência": 9, "9. Propósito": 9},
+ "nota_final": 9, "decisao": "LIBERA",
+ "itens": [
+  {"id": "E1", "tempo": "0,00 a 0,50 s", "criterio": "1. Áudio", "tipo": "ouvir",
+   "evidencia": "'Cadê lead' é dito rápido (cerca de 0,45 s) e começa 30 ms depois do início. O Whisper acerta 'cadê' em parte das leituras (small e medium em 0 a 3 s, small no vídeo inteiro); em outras troca ou omite. A onda está inteira e igual à origem.",
+   "acao": "O Otávio ouve os 2 primeiros segundos no celular. Se 'cadê' soar comido, pôr 80 ms de som de sala antes, com o quadro 0 parado por 2 quadros.", "ganho": "nenhum se soar normal"},
+  {"id": "E2", "tempo": "12,40 a 13,38 s", "criterio": "3. Corte", "tipo": "ouvir",
+   "evidencia": "'Ei, fulano' é dito duas vezes e o balão escreve uma. Igual à origem aprovada (D4 da rodada 1).",
+   "acao": "O Otávio ouve de 12,2 a 14,2 s. Se soar como tropeço, tirar de 12,88 a 13,38 s com a emenda no silêncio e refazer o balão; se soar natural, deixar.", "ganho": "nenhum se for intencional"}
+ ],
+ "fecho": "Nenhum item reprova. Nota 9. Este vídeo está pronto para cumprir o propósito dele."
+}

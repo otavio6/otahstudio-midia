@@ -1,0 +1,25 @@
+{
+ "revisor": "agente separado", "rodada": 1, "peca": "final.mp4 (26,17 s)",
+ "notas": {"1. Áudio": 5, "2. Imagem": 9, "3. Corte": 5, "4. A edição explica": 9, "5. Variedade": 9, "6. Composição": 9, "7. Identidade": 9, "8. Nível da referência": 7, "9. Propósito": 9},
+ "nota_final": 5, "decisao": "refaz",
+ "itens": [
+  {"id": "D1", "tempo": "0,00 a 0,22 s", "criterio": "1. Áudio, 3. Corte, 8. Nível da referência", "tipo": "reprova",
+   "evidencia": "O vídeo abre com a sílaba 'PAL' de 'principal' (na origem: 'foco principal, às vezes...'). O corte (26,01 s da origem) cai na oclusão do 'p', entre 'princi' e 'pal'. A sílaba soa de 0,02 a 0,22 s a cerca de -10 dBFS, entre os sons mais altos da abertura. A transcrição entregue só marca 'Às' em 0,21 s: há 0,19 s de voz alta sem palavra. Whisper small e medium, com 0,4 a 0,5 s de silêncio antes do vídeo, leem 'Pau, às vezes' (uma leitura: 'Paulo'); na origem, os dois marcam 'principal' terminando 0,03 a 0,15 s depois do corte. O checar.py não pega porque só mede emendas internas (0 emendas).",
+   "acao": "Começar no quadro 650 da origem (27,083 s), imagem e som no mesmo tempo, com fade de entrada de 5 a 10 ms no som. Entra em 'Cadê lead?', cerca de 27 ms antes do estouro do 'c' (27,11 s da origem), no ponto mais baixo da região (-33 a -36 dBFS). Tirar o bloco 'ÀS VEZES ESTÁ PENSANDO', pôr 'CADÊ LEAD?' no quadro 0 e adiantar o resto cerca de 1,07 s. Duração nova: cerca de 25,1 s. Começar em 0,22 s não serve como conserto seguro: a voz está a -12 a -15 dBFS e 'pal' emenda em 'às'. Reserva: começar em 0,40 s do vídeo atual ('Tá pensando, cadê lead?', vale de -31 dBFS), com a legenda 'TÁ PENSANDO'.",
+   "ganho": "1: 5 → 9; 3: 5 → 9; 8: 7 → 9"},
+  {"id": "D2", "tempo": "3,08 s", "criterio": "4. A edição explica", "tipo": "sugestao",
+   "evidencia": "O balão 'preciso fazer alguma coisa' entra em 3,08 s, mas 'preciso' é dito em 3,59 s (0,51 s antes). Nesse intervalo ele diz 'Meu Deus' (3,11 a 3,45 s), que não aparece escrito. Vem da origem aprovada, por isso não reprova. Com o D1, o título novo ficaria só 2,0 s na tela.",
+   "acao": "Segurar o título até 3,50 s do vídeo atual (2,43 s depois do D1) e entrar com o balão em 3,54 s. Entre 3,08 e 3,50 s, pôr a legenda 'MEU DEUS' no mesmo lugar das outras. O título precisa continuar cobrindo o balão da origem nesse trecho, inclusive as duas bolinhas sobre o cabelo.",
+   "ganho": "não muda a nota mínima; melhora a sincronia e dá 0,46 s a mais de leitura ao título"},
+  {"id": "D3", "tempo": "0,88 s", "criterio": "6. Composição", "tipo": "sugestao",
+   "evidencia": "O sublinhado de 'ESQUECIDA' começa por volta de 0,9 s. Se ficar preso ao tempo atual, depois do D1 já nasce desenhado no quadro 0 e o título perde o único movimento. Margem lateral do título: 28 px; acima do texto: cerca de 50 px.",
+   "acao": "Depois do D1, começar o sublinhado em 0,40 s e terminar em 0,80 s. Opcional: reduzir a fonte do título em 4% para a margem lateral ir a cerca de 45 px.",
+   "ganho": "não muda a nota mínima"},
+  {"id": "D4", "tempo": "13,47 a 14,45 s", "criterio": "3. Corte", "tipo": "ouvir",
+   "evidencia": "A transcrição traz 'Ei fulano' duas vezes seguidas (13,47 a 13,93 e 13,97 a 14,45 s); o balão escreve uma. Está igual na origem aprovada.",
+   "acao": "O Otávio ouve de 13,3 a 15,2 s. Se soar como tropeço, tirar de 13,95 a 14,45 s com a emenda no silêncio e refazer o balão; se soar natural, deixar.",
+   "ganho": "nenhum se for intencional"}
+ ],
+ "origem_sem_conserto": "Nenhum defeito exige regravar. 'Principal' e 'às vezes' foram ditos colados na gravação, então não dá para começar em 'Às vezes' com segurança; dá para começar na frase seguinte.",
+ "fecho": "Resolvidos D1 a D4, a nota vai para 9. Só o D1 é obrigatório."
+}

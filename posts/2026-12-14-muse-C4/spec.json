@@ -1,123 +1,138 @@
 {
-  "id": "C4",
-  "series": "2026 · OH/072",
-  "template": "Sinais do carrossel viram perguntas de marca (plano Muse, C4)",
-  "allowCaps": [
-    "MARCA"
-  ],
-  "slides": [
+ "id": "C4",
+ "series": "2026 · OH/072",
+ "template": "Sinais do carrossel viram perguntas de marca (plano Muse, C4)",
+ "allowCaps": [
+  "MARCA"
+ ],
+ "slides": [
+  {
+   "m": "A",
+   "theme": "dark",
+   "grid": false,
+   "label": "Instagram · Posicionamento",
+   "title": "Posta toda semana e só\n||a mesma turma curte?",
+   "tsize": 92,
+   "top": 172,
+   "body": "Todo post dá 4 sinais do que falta na sua marca.\nAté o meu do Doritos.",
+   "imgSrc": "gfx/capas.png",
+   "imgX": 108,
+   "imgY": 588,
+   "imgW": 864,
+   "imgH": 620,
+   "swipe": false
+  },
+  {
+   "m": "B",
+   "theme": "light",
+   "top": 220,
+   "eyebrow": "Antes dos 4 sinais, um número que o chefe do Instagram citou:",
+   "titleTop": 420,
+   "title": "De cada 100 que viram,\n||quantos mandaram pra alguém.",
+   "body": "“Se você é um criador novo, essa é provavelmente uma das métricas mais importantes.”",
+   "imgSrc": "gfx/pontos.png",
+   "imgX": 80,
+   "imgY": 900,
+   "imgW": 920,
+   "imgH": 330
+  },
+  {
+   "m": "O2",
+   "theme": "dark",
+   "top": 240,
+   "step": 520,
+   "tSize": 50,
+   "items": [
     {
-      "m": "A",
-      "theme": "dark",
-      "grid": false,
-      "label": "Instagram · Posicionamento",
-      "title": "Posta toda semana e só\n||a mesma turma curte?",
-      "tsize": 92,
-      "top": 180,
-      "body": "O seu carrossel já está dizendo o que falta na sua marca.",
-      "imgSrc": "gfx/capas.png",
-      "imgX": 80,
-      "imgY": 560,
-      "imgW": 920,
-      "imgH": 680
+     "i": "01",
+     "t": "Pra quem já te segue, a curtida conta um pouco mais.",
+     "s": "Se só a mesma turma curte, você tá falando com quem já te conhece. Pergunta: **quem é o cliente exato que você quer atrair?**"
     },
     {
-      "m": "B",
-      "theme": "light",
-      "top": 220,
-      "eyebrow": "O chefe do Instagram, falando de uma das métricas que mais importam pra quem está começando:",
-      "titleTop": 420,
-      "title": "De cada 100 que viram,\n||quantos mandaram pra alguém.",
-      "body": "“Se você é um criador novo, essa é provavelmente uma das métricas mais importantes.”",
-      "imgSrc": "gfx/pontos.png",
-      "imgX": 80,
-      "imgY": 900,
-      "imgW": 920,
-      "imgH": 330
-    },
-    {
-      "m": "O2",
-      "theme": "dark",
-      "top": 240,
-      "step": 520,
-      "tSize": 50,
-      "items": [
-        {
-          "i": "01",
-          "t": "Pra quem já te segue, a curtida conta um pouco mais.",
-          "s": "Se só a mesma turma curte, você tá falando com quem já te conhece. Pergunta: **quem é o cliente exato que você quer atrair?**"
-        },
-        {
-          "i": "02",
-          "t": "E o envio pesa um pouco mais pra chegar em quem ainda não te segue.",
-          "s": "Eu aposto que a pessoa só manda pro sócio o que consegue explicar em uma frase. Pergunta: **o que você vende, em uma frase?**"
-        }
-      ],
-      "noGrid": true
-    },
-    {
-      "m": "V",
-      "theme": "dark",
-      "title": "E os outros ||dois sinais:",
-      "a": "Se ela",
-      "b": "Ela está dizendo",
-      "listTop": 470,
-      "rows": [
-        [
-          "(03) Salvou",
-          "Vou precisar disso. Põe um slide que ela usa sem você."
-        ],
-        [
-          "(04) Comentou",
-          "Me reconheci. Escreve a cena: cliente, hora, frase."
-        ]
-      ],
-      "imgSrc": "gfx/icones.png",
-      "imgX": 80,
-      "imgY": 1000,
-      "imgW": 920,
-      "imgH": 230,
-      "grid": false
-    },
-    {
-      "m": "T",
-      "theme": "light",
-      "eyebrow": "Printa pro próximo post.",
-      "title": "Antes de postar, ||3 testes.",
-      "lineY": 700,
-      "points": [
-        {
-          "y": "1",
-          "t": "**Pra quem a pessoa mandaria isso?**"
-        },
-        {
-          "y": "2",
-          "t": "**O 2º slide segura alguém sozinho?**"
-        },
-        {
-          "y": "3",
-          "t": "**Que slide ela vai querer abrir de novo?**"
-        }
-      ],
-      "foot": "Passou nos 3? ||Pode postar.",
-      "footTop": 1080,
-      "ptSize": 32,
-      "grid": false
-    },
-    {
-      "m": "M2",
-      "theme": "dark",
-      "top": 230,
-      "title": "Você viu 2 das 5 perguntas ||de marca no slide 3.",
-      "cta": "Comenta “MARCA”",
-      "icon": "arrow",
-      "ctaTop": 590,
-      "imgSrc": "gfx/pdf.png",
-      "imgX": 160,
-      "imgY": 735,
-      "imgW": 760,
-      "imgH": 540,
-      "note": "Te mando as 5 no direct, pra saber se a sua marca tem posicionamento."
+     "i": "02",
+     "t": "E o envio pesa um pouco mais pra chegar em quem ainda não te segue.",
+     "s": "Eu aposto que a pessoa só manda pro sócio o que consegue explicar em uma frase. Pergunta: **o que você vende, em uma frase?**"
     }
-  ]
+   ],
+   "noGrid": true,
+   "cred": "PESOS DA CURTIDA E DO ENVIO: ADAM MOSSERI, JAN/2025,\nVIA SOCIAL MEDIA TODAY · AS PERGUNTAS SÃO LEITURA MINHA",
+   "credTop": 1150,
+   "credSize": 18,
+   "imgSrc": "gfx/sinais.png",
+   "imgX": 86,
+   "imgY": 372,
+   "imgW": 100,
+   "imgH": 600
+  },
+  {
+   "m": "V",
+   "theme": "dark",
+   "title": "Faltam dois. ||Leitura minha:",
+   "a": "O sinal",
+   "b": "Faltou a pessoa pensar",
+   "listTop": 392,
+   "rows": [
+    [
+     "(03) Ninguém salvou",
+     "“Vou precisar disso.” ||O que você ensina que ela usa sem você do lado?"
+    ],
+    [
+     "(04) Ninguém comentou",
+     "“Me reconheci.” ||Que cena do dia do seu cliente só você sabe contar?"
+    ]
+   ],
+   "imgSrc": "gfx/icones.png",
+   "imgX": 80,
+   "imgY": 1020,
+   "imgW": 920,
+   "imgH": 200,
+   "grid": false,
+   "rowSize": 44,
+   "labGap": 14,
+   "inv": true
+  },
+  {
+   "m": "T",
+   "theme": "light",
+   "eyebrow": "Printa pro próximo post.",
+   "title": "Antes de postar, ||3 testes.",
+   "lineY": 665,
+   "points": [
+    {
+     "y": "1",
+     "t": "**Pra quem a pessoa mandaria isso?**"
+    },
+    {
+     "y": "2",
+     "t": "**Ela explica isso em uma frase?**"
+    },
+    {
+     "y": "3",
+     "t": "**Que slide ela vai querer abrir de novo?**"
+    }
+   ],
+   "foot": "Passou nos 3? *Pode postar.*",
+   "footTop": 1030,
+   "ptSize": 33,
+   "grid": false
+  },
+  {
+   "m": "M2",
+   "theme": "dark",
+   "top": 230,
+   "title": "Você viu 2 das 5 perguntas ||de marca no slide 3.",
+   "cta": "Comenta “MARCA”",
+   "icon": "arrow",
+   "ctaTop": 590,
+   "imgSrc": "gfx/pdf.png",
+   "imgX": 80,
+   "imgY": 760,
+   "imgW": 920,
+   "imgH": 470,
+   "note": "Te mando as 5 no direct, pra saber se a sua marca tem posicionamento."
+  }
+ ],
+ "colors": {
+  "mutedOnLight": "#63666C"
+ }
 }

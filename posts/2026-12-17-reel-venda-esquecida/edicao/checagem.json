@@ -1,0 +1,110 @@
+{
+ "ok": true,
+ "itens": [
+  {
+   "item": "resolução",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "1080x1920",
+   "regra": "1080x1920"
+  },
+  {
+   "item": "quadros",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 24.0,
+   "regra": "24 fps"
+  },
+  {
+   "item": "duração",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 25.12,
+   "regra": "até 28 s"
+  },
+  {
+   "item": "volume",
+   "nivel": "ok",
+   "ok": true,
+   "valor": -13.8,
+   "regra": "-15 a -13 LUFS"
+  },
+  {
+   "item": "pico real",
+   "nivel": "ok",
+   "ok": true,
+   "valor": -1.5,
+   "regra": "até -1 dBTP"
+  },
+  {
+   "item": "emendas",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "0 emendas; ruído de sala -36 dBFS; 0 com voz ainda soando no corte",
+   "regra": "corte com som até 12 dB acima do ruído de sala; acima disso, confirmar na transcrição que o corte cai entre duas palavras"
+  },
+  {
+   "item": "silêncio digital",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "0 trechos",
+   "regra": "nenhum silêncio absoluto > 30 ms no meio do vídeo"
+  },
+  {
+   "item": "bloco mínimo",
+   "nivel": "atencao",
+   "ok": true,
+   "valor": "2 blocos abaixo de 0,8 s",
+   "regra": "reprova abaixo de 0,6 s; atenção de 0,6 a 0,8 s",
+   "onde": [
+    {
+     "tempo": 0.0,
+     "texto": "CADÊ LEAD?",
+     "s": 0.62,
+     "reprova": false
+    },
+    {
+     "tempo": 2.04,
+     "texto": "MEU DEUS",
+     "s": 0.62,
+     "reprova": false
+    }
+   ]
+  },
+  {
+   "item": "leitura",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "0 blocos acima de 20 car/s",
+   "regra": "reprova acima de 30 caracteres por segundo; atenção de 20 a 30"
+  },
+  {
+   "item": "gancho: palavras",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "6 (TEM VENDA ESQUECIDA NO SEU WHATSAPP)",
+   "regra": "até 6 palavras"
+  },
+  {
+   "item": "gancho no quadro 0",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 58768,
+   "regra": "texto/caixa da marca visível no quadro 0"
+  },
+  {
+   "item": "zona segura",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "0 quadros fora",
+   "regra": "texto entre 250 e 1580 px"
+  },
+  {
+   "item": "legenda do post",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "546 bytes",
+   "regra": "legenda.txt existe e não está vazia"
+  }
+ ]
+}
