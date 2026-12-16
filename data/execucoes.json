@@ -1080,6 +1080,15 @@
         "leads_novos": null,
         "copy_skill": "copythinkers/viral"
       }
+    },
+    {
+      "id": "analise-2026-12-15T23:18",
+      "tarefa": "analise",
+      "inicio": "2026-12-15T23:18:22-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
