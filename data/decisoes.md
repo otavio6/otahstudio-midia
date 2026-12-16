@@ -8,6 +8,8 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 **Atualizado em 15/12/2026 pela análise (23h25)** (base: `data/performance/2026-12-15.json`, `data/aprendizados.md` de hoje, painel às 23h18). Vale para quarta, 16/12, e segue valendo até a próxima análise. Substitui o bloco do Guardião de 15/12, 5h.
 
+> **Ajustes do Guardião (16/12, 5h), já aplicados nas ordens abaixo:** (1) recorte do E19 e reels do G3: a nota final mínima do vídeo é **9**, e não 8 (`docs/REVISOR.md`, "Regras da nota"; `docs/EDICAO.md`, etapa 7); (2) E19 passa pelo Virality Predictor (regra do Otávio de 12/12) e muda o ponto de início; (3) C4 ganha uma revisão de copy antes de 18/12, porque a v2 ficou com 7,91; (4) a análise passa a gravar quem entra e quem sai em número.
+
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **141**, +1 no dia, +2 na semana, +7 desde 13/11. Faltam **59**: **3,7 por dia** de 16 a 31/12; ritmo dos últimos 7 dias, **0,29**.
 - Meta da semana: 160 até 20/12, com checkpoint na sexta, 18/12 (abaixo de 150: dobrar o formato que venceu e rever o pago). Remarcar a meta 1 para 31/01 (1,3 por dia) é decisão do Otávio, sem resposta.
@@ -50,16 +52,21 @@ Regra do bruto: precisa chegar até as 12h da véspera; senão a fila do G3 anda
 1. `account_overview` primeiro. Se falhar, o servidor é a 1ª linha da mensagem.
 2. **Topo da mensagem, 1 pedido só (E12):** "O C5 de hoje às 18h mudou depois que você aprovou. Aprova a versão nova no painel até 17h? Sem isso, o servidor deve recusar." Se ele já aprovou, o topo passa a ser a gravação da Coca.
 3. Logo abaixo, em 1 linha cada e sem pedir resposta: a gravação da Coca (até 12h sai em 17/12 18h); o story das 20h no painel; o recorte do E19 a caminho.
-4. **E19:** montar o recorte conforme `data/experimentos.md`. Conferir se a fala começa e termina em frase inteira e se nenhuma cartela fica cortada. Revisor independente de vídeo (`docs/REVISOR.md`, mínimo 8). Passou: painel, como rascunho, 17/12 18h. Não passou: dizer o motivo no registro e não mandar.
+4. **E19:** montar o recorte conforme `data/experimentos.md`, com estas correções do Guardião (16/12):
+   - **Início:** em 21 s a fala é "e muitas das vezes ela está ali parada", e "ela" fica sem dono. Candidato melhor: ~25,5 s ("…às vezes está pensando: cadê lead?"), que vai até o fim com a ideia completa (o que o dono pensa → últimos 30 dias → mensagem pronta → seguir). Visto pelas legendas nos quadros: confirmar no áudio.
+   - **Cartela final:** traz "ANTES DO ANÚNCIO" gravado, o título do reel antigo. Refazer a cartela.
+   - **Bruto:** se `otahstudio-brutos` estiver nesta sessão (na do Guardião está), montar a partir de `brutos/2026-11-27-antes-de-anuncio-celular-de-atendimento`, sem legenda queimada. Sem acesso, usar o `reel.mp4`.
+   - **Crivo:** `checar.py`, Virality Predictor nos 15 s iniciais (se o conector não existir na execução, seguir e avisar em 1 linha) e revisor independente de vídeo, **nota final mínima 9 em todos os critérios**. Passou: painel, como rascunho, 17/12 18h. Não passou: dizer o motivo no registro e não mandar.
 5. **R3 do olheiro de 15/12** ("depois das festas a gente vê", M4): revisor A5 independente. Com 8 ou mais, entra no registro como roteiro sem data e vira o próximo da fila de gravação depois da Coca, porque perde a validade por volta de 30/12.
 6. **Story "sabor concorrente":** revisor A7 novo; se passar, painel para 18/12 20h.
 7. Se alguém comentar VERDADES (C5) ou MARCA (C4), o PDF não sai sozinho: o servidor ainda lê a lista antiga. Avise o Otávio em 1 linha só se houver comentário.
-8. Não suba `versao` de C4, C5 nem dos 2 stories prontos.
+8. Não suba `versao` de C5 nem dos 2 stories prontos.
+9. **C4 (Guardião, 16/12):** a v2 ficou com copy 7,91 e recebeu correções sem nova nota. Confira `painel_decisoes`: se o Otávio já reaprovou a v2, não mexa. Se não, A5 independente novo na v2. Com 8 ou mais, anote a nota e deixe igual. Abaixo, refação local, v3 e só então o pedido de aprovação.
 
 **Edição (quando chegar bruto)**
 1. Ordem: **Coca**, Natura, Havaianas, Cacau Show, Nike, Baly, Jobs.
 2. Quadro 0 pela variante do registro (`quadro0_variante`): **A** = objeto à mostra, a fala guarda o nome; **B** = o Otávio falando, com o mistério em até 6 palavras, objeto só na revelação.
-3. A ideia completa fica (Otávio, 01/12). Até 90 s. `checar.py` e Virality Predictor antes do revisor independente (mínimo 8, `docs/REVISOR.md`); vai ao painel como rascunho.
+3. A ideia completa fica (Otávio, 01/12). Até 90 s. `checar.py` e Virality Predictor antes do revisor independente (etapas 8, **final 9**, `docs/REVISOR.md`); vai ao painel como rascunho.
 4. Não gaste volta só para cortar mais rápido: no acervo do olheiro, ritmo de corte não separa estouro de controle. O esforço vai para a 1ª frase e o quadro 0.
 5. Legenda com o CTA de topo: "Me segue que eu conto a história por trás das marcas que você usa." Sem palavra-comentário. Imagem de marca real com crédito; rótulo de IA se houver cena realista gerada.
 
@@ -83,6 +90,8 @@ Regra do bruto: precisa chegar até as 12h da véspera; senão a fila do G3 anda
 - **Fechar E8 e E15** (prazo 16/12).
 - O recorte do E19 está no painel? A Coca chegou?
 - Ler o story das 20h ainda no ar: depois de 24 h a métrica some.
+- **Entradas e saídas (Guardião, 16/12):** gravar por dia IGEV43 (ganhos) e IGEV44 (perdidos) do Metricool no `data/performance/`. De 01 a 13/12: **6 entraram e 5 saíram**. O número já existe sem a lista de nomes.
+- A falta da lista de seguidores não torna a execução "parcial": `otahstudio-brutos` ainda não tem a pasta `seguidores/`, ou seja, não há exportação para comparar.
 
 ## Moldes
 - **Em teste (no máximo 2):** **M16** (os 7 do G3, com A/B do E18) e **M4** (3º reel: o R3). Os dois dependem de gravação. O recorte do E19 conta como **controle**.
@@ -114,5 +123,5 @@ Regra do bruto: precisa chegar até as 12h da véspera; senão a fila do G3 anda
 - Alcance de quem não segue, follows e visitas ao perfil por reel: a API não entrega.
 - Story de 13/12: métricas perdidas com o servidor fora.
 - Comentários com as palavras novas: o servidor ainda lê a lista antiga.
-- Quem entrou e quem saiu: o repositório privado `otahstudio-brutos` não está liberado para a tarefa da análise (GitHub 403).
+- Nomes de quem entrou e saiu: depende da exportação do Otávio, que ainda não existe em `otahstudio-brutos` (conferido em 16/12). Em número: 6 entraram e 5 saíram de 01 a 13/12 (Metricool; 14 e 15/12 sem dado).
 - Hora e causa da queda e da volta do servidor: sem registro aqui.

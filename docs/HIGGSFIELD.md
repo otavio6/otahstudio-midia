@@ -22,4 +22,4 @@ Cada roteiro é gravado com 3 ganchos. Para cada tomada:
 
 ## Onde estão os brutos
 
-Repositório privado `otavio6/otahstudio-brutos` (`brutos/<data>-<nome>/`). Lote gravado em 12/12/2026: os 7 roteiros G3 (`posts/2026-12-g3-*` no repo público).
+Repositório privado `otavio6/otahstudio-brutos` (`brutos/<data>-<nome>/`). Os 7 roteiros G3 (`posts/2026-12-g3-*` no repo público) estavam previstos para 12/12/2026 e **não foram gravados**: 0 brutos novos desde 30/11 no painel (corrigido pelo Guardião em 16/12; o texto dizia "lote gravado").
