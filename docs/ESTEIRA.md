@@ -58,6 +58,8 @@ O painel do Otávio mostra se cada tarefa rodou, quando e como terminou, lendo `
 ## PARTE A · Esteira de criação (todo dia, de manhã)
 
 ### A0 · Decisões do painel (antes de tudo)
+- **Servidor primeiro** (análise, 15/12): antes de qualquer etapa, na criação e na análise, chame `account_overview`. Se der "fetch failed", confira `painel_decisoes` e o horário da próxima peça: com peça prevista para as próximas 24 h, o servidor fora do ar vira a 1ª linha da mensagem ao Otávio. Quando voltar, leia os dias perdidos (alcance e visitas por dia voltam; métrica de story não volta). Motivo: de 13 a 15/12 o servidor ficou sem conexão, o C4 aprovado não saiu e as métricas do story de 13/12 se perderam.
+
 Chame `painel_decisoes` no conector **Instagram OTAHSTUDIO**. Vale só a decisão cuja `versao` é igual à `versao` da peça no registro (sem campo = 1).
 - **refazer:** é prioridade do dia. Refaça a peça com a `nota` do Otávio, passe de novo por A5 a A7, sobrescreva os arquivos na mesma pasta, some 1 na `versao` da peça no registro, mantenha `status: rascunho` e faça push. Com a versão nova, o pedido antigo deixa de valer e a peça volta a ficar amarela no painel. Mostre a peça refeita na mensagem do dia.
 - **aprovar** com `estado: programado`: ponha `status: agendado` no registro. Com `estado: publicado`: `status: publicado`, `instagram_media_id` e `permalink`. Com `estado: erro`: conte o erro ao Otávio em 1 linha (o botão "Tentar de novo" fica no painel).

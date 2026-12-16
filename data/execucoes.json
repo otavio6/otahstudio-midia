@@ -1085,10 +1085,31 @@
       "id": "analise-2026-12-15T23:18",
       "tarefa": "analise",
       "inicio": "2026-12-15T23:18:22-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-15T23:24:51-03:00",
+      "resumo": "O servidor do painel voltou (conector sem erro às 23h18), mas nada saiu em 14 e 15/12: o C4 falhou em 14/12 pelo servidor e ficou sem novo ok; 141 seguidores (+1 no dia, +2 na semana, faltam 59) e alcance do dia em 2; a análise estendeu o prazo do C5 v3 para 16/12 17h (a aprovação da v1 deve ser recusada às 18h), passou o C4 para 18/12 12h, abriu o E19 (recorte de reel já gravado, para 17/12 18h), tirou a data de 17 peças da Muse e recuperou 13 e 14/12; parcial: métricas do story de 13/12 perdidas, otahstudio-brutos sem acesso (GitHub 403) e add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "posts_medidos": 22,
+        "seguidores": 141,
+        "ganho_dia": 1,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 1,
+        "agendados_com_risco": 1,
+        "dias_recuperados": 2,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 4,
+        "muse_sem_data": 17,
+        "g3_com_horario_novo": 7,
+        "experimentos_atualizados": 9,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_fora_da_lista": 1,
+        "regras_novas": 1,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }

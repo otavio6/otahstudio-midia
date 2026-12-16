@@ -4426,8 +4426,8 @@
  },
  {
   "id": "2026-12-14-muse-C4",
-  "data": "2026-12-15",
-  "horario": "18:00",
+  "data": "2026-12-18",
+  "horario": "12:00",
   "formato": "carrossel",
   "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
   "plano": "muse-dezembro",
@@ -4457,6 +4457,11 @@
     "em": "2026-12-15T05:00-03:00",
     "por": "guardiao",
     "o_que": "não saiu em 14/12 18h (erro do servidor: não conseguiu ler o registro no GitHub). agendado → rascunho, 2026-12-14 18:00 → 2026-12-15 18:00, mesma versão 2: só sai se o servidor voltar e o Otávio aprovar de novo no painel."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "2026-12-15 18:00 → 2026-12-18 12:00. Sem nova aprovação até 15/12 18h. Mesma versão 2. Às 12h para deixar as 18h livres para reel. O pedido de ok vai em 17/12, depois do C5 (uma peça por pedido, E12)."
    }
   ],
   "versao": 2,
@@ -4499,7 +4504,7 @@
   "instagram_media_id": null,
   "permalink": null,
   "copy_skill": "copythinkers/viral",
-  "data_anterior": "2026-12-14 18:00",
+  "data_anterior": "2026-12-15 18:00",
   "status_anterior": "agendado",
   "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'"
  },
@@ -4670,6 +4675,11 @@
     "em": "2026-12-15T07:20-03:00",
     "por": "criacao",
     "o_que": "v3 consertada e liberada: em_espera → rascunho. Layout refeito nos 10 slides; foto pequena do Pinterest do slide 5 (196 px, apontada como genérica) virou balão \"Achei caro, viu?\"; slide 10 ganhou a chamada VERDADES, que já estava na legenda aprovada; slide 3 sem \"às escondidas\" (o 68,3% não mede isso); slide 4 com \"Aposto que\". PDF da palavra atualizado com as mesmas duas frases. Legenda dele sem mudança. Versão segue 3 (nunca tinha ido ao painel)."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "prazo da v3 estendido de 15/12 18h para 16/12 17h. Motivo: ela só ficou pronta em 15/12 de manhã, com o servidor fora do ar, e aprovar a v3 é o que resolve a aprovação antiga (v1), que segue programada e deve ser recusada às 18h. Sem ok, a análise de 16/12 passa para a reserva. Data, hora e versão iguais."
    }
   ],
   "versao": 3,
@@ -4928,8 +4938,8 @@
  },
  {
   "id": "2026-12-22-muse-R24",
-  "data": "2026-12-22",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Você vende muito e não vê dinheiro? Faz essa conta comigo",
   "plano": "muse-dezembro",
@@ -4937,12 +4947,20 @@
   "cta_palavra": "MARGEM",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-22 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-22 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-22-muse-R25",
-  "data": "2026-12-22",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Vou pensar — follow-up em 2 passos",
   "plano": "muse-dezembro",
@@ -4950,12 +4968,20 @@
   "cta_palavra": "PENSAR",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-22 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-22 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-23-muse-R26",
-  "data": "2026-12-23",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Criatividade vale mais que verba: 1 case low-budget por semana",
   "plano": "muse-dezembro",
@@ -4963,12 +4989,20 @@
   "cta_palavra": "CASO",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-23 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-23 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-23-muse-C8",
-  "data": "2026-12-23",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "Antes de postar 'agenda aberta', poste isso",
   "plano": "muse-dezembro",
@@ -4976,12 +5010,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "data_anterior": "2026-12-23 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-23 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-24-muse-R27",
-  "data": "2026-12-24",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "O que 2026 me ensinou sobre marca (em 30 segundos)",
   "plano": "muse-dezembro",
@@ -4989,12 +5031,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-24 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-24 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-25-muse-C9",
-  "data": "2026-12-25",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "As 10 frases de branding que mais foram enviadas em dezembro",
   "plano": "muse-dezembro",
@@ -5002,12 +5052,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "data_anterior": "2026-12-25 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-25 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-26-muse-R28",
-  "data": "2026-12-26",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Sua marca em 2027: 3 decisões de posicionamento",
   "plano": "muse-dezembro",
@@ -5015,12 +5073,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-26 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-26 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-26-muse-R29",
-  "data": "2026-12-26",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "O erro nº 1 de quem quer ser referência",
   "plano": "muse-dezembro",
@@ -5028,12 +5094,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-26 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-26 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-27-muse-R30",
-  "data": "2026-12-27",
-  "horario": "19:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Trial Reel ou Reel-teste com o melhor gancho do mês",
   "plano": "muse-dezembro",
@@ -5041,12 +5115,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-27 19:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-27 19:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-28-muse-R31",
-  "data": "2026-12-28",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "julgamento de caso 4: rebrand do ano",
   "plano": "muse-dezembro",
@@ -5054,12 +5136,20 @@
   "cta_palavra": "CASO",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-28 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-28 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-28-muse-C10",
-  "data": "2026-12-28",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "Checklist: sua marca está pronta para 2027?",
   "plano": "muse-dezembro",
@@ -5067,12 +5157,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "data_anterior": "2026-12-28 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-28 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-29-muse-R32",
-  "data": "2026-12-29",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Abri meus números de dezembro: o que funcionou",
   "plano": "muse-dezembro",
@@ -5080,12 +5178,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-29 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-29 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-29-muse-R33",
-  "data": "2026-12-29",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "Se eu começasse do zero hoje, faria exatamente isso",
   "plano": "muse-dezembro",
@@ -5093,12 +5199,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-29 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-29 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-30-muse-R34",
-  "data": "2026-12-30",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "3 marcas que vão dominar 2027 — e por quê",
   "plano": "muse-dezembro",
@@ -5106,12 +5220,20 @@
   "cta_palavra": "CASO",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-30 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-30 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-30-muse-C11",
-  "data": "2026-12-30",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "10 verdades duras sobre marca, parte 2",
   "plano": "muse-dezembro",
@@ -5119,12 +5241,20 @@
   "cta_palavra": "VERDADES",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "data_anterior": "2026-12-30 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-30 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-31-muse-R35",
-  "data": "2026-12-31",
-  "horario": "12:00",
+  "data": null,
+  "horario": null,
   "formato": "reel",
   "titulo": "138 → [número real do dia]: o que dezembro me ensinou",
   "plano": "muse-dezembro",
@@ -5132,12 +5262,20 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "topo",
-  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação."
+  "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
+  "data_anterior": "2026-12-31 12:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-31 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-31-muse-C12",
-  "data": "2026-12-31",
-  "horario": "18:00",
+  "data": null,
+  "horario": null,
   "formato": "carrossel",
   "titulo": "O plano de janeiro: o que eu vou dobrar e o que eu vou cortar",
   "plano": "muse-dezembro",
@@ -5145,7 +5283,15 @@
   "cta_palavra": "MARCA",
   "status": "roteiro",
   "andar": "meio",
-  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa)."
+  "obs": "Carrossel do plano da Muse; a criação produz no padrão do carrossel (foto ou print real na capa).",
+  "data_anterior": "2026-12-31 18:00",
+  "revisoes": [
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "data tirada (2026-12-31 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T1",
@@ -6083,11 +6229,11 @@
  {
   "id": "2026-12-14-story-09h-precinho-natal",
   "data": "2026-12-16",
-  "horario": "09:00",
+  "horario": "20:00",
   "formato": "story",
   "slides": 3,
   "andar": "meio",
-  "titulo": "Story 09h: “Me faz um precinho? É Natal.”",
+  "titulo": "Story 20h: “Me faz um precinho? É Natal.”",
   "tema": "Pedido de desconto de fim de ano; resposta com pergunta que faz aparecer a objeção de verdade (maldade comercial do docs/COPY.md) e 3 respostas prontas (pagamento, valor, sócio). Imagem de rapport: filme de Natal da Bauducco no Globoplay.",
   "fonte": "https://www.meioemensagem.com.br/comunicacao/bauducco-estreia-filme-de-natal-no-globoplay (01/12/2026, imagem de divulgação) · docs/COPY.md seção 6",
   "angulo": "bolso",
@@ -6122,9 +6268,14 @@
     "em": "2026-12-15T05:00-03:00",
     "por": "guardiao",
     "o_que": "passou de 14/12 9h sem aprovação: 2026-12-14 09:00 → 2026-12-16 09:00 (dia sem story). Versão igual, segue esperando o ok."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "2026-12-16 09:00 → 2026-12-16 20:00. A manhã de 16/12 tem um pedido só, o do C5. Versão igual (2), segue sem aprovação."
    }
   ],
-  "data_anterior": "2026-12-14 09:00"
+  "data_anterior": "2026-12-16 09:00"
  },
  {
   "id": "2026-12-g3-havaianas",
@@ -6209,11 +6360,16 @@
     "em": "2026-12-15T05:00-03:00",
     "por": "guardiao",
     "o_que": "0 brutos até 14/12 12h: slot 2026-12-15 18:00 → 2026-12-17 18:00."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-17 18:00 → 2026-12-19 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-17",
+   "data": "2026-12-19",
    "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
@@ -6302,12 +6458,17 @@
     "em": "2026-12-15T05:00-03:00",
     "por": "guardiao",
     "o_que": "perdeu o horário de 2026-12-16 12:00 para a Coca (Natal): vai para o 1º horário de reel livre depois do Baly (21/12)."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto sem horário → 2026-12-23 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": null,
-   "horario": null,
+   "data": "2026-12-23",
+   "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B (segredo guardado até a revelação)",
@@ -6392,12 +6553,17 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-16 12:00 → 2026-12-18 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-18 18:00 → 2026-12-20 19:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-18",
-   "horario": "18:00",
+   "data": "2026-12-20",
+   "horario": "19:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B",
@@ -6482,12 +6648,17 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-19 18:00 → 2026-12-21 12:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-21 12:00 → 2026-12-22 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-21",
-   "horario": "12:00",
+   "data": "2026-12-22",
+   "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",
@@ -6573,12 +6744,17 @@
     "em": "2026-12-15T05:00-03:00",
     "por": "guardiao",
     "o_que": "0 brutos até 14/12 12h: slot 2026-12-17 18:00 → 2026-12-16 12:00 (regra de decisoes.md: sem o Havaianas a tempo, a Coca passa à frente por causa do Natal)."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-16 12:00 → 2026-12-17 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-16",
-   "horario": "12:00",
+   "data": "2026-12-17",
+   "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "A",
@@ -6664,12 +6840,17 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-18 18:00 → 2026-12-20 19:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-20 19:00 → 2026-12-21 12:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-20",
-   "horario": "19:00",
+   "data": "2026-12-21",
+   "horario": "12:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
   "quadro0_variante": "B",
@@ -6753,11 +6934,16 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "gravação de 12/12 14h não aconteceu (0 brutos): slot 2026-12-17 18:00 → 2026-12-19 18:00. A ordem e a alternância A/B (E18) ficam; Natal (Coca, Natura) segue antes de 25/12."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-19 18:00 → 2026-12-18 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
   "slot_previsto": {
-   "data": "2026-12-19",
+   "data": "2026-12-18",
    "horario": "18:00",
    "condicao": "só se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, na mesma ordem"
   },
@@ -6766,7 +6952,7 @@
  },
  {
   "id": "2026-12-15-story-09h-hering-amigo-secreto",
-  "data": "2026-12-15",
+  "data": "2026-12-17",
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -6811,17 +6997,23 @@
     "em": "2026-12-15T07:20-03:00",
     "por": "criacao",
     "o_que": "09:00 → 20:00 do mesmo dia: servidor sem conexão de manhã e sem aprovação. Versão igual (2)."
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "2026-12-15 20:00 → 2026-12-17 20:00. Passou de 15/12 20h sem aprovação. Amigo secreto ainda vale nesta semana. Versão igual (2)."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-15 20:00"
  },
  {
   "id": "2026-12-17-story-09h-sabor-concorrente",
-  "data": "2026-12-17",
-  "horario": "09:00",
+  "data": "2026-12-18",
+  "horario": "20:00",
   "formato": "story",
   "slides": 3,
   "andar": "meio",
-  "titulo": "Story 09h: sua bio tá com sabor concorrente?",
+  "titulo": "Story 20h: sua bio tá com sabor concorrente?",
   "tema": "Bio genérica × elogio real do cliente. Porta de entrada: o meme 'sabor energético' na retrospectiva de memes do Google de 2026. Exemplo (móveis planejados) é fictício e está rotulado como exemplo.",
   "fonte": "https://www.cnnbrasil.com.br/pop/google-divulga-os-memes-mais-pesquisados-pelos-brasileiros-em-2026/ (09/12/2026; trechos reais na tela 1, com crédito)",
   "angulo": "identidade",
@@ -6851,7 +7043,13 @@
     "em": "2026-12-15T07:20-03:00",
     "por": "criacao",
     "o_que": "criado; A2 7,5; A5 8,38 → 8,64 → 8,74 (passa); A7 8,28 na 3ª rodada: segurado"
+   },
+   {
+    "em": "2026-12-15T23:24-03:00",
+    "por": "análise 15/12",
+    "o_que": "2026-12-17 09:00 → 2026-12-18 20:00. 17/12 ficou com o story da Hering, que já passou no revisor. Este ainda precisa de revisor A7 novo antes de ir ao painel."
    }
-  ]
+  ],
+  "data_anterior": "2026-12-17 09:00"
  }
 ]

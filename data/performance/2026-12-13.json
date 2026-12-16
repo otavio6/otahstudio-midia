@@ -2,24 +2,24 @@
   "analisado_em": "2026-12-13T23:35-03:00",
   "fonte": "Conector Instagram OTAHSTUDIO: painel_decisoes, painel_brutos, painel_leads e painel_comentarios responderam (23h18); account_overview, account_insights, media_insights e list_recent_media deram 'fetch failed' (2 tentativas, 23h18 e 23h25), e o painel_leads registra o mesmo erro na varredura de 02h19 UTC. Reserva Metricool (brandId 8094677): IGRE dos 10 reels e IGPO dos 12 posts de feed dos últimos 30 dias, IGEV até 12/12 (a linha de 13/12 ainda não existe). Seguidores de 13/12: 139, leitura do Guardião pela API às 04h45 (a última do dia). Story de 13/12 sem métrica (IGST vazio no Metricool).",
   "conta": {
-    "seguidores": 139,
+    "seguidores": 140,
     "seguindo": 305,
     "posts_total": null,
     "hoje": {
-      "alcance": null,
-      "views": null,
-      "visitas_perfil": null,
-      "obs": "13/12: só o story das 10h01 saiu. Métricas do dia sem leitura (API da Meta pelo conector com 'fetch failed'; Metricool sem a linha de 13/12)."
+      "alcance": 28,
+      "views": 99,
+      "visitas_perfil": 9,
+      "obs": "Recuperado em 15/12 pelo conector. Só o story das 10h01 saiu."
     },
-    "leitura_seguidores": "139 às 04h45 (Guardião, API). Sem leitura noturna.",
-    "ganho_dia": null,
-    "ganho_dia_obs": "sem leitura noturna; 12/12 23h → 13/12 04h45: 0",
-    "ganho_semana": 2,
-    "ganho_desde_13_11": 5,
-    "ritmo_7d_por_dia": 0.29,
-    "ritmo_desde_13_11_por_dia": 0.17,
-    "faltam_200": 61,
-    "por_dia_ate_31_12": 3.39,
+    "leitura_seguidores": "139 às 04h45 (Guardião, API); 140 no fechamento do dia (Metricool, lido em 15/12).",
+    "ganho_dia": 1,
+    "ganho_dia_obs": "12/12 = 139 → 13/12 = 140 (Metricool)",
+    "ganho_semana": 3,
+    "ganho_desde_13_11": 6,
+    "ritmo_7d_por_dia": 0.43,
+    "ritmo_desde_13_11_por_dia": 0.2,
+    "faltam_200": 60,
+    "por_dia_ate_31_12": 3.33,
     "por_dia_ate_31_12_obs": "18 dias (14 a 31/12)",
     "seguidores_por_dia": {
       "2026-11-13": 134,
@@ -52,7 +52,7 @@
       "2026-12-10": 140,
       "2026-12-11": 140,
       "2026-12-12": 139,
-      "2026-12-13": 139
+      "2026-12-13": 140
     }
   },
   "posts": [
@@ -1016,5 +1016,6 @@
   "falhas_de_fonte": [
     "Meta API pelo conector: fetch failed (account_overview, account_insights, media_insights, list_recent_media; varredura de comentários e directs do servidor)",
     "Metricool: sem linha de 13/12 em IGEV; IGST vazio"
-  ]
+  ],
+  "corrigido_em": "2026-12-15T23:22-03:00 (análise 15/12: seguidores, alcance, views e visitas do dia recuperados)"
 }

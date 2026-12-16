@@ -6,124 +6,113 @@
 
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.
 
-**Atualizado em 13/12/2026 pela análise (23h45)** (base: `data/performance/2026-12-13.json`, `data/aprendizados.md` de hoje, painel às 23h18; **a API da Meta pelo conector deu "fetch failed" a noite toda**, números de peça do Metricool). Vale para segunda, 14/12, e segue valendo até a próxima análise.
-
-## ATUALIZAÇÃO DO GUARDIÃO · 15/12, 5h (vale sobre o que estiver diferente abaixo)
-Motivo: a análise de 14/12 não rodou (limite de uso do Claude atingido, 23h17), então este arquivo ficou parado em 13/12.
-
-1. **O servidor do painel está sem conexão de saída.** Dado: toda leitura da Meta dá "fetch failed" desde 13/12 23h18 (conferido de novo em 15/12 ~4h45) e, às 18h de 14/12, ele também não conseguiu ler o registro no GitHub. São dois destinos diferentes: a causa provável é a rede do servidor, e não o acesso do Instagram (inferência, só o servidor confirma). **Enquanto não voltar, nada é publicado.** Precisa do Otávio: reiniciar o servidor.
-2. **C4 não saiu em 14/12 18h.** Vai para 15/12 18h (horário de reel sem bruto), mesma v2, como rascunho: depende do servidor e de um novo Aprovar. Se não sair hoje, a análise dá outra data.
-3. **C5:** o prazo de 15/12 18h e a regra da decisão 3 ficam. A aprovação da v1 segue programada no painel para 16/12 18h e não casa com a v3 do registro.
-4. **Reels:** 0 brutos até 14/12 12h. Havaianas perde 15/12 e vai para 17/12 18h; a Coca passa à frente, 16/12 12h (bruto até 15/12 12h); Jobs vai para depois do Baly. Se só um for gravado, ele ocupa o 1º horário livre.
-5. **E16 fechado (deu errado: 0 vídeos em 3 pedidos).** A escolha "reel sem rosto com a voz dele × 1 sessão fixa de gravação por semana" foi ao Otávio pelo Guardião em 15/12. Sem resposta, nenhum formato novo começa.
-6. **Story do precinho** (14/12 9h, sem aprovação) vai para 16/12 9h. O da Hering (15/12 9h) segue esperando o ok.
-
-**Criação (15/12):** confira `account_overview` primeiro. Se der "fetch failed", o topo da mensagem é o servidor, e não o pedido de gravação. Não peça reconexão do Instagram antes de o servidor ser reiniciado. O pedido de gravação do dia passa a ser a Coca, até 12h. As ordens de 14/12 sobre o C5 valem para hoje.
-**Olheiro (15/12):** 14/12 ficou sem relatório; as prioridades de 14/12 abaixo valem para hoje.
-**Análise (15/12):** recupere 13 e 14/12 (seguidores, alcance, story de 13/12); o Metricool já tem a linha de 13/12 (140 seguidores, 28 de alcance), a de 14/12 ainda não. Confira C4 e C5, feche E8 e E15 no prazo (16/12) e resolva os itens da Muse com data a partir de 22/12 (R24 e R25 em 22/12), que contrariam a decisão de 11/12.
+**Atualizado em 15/12/2026 pela análise (23h25)** (base: `data/performance/2026-12-15.json`, `data/aprendizados.md` de hoje, painel às 23h18). Vale para quarta, 16/12, e segue valendo até a próxima análise. Substitui o bloco do Guardião de 15/12, 5h.
 
 ## Meta e placar
-- Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **139** (04h45; sem leitura noturna), +2 na semana, +5 desde 13/11. Faltam **61**: **3,4 por dia** de 14 a 31/12; ritmo dos últimos 7 dias, **0,29**.
-- Meta da semana da estratégia (145 até 13/12): **não saiu.** Próxima: **160 até 20/12** (checkpoint em 18/12: abaixo de 150, dobrar o formato que venceu e rever o pago). Remarcar a meta 1 para 31/01 (proposta do Guardião, 13/12) é decisão do Otávio.
-- **Saiu hoje:** story 10h01 (v2 aprovada). **Não saiu nada mais:** 3º dia seguido sem reel; 0 brutos desde 30/11.
-- **Teste 07 parou em 89–90 de alcance** (~77 h): sem reel novo nem pago, a conta não aparece para quem não segue.
+- Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **141**, +1 no dia, +2 na semana, +7 desde 13/11. Faltam **59**: **3,7 por dia** de 16 a 31/12; ritmo dos últimos 7 dias, **0,29**.
+- Meta da semana: 160 até 20/12, com checkpoint na sexta, 18/12 (abaixo de 150: dobrar o formato que venceu e rever o pago). Remarcar a meta 1 para 31/01 (1,3 por dia) é decisão do Otávio, sem resposta.
+- **14 e 15/12 sem nada no ar.** Alcance da conta: 28 (13/12), 9 (14/12), **2** (15/12). 5º dia seguido sem reel; 0 brutos desde 30/11.
 
 ## Decisões de hoje (o que a análise já mudou, com o dado)
-1. **Risco novo: a API da Meta pelo conector caiu.** Dado: account_overview, account_insights, media_insights e list_recent_media com "fetch failed" às 23h18 e 23h25, e a varredura do servidor de 02h19 UTC com "Comentários: fetch failed" e "Directs: não consegui ler"; às 04h45 (Guardião) e ~06h (olheiro) a API respondia. Se seguir assim, **o C4 aprovado de 14/12 18h não sai** e a resposta automática da palavra-comentário para. O Guardião confere às 04h37; a criação confere às 06h47 e, se ainda falhar, põe 1 linha ao Otávio logo abaixo do pedido do dia.
-2. **C7 sem data** (era 21/12 18h; `revisoes[]` no registro). Dado: o slot de 21/12 18h é do C1 v3 (decisão 3 de 12/12); a Muse é matéria-prima (Otávio, 11/12). Conflito do Guardião resolvido.
-3. **C5: o prazo de 15/12 18h fica.** Dado: painel com a aprovação da v1 programada para 16/12 18h e registro na v3 (10 slides), segurada pela criação (A7 7,9; layout 7,5). Sem v3 aprovada no painel até 15/12 18h, a criação de 15/12 (ou a análise, o que vier primeiro depois do prazo) passa o C5 para `reserva` com o motivo, e a mensagem diz ao Otávio em 1 linha que a aprovação antiga vai dar erro às 18h de 16/12 (só ele cancela).
-4. **E17 (pago): a recomendação segue Teste 07 a partir de 14/12, agora com mais motivo.** Dado: o orgânico dele parou (89 no conector em 12 e 13/12, 90 no Metricool), e 14/12 é o 4º dia sem reel. Não ligado (Metricool: gasto e alcance pago vazios).
-5. **E16 fecha amanhã (14/12) na análise** (ordem do Guardião, 13/12). Placar hoje: **0 vídeos em 3 pedidos.** A análise de 14/12 manda ao Otávio a escolha em 1 linha. Não abre experimento novo por isso.
-6. **Nenhum molde venceu ou caiu** (nenhum reel novo). Medianas para moldes: alcance 56,5, tempo médio 8,8 s, % assistido 20,6%, **pulo 64,4%** (era 65,0%).
+1. **O servidor do painel voltou.** Dado: às 23h18 conta, métricas, comentários e directs responderam sem erro; a última falha registrada é das 7h15. Não se sabe a hora nem a causa. Perdidas: só as métricas do story de 13/12. Regra nova no `docs/ESTEIRA.md` (A0): testar o servidor antes de tudo.
+2. **C5 continua em 16/12 18h, com prazo até 17h.** Dado: o painel tem programada a aprovação da v1, o registro está na v3 (10 slides; revisores 8,53 e 8,69), e o servidor já recusou 4 peças que mudaram depois da aprovação. O prazo de 15/12 18h venceu sem resposta, mas a v3 só ficou pronta hoje de manhã, com o servidor fora. Tirar o C5 do dia não evitaria a recusa; aprovar a v3 evita. Sem ok, a análise de 16/12 passa o C5 para a reserva.
+3. **C4 vai para 18/12 12h**, mesma v2, sem aprovação. Dado: caiu em 14/12 pelo servidor e não teve novo ok hoje. As 18h ficam para reel (E5).
+4. **Reel sem depender de gravação: E19.** Dado: 60,9 de alcance nos dias com reel × 18,9 sem; 12 de 15 dias de dezembro sem reel; 3 pedidos de gravação, 0 vídeos. A criação monta um recorte de 25 a 30 s do reel do WhatsApp de 28/11 (já gravado e aprovado), com outro começo e outro título, para 17/12 18h.
+5. **Natal primeiro na fila do G3:** Coca 17/12, Natura 18/12, Havaianas 19/12 e o resto atrás. Dado: 0 brutos até 15/12 23h18, e as duas perdem o sentido depois de 25/12.
+6. **17 peças da Muse com data de 22 a 31/12 ficaram sem data** (R24 a R35 e C8 a C12). Dado: decisão do Otávio de 11/12, a Muse é só matéria-prima.
+7. **M9 sai da lista de moldes** e vira cuidado de edição. Dado: 52% dos estouros × 46% dos controles.
+8. **Stories:** precinho 16/12 20h, Hering 17/12 20h, "sabor concorrente" 18/12 20h (este ainda sem passar no revisor).
 
-## Mix de segunda (14/12) a segunda (21/12)
-**Feed aprovado não muda sem o Otávio. Reel do G3 só vai ao ar depois de gravado, editado, revisado e aprovado.**
+## Mix de quarta (16/12) a quarta (23/12)
+**Nada vai ao ar sem o Aprovar do Otávio. Reel do G3 só depois de gravado, editado, revisado e aprovado.**
 
 | Data | Horário | Formato | Peça | Quadro 0 | Situação | Por quê (dado) |
 |---|---|---|---|---|---|---|
-| 16/12 qua (era 14/12) | 09h | story | "Me faz um precinho? É Natal." | — | rascunho v2, **sem aprovação**: pedido de 1 peça na mensagem da criação | story todo dia |
-| 15/12 ter (era 14/12) | 18h | carrossel | **C4 "posta toda semana e só a mesma turma curte?"** | — | **não saiu em 14/12 (erro do servidor); precisa de novo Aprovar** (6 slides, v2) | depende da API da Meta voltar (decisão 1) |
-| 14/12 seg | — | pago | **E17 no Teste 07** (o Otávio liga no app) | — | esperando ele | decisão 4 |
-| 14/12 seg | — | reel | **nenhum** | — | 0 brutos | 4º dia sem reel |
-| 15/12 ter | 09h | story | Hering, amigo secreto | — | rascunho v2 (A7 8,33): pedido de 1 peça na criação de 15/12 | story todo dia |
-| 15/12 ter | — | reel | **nenhum** | — | 0 brutos até 14/12 12h | 5º dia sem reel |
-| 16/12 qua | 12h | reel | **G3 Coca-Cola, Papai Noel** | A | se o bruto chegar até 15/12 12h | feed às 18h (regra do E5) |
-| 16/12 qua | 18h | carrossel | **C5 v3 (10 slides)** | — | **aprovar até 15/12 18h**, senão vai para a reserva | decisão 3 |
-| 17/12 qui | 18h | reel | **G3 Havaianas** (vai fixado) | A | se gravado | quinta 18–21h é o maior pico |
-| 18/12 sex | 18h | reel | **G3 Cacau Show, os 2 mil ovos** | B | se gravado | — |
-| 19/12 sáb | 18h | reel | **G3 Natura, a carta** | A | se gravado | Natal antes de 25/12 |
-| 20/12 dom | 19h | reel | **G3 Nike, Just Do It** | B | se gravado | domingo 19–21h é o horário de teste do plano |
-| 21/12 seg | 12h | reel | **G3 Baly** | A | se gravado | 18h fica para o carrossel |
-| 21/12 seg | 18h | carrossel | **C1 v3 (até 10 slides)** | — | precisa de refação e aprovação nova; story dele sobe de versão junto | decisão 3 de 12/12 |
-| todo dia | 09h ou 20h | story | 1 por dia, sem `chama` e sem texto de tempo | — | a criação faz | story todo dia (estratégia) |
+| 16/12 qua | 18h | carrossel | **C5 v3, 10 verdades sobre preço** | n/a | **aprovar a v3 até 17h** | decisão 2 |
+| 16/12 qua | 20h | story | "Me faz um precinho? É Natal." | n/a | rascunho v2, sem aprovação | 2 dias sem story |
+| 17/12 qui | 18h | reel | **G3 Coca-Cola, Papai Noel**; sem bruto até 16/12 12h, entra o **recorte do E19** | A | gravar, ou aprovar o recorte | quinta 18–21h é o maior pico |
+| 17/12 qui | 20h | story | Hering, amigo secreto | n/a | rascunho v2, sem aprovação | story todo dia |
+| 18/12 sex | 12h | carrossel | **C4 "só a mesma turma curte?"** | n/a | rascunho v2, precisa de novo Aprovar | decisão 3; 2º e último carrossel da semana |
+| 18/12 sex | 18h | reel | G3 Natura, a carta (ou o recorte, se a Coca saiu em 17/12) | A | se gravado | Natal antes de 25/12 |
+| 18/12 sex | 20h | story | "Sua bio tá com sabor concorrente?" | n/a | em espera: revisor novo | story todo dia |
+| 19/12 sáb | 18h | reel | G3 Havaianas (vai fixado) | A | se gravado | fila do G3 |
+| 20/12 dom | 19h | reel | G3 Cacau Show, os 2 mil ovos | B | se gravado | horário de teste do plano |
+| 21/12 seg | 12h | reel | G3 Nike, Just Do It | B | se gravado | 18h fica para o carrossel |
+| 21/12 seg | 18h | carrossel | C1 v3 (até 10 slides) | n/a | precisa de refação e aprovação nova | decisão 3 de 12/12 |
+| 22/12 ter | 18h | reel | G3 Baly | A | se gravado | fila do G3 |
+| 23/12 qua | 18h | reel | G3 Jobs, 18 segundos | B | se gravado | fila do G3 |
 
-Cada reel do G3 só vale se o bruto chegar até a véspera às 12h; senão anda para o próximo horário de reel livre, mesma ordem. Se o Havaianas não chegar a tempo de 15/12, a Coca (Natal) passa à frente no 1º horário de reel livre. Fila sem data: C7, roteiros R e T da Muse (matéria-prima), o reel E7 do reajuste (fora: feito de slides) e as peças de reserva (retrospectiva, reunião, Pix, "nome do serviço": só com nova aprovação).
+Regra do bruto: precisa chegar até as 12h da véspera; senão a fila do G3 anda um horário, na mesma ordem. Story: 1 por dia, sem `chama` e sem texto de tempo. Sem data: C7 a C12, roteiros R e T da Muse (matéria-prima) e as reservas (retrospectiva, reunião, Pix, "nome do serviço").
 
 ## Ordens por etapa
 
-**Criação (14/12)**
-1. **Antes de tudo:** `account_overview`. Se der "fetch failed", 2ª linha da mensagem: "o servidor não está falando com o Instagram desde ontem 23h: sem isso o C4 de hoje 18h não sai. Dá uma olhada na conexão do painel?" (1 linha, sem token, sem link).
-2. **Topo da mensagem, 1 pedido só (E12):** "Grava só o Havaianas até 12h de hoje (~60 s, com e sem o chinelo na mão) e sobe no painel; com isso ele sai amanhã 18h. Se for mais fácil, 20 s de selfie respondendo: qual pergunta de cliente mais te irritou essa semana?"
-3. **Story de 14/12 9h:** 1 linha "posto hoje 9h o story do precinho de Natal? responde ok". Sem ok até 9h, o story fica para 20h do mesmo dia (horário no registro; sem versão nova).
-4. **C5 v3:** consertar o layout e passar em revisor visual novo (8 ou mais em todo critério); se passar, painel + 1 linha "o C5 de quarta tem a v3 em 10 slides: aprova até amanhã 18h? sem ok, ele sai de quarta". Se não passar, não manda; a decisão 3 vale.
-5. **Não toque nas peças programadas certas:** C4. Nenhum `versao` novo.
-6. Abaixo, 1 linha cada: (a) **E17:** "liga o pago hoje no Teste 07? ele parou em 90 de alcance; responde 07 ou não"; (b) **perfil:** fixar o Teste 07.
-7. **Palavra-comentário:** fora do topo; no máximo 1 em cada 4 posts, só no meio.
+**Criação (16/12)**
+1. `account_overview` primeiro. Se falhar, o servidor é a 1ª linha da mensagem.
+2. **Topo da mensagem, 1 pedido só (E12):** "O C5 de hoje às 18h mudou depois que você aprovou. Aprova a versão nova no painel até 17h? Sem isso, o servidor deve recusar." Se ele já aprovou, o topo passa a ser a gravação da Coca.
+3. Logo abaixo, em 1 linha cada e sem pedir resposta: a gravação da Coca (até 12h sai em 17/12 18h); o story das 20h no painel; o recorte do E19 a caminho.
+4. **E19:** montar o recorte conforme `data/experimentos.md`. Conferir se a fala começa e termina em frase inteira e se nenhuma cartela fica cortada. Revisor independente de vídeo (`docs/REVISOR.md`, mínimo 8). Passou: painel, como rascunho, 17/12 18h. Não passou: dizer o motivo no registro e não mandar.
+5. **R3 do olheiro de 15/12** ("depois das festas a gente vê", M4): revisor A5 independente. Com 8 ou mais, entra no registro como roteiro sem data e vira o próximo da fila de gravação depois da Coca, porque perde a validade por volta de 30/12.
+6. **Story "sabor concorrente":** revisor A7 novo; se passar, painel para 18/12 20h.
+7. Se alguém comentar VERDADES (C5) ou MARCA (C4), o PDF não sai sozinho: o servidor ainda lê a lista antiga. Avise o Otávio em 1 linha só se houver comentário.
+8. Não suba `versao` de C4, C5 nem dos 2 stories prontos.
 
 **Edição (quando chegar bruto)**
-1. Ordem: **Havaianas** (para 15/12 18h), depois Jobs, Coca, Cacau Show, Natura, Nike, Baly.
-2. Quadro 0 pela variante do registro (`quadro0_variante`): **A** = o objeto à mostra no quadro 0, a fala guarda o nome; **B** = o Otávio falando, com texto do mistério de até 6 palavras, objeto só na revelação. Do Havaianas, editar os dois começos e guardar o B (Trial Reel quando passar de 200).
-3. A ideia completa fica (Otávio, 01/12). Duração livre até 90 s. `checar.py` e Virality Predictor antes do revisor; revisor independente com nota mínima 8 (`docs/REVISOR.md`); vai ao painel como rascunho com o pedido de 1 peça.
-4. Legenda com o CTA de topo: "Me segue que eu conto a história por trás das marcas que você usa." Sem palavra-comentário. Imagem de marca real com crédito (regra de 10/12); rótulo de IA se houver cena realista gerada.
+1. Ordem: **Coca**, Natura, Havaianas, Cacau Show, Nike, Baly, Jobs.
+2. Quadro 0 pela variante do registro (`quadro0_variante`): **A** = objeto à mostra, a fala guarda o nome; **B** = o Otávio falando, com o mistério em até 6 palavras, objeto só na revelação.
+3. A ideia completa fica (Otávio, 01/12). Até 90 s. `checar.py` e Virality Predictor antes do revisor independente (mínimo 8, `docs/REVISOR.md`); vai ao painel como rascunho.
+4. Não gaste volta só para cortar mais rápido: no acervo do olheiro, ritmo de corte não separa estouro de controle. O esforço vai para a 1ª frase e o quadro 0.
+5. Legenda com o CTA de topo: "Me segue que eu conto a história por trás das marcas que você usa." Sem palavra-comentário. Imagem de marca real com crédito; rótulo de IA se houver cena realista gerada.
 
-**Roteirista (14/12; contingência da análise segue, `docs/SISTEMA-VIRAL.md` §4)**
-1. Os 7 roteiros G3 ficam como estão (aprovados pelo Otávio no chat em 11/12 como roteiro; só mudam de slot).
-2. Lote seguinte (gravação de 22/12): **7 roteiros prontos e revisados até 19/12**, com **2 cenas de venda no WhatsApp** (uma delas o 3º reel M4: "quem mais fecha faz diferente + frase pronta"; o R1 do olheiro de 13/12, "a escada do paciente que pediu preço", M1, é candidato), **1 apresentação do Otávio contada como história** (vai fixada), **2 de conversa da semana (M15)** e **2 M16**. Todo roteiro com o gancho vencedor (dor do dono falada na 1ª frase + tela que repete, 4 reels a favor) e o CTA de seguir. Evitar abrir explicando o mecanismo (Teste 02: pulo 67,6%).
-3. Os R e T da Muse só entram reescritos nas regras de `docs/COPY.md` e `docs/ROTEIRO.md`. O C7 está sem data.
-4. M17 (olheiro de 12 e 13/12; R3 "o presente que voltou", rosto só no canto) entra na fila da semana de 21/12, só se for 1 dos 2 em teste.
+**Roteirista (contingência da análise segue, `docs/SISTEMA-VIRAL.md` §4)**
+1. Os 7 roteiros G3 ficam como estão; só o horário mudou.
+2. Trocar ou escrever até 19/12 (lote de 22/12, 7 roteiros): **2 cenas de WhatsApp** (a 1ª é o R3 do olheiro; a 2ª pode ser o R1 de 13/12, "a escada", M1), **1 apresentação do Otávio contada como história**, **2 de conversa da semana (M15)**, com o R4 de 15/12 (morango cravejado) como candidato, e **2 M16** (R1 Omo e R2 Phebo de 15/12; o R2 precisa de 2ª fonte para o "cinco vezes mais caro").
+3. Todo roteiro abre com a dor do dono na 1ª frase e fecha com o CTA de seguir. Não abrir explicando o mecanismo (Teste 02: 31 de alcance, 10,7% assistido).
+4. Os R e T da Muse só entram reescritos nas regras de `docs/COPY.md` e `docs/ROTEIRO.md`.
 
-**Olheiro (14/12)**
-- Prioridade: (1) estouros de **história de marca com revelação adiada** (reforçar ou derrubar o M16); (2) cenas de venda no WhatsApp (o 3º reel M4); (3) a conversa da semana de fora do nicho (Natal, retrospectiva de marcas) para o M15; (4) **reels sem rosto ou com o rosto só em parte** que estouraram em contas de marca (insumo para a escolha do E16 amanhã); (5) o que os estouros pedem para mandar a alguém (0 compartilhamentos em 22 peças nossas).
+**Olheiro (16/12)**
+- O servidor voltou: ler as contas de novo, com 50 posts nas de volume, para cobrir 14 e 15/12. Depois, as 5 contas "a consultar" em `candidatas.md`.
+- Prioridade: (1) cenas de venda no WhatsApp; (2) história de marca com revelação adiada (M16, ainda sem estouro de fora); (3) **contas que reaproveitam o próprio vídeo com outro começo** e o resultado do 2º corte (insumo do E19); (4) conversa da semana para o M15.
 
-**Guardião (14/12, 04h37)**
-- **Conferir a API da Meta pelo conector** (`account_overview`, `media_insights` de 1 post): se seguir com "fetch failed", registrar e pedir ao Otávio, em 1 linha, a reconexão antes das 18h (C4).
-- Limites do servidor (item 7): C4 6 slides, v2 = v2; C5 v1 no painel × v3 no registro (prazo 15/12 18h).
-- Roteirista e Estrategista seguem sem rastro: as duas contingências da análise continuam.
+**Guardião (16/12, 04h37)**
+- Conferir se o servidor segue no ar (`account_overview` e `media_insights` de 1 post). Se cair, avisar o Otávio na hora: há peça às 18h.
+- C5: painel v1 × registro v3 até ele aprovar. C4: 6 slides, v2.
+- Roteirista e Estrategista seguem sem rastro; sexta, 18/12, a contingência do placar vale.
 
-**Análise (14/12, 23h17)**
-- C4 (18h) saiu? Se não, o erro em 1 linha ao Otávio.
-- A API da Meta voltou? Refazer a leitura de 13/12 que faltou (seguidores do dia, alcance da conta, story 13/12 10h, comentários e directs).
-- Chegou bruto (`painel_brutos`)? Se sim, o Havaianas confirma 15/12 18h.
-- **Fechar o E16** (0 de 3 → deu errado) e levar ao Otávio, em 1 linha: "reel sem rosto montado pela edição (imagem de marca real + voz sua em áudio de 1 min) a partir de 16/12, ou segue esperando a gravação?".
-- C5 v3 aprovada no painel (versão do painel = versão do registro)? E17 ligado?
+**Análise (16/12, 23h17)**
+- C5 saiu? Se não, vai para a reserva e o Otávio recebe 1 linha.
+- **Fechar E8 e E15** (prazo 16/12).
+- O recorte do E19 está no painel? A Coca chegou?
+- Ler o story das 20h ainda no ar: depois de 24 h a métrica some.
 
 ## Moldes
-- **Em teste na semana de 14/12 (no máximo 2):** **M16** (os 7 reels do G3, quadro 0 A/B pelo E18) e **M4** (3º reel, cena de WhatsApp, no lote de 22/12). Os dois dependem de gravação.
-- **M4: 1 vitória (Teste 07), 1 derrota (Teste 02), não seguidas:** segue em teste.
-- **Na fila:** M15, M14 e M17 (semana de 21/12), M12, M13, M1, M2, M3, M5, M6, M8. M7 só com fato real do Otávio (selfie do E16 serve). M10 fora.
-- **Proibidos:** Reel de Teste/Trial Reel (abaixo de 200, erro 2207081); reel feito de slides ou majoritariamente texto (plano 6.5); pergunta escrita no quadro 0; gancho de comando (agenda de maio: 34 de alcance e 72,1% de pulo); CTA de comentário no topo; diagnóstico feito à mão; "não é X, é Y"; carrossel com mais de 10 slides.
+- **Em teste (no máximo 2):** **M16** (os 7 do G3, com A/B do E18) e **M4** (3º reel: o R3). Os dois dependem de gravação. O recorte do E19 conta como **controle**.
+- **M4:** 1 vitória (Teste 07), 1 derrota (Teste 02), não seguidas.
+- **Na fila:** M15, M14 (sem o reforço de @thiagoreis DggNZXhJges), M17, M12, M13, M1, M2, M3, M5, M6, M8, M11. M7 só com fato real do Otávio.
+- **Fora da lista:** M9 (cuidado de edição) e M10.
+- **Proibidos:** Trial Reel (abaixo de 200, erro 2207081); reel feito de slides ou majoritariamente texto (plano 6.5); repostar o mesmo arquivo (plano 6.4); pergunta escrita no quadro 0; gancho de comando (agenda de maio: 34 de alcance e 72,1% de pulo); CTA de comentário no topo; diagnóstico feito à mão; "não é X, é Y"; carrossel com mais de 10 slides.
 - Nenhum molde venceu ou caiu hoje.
 
 ## Experimentos ativos (detalhe em `data/experimentos.md`)
-- **E17 (pago, R$ 100):** Teste 07 a partir de 14/12 (o orgânico parou em 90). Precisa do Otávio. Prazo 23/12.
-- **E16 (gravação sem roteiro): fechado em 15/12** (Guardião): 0 vídeos em 3 pedidos, deu errado. Escolha levada ao Otávio.
-- **E18 (quadro 0 A × B no feed):** começa com o Havaianas, se gravado. Prazo 26/12.
-- **E15:** 5 envios do Otávio (Teste 07). Sem ok há 5 dias. Prazo 16/12.
-- **E13:** bio aplicada em 11/12; 11–12/12: 14 visitas, −1 seguidor (base 0,6 por 10); 13/12 sem leitura. Até 17/12.
-- **E10:** C5 é a armadilha armada (aprovação na v1, registro na v3). Prazo 18/12.
-- **E9:** sem reel para aprovar. Prazo 17/12.
-- **E8:** 10 de 13 dias sem reel; fecha em 16/12.
-- **E4:** 7 posts com palavra, 0 comentários com a palavra; segue só no meio de funil.
-- Pausado: **E2** (collab, decisão do Otávio). Bloqueado: **E6** (139/200). Suspensos pelo plano: E3 e E7.
+- **E19 (novo, recorte de reel já gravado):** passa se, em 48 h, tiver alcance acima de 56,5 e pulo abaixo de 63,6%. Prazo 22/12.
+- **E17 (pago, R$ 100):** Teste 07, que foi a 95. Não ligado; só o Otávio liga. Prazo 23/12.
+- **E18 (quadro 0 A × B):** não começou. Prazo 26/12.
+- **E15 (5 envios do Otávio):** sem ok há 7 dias. Fecha em 16/12.
+- **E13 (perfil):** 32 visitas e +1 seguidor de 11 a 15/12, 0,3 por 10 (base 0,6). Até 17/12.
+- **E10 (aprovação em versão antiga):** o C5 é o caso aberto. Prazo 18/12.
+- **E9 (antecedência da aprovação de reel):** sem reel para aprovar. Prazo 17/12.
+- **E8 (dia sem reel):** 12 de 15 dias sem reel. Fecha em 16/12.
+- **E4 (palavra-comentário):** 7 posts, 0 comentários com a palavra.
+- Esperando o Otávio desde 15/12 (saída do E16): reel sem rosto com a voz dele em áudio, ou 1 sessão fixa de gravação por semana. Nenhum dos dois começa sem resposta.
+- Pausado: **E2**. Bloqueado: **E6** (141/200). Suspensos pelo plano: E3 e E7.
 
 ## Perfil (checklist pendente; é o E13)
 - Feito: **bio** (o Otávio, em 11/12).
-- Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas quando sair; a apresentação em história quando for gravada), **nome com "Branding"** ("Otávio Henrique | Branding", a busca lê o nome), destaques, conferir o Status da conta (elegível para recomendação?), limpar os primeiros 20 do "seguindo" (305).
-- Stories pendurados como "atrasado" no painel (01/12 elogio, 09/12 20h preço): só o Otávio cancela.
+- Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas e a apresentação quando saírem), **nome com "Branding"** ("Otávio Henrique | Branding"), destaques, conferir o Status da conta, limpar os primeiros 20 do "seguindo" (307).
+- Stories "atrasados" no painel (01/12 elogio, 09/12 20h preço, 12/12 20h verdades): só o Otávio cancela.
 
 ## O que falta medir (dado que não temos)
-- **Tudo o que só a API da Meta dá, desde 13/12 ~23h:** seguidores do dia, alcance da conta, visitas ao perfil, story de 13/12, comentários e directs.
-- Alcance de quem não segue, follows e visitas ao perfil por reel: a API recusa essas métricas para REELS (erro 100).
-- Respostas de story com figurinha: a figurinha não vai pela API (E11 fechado).
+- Alcance de quem não segue, follows e visitas ao perfil por reel: a API não entrega.
+- Story de 13/12: métricas perdidas com o servidor fora.
 - Comentários com as palavras novas: o servidor ainda lê a lista antiga.
-- Quem entrou e quem saiu: o repositório privado `otahstudio-brutos` não está liberado para a tarefa da análise (GitHub 403, 04 a 13/12).
+- Quem entrou e quem saiu: o repositório privado `otahstudio-brutos` não está liberado para a tarefa da análise (GitHub 403).
+- Hora e causa da queda e da volta do servidor: sem registro aqui.
