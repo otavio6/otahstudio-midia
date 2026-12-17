@@ -36,6 +36,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Análise 15/12:** nenhum crédito novo (nenhum reel novo). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 95 de alcance. @thiagoreis perde o reforço parcial que tinha no M14. O servidor voltou (conferido às 23h18): o olheiro de 16/12 pode ler contas de novo.
 
+**Olheiro 17/12:** 20 de 20. **@calebralston entrou por mérito em 17/12** (nº 13 de Branding). **@handshakesnhugz** deu o par mais parecido do acervo (DhAEDNRMC0t 25.064 × DhBCk0LsIJC 166, quase o mesmo texto e a mesma cena) e, com @calebralston, o **M19 (novo)**. @thiagoreis: política no topo e cópias com 0 curtidas. @alfredosoares: 19 de 30 ocultas; um feed sobre a caixa da Tiffany (2,48 só com os visíveis). @simonsinek: 1º sinal no tema (atendimento, Dg7nq5DAsQH 2,69), sem vídeo; prazo 26/12 segue. @paulocuenca: 8ª leitura, só vida pessoal (26/12). @profgalloway: 7ª, só política e publicidade (27/12). @hormozi, @eugbrandstrat, @rafaelkiso, @leandroladeiran, @codiesanchez, @joaoappolinario: nada novo. Descoberta: 4 recusadas e 1 @ inválido. Nenhuma saída, nenhum crédito medido novo.
+
 **Olheiro 16/12:** servidor de volta, 20 de 20. **@falajoaobranco** deu o par mais limpo do dia (Dgr7_1fxQnN 3,01 × Dgr8K51x6M0 0,33, mesmo episódio) e reforçou M12 e M14. @thiagoreis: 4 dos maiores são política e imposto; o único de vendas que andou usa a série Rauls (Dg7XmyVpTcs, 0,92). @alfredosoares: 29 de 50 com curtidas ocultas, 50 posts cobrem 3 dias. @denerlippert: nenhum post desde 30/11. @hormozi, @leilahormozi, @garyvee: só mentalidade e vida no topo. @rafaelkiso, @leandroladeiran, @danielpriestley: nenhum estouro novo. Descoberta: **@calebralston** entra em `candidatas.md` (1ª execução, 2 estouros assistidos, origem do M18); @walksbr vira fonte de temas do M16. Fora por limite: @paulocuenca, @profgalloway, @simonsinek, @donaldmiller, @jasminestar, @thechrisdo, @abarbaratorres, @oandrelona. Nenhuma promovida, nenhuma saída, nenhum crédito novo.
 
 **Olheiro 15/12 (parcial):** nenhuma conta lida (`olheiro_conta` com "fetch failed" em 4 tentativas; servidor sem saída desde 13/12 ~23h). 14/12 também ficou sem leitura. Nenhuma promovida, nenhuma saída, nenhum crédito novo; os 2 dias não contam contra nenhuma conta. Prazos seguem: @paulocuenca e @simonsinek 26/12, @profgalloway 27/12.
@@ -94,6 +96,7 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 | 10 | simonsinek (a confirmar) | propósito e o porquê da marca | virada calma e frase final forte | en |
 | 11 | garyvee (a confirmar) | atenção e volume (degrau 1: postar todo dia) | ritmo de corte e reaproveitamento | en |
 | 12 | jasminestar (a confirmar) | marca e Instagram para pequeno negócio | cena do dia a dia do pequeno empresário | en |
+| 13 | calebralston ✔ | entrou por mérito em 17/12 (2 execuções com estouro assistido). Ressalvas: parte do público é criador de conteúdo, palavrão, vende programa próprio, publica cópias do mesmo reel (ignorar as de 0 a 26 curtidas) | título-ordem ou sem título, prova vivida, número repetido devagar | en |
 
 Fora de propósito: designers de identidade visual (público de designer), contas de "branding estético" sem fala.
 
