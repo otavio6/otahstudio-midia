@@ -14,33 +14,34 @@
    "title": "Posta toda semana e só\n||a mesma turma curte?",
    "tsize": 92,
    "top": 172,
-   "body": "Todo post dá 4 sinais do que falta na sua marca.\nAté o meu do Doritos.",
-   "imgSrc": "gfx/capas.png",
-   "imgX": 108,
-   "imgY": 588,
-   "imgW": 864,
+   "body": "**Isso só deu certo em Friends.** No seu perfil,\ntodo post dá 4 sinais do que falta na marca.",
+   "imgSrc": "gfx/capa.png",
+   "imgX": 80,
+   "imgY": 606,
+   "imgW": 920,
    "imgH": 620,
    "swipe": false
   },
   {
    "m": "B",
    "theme": "light",
-   "top": 220,
-   "eyebrow": "Antes dos 4 sinais, um número que o chefe do Instagram citou:",
-   "titleTop": 420,
+   "top": 230,
+   "eyebrow": "Antes dos 4 sinais, o cálculo que Adam Mosseri, chefe do Instagram, citou:",
+   "titleTop": 370,
    "title": "De cada 100 que viram,\n||quantos mandaram pra alguém.",
    "body": "“Se você é um criador novo, essa é provavelmente uma das métricas mais importantes.”",
    "imgSrc": "gfx/pontos.png",
    "imgX": 80,
-   "imgY": 900,
+   "imgY": 846,
    "imgW": 920,
-   "imgH": 330
+   "imgH": 372,
+   "bodyGap": 48
   },
   {
    "m": "O2",
    "theme": "dark",
-   "top": 240,
-   "step": 520,
+   "top": 262,
+   "step": 460,
    "tSize": 50,
    "items": [
     {
@@ -59,77 +60,58 @@
    "credTop": 1150,
    "credSize": 18,
    "imgSrc": "gfx/sinais.png",
-   "imgX": 86,
-   "imgY": 372,
+   "imgX": 76,
+   "imgY": 394,
    "imgW": 100,
-   "imgH": 600
+   "imgH": 600,
+   "numX": -8
   },
   {
-   "m": "V",
+   "m": "T",
    "theme": "dark",
    "title": "Faltam dois. ||Leitura minha:",
-   "a": "O sinal",
-   "b": "Faltou a pessoa pensar",
-   "listTop": 392,
-   "rows": [
-    [
-     "(03) Ninguém salvou",
-     "“Vou precisar disso.” ||O que você ensina que ela usa sem você do lado?"
-    ],
-    [
-     "(04) Ninguém comentou",
-     "“Me reconheci.” ||Que cena do dia do seu cliente só você sabe contar?"
-    ]
-   ],
-   "imgSrc": "gfx/icones.png",
-   "imgX": 80,
-   "imgY": 1020,
-   "imgW": 920,
-   "imgH": 200,
+   "points": [],
+   "lineY": 3000,
    "grid": false,
-   "rowSize": 44,
-   "labGap": 14,
-   "inv": true
+   "imgSrc": "gfx/faltam.png",
+   "imgX": 80,
+   "imgY": 410,
+   "imgW": 920,
+   "imgH": 780
   },
   {
    "m": "T",
    "theme": "light",
    "eyebrow": "Printa pro próximo post.",
    "title": "Antes de postar, ||3 testes.",
-   "lineY": 665,
-   "points": [
-    {
-     "y": "1",
-     "t": "**Pra quem a pessoa mandaria isso?**"
-    },
-    {
-     "y": "2",
-     "t": "**Ela explica isso em uma frase?**"
-    },
-    {
-     "y": "3",
-     "t": "**Que slide ela vai querer abrir de novo?**"
-    }
-   ],
+   "lineY": 3000,
+   "points": [],
    "foot": "Passou nos 3? *Pode postar.*",
-   "footTop": 1030,
+   "footTop": 1140,
    "ptSize": 33,
-   "grid": false
+   "grid": false,
+   "imgSrc": "gfx/testes.png",
+   "imgX": 80,
+   "imgY": 460,
+   "imgW": 920,
+   "imgH": 640,
+   "footSize": 60
   },
   {
    "m": "M2",
    "theme": "dark",
    "top": 230,
-   "title": "Você viu 2 das 5 perguntas ||de marca no slide 3.",
+   "title": "Você viu 2 das\n5 perguntas de marca\n||no slide 3.",
    "cta": "Comenta “MARCA”",
    "icon": "arrow",
-   "ctaTop": 590,
+   "ctaTop": 566,
    "imgSrc": "gfx/pdf.png",
    "imgX": 80,
-   "imgY": 760,
+   "imgY": 721,
    "imgW": 920,
-   "imgH": 470,
-   "note": "Te mando as 5 no direct, pra saber se a sua marca tem posicionamento."
+   "imgH": 502,
+   "note": "Te mando o checklist completo no direct.",
+   "ctaGap": 48
   }
  ],
  "colors": {

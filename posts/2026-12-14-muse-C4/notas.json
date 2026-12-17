@@ -1,6 +1,6 @@
 {
  "peca": "2026-12-14-muse-C4",
- "versao": 1,
+ "versao": 4,
  "revisores": "subagentes independentes (A2 potência, A5 copy, A7 qualidade), sem o raciocínio da criação",
  "rodadas": {
   "potencia": [
@@ -94,14 +94,14 @@
  },
  "notas": {
   "potencia": 7.5,
-  "copy": 8.5,
-  "qualidade": 8.56
+  "copy": 8.68,
+  "qualidade": 8.68
  },
  "fontes": [
   "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri",
   "https://www.socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/"
  ],
- "imagens": "capa e slide 4: slides reais de C1, C2 e C3 do próprio Otávio (posts/…/01.png e 02.png, só lidos); slide 7: página 1 real do PDF do MARCA (docs/materiais/01-MARCA…pdf); ícones genéricos; nenhuma interface de terceiro",
+ "imagens": "sofá de Friends, exposição The Friends Experience, via https://www.adorocinema.com/noticias/filmes/noticia-1000148182/; slide 6: recorte do PDF do MARCA",
  "rodada_16_12": {
   "potencia": 7.5,
   "copy": 8.6,
@@ -112,5 +112,16 @@
   },
   "copy_obs": "v3, A5 independente 16/12: a v2 levou 8,15 (reprova) → 8,43 → 8,47 → 8,60 (passa, nenhum abaixo de 8)",
   "qualidade_obs": "v3, A7 independente 16/12: 7,75 → 7,56 → 8,44 com rapport 7,5: reprova por 0,06 na média e pelo portão. Versão atual corrigida depois da 3ª rodada (barra dos 4 sinais junto do post do Doritos, frase de apoio ligando a foto, crédito sem duplicata), SEM nota nova."
+ },
+ "rodada_17_12": {
+  "potencia": 7.5,
+  "copy": 8.68,
+  "qualidade": 8.68,
+  "portao": {
+   "rapport": 9.0,
+   "layout": 9.0
+  },
+  "copy_obs": "v4, A5 independente 17/12: 8,59 → 8,62 → 8,66 → 8,68 (passa)",
+  "qualidade_obs": "A7 independente 17/12: v3 8,06 (reprova; rapport 7,5, layout 7) → v4 8,19 → 8,44 → 8,56 → 8,68 (passa; média 8,6875)"
  }
 }

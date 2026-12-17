@@ -4472,9 +4472,14 @@
     "em": "2026-12-16T23:35-03:00",
     "por": "análise 16/12",
     "o_que": "2026-12-18 12:00 → 2026-12-21 18:00. A v3 está segurada na arte (8,44; rapport 7,5) e a capa mostra o C5, que só sai em 18/12. Versão igual."
+   },
+   {
+    "em": "2026-12-17T07:21-03:00",
+    "por": "criacao",
+    "o_que": "revisor A7 novo reprovou a v3 (8,06). v4: capa com o sofá de Friends no lugar dos posts próprios, slides 4, 5 e 6 redesenhados, apoio da capa e 3 linhas novas. Passou: copy 8,68, arte 8,68, portão 9/9. Fica em_espera, e não rascunho, para o painel mostrar só as 5 peças do pedido (E20). A criação de 18/12 põe como rascunho para 21/12 18h."
    }
   ],
-  "versao": 3,
+  "versao": 4,
   "slides": 6,
   "tema": "Os sinais do carrossel (curtida, envio, 2º slide, salvamento, comentário) lidos como perguntas de marca. Gatilho: Adam Mosseri (Uppbeat, 03/11/2026: envios por alcance são 'provavelmente uma das métricas mais importantes' para criador novo; carrossel pode voltar no feed aberto no 2º slide) e Social Media Today (22/01/2025: curtida pesa um pouco mais com quem segue, envio com quem não segue). 2 das 5 perguntas do checklist MARCA no slide 3; as 5 no direct.",
   "angulo": "crença errada + mecanismo",
@@ -4485,17 +4490,17 @@
    "Gente nova chega pelo direct dos outros.",
    "O seu carrossel já está dizendo o que falta na sua marca."
   ],
-  "assinatura": "capa:A-titulo+leque-de-3-posts-reais-com-foto-Doritos+barra-4-sinais-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices+icones-escuro | V-ninguem-salvou×faltou-pensar+4-icones-escuro | T-3-testes-linha-claro | M2-cta+folha-do-PDF-larga-escuro",
+  "assinatura": "capa:A-titulo+foto-sofa-Friends+faixa-4-icones-escura | B-citacao+grade-100-pontos-largos-claro | O2-dois-indices+icones-escuro | dois-blocos-icone-contorno+pergunta-grande-escuro | 3-caixas-de-marcar-claro | M2-cta+cartao-do-PDF-com-2-de-5-perguntas-legiveis-escuro",
   "notas": {
    "potencia": 7.5,
-   "copy": 8.6,
-   "qualidade": 8.44,
+   "copy": 8.68,
+   "qualidade": 8.68,
    "portao": {
-    "rapport": 7.5,
-    "layout": 8.7
+    "rapport": 9.0,
+    "layout": 9.0
    },
-   "copy_obs": "v3, A5 independente 16/12: a v2 levou 8,15 (reprova) → 8,43 → 8,47 → 8,60 (passa, nenhum abaixo de 8)",
-   "qualidade_obs": "v3, A7 independente 16/12: 7,75 → 7,56 → 8,44 com rapport 7,5: reprova por 0,06 na média e pelo portão. Versão atual corrigida depois da 3ª rodada (barra dos 4 sinais junto do post do Doritos, frase de apoio ligando a foto, crédito sem duplicata), SEM nota nova."
+   "copy_obs": "v4, A5 independente 17/12: 8,59 → 8,62 → 8,66 → 8,68 (passa)",
+   "qualidade_obs": "A7 independente 17/12: v3 8,06 (reprova; rapport 7,5, layout 7) → v4 8,19 → 8,44 → 8,56 → 8,68 (passa; média 8,6875)"
   },
   "rodadas": {
    "potencia": [
@@ -4522,7 +4527,8 @@
   "data_anterior": "2026-12-18 12:00",
   "status_anterior": "agendado",
   "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'",
-  "alerta": "Revisor A7 novo até 19/12. Só sai depois do C5 (a capa mostra o C5): se o C5 for para a reserva, trocar a foto da capa antes. O PDF da palavra MARCA ainda traz 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento'). A fonte do Social Media Today (jan/2025) não abriu em 16/12: abrir antes de pedir o ok."
+  "alerta": "Não depende mais do C5: a capa agora é o sofá de Friends. Fontes do Mosseri abertas e conferidas em 17/12 (Uppbeat, 03/11/2026; Social Media Today, 22/01/2025). Antes de sair: o servidor ainda lê a lista antiga de palavras e não manda o PDF do MARCA sozinho; e o PDF tem 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento').",
+  "imagem": "sofá de Friends, exposição The Friends Experience, via https://www.adorocinema.com/noticias/filmes/noticia-1000148182/"
  },
  {
   "id": "2026-12-15-muse-R14",
@@ -7246,6 +7252,94 @@
     "em": "2026-12-16T23:35-03:00",
     "por": "análise 16/12",
     "o_que": "passa a ser o 1º da fila de gravação, antes da Coca: 45 s e só o celular na mão (Coca: ~89 s e uma lata de Natal), no assunto dos menores pulos da conta (53,9%, 55,2% e 55,2%)."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-story-20h-um-nome-so",
+  "data": "2026-12-20",
+  "titulo": "Story 20h: quantos nomes o seu negócio usa? (CBF, Futebol do Brasil)",
+  "tema": "A CBF pôs todas as competições nacionais numa marca só (Futebol do Brasil). Ponte: um salão com quatro nomes (Instagram, Google, WhatsApp e Pix) e a cliente que estranha o nome do Pix. Exemplo fictício, rotulado.",
+  "fonte": "https://www.cbf.com.br/selecao-brasileira/noticias/x/a/cbf-lanca-futebol-do-brasil-nova-marca-de-suas-competicoes-nacionais (04/12/2026; foto Rafael Ribeiro/CBF)",
+  "angulo": "identidade",
+  "metodo": "notícia → exemplo → frase pronta → pergunta",
+  "pensamento": "A cliente me chama e estranha o nome que aparece no Pix.",
+  "gancho": "A CBF juntou os campeonatos nacionais numa marca só.",
+  "ganchos_reserva": [
+   "Um salão, quatro nomes.",
+   "No Pix: “é esse nome mesmo?”"
+  ],
+  "assinatura": "story: foto-sangrada-fundida-no-preto+titulo-3-linhas-limao+pergunta | titulo+ficha-4-nomes-claro | titulo+balao-enviado-verde+cta-direct-grande-escuro",
+  "notas": {
+   "potencia": 7.83,
+   "copy": 8.59,
+   "qualidade": 8.61,
+   "portao": {
+    "rapport": 8.5,
+    "layout": 8.5
+   },
+   "obs": "revisores independentes em 17/12: copy 8,21 → 8,38 → 8,53 → 8,50 (reprova por 1 linha) → 8,59 (passa); arte 8,33 → 8,28 → 8,56 → 8,61 (passa; menor critério 7,5, leitura em 3 s). Depois da nota, só o balão da tela 3 subiu 12 px, pedido por ele."
+  },
+  "obs": "Fora do painel até o Otávio esvaziar a fila de 5 (E20). Sem figurinha, sem chama, sem texto de tempo. A CBF não diz que os campeonatos trocam de nome: manter 'marca', nunca 'nome só'.",
+  "formato": "story",
+  "slides": 3,
+  "andar": "meio",
+  "copy_skill": "copythinkers/viral",
+  "status": "em_espera",
+  "versao": 1,
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "horario": "20:00",
+  "revisoes": [
+   {
+    "em": "2026-12-17T07:21-03:00",
+    "por": "criacao",
+    "o_que": "criado para o dia vazio de decisoes.md (ordem 5 de 17/12); passou no A5 e no A7; em_espera por causa do E20"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-21-story-20h-palavra-humano",
+  "data": "2026-12-21",
+  "titulo": "Story 20h: quem responde no seu WhatsApp? (palavra do ano: humano)",
+  "tema": "'Humano' é a palavra do ano de 2026 do dicionário Cambridge. Ponte: a mensagem automática do WhatsApp que ninguém falaria em voz alta, e uma versão pronta com horário.",
+  "fonte": "https://www.folhape.com.br/noticias/dicionario-cambridge-elege-humano-palavra-do-ano/524851/ (17/11/2026) · imagem do C-3PO: Star Wars/Lucasfilm, via https://www.adorocinema.com/noticias/filmes/noticia-1000172158/",
+  "angulo": "crença errada",
+  "metodo": "cultura pop → frase pronta → teste → pergunta",
+  "pensamento": "Minha mensagem automática é igual à de todo mundo.",
+  "gancho": "Palavra do ano no dicionário Cambridge: Humano.",
+  "ganchos_reserva": [
+   "Quem responde no seu WhatsApp?",
+   "Lê a sua mensagem automática em voz alta."
+  ],
+  "assinatura": "story: olho+palavra-gigante-limao+foto-pop-em-cartao-com-balao-saindo+pergunta-escuro | titulo+balao-enviado-branco-a-direita+apoio-claro | titulo+cartao-com-onda-de-audio+cta-direct-escuro",
+  "notas": {
+   "potencia": 7.42,
+   "copy": 8.76,
+   "qualidade": 8.61,
+   "portao": {
+    "rapport": 9.0,
+    "layout": 8.5
+   },
+   "obs": "potência 7,42, abaixo do corte de 7,5: foi a 2ª melhor de 7 ideias e entrou porque story não usa vaga de feed. Revisores independentes em 17/12: copy 8,37 → 8,63 → 8,67 → 8,74 → 8,76 (passa); arte 8,28 → 8,33 → 8,61 → 8,61 (passa; leitura em 3 s no piso de 7)."
+  },
+  "obs": "Fora do painel até o Otávio esvaziar a fila de 5 (E20). Sem figurinha, sem chama, sem texto de tempo. O próximo story deve fechar de outro jeito: título + componente + 'direct ↓' já saiu em 17/12 e repete em 20 e 21/12 (nota do A7).",
+  "formato": "story",
+  "slides": 3,
+  "andar": "meio",
+  "copy_skill": "copythinkers/viral",
+  "status": "em_espera",
+  "versao": 1,
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "horario": "20:00",
+  "revisoes": [
+   {
+    "em": "2026-12-17T07:21-03:00",
+    "por": "criacao",
+    "o_que": "criado para o dia vazio de decisoes.md (ordem 5 de 17/12); passou no A5 e no A7; em_espera por causa do E20"
    }
   ]
  }

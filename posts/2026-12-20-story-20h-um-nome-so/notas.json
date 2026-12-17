@@ -1,0 +1,13 @@
+{
+ "peca": "2026-12-20-story-20h-um-nome-so",
+ "versao": 1,
+ "potencia": 7.83,
+ "copy": 8.59,
+ "qualidade": 8.61,
+ "portao": {
+  "rapport": 8.5,
+  "layout": 8.5
+ },
+ "obs": "revisores independentes em 17/12: copy 8,21 → 8,38 → 8,53 → 8,50 (reprova por 1 linha) → 8,59 (passa); arte 8,33 → 8,28 → 8,56 → 8,61 (passa; menor critério 7,5, leitura em 3 s). Depois da nota, só o balão da tela 3 subiu 12 px, pedido por ele.",
+ "por": "subagentes independentes A2, A5 e A7"
+}

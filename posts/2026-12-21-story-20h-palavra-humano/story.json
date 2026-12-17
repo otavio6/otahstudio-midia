@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-21-story-20h-palavra-humano",
+ "telas": [
+  {
+   "theme": "dark",
+   "top": 430,
+   "size": 216,
+   "ebGap": 10,
+   "eyebrow": "Palavra do ano no dicionário Cambridge:",
+   "title": "*Humano.*",
+   "pics": [
+    {
+     "src": "gfx/robo.png",
+     "x": 80,
+     "y": 735,
+     "w": 920,
+     "h": 540
+    }
+   ],
+   "source": "Fonte: Folha de Pernambuco, 17/11/2026",
+   "srcTop": 1438,
+   "srcSize": 24,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/080"
+   ],
+   "footTop": 1530,
+   "after": {
+    "top": 1325,
+    "size": 60,
+    "title": "Quem responde no seu WhatsApp?"
+   },
+   "titleX": -12
+  },
+  {
+   "theme": "light",
+   "top": 460,
+   "size": 124,
+   "title": "Se fosse *você*\nfalando:",
+   "pics": [
+    {
+     "src": "gfx/balao.png",
+     "x": 140,
+     "y": 830,
+     "w": 860,
+     "h": 390
+    }
+   ],
+   "after": {
+    "top": 1326,
+    "size": 62,
+    "title": "Troca o horário pelo seu."
+   },
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/080"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 460,
+   "size": 112,
+   "title": "Lê a sua mensagem\nautomática\n*em voz alta*.",
+   "pics": [
+    {
+     "src": "gfx/audio.png",
+     "x": 80,
+     "y": 890,
+     "w": 920,
+     "h": 250
+    }
+   ],
+   "cta": "Me manda a 1ª frase\nda sua no *direct* ↓",
+   "ctaTop": 1250,
+   "ctaSize": 72,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/080"
+   ],
+   "footTop": 1530
+  }
+ ]
+}

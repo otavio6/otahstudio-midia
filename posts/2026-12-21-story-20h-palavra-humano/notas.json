@@ -1,0 +1,13 @@
+{
+ "peca": "2026-12-21-story-20h-palavra-humano",
+ "versao": 1,
+ "potencia": 7.42,
+ "copy": 8.76,
+ "qualidade": 8.61,
+ "portao": {
+  "rapport": 9.0,
+  "layout": 8.5
+ },
+ "obs": "potência 7,42, abaixo do corte de 7,5: foi a 2ª melhor de 7 ideias e entrou porque story não usa vaga de feed. Revisores independentes em 17/12: copy 8,37 → 8,63 → 8,67 → 8,74 → 8,76 (passa); arte 8,28 → 8,33 → 8,61 → 8,61 (passa; leitura em 3 s no piso de 7).",
+ "por": "subagentes independentes A2, A5 e A7"
+}

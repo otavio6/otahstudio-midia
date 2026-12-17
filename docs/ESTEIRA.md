@@ -220,6 +220,9 @@ Para passar, a **média precisa ser ≥ 8,5 e nenhum critério pode ficar abaixo
   - no O2: `noGrid: true`, `hot` (só esse índice no acento, os outros em cinza) e `tSize` (tamanho do título de cada item).
 - Recursos novos do motor (09/12):
   - no T: `ptSize` (tamanho do texto de cada ponto; padrão 27). Ponto com texto em `**…**` sai em preto, para pergunta printável.
+- Recursos novos do motor (17/12):
+  - no V: `aInk: true` (coluna da esquerda em off-white) e `\n` dentro da coluna da esquerda; no O2: `numX` (desloca o índice); no M2: `ctaGap` (distância entre o botão e a nota);
+  - no story: `bg` (`{src, x, y, w, h}`, imagem atrás de tudo, para foto sangrada fundida no preto) e `titleX` (compensa o recuo óptico de título gigante). Exemplos: `posts/2026-12-20-story-20h-um-nome-so/` e `posts/2026-12-21-story-20h-palavra-humano/`.
 - Exemplos aprovados (média ≥ 8,5): `posts/2026-11-24-black-friday-clinica/spec.json` (carrossel, 8,56) e `posts/2026-11-26-preco-explicacao/spec.json` (estático, 8,63).
 - Fundamentos obrigatórios:
   - hierarquia clara;

@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-20-story-20h-um-nome-so",
+ "telas": [
+  {
+   "theme": "dark",
+   "bg": {
+    "src": "gfx/palco.png",
+    "x": 0,
+    "y": 240,
+    "w": 1080,
+    "h": 800
+   },
+   "top": 1010,
+   "size": 96,
+   "title": "A CBF juntou os\ncampeonatos nacionais\n*numa marca só*.",
+   "cta": "E a sua, quantos nomes tem?",
+   "ctaTop": 1352,
+   "ctaSize": 48,
+   "source": "Foto: Rafael Ribeiro/CBF · cbf.com.br, 04/12/2026",
+   "srcTop": 1452,
+   "srcSize": 24,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/079"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "light",
+   "top": 450,
+   "size": 104,
+   "title": "Um salão,\n*quatro nomes*.",
+   "pics": [
+    {
+     "src": "gfx/nomes.png",
+     "x": 80,
+     "y": 720,
+     "w": 920,
+     "h": 628
+    }
+   ],
+   "after": {
+    "top": 1400,
+    "size": 62,
+    "title": "E no Pix: “é esse nome mesmo?”"
+   },
+   "foot": [
+    "Exemplo",
+    "2026 · OH/079"
+   ],
+   "footTop": 1530
+  },
+  {
+   "theme": "dark",
+   "top": 460,
+   "size": 112,
+   "title": "Eu usaria um só.\n*No Pix, avisa antes:*",
+   "pics": [
+    {
+     "src": "gfx/balao.png",
+     "x": 200,
+     "y": 843,
+     "w": 800,
+     "h": 290
+    }
+   ],
+   "cta": "Quantos você usa?\nMe conta no *direct* ↓",
+   "ctaTop": 1250,
+   "ctaSize": 72,
+   "foot": [
+    "Branding & Posicionamento",
+    "2026 · OH/079"
+   ],
+   "footTop": 1530
+  }
+ ]
+}
