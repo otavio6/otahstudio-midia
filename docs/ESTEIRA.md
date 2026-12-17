@@ -345,6 +345,8 @@ Faça commit e push.
    - reels: IGRE02, IGRE03, IGRE23 views, IGRE11 alcance, IGRE21 compartilhamentos, IGRE12 salvamentos, IGRE24 tempo médio assistido, IGRE30 taxa de pulo;
    - conta: IGEV01 seguidores, IGEV43 ganhos, IGEV44 perdidos, IGEV06 alcance.
 
+   **Alcance do dia lido às 23h é parcial** (Guardião, 17/12): o número da conta ainda muda de madrugada (quase sempre sobe). Marque o dia de hoje como aberto, releia os 2 dias anteriores (alcance, views e visitas) e use só dia fechado em média, comparação e experimento. Dado: 08/12 foi gravado com 82 e fechou em 96; 09/12, 55 → 63; 10/12, 48 → 69; 16/12, 22 → 33 às 04h40. O erro é maior nos dias com reel às 18h, justo os que decidem o mix. Pelo conector, 17/12 ainda vinha vazio às 04h40: o dia da Meta parece virar por volta das 5h de Brasília (inferência), e não às 21h, como dizem as notas antigas em `data/performance/`.
+
    Salve tudo em `data/performance/AAAA-MM-DD.json`, com `"analisado_em": "AAAA-MM-DDTHH:MM-03:00"`. O arquivo **sempre** traz `"conta": {"seguidores": N}` no nível de cima, com o número do dia (o painel monta o gráfico de crescimento com esse campo). Ao atualizar o `status` de um item no registro (agendado, publicado), o painel muda de cor sozinho. Cada post é acompanhado por 30 dias, dia a dia.
 3. **Aprendizados.** Reescreva `data/aprendizados.md` (topo: data e hora da análise) com:
    - o placar: seguidores, ganho do dia, da semana e do mês, e quanto falta para 1.000;

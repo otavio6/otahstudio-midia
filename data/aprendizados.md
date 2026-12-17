@@ -9,7 +9,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro: conta, 5 reels e 2 carrosséis d
 - Quem entrou e quem saiu (Metricool, aproximado): **7 entraram e 5 saíram** de 01 a 14/12; 15 e 16/12 ainda sem valor.
 - Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed; a API não dá follows por reel).
 - **Saiu hoje: nada** (3º dia seguido). O C5 foi recusado às 18h: a aprovação era da v1 e a peça está na v3. O story das 20h não tinha aprovação.
-- Alcance da conta: 28 (13/12), 9, 2 e **22** hoje (lido às 23h24), com 5 visitas ao perfil. As peças relidas somam +4 de alcance, então falta dado para dizer de onde vieram os 22. Alcance único de 10 a 16/12: 116 contas.
+- Alcance da conta: 28 (13/12), 9, 2 e **33** em 16/12 (relido pelo Guardião em 17/12 04h40; às 23h24 eram 22), com 6 visitas ao perfil. Falta dado para dizer de onde vieram. Alcance único de 10 a 16/12: 123 contas.
 - **Gravação:** 0 brutos desde 30/11 (16 dias). 6º dia seguido sem reel.
 - **Aprovação:** nenhuma decisão no painel desde 11/12 13h12. O recorte do E19 está lá desde as 7h43 de hoje.
 - Leads: **0**. Comentários sem resposta: **0**.
@@ -49,7 +49,7 @@ Janela 17/11–16/12.
 - **Top 5 por alcance:** Teste 07 95, concorrente 87, Teste 03 84, fevereiro 69, Black 58 (todos reels). **Bottom 5:** 3 opções 13, Nivea 13, "qual o valor?" 14, atendente 14, C2 e C3 15 (todos feed).
 - **Compartilhamento, salvamento e seguidores:** sem como ranquear: 0 salvamentos e 0 compartilhamentos nos 10 reels; 0 follows nas 12 peças de feed.
 - **Medianas para moldes (8 reels com 48 h+, fora os M4):** alcance **57**, tempo médio **8,8 s**, % assistido **20,6%**, pulo **63,9%**.
-- **Médias de alcance (30 dias):** reels 61,8 × feed 16,8: **3,7×**. Dias com reel novo 60,9 (7 dias) × sem 19,1 (17 dias): **3,2×**.
+- **Médias de alcance (30 dias):** reels 61,8 × feed 16,8: **3,7×**. Dias com reel novo 67 (7 dias) × sem 19,6 (17 dias): **3,4×** (Guardião, 17/12: era 60,9 × 19,1; três dias de reel estavam com a leitura das 23h, antes de o dia da Meta fechar).
 
 ## O que funciona (com dados)
 1. **Reel é o único formato que sai da bolha.** Os 10 primeiros por alcance são reels; nenhuma peça de feed passou de 27.
@@ -65,7 +65,7 @@ Janela 17/11–16/12.
 4. **Alcance ainda não virou seguidor:** de 23/11 a 14/12 entraram 2 pessoas nos 7 dias com reel e 8 nos 15 dias sem reel. Números pequenos, e o seguidor pode vir dias depois, mas nada mostra que o reel que alcança mais traz mais gente. Acompanhar com os próximos reels.
 5. **Feed não cresce a conta:** 12 peças em 30 dias, alcance de 13 a 27, 0 follows.
 6. **Palavra-comentário sem audiência:** 0 comentários com palavra em 7 posts.
-7. **O perfil recebe visita e converte pouco:** de 11 a 16/12, 37 visitas e +2 seguidores (0,5 por 10; era 0,6 antes da bio nova). Fecha em 17/12.
+7. **O perfil recebe visita e converte pouco:** de 11 a 16/12, 38 visitas e +2 seguidores (0,5 por 10; era 0,6 antes da bio nova). Fecha em 17/12.
 8. **Pedir que o Otávio mande o reel para conhecidos não andou** em 2 tentativas (E1 e E15, sem teste).
 
 ## O que testar a seguir (até 3)

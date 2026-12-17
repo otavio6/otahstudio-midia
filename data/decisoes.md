@@ -18,7 +18,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 2. **C4 vai para 21/12 18h**, no lugar do C1, que fica sem data até ser refeito com até 10 slides. Dado: v3 com arte 8,44 e rapport 7,5, abaixo do portão.
 3. **Peça aprovada fica congelada** (E10 fechado, regra no `docs/ESTEIRA.md`). Dado: 10 das 43 peças aprovadas não saíram, 5 delas porque mudaram depois do ok.
 4. **O pedido de amanhã é 1 visita ao painel, com 5 peças prontas** (E20). Dado: 39 das 43 decisões vieram em acessos com 2 ou mais peças; blocos de 8 a 12 deram 0.
-5. **O recorte do E19 fica com 17/12 18h.** Dado: a Coca não foi gravada até 16/12 12h; revisor final 9; alcance médio de 60,9 nos dias com reel × 19,1 sem.
+5. **O recorte do E19 fica com 17/12 18h.** Dado: a Coca não foi gravada até 16/12 12h; revisor final 9; alcance médio de 67 nos dias com reel × 19,6 sem (Guardião, 17/12: corrigido com os dias já fechados; era 60,9 × 19,1).
 6. **"Depois das festas a gente vê" passa a ser o 1º da fila de gravação**, na frente da Coca. Dado: 45 s e só o celular na mão (a Coca tem ~89 s e pede uma lata de Natal), no assunto dos 3 menores pulos da conta.
 7. **2º recorte montado antes do resultado do 1º, e segurado.** Dado: sem bruto, 20/12 fica sem reel, e a leitura de 48 h só sai em 19/12 à noite.
 8. **Story do precinho vai para 19/12 20h.** Dado: sem aprovação para hoje; o assunto vale até 24/12.
@@ -83,6 +83,7 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 - Roteirista e Estrategista seguem sem rastro; sexta, 18/12, a contingência do placar vale.
 
 **Análise (17/12, 23h17)**
+- **Reler o alcance, as views e as visitas de 15 e 16/12 antes das contas** (Guardião, 17/12; regra em `docs/ESTEIRA.md`, Parte B, item 2). O número de 17/12 às 23h é parcial, ainda mais com reel às 18h.
 - O recorte saiu? Ler as primeiras 5 h. Ler o story das 20h ainda no ar.
 - Contar o E20: quantas das 5 foram aprovadas em 24 h e em quantos acessos.
 - **Fechar E9 e E13** (prazo 17/12).
@@ -104,7 +105,7 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 - **E19 (recorte de reel já gravado):** passa se, em 48 h, tiver alcance acima de 56,5 e pulo abaixo de 63,6% (critério da abertura). Prazo 22/12.
 - **E17 (pago, R$ 100):** Teste 07, em 95. Não ligado; só o Otávio liga. Prazo 23/12.
 - **E18 (quadro 0 A × B):** não começou; não fecha em 26/12.
-- **E13 (perfil):** 37 visitas e +2 seguidores de 11 a 16/12, 0,5 por 10 (base 0,6). Fecha em 17/12.
+- **E13 (perfil):** 38 visitas e +2 seguidores de 11 a 16/12, 0,5 por 10 (base 0,6). Fecha em 17/12.
 - **E9 (antecedência da aprovação de reel):** o recorte está no painel 34 h antes, sem decisão. Fecha em 17/12.
 - **E4 (palavra-comentário):** 7 posts, 0 comentários com a palavra.
 - **Fechados hoje:** E8 (a reserva gravada não aconteceu), E10 (deu errado; virou a regra da peça congelada), E15 (não testado).
@@ -118,6 +119,6 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 
 ## O que falta medir (dado que não temos)
 - Alcance de quem não segue, follows e visitas ao perfil por reel: a API não entrega.
-- De onde vieram os 22 de alcance de hoje: as peças relidas explicam 4.
+- De onde vieram os 33 de alcance de 16/12 (22 na leitura das 23h24).
 - Comentários com as palavras novas: o servidor ainda lê a lista antiga.
 - Nomes de quem entrou e saiu: depende da exportação do Otávio. Em número: 7 entraram e 5 saíram de 01 a 14/12.
