@@ -4426,8 +4426,8 @@
  },
  {
   "id": "2026-12-14-muse-C4",
-  "data": "2026-12-18",
-  "horario": "12:00",
+  "data": "2026-12-21",
+  "horario": "18:00",
   "formato": "carrossel",
   "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
   "plano": "muse-dezembro",
@@ -4467,6 +4467,11 @@
     "em": "2026-12-16T07:43-03:00",
     "por": "criacao",
     "o_que": "ordem 9 de decisoes.md: a v2 reprovou em copy nova (8,15) e virou v3. Slide 4 reescrito para mostrar o que falta, fonte no slide 3, legenda sem exagerar o peso do envio, capa com a foto do Doritos. Segurada na arte; limite de 2 voltas atingido."
+   },
+   {
+    "em": "2026-12-16T23:35-03:00",
+    "por": "análise 16/12",
+    "o_que": "2026-12-18 12:00 → 2026-12-21 18:00. A v3 está segurada na arte (8,44; rapport 7,5) e a capa mostra o C5, que só sai em 18/12. Versão igual."
    }
   ],
   "versao": 3,
@@ -4514,10 +4519,10 @@
   "instagram_media_id": null,
   "permalink": null,
   "copy_skill": "copythinkers/viral",
-  "data_anterior": "2026-12-15 18:00",
+  "data_anterior": "2026-12-18 12:00",
   "status_anterior": "agendado",
   "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'",
-  "alerta": "Para a criação de 17/12: revisor A7 novo. Se passar, rascunho no painel para 18/12 12h, com pedido de ok em 17/12. A capa mostra o C5: só sai depois do C5. O PDF da palavra MARCA ainda traz 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento'). Em 16/12 só a fonte do Uppbeat foi reaberta e conferida; a do Social Media Today (jan/2025) não abriu nesta execução: abrir antes de pedir o ok."
+  "alerta": "Revisor A7 novo até 19/12. Só sai depois do C5 (a capa mostra o C5): se o C5 for para a reserva, trocar a foto da capa antes. O PDF da palavra MARCA ainda traz 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento'). A fonte do Social Media Today (jan/2025) não abriu em 16/12: abrir antes de pedir o ok."
  },
  {
   "id": "2026-12-15-muse-R14",
@@ -4644,8 +4649,8 @@
  },
  {
   "id": "2026-12-16-muse-C5",
-  "data": "2026-12-16",
-  "horario": "18:00",
+  "data": "2026-12-18",
+  "horario": "12:00",
   "formato": "carrossel",
   "titulo": "C5 · 10 verdades duras sobre preço (Doritos)",
   "plano": "muse-dezembro",
@@ -4691,6 +4696,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "prazo da v3 estendido de 15/12 18h para 16/12 17h. Motivo: ela só ficou pronta em 15/12 de manhã, com o servidor fora do ar, e aprovar a v3 é o que resolve a aprovação antiga (v1), que segue programada e deve ser recusada às 18h. Sem ok, a análise de 16/12 passa para a reserva. Data, hora e versão iguais."
+   },
+   {
+    "em": "2026-12-16T23:35-03:00",
+    "por": "análise 16/12",
+    "o_que": "16/12 18h: o servidor recusou a aprovação da v1 ('A peça mudou depois da aprovação'). 2026-12-16 18:00 → 2026-12-18 12:00, no lugar do C4 (segurado na arte, e a capa dele mostra o C5). Mesma v3, precisa de novo Aprovar. Com a aprovação antiga já encerrada em erro, basta o ok na v3. Sem ok até 18/12 11h, vai para a reserva."
    }
   ],
   "versao": 3,
@@ -4753,7 +4763,9 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "alerta": "v3 no painel esperando o Aprovar até 16/12 17h (decisão 2 de 15/12). A aprovação antiga (v1) está programada para 16/12 18h e vai dar erro se a v3 não for aprovada. VERDADES não aparece na lista de palavras que o servidor lê (painel_leads, 15/12): até atualizar, o PDF sai à mão."
+  "alerta": "Esperando o Aprovar na v3 até 18/12 11h. Não mexer na peça: qualquer mudança volta a derrubar a aprovação.",
+  "data_anterior": "2026-12-16 18:00",
+  "erro_publicacao": "16/12 18h: 'A peça mudou depois da aprovação. Aprove de novo.'"
  },
  {
   "id": "2026-12-17-muse-R17",
@@ -6239,7 +6251,7 @@
  },
  {
   "id": "2026-12-14-story-09h-precinho-natal",
-  "data": "2026-12-16",
+  "data": "2026-12-19",
   "horario": "20:00",
   "formato": "story",
   "slides": 3,
@@ -6284,9 +6296,14 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "2026-12-16 09:00 → 2026-12-16 20:00. A manhã de 16/12 tem um pedido só, o do C5. Versão igual (2), segue sem aprovação."
+   },
+   {
+    "em": "2026-12-16T23:35-03:00",
+    "por": "análise 16/12",
+    "o_que": "2026-12-16 20:00 → 2026-12-19 20:00. Não teve aprovação para hoje; 17 e 18/12 já têm story, e o assunto vale até 24/12. Versão igual (2)."
    }
   ],
-  "data_anterior": "2026-12-16 09:00"
+  "data_anterior": "2026-12-16 20:00"
  },
  {
   "id": "2026-12-g3-havaianas",
@@ -6723,7 +6740,7 @@
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
   "status": "roteiro",
   "lote": "G3",
-  "gravar_em": "a remarcar (12/12 não gravado)",
+  "gravar_em": "2º da fila (sessão de sábado, 19/12, ou antes); publicar até 24/12",
   "notas": {
    "copy": 8.54,
    "copy_min": 8,
@@ -6765,6 +6782,11 @@
     "em": "2026-12-16T07:43-03:00",
     "por": "criacao",
     "o_que": "gancho de atualidade para a legenda ou o story, sem mexer na fala: em 14/12/2026 saiu que a Coca voltou a filmar o Natal com atores reais depois de 2 anos de IA (https://www.publicitarioscriativos.com/apos-dois-anos-coca-cola-troca-inteligencia-artificial-por-atores-reais-em-campanha-de-natal/)"
+   },
+   {
+    "em": "2026-12-16T23:35-03:00",
+    "por": "análise 16/12",
+    "o_que": "passa a ser a 2ª da fila de gravação, depois de 'depois das festas'. Sem bruto até 16/12 12h, perdeu 17/12 18h para o recorte do E19. Precisa sair até 24/12."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -7212,13 +7234,18 @@
    "copy_obs": "A5 independente, 16/12: 8,55 (reprova por retenção e duração) → 8,63 (passa, nenhum abaixo de 8)"
   },
   "status": "roteiro",
-  "gravar_em": "próximo da fila, depois da Coca",
+  "gravar_em": "1º da fila (sessão de sábado, 19/12, ou antes)",
   "obs": "05/01/2027 é terça e 07/01 é quinta (conferido). A promessa do 'me segue' é de conversa de venda, exceção à promessa única do docs/COPY.md §6, porque combina com o assunto.",
   "revisoes": [
    {
     "em": "2026-12-16T07:43-03:00",
     "por": "criacao",
     "o_que": "R3 do olheiro de 15/12 escrito como roteiro completo e revisado (ordem 5 de decisoes.md)"
+   },
+   {
+    "em": "2026-12-16T23:35-03:00",
+    "por": "análise 16/12",
+    "o_que": "passa a ser o 1º da fila de gravação, antes da Coca: 45 s e só o celular na mão (Coca: ~89 s e uma lata de Natal), no assunto dos menores pulos da conta (53,9%, 55,2% e 55,2%)."
    }
   ]
  }

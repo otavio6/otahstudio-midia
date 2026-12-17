@@ -1146,10 +1146,28 @@
       "id": "analise-2026-12-16T23:23",
       "tarefa": "analise",
       "inicio": "2026-12-16T23:23:01-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-16T23:30:56-03:00",
+      "resumo": "C5 recusado às 18h (aprovação da v1, peça na v3) e nada no ar pelo 3º dia; 142 seguidores (+1 no dia, +3 na semana, faltam 58), 0 brutos e nenhuma decisão no painel desde 11/12; a análise passou o C5 para 18/12 12h, o C4 para 21/12 e o story do precinho para 19/12, criou a regra da peça aprovada congelada, abriu o E20 (1 visita ao painel para 5 peças prontas), pôs 'depois das festas' em 1º na gravação e fechou E8, E10 e E15. add_repo indisponível (usado o clone da sessão); otahstudio-brutos sem acesso (403).",
+      "etapas": {
+        "posts_medidos": 22,
+        "seguidores": 142,
+        "ganho_dia": 1,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 1,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 3,
+        "rascunhos_esperando_ok": 5,
+        "experimentos_atualizados": 10,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 3,
+        "moldes_venceram_ou_cairam": 0,
+        "regras_novas": 1,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }

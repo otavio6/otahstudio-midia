@@ -32,6 +32,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Análise 08/12 (crédito por fonte):** os 2 reels publicados hoje (Teste 03 e Teste 01) são da casa, sem conta de origem: nenhum crédito a dar. O mecanismo do Teste 03 (caso próprio com número nos primeiros segundos, 41,4% assistido) é o do M13 (@denerlippert, @garyvee, @alfredosoares, olheiro 08/12): fica anotado como sinal, sem crédito formal até um reel com `molde: M13` ir ao ar.
 
+**Análise 16/12:** nenhum crédito novo (nenhum reel novo). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 95 de alcance.
+
 **Análise 15/12:** nenhum crédito novo (nenhum reel novo). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 95 de alcance. @thiagoreis perde o reforço parcial que tinha no M14. O servidor voltou (conferido às 23h18): o olheiro de 16/12 pode ler contas de novo.
 
 **Olheiro 16/12:** servidor de volta, 20 de 20. **@falajoaobranco** deu o par mais limpo do dia (Dgr7_1fxQnN 3,01 × Dgr8K51x6M0 0,33, mesmo episódio) e reforçou M12 e M14. @thiagoreis: 4 dos maiores são política e imposto; o único de vendas que andou usa a série Rauls (Dg7XmyVpTcs, 0,92). @alfredosoares: 29 de 50 com curtidas ocultas, 50 posts cobrem 3 dias. @denerlippert: nenhum post desde 30/11. @hormozi, @leilahormozi, @garyvee: só mentalidade e vida no topo. @rafaelkiso, @leandroladeiran, @danielpriestley: nenhum estouro novo. Descoberta: **@calebralston** entra em `candidatas.md` (1ª execução, 2 estouros assistidos, origem do M18); @walksbr vira fonte de temas do M16. Fora por limite: @paulocuenca, @profgalloway, @simonsinek, @donaldmiller, @jasminestar, @thechrisdo, @abarbaratorres, @oandrelona. Nenhuma promovida, nenhuma saída, nenhum crédito novo.
