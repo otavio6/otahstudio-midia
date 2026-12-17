@@ -1141,6 +1141,15 @@
         "copy_skill": "copythinkers/viral",
         "obs_ideias": "radar de 16/12: memes do Google, Natal CNDL/SPC, Coca volta a atores reais (14/12), Lojas Mel (fora: envolve investigação e política), KFC Daniel (fora: é de 2024), novidades do Instagram. Sem A2: o mix da semana já tem os 2 carrosséis e nenhuma ideia virou peça nova."
       }
+    },
+    {
+      "id": "analise-2026-12-16T23:23",
+      "tarefa": "analise",
+      "inicio": "2026-12-16T23:23:01-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
