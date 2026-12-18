@@ -1233,10 +1233,19 @@
       "id": "criacao-2026-12-18T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-18T06:51:22-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-18T07:54:49-03:00",
+      "resumo": "2º pedido do E20 enviado com 5 peças (C5 hoje 12h com prazo às 11h, recorte hoje 18h, story Hering hoje 20h, story precinho 19/12 20h, 2º recorte 20/12 19h). O 2º recorte do E19 ('Faltou gente na sua reunião', 29,5 s, a partir do Teste 02) passou na 3ª rodada: vídeo 9, copy 8,58; Predictor: viralização 56, gancho 45, retenção 80. Abre na fala do cliente, e não na pergunta pronta, porque o revisor de copy reprovou a 1ª ordem. Story 'sabor concorrente' voltou para em_espera (limite de 5). PDF VERDADES sem data. Servidor no ar, 142 seguidores, 0 ideias, 0 comentários, 0 leads, 0 brutos novos, nenhuma decisão desde 11/12. Nenhum carrossel nem story novo, por ordem de decisoes.md. add_repo indisponível (usado o clone da sessão); otahstudio-brutos sem acesso, notas do Predictor ficaram no registro.",
+      "etapas": {
+        "ideias": 0,
+        "pecas": 1,
+        "reels": 1,
+        "stories": 0,
+        "rascunhos": 5,
+        "revisores": 6,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0
+      }
     }
   ]
 }
