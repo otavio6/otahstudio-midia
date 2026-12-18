@@ -1200,6 +1200,15 @@
         "copy_skill": "copythinkers/viral",
         "obs_ideias": "radar de 17/12: CBF (Futebol do Brasil) 7,83, 'humano' do Cambridge 7,42, mesa da família 7,33, como te indicam 7,25, Coca 'Eu odeio o Natal' 6,92, Morango Cravejado 6,75, Pantone Aqua Splash 6,58."
       }
+    },
+    {
+      "id": "analise-2026-12-17T23:23",
+      "tarefa": "analise",
+      "inicio": "2026-12-17T23:23:28-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
