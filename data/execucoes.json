@@ -1205,10 +1205,29 @@
       "id": "analise-2026-12-17T23:23",
       "tarefa": "analise",
       "inicio": "2026-12-17T23:23:28-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-17T23:28:06-03:00",
+      "resumo": "Nada no ar pelo 4º dia: o recorte das 18h e o story das 20h ficaram sem aprovação (1º pedido do E20: 0 de 5 em 16 h); 142 seguidores (0 no dia, +2 na semana, faltam 58), 0 brutos, 0 leads, 0 comentários. A análise passou o recorte para 18/12 18h, liberou o 2º recorte para 20/12 19h sem esperar o 1º, trocou 2 stories de data e fechou E9 e E13 (não deram certo). 1 resposta a story sem story do painel: provável post pelo app. add_repo indisponível (usado o clone da sessão); otahstudio-brutos sem acesso (403), lista de seguidores não comparada.",
+      "etapas": {
+        "posts_medidos": 22,
+        "seguidores": 142,
+        "ganho_dia": 0,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 0,
+        "sem_aprovacao_no_horario": 2,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 3,
+        "rascunhos_esperando_ok": 5,
+        "experimentos_atualizados": 8,
+        "experimentos_abertos": 0,
+        "experimentos_fechados": 2,
+        "moldes_venceram_ou_cairam": 0,
+        "regras_novas": 0,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }
