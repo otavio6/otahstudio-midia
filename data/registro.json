@@ -7085,7 +7085,7 @@
    "qualidade_obs": "revisores independentes em 16/12: arte 8,17 (reprova) → 8,33 (reprova) → 8,57 (passa); copy 8,41 → 8,62 (passa). Depois da nota, só 2 acertos de alinhamento na tela 2 pedidos por ele (seta 9 px, realce 6 px)."
   },
   "copy_skill": "copythinkers/viral",
-  "status": "rascunho",
+  "status": "em_espera",
   "versao": 2,
   "metricool": null,
   "instagram_media_id": null,
@@ -7111,6 +7111,11 @@
     "em": "2026-12-17T23:40-03:00",
     "por": "análise 17/12",
     "o_que": "2026-12-18 20:00 → 2026-12-22 20:00: cede 18/12 ao story da Hering, que tem prazo; 22/12 estava sem story. Versão igual (2)."
+   },
+   {
+    "em": "2026-12-18T08:05-03:00",
+    "por": "criacao",
+    "o_que": "rascunho → em_espera: o 2º recorte do E19 passou e virou a 5ª peça do pedido (decisoes.md de 18/12, criação, item 4; limite de 5 do E20). Arte e versão iguais; data segue 22/12 20h."
    }
   ],
   "data_anterior": "2026-12-18 20:00"
@@ -7356,6 +7361,107 @@
     "em": "2026-12-17T07:21-03:00",
     "por": "criacao",
     "o_que": "criado para o dia vazio de decisoes.md (ordem 5 de 17/12); passou no A5 e no A7; em_espera por causa do E20"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-reel-quem-mais-decide",
+  "data": "2026-12-20",
+  "horario": "19:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: faltou gente na sua reunião (recorte)",
+  "tema": "Recorte do Teste 02 (10/12), com outra ordem, outro título, telas refeitas e cartela nova: o cliente diz \"vou falar com meu sócio\" e você explica tudo duas vezes; a saída é perguntar quem mais decide antes de marcar",
+  "fonte": "posts/2026-12-01-teste-02-vou-pensar/video.mp4 (12,875 a 29,125 s; 30,0 a 33,75 s; 44,5 a 50,79 s) · https://www.instagram.com/reel/DgxbVtqh1C1/",
+  "recorte_de": "2026-12-01-teste-02-vou-pensar",
+  "experimento": "E19",
+  "andar": "topo",
+  "molde": "controle",
+  "historia": "sem história: cena do dia a dia com frase pronta",
+  "angulo": "tempo e alívio",
+  "metodo": "PAS",
+  "pensamento": "O cliente gostou, mas agora vai falar com o sócio, e eu vou ter que explicar tudo de novo.",
+  "gancho": "Vou falar com meu sócio, vou falar com meu esposo, seja com quem for.",
+  "ganchos_reserva": [
+   "Pergunta quem mais decide",
+   "Não apresenta sem quem decide"
+  ],
+  "roteiro": {
+   "tela": "FALTOU GENTE NA SUA REUNIÃO",
+   "fala": [
+    "Vou falar com meu sócio, vou falar com meu esposo, seja com quem for.",
+    "E aí, às vezes, você tem que explicar tudo de novo numa nova reunião e investir o seu tempo de novo pra uma incerteza, se você vai fechar ou não.",
+    "Então, antes de qualquer reunião, pergunta: opa, é você mesmo quem decide?",
+    "Beleza, vamos marcar então com quem decide junto com você, pra eu já explicar pra vocês dois.",
+    "Assim você explica direto pra quem decide e aumenta muito mais a sua oportunidade de venda."
+   ],
+   "tipo": "seguidor"
+  },
+  "assinatura": "reel",
+  "desejo": "riqueza",
+  "copy_skill": "copythinkers/viral",
+  "notas": {
+   "potencia": null,
+   "copy": 8.58,
+   "qualidade": 9,
+   "copy_obs": "A5 independente, 3 rodadas (um revisor novo em cada): 7,89 (reprova: a resposta vinha antes do problema) → 8,43 (reprova: uma frase repetida) → 8,58, menor nota 8 (passa).",
+   "qualidade_obs": "revisor de vídeo independente, 3 rodadas: 7 → 8 → 9 em todos os critérios (libera).",
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 56,
+    "gancho": 45,
+    "retencao": 80,
+    "trecho": "15 s iniciais da versão 2 (a final só mudou as aspas na fala do quadro 0 nesse trecho)",
+    "job": "240fda43-e6c5-47d5-b8ea-29dbefc18c0e",
+    "comparacao": {
+     "abertura": "1ª versão, abrindo em 'Então, antes de qualquer reunião, pergunta'",
+     "viralizacao": 47,
+     "gancho": 27,
+     "retencao": 99,
+     "job": "8a2a00e7-eea7-4aa7-98d7-371780fbac9f"
+    },
+    "creditos": 0,
+    "em": "2026-12-18T08:05-03:00",
+    "obs": "nota da ferramenta, estimativa. Registrada aqui porque otahstudio-brutos (previsoes-virais.md) não está liberado nesta tarefa."
+   }
+  },
+  "status": "rascunho",
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "ficha": {
+   "edicao": {
+    "gancho": {
+     "tipo": "cena",
+     "texto_tela": "FALTOU GENTE NA SUA REUNIÃO",
+     "primeira_frase": "Vou falar com meu sócio",
+     "visual": "cartão lima + sublinhado",
+     "duracao_s": 2.5
+    },
+    "gancho_tipo": "cena",
+    "duracao_s": 29.5,
+    "tecnicas": [
+     "duas reuniões que se enchem",
+     "barra de tempo repetido",
+     "pergunta em tela lima cheia",
+     "tela dividida com 1 reunião só",
+     "pessoa pequena com esquema",
+     "cartela final"
+    ],
+    "som": "mesmo áudio do reel de origem, 3 emendas em silêncio, -14,2 LUFS",
+    "cta": "seguir",
+    "variavel_testada": "recorte (outra ordem, outro começo e outro título)",
+    "trial_reel": false
+   }
+  },
+  "obs": "Para o Otávio olhar: risco cinza sobre a barba na capa e nos primeiros 3,75 s; já estava no reel de 10/12. A fala é a dele, em outra ordem (o problema antes da pergunta) e sem 2 trechos.",
+  "revisoes": [
+   {
+    "em": "2026-12-18T08:05-03:00",
+    "por": "criacao",
+    "o_que": "montado a partir do video.mp4 publicado (bruto sem acesso nesta tarefa). decisoes.md pedia abrir na pergunta pronta; a 1ª versão fez isso e o revisor de copy reprovou (7,89: a resposta vinha antes do problema). A versão que passou abre na fala do cliente, e a pergunta vem aos 12 s. O título segue como posição, não assunto."
    }
   ]
  }

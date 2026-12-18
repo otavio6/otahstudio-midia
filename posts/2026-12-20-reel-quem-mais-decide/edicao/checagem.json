@@ -1,0 +1,152 @@
+{
+ "ok": false,
+ "itens": [
+  {
+   "item": "resolução",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "1080x1920",
+   "regra": "1080x1920"
+  },
+  {
+   "item": "quadros",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 24.0,
+   "regra": "24 fps"
+  },
+  {
+   "item": "duração",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 29.54,
+   "regra": "até 90 s"
+  },
+  {
+   "item": "volume",
+   "nivel": "ok",
+   "ok": true,
+   "valor": -14.2,
+   "regra": "-15 a -13 LUFS"
+  },
+  {
+   "item": "pico real",
+   "nivel": "ok",
+   "ok": true,
+   "valor": -1.4,
+   "regra": "até -1 dBTP"
+  },
+  {
+   "item": "emendas",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "3 emendas; ruído de sala -40 dBFS; 0 com voz ainda soando no corte",
+   "regra": "corte com som até 12 dB acima do ruído de sala; acima disso, confirmar na transcrição que o corte cai entre duas palavras"
+  },
+  {
+   "item": "silêncio digital",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "0 trechos",
+   "regra": "nenhum silêncio absoluto > 30 ms no meio do vídeo"
+  },
+  {
+   "item": "bloco mínimo",
+   "nivel": "atencao",
+   "ok": true,
+   "valor": "1 blocos abaixo de 0,8 s",
+   "regra": "reprova abaixo de 0,6 s; atenção de 0,6 a 0,8 s",
+   "onde": [
+    {
+     "tempo": 3.81,
+     "texto": "E AÍ, ÀS VEZES",
+     "s": 0.65,
+     "reprova": false
+    }
+   ]
+  },
+  {
+   "item": "leitura",
+   "nivel": "atencao",
+   "ok": true,
+   "valor": "5 blocos acima de 20 car/s",
+   "regra": "reprova acima de 30 caracteres por segundo; atenção de 20 a 30",
+   "onde": [
+    {
+     "tempo": 1.66,
+     "texto": "“VOU FALAR COM MEU ESPOSO”",
+     "car_por_s": 28.3,
+     "reprova": false
+    },
+    {
+     "tempo": 3.81,
+     "texto": "E AÍ, ÀS VEZES",
+     "car_por_s": 21.5,
+     "reprova": false
+    },
+    {
+     "tempo": 8.19,
+     "texto": "E INVESTIR O SEU TEMPO DE NOVO",
+     "car_por_s": 21.1,
+     "reprova": false
+    },
+    {
+     "tempo": 17.52,
+     "texto": "com quem decide junto com você",
+     "car_por_s": 21.0,
+     "reprova": false
+    },
+    {
+     "tempo": 26.33,
+     "texto": "Antes de marcar: quem mais decide? / Me segue que eu mostro onde mais tem venda parada",
+     "car_por_s": 26.8,
+     "reprova": false
+    }
+   ]
+  },
+  {
+   "item": "gancho no quadro 0",
+   "nivel": "ok",
+   "ok": true,
+   "valor": 42061,
+   "regra": "texto/caixa da marca visível no quadro 0"
+  },
+  {
+   "item": "zona segura",
+   "nivel": "reprova",
+   "ok": false,
+   "valor": "4 quadros fora",
+   "regra": "texto entre 250 e 1580 px",
+   "onde": [
+    {
+     "tempo": 14.5,
+     "topo": 0,
+     "base": 1918
+    },
+    {
+     "tempo": 15.0,
+     "topo": 0,
+     "base": 1918
+    },
+    {
+     "tempo": 15.5,
+     "topo": 0,
+     "base": 1918
+    },
+    {
+     "tempo": 16.0,
+     "topo": 0,
+     "base": 1918
+    }
+   ],
+   "explicacao": "falso positivo na tela lima chapada (14,33 a 16,25 s): o detector conta o fundo como texto; o texto preto fica de 581 a 1190 px"
+  },
+  {
+   "item": "legenda do post",
+   "nivel": "ok",
+   "ok": true,
+   "valor": "506 bytes",
+   "regra": "legenda.txt existe e não está vazia"
+  }
+ ]
+}

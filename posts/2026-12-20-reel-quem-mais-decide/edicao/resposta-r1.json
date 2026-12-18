@@ -1,0 +1,10 @@
+[{"id":"geral","resposta":"feito","detalhe":"o revisor de copy reprovou a ordem (a dica vinha antes do problema). A ordem mudou: problema (0 a 12,1 s), pergunta pronta (12,1 a 16,25 s), marcar com os dois (16,25 a 20,0 s), conclusão (20,0 a 31,4 s), cartela. Duração 34,6 s (cartela de 3,25 s). Título novo: FALTOU GENTE NA SUA REUNIÃO. Os tempos abaixo são do vídeo novo."},
+{"id":"D1","resposta":"feito","detalhe":"o trecho que trazia a sobra saiu (a frase 'algo que acontece é que essa pessoa fala' não está mais no corte); conferir em 0,00 s e 12,125 s"},
+{"id":"D2","resposta":"feito","detalhe":"base e camada de motion na mesma contagem de quadros; trocas em 3,792, 12,125, 14,333, 16,25, 17,083, 20,0, 23,5, 27,542 e 31,375 s"},
+{"id":"D3","resposta":"feito","detalhe":"a repetição vinha do tempo arredondado do arquivo intermediário; a barra da REUNIÃO 1 agora cresce em todos os quadros"},
+{"id":"D4","resposta":"feito","detalhe":"'E INVESTIR O SEU TEMPO DE NOVO' 8,19 a 9,61 s; 'PRA UMA INCERTEZA' 9,61 s; 'E AUMENTA MUITO MAIS' 27,54 a 29,41 s; 'A SUA OPORTUNIDADE DE VENDA' 29,41 s"},
+{"id":"D5","resposta":"feito","detalhe":"o texto some antes do esquema entrar (18,93 s); a caixa entra já no tamanho final"},
+{"id":"D6","resposta":"feito","detalhe":"pílula 'Seguir' de 30,18 a 31,375 s, topo em 300 px"},
+{"id":"D7","resposta":"feito","detalhe":"o trecho saiu"},
+{"id":"D8","resposta":"feito","detalhe":"título de 327 a 599 px, com a fala em pílula preta acima (250 px)"},
+{"id":"D9","resposta":"feito","detalhe":"entra em 27,54 s"}]

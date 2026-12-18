@@ -1,0 +1,78 @@
+<!doctype html><meta charset=utf-8><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;position:relative;font-family:Inter;overflow:hidden;background:transparent}
+.s{position:absolute;inset:0;display:none}.a{position:absolute}
+.c{position:absolute;left:0;width:1080px;text-align:center}
+.cap{display:inline-block;background:#D4FF3A;color:#0B0B0C;font-weight:600;font-size:54px;line-height:1.36;letter-spacing:.02em;padding:2px 20px 2px;border-radius:8px;white-space:pre}
+.capk{background:#0B0B0C;color:#D4FF3A}
+.big{font-family:'Inter Display',Inter;font-weight:800;letter-spacing:-.025em}
+svg{position:absolute;left:0;top:0}
+</style><body>
+<div id=s1 class=s>
+ <div class=c style="top:250px"><span class="cap capk" id=c1 style="font-size:42px;padding:0 20px"></span></div>
+ <div class=a style="left:90px;top:327px;width:900px;height:272px;background:#D4FF3A;border-radius:18px;text-align:center">
+  <div class=big style="font-size:106px;line-height:1.06;color:#0B0B0C;padding-top:16px">FALTOU GENTE<br><span style="position:relative">NA SUA REUNIÃO<i id=u1 style="position:absolute;left:0;bottom:-1px;height:9px;background:#0B0B0C;width:0"></i></span></div></div>
+</div>
+<div id=s2 class=s style="background:#D4FF3A">
+ <div class="c big" style="top:640px;font-size:160px;line-height:1.02;color:#0B0B0C" id=q></div>
+</div>
+<div id=s3 class=s>
+ <div class=a id=pn style="left:0;top:0;width:1080px;height:1920px;background:#F2F2EE"></div>
+ <div class="c big" id=p1 style="font-size:92px;line-height:1.08;color:#0B0B0C"></div>
+ <div id=dg><svg width=1080 height=780 id=sv></svg></div>
+</div>
+<div id=s4 class=s><div class=c style="top:396px"><span class="cap capk" style="font-size:46px">SE VOCÊ NÃO PERGUNTA</span></div></div>
+<div id=s5 class=s style="background:#0B0B0C"><svg width=1080 height=1920 id=s5v></svg><div class="c big" id=fon style="top:1168px;font-size:148px;line-height:1;color:#D4FF3A"></div>
+ <div class=c style="top:1440px"><span class=cap id=c5></span></div></div>
+<div id=s6 class=s><svg width=1080 height=1920 id=s6v></svg><div class="c big" style="top:300px;font-size:104px;line-height:1.06;color:#D4FF3A" id=h6></div><div class=c style="top:1400px"><span class=cap id=c6></span></div></div>
+<div id=s7 class=s><img id=pt class=a style="left:164px;top:488px;display:none"><div class=c style="top:562px"><span class=cap>E AUMENTA MUITO MAIS</span></div></div>
+<div id=s9 class=s><div class=c style="top:300px"><span id=sg style="display:inline-block;background:#D4FF3A;color:#0B0B0C;font-weight:700;font-size:52px;padding:16px 52px;border-radius:60px">Seguir</span></div></div>
+<div id=s8 class=s style="background:#0B0B0C"><div class=c id=l8 style="top:692px;font-weight:600;font-size:50px;line-height:1.3;color:#fff">Antes de marcar: quem mais decide?</div>
+ <div class="c big" id=m8 style="top:800px;font-size:104px;line-height:1.1;color:#D4FF3A">Me segue que eu<br>mostro onde mais<br>tem venda parada</div>
+ <div class=c id=b8 style="top:1200px"><span style="display:inline-block;background:#D4FF3A;color:#0B0B0C;font-weight:700;font-size:52px;padding:20px 60px;border-radius:60px">Seguir</span></div></div>
+<script>
+const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-cl(x),3),E=(t,a,d=.28)=>ez((t-a)/d);
+const L='#D4FF3A',K='#0B0B0C';
+function words(t,list){return list.map(([w,a])=>w==='|'?'<br>':`<span style="display:inline-block;opacity:${t>=a?E(t,a-.04,.16):0};transform:translateY(${(1-E(t,a-.04,.22))*24}px)">${w}</span>`).join(' ').replace(/ <br> /g,'<br>')}
+function pick(t,l){let r='';for(const[x,a]of l)if(t>=a)r=x;return r}
+function cap(el,t,l){const x=pick(t,l);el.textContent=x;el.style.display=x?'inline-block':'none';if(el.id=='c5')el.style.fontSize=x.length>27?'46px':'54px'}
+function circ(x,y,r,fill,st,tx,tc,o=1,fs=34){const ls=tx.split('|');return `<g opacity=${o}><circle cx=${x} cy=${y} r=${r} fill="${fill}" stroke="${st}" stroke-width=5 />`+ls.map((l,i)=>`<text x=${x} y=${y+fs*.36+(i-(ls.length-1)/2)*fs*1.08} text-anchor=middle font-family=Inter font-weight=700 font-size=${fs} fill="${tc}">${l}</text>`).join('')+'</g>'}
+function set(T){
+ let t;if(T<3.7916)t=-1;else if(T<12.1249)t=T+9.7917;else if(T<14.3333)t=-1;else if(T<20.0)t=T-12.1667;else t=T+7.0;
+ const inS1=T<2.4999;
+ const show={s1:inS1,s2:T>=14.3333&&t>=2.16&&t<4.0833,s3:t>=4.0833&&t<7.8333,s4:false,s5:t>=13.5833&&t<21.9166,s6:T>=19.9999&&t<29.4583,s7:t>=29.4583&&t<31.33,s8:t>=33.2916,s9:t>=32.1&&t<33.2916};
+ for(const k in show)$(k).style.display=show[k]?'block':'none';
+ if(show.s1){cap($('c1'),T,[['“VOU FALAR COM MEU SÓCIO”',0],['“VOU FALAR COM MEU ESPOSO”',1.66]]);$('u1').style.width=(ez((T-.42)/.5)*100)+'%'}
+ if(show.s2){$('q').innerHTML=words(t,[['“Opa,',2.14],['é',2.44],['você',2.52],['|',0],['mesmo',2.9],['|',0],['quem',3.14],['|',0],['decide?”',3.32]]).replace(/“Opa, /,'“Opa, ');$('q').style.top='560px'}
+ if(show.s3){const sp=t>=4.9166;$('pn').style.height=sp?'780px':'1920px';
+  const ph2=6.72;const o1=t<ph2-.06?1:1-cl((t-ph2+.06)/.1);
+  $('p1').style.opacity=o1;$('p1').style.top=sp?'264px':'640px';$('p1').style.fontSize=sp?'104px':'136px';
+  $('p1').innerHTML=sp?words(t,[['Vamos',0],['marcar',0],['|',0],['com',5.36],['quem',5.46],['decide',5.6],['|',0],['junto',6.0],['com',6.24],['você',6.4]]):words(t,[['Beleza,',4.06],['|',0],['vamos',4.56],['marcar',4.7]]);
+  let g='';if(t>=ph2){const a=E(t,ph2+.06,.25),b=E(t,7.2,.28);
+   g+=`<rect x=140 y=330 width=800 height=330 rx=40 fill="#fff" stroke="${K}" stroke-width=5 opacity=${a} />`;
+   g+=circ(540-190*1,495,112,'#fff',K,'CLIENTE',K,a,42);
+   g+=circ(540+190,495,112*(.7+.3*b),L,K,'SÓCIO',K,b,42);
+   g+=`<g opacity=${a}><rect x=330 y=284 width=420 height=88 rx=10 fill="${K}"/><text x=540 y=347 text-anchor=middle font-family=Inter font-weight=800 font-size=54 fill="${L}">1 REUNIÃO SÓ</text></g>`}
+  $('sv').innerHTML=g}
+ if(show.s5){let g='';
+  const card=(y,n,t0,tb,te,fill)=>{const a=E(t,t0,.3);if(a<=0)return'';const bg=fill?L:K,fg=fill?K:L;let r=`<g opacity=${a} transform="translate(0 ${(1-a)*40})"><rect x=110 y=${y} width=860 height=330 rx=28 fill="${bg}" stroke="${L}" stroke-width=5 /><text x=164 y=${y+98} font-family="Inter Display,Inter" font-weight=800 font-size=76 letter-spacing=-1 fill="${fg}">REUNIÃO ${n}</text>`;
+   const w=[732,600,680];for(let i=0;i<3;i++){const p=cl((t-tb-(te-tb)*i/3)/((te-tb)/3));r+=`<rect x=164 y=${y+148+i*50} width=${w[i]} height=22 rx=11 fill="${fg}" opacity=.2 /><rect x=164 y=${y+148+i*50} width=${w[i]*p} height=22 rx=11 fill="${fg}"/>`}
+   return r+'</g>'};
+  g+=card(290,'1',13.5,13.72,15.45,false);g+=card(670,'2',15.94,16.2,18.6,true);
+  const d=E(t,15.94,.3);if(d>0)g+=`<path d="M540 620 V670" stroke="${L}" stroke-width=5 opacity=${d} />`;
+  const b=E(t,18.0,.3);if(b>0&&t<20.66)g+=`<g opacity=${b}><text x=110 y=1112 font-family=Inter font-weight=700 font-size=44 fill="${L}" letter-spacing=1>SEU TEMPO</text><rect x=110 y=1150 width=${425*cl((t-18.1)/.55)} height=72 rx=12 fill="none" stroke="${L}" stroke-width=5 /><rect x=${545} y=1147 width=${425*cl((t-19.0)/.45)} height=78 rx=12 fill="${L}"/>${t>=19.1?`<text x=757 y=1204 text-anchor=middle font-family=Inter font-weight=800 font-size=46 fill="${K}" opacity=${E(t,19.3,.2)}>DE NOVO</text>`:''}${`<text x=322 y=1202 text-anchor=middle font-family=Inter font-weight=700 font-size=44 fill="${L}" opacity=${E(t,18.5,.2)}>1ª VEZ</text>`}</g>`;
+  $('s5v').innerHTML=g;
+  $('fon').innerHTML=t>=20.66?words(t,[['FECHA',20.68],['OU',21.3],['NÃO?',21.4]]):'';$('fon').style.top='1150px';$('fon').style.fontSize='114px';$('fon').style.whiteSpace='nowrap';
+  cap($('c5'),t,[['E AÍ, ÀS VEZES',13.6],['VOCÊ TEM QUE EXPLICAR',14.25],['TUDO DE NOVO',15.48],['NUMA NOVA REUNIÃO',16.52],['E INVESTIR O SEU TEMPO DE NOVO',17.98],['PRA UMA INCERTEZA',19.4],['SE VOCÊ VAI FECHAR OU NÃO',20.66]])}
+ if(show.s6){
+  let g=`<path fill-rule=evenodd fill="${K}" d="M0 0H1080V1920H0Z M380 920 H700 A40 40 0 0 1 740 960 V1280 A40 40 0 0 1 700 1320 H380 A40 40 0 0 1 340 1280 V960 A40 40 0 0 1 380 920Z"/>`;
+  const a=E(t,27.04,.3),ar=E(t,28.1,.45);
+  g+=circ(300,722,122,K,L,'SUA|EXPLICAÇÃO',L,a,33)+circ(780,722,122,L,L,'QUEM|DECIDE',K,a,42);
+  if(ar>0)g+=`<path d="M438 722 H${438+192*ar}" stroke="${L}" stroke-width=8 />`+(ar>.85?`<path d="M616 698 L644 722 L616 746" fill=none stroke="${L}" stroke-width=8 stroke-linecap=round stroke-linejoin=round />`:'');
+  $('s6v').innerHTML=g;$('h6').innerHTML=`<div style="opacity:${.0+E(t,26.96,.2)}">“É VOCÊ MESMO<br>QUEM DECIDE?”</div>`;
+  cap($('c6'),t,[['ASSIM VOCÊ EXPLICA',26.99],['DIRETO PRA QUEM DECIDE',28.14]])}
+ if(show.s7){const n=Math.round((t+17.5)*24);const b=n>=1164&&n<=1172;$('pt').style.display=b?'block':'none';if(b)$('pt').src=PT[n]}
+ if(show.s9){const e=E(t,32.1,.25);$('sg').style.opacity=e;$('sg').style.transform=`scale(${.9+.1*e})`}
+ if(show.s8){for(const[i,a]of[['l8',33.25],['m8',33.34],['b8',33.8]]){const e=E(t,a,.3);$(i).style.opacity=e;$(i).style.transform=`translateY(${(1-e)*24}px)`}}
+}
+const PT={};for(let n=1164;n<=1172;n++){PT[n]='patch_'+n+'.png';const i=new Image();i.src=PT[n]}
+</script>

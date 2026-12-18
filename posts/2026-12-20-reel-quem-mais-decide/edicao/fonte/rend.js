@@ -1,0 +1,3 @@
+const {chromium}=require('playwright');(async()=>{const a=process.argv.slice(2);const only=a[0]?a[0].split(',').map(Number):null;
+const b=await chromium.launch();const run=async(list,pre)=>{const p=await b.newPage({viewport:{width:1080,height:1920}});await p.goto('file://'+__dirname+'/cena.html');await p.evaluate(()=>document.fonts.ready);for(const f of list){await p.evaluate(t=>set(t),f/24+1e-4);await p.screenshot({path:`${pre}${String(f).padStart(4,'0')}.png`,omitBackground:true})}};
+if(only){await run(only.map(x=>Math.round(x*24)),'f/o_')}else{const n=709,k=4;await Promise.all([0,1,2,3].map(i=>run([...Array(n).keys()].filter(f=>f%k==i),'ov3/')))}await b.close()})()

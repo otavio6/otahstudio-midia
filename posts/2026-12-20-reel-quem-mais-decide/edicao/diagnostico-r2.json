@@ -1,0 +1,6 @@
+{"revisor":"agente separado","rodada":2,"notas":{"1. Áudio":9,"2. Imagem":9,"3. Corte":9,"4. A edição explica":9,"5. Variedade":9,"6. Composição":8,"7. Identidade":9,"8. Nível da referência":8,"9. Propósito":9},"nota_final":8,"decisao":"refaz","itens":[
+{"id":"N1","tempo":"27,542 a 29,417 s","criterio":"6, 8","tipo":"reprova","evidencia":"caixa lima de 'E AUMENTA MUITO MAIS' com 726 px para um texto de 340 px","acao":"caixa justa ao texto, ou uma linha só"},
+{"id":"N2","tempo":"31,42 a 34,6 s","criterio":"9, 4","tipo":"sugestao","evidencia":"a cartela traz entre aspas uma frase que não está na fala","acao":"trocar ou tirar as aspas"},
+{"id":"N3","tempo":"0,00 a 0,04 s","criterio":"1","tipo":"ouvir","evidencia":"abre em -23 dB; 'fala' e 'vou' coladas no original","acao":"se aparecer um 'a' antes do 'vou', fade de 30 ms"},
+{"id":"N4","tempo":"18,96 a 20,0 s","criterio":"4","tipo":"sugestao","evidencia":"'pra eu já explicar pra vocês dois' não aparece escrita"},
+{"id":"N5","tempo":"10,87 a 12,125 s","criterio":"4","tipo":"sugestao","evidencia":"'FECHA OU NÃO?' e a legenda dizem quase a mesma coisa"}],"rodada_1":"os 9 itens foram conferidos como resolvidos"}

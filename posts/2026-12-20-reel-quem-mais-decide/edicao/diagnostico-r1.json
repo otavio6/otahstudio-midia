@@ -1,0 +1,10 @@
+{"revisor":"agente separado","rodada":1,"notas":{"1. Áudio":9,"2. Imagem":7,"3. Corte":7,"4. A edição explica":7,"5. Variedade":9,"6. Composição":8,"7. Identidade":9,"8. Nível da referência":7,"9. Propósito":9},"nota_final":7,"decisao":"refaz","itens":[
+{"id":"D1","tempo":"7,875 a 7,958 s","criterio":"4, 8","tipo":"reprova","evidencia":"3 quadros com sobra da legenda do trecho anterior do original ('ESSA PESSOA NÃO TEM O PODER DECISOR')","acao":"ocultar a sobra"},
+{"id":"D2","tempo":"7,833 s e 29,458 s","criterio":"3, 6, 8","tipo":"reprova","evidencia":"a imagem dele troca 1 quadro antes do layout (piscada)","acao":"alinhar no mesmo quadro"},
+{"id":"D3","tempo":"todas as animações","criterio":"2, 8","tipo":"reprova","evidencia":"1 em cada 3 quadros do motion repetido","acao":"renderizar o motion a 24 fps exatos"},
+{"id":"D4","tempo":"19,75 s e 31,00 s","criterio":"4","tipo":"reprova","evidencia":"'PRA UMA INCERTEZA' 0,35 s atrasado; 'A SUA OPORTUNIDADE DE VENDA' 0,34 s adiantado","acao":"corrigir as entradas e juntar 'E INVESTIR O SEU TEMPO DE NOVO'"},
+{"id":"D5","tempo":"6,792 a 6,833 s","criterio":"6","tipo":"reprova","evidencia":"texto que sai sobreposto ao esquema que entra por 2 quadros","acao":"sair antes de entrar"},
+{"id":"D6","tempo":"29,5 a 33,29 s","criterio":"8","tipo":"reprova","evidencia":"falta a pílula 'Seguir' nos últimos segundos com ele; 2,3 s sem nada novo","acao":"pílula a partir da pausa antes de 'oportunidade'"},
+{"id":"D7","tempo":"7,83 a 8,40 s","criterio":"1","tipo":"ouvir","evidencia":"Whisper oscila em 'algo que acontece'"},
+{"id":"D8","tempo":"0 a 2,17 s","criterio":"6","tipo":"sugestao","evidencia":"título cobre o topo do cabelo","acao":"subir o título"},
+{"id":"D9","tempo":"29,50 a 30,00 s","criterio":"4","tipo":"sugestao","evidencia":"meio segundo sem legenda","acao":"entrar com 'E AUMENTA MUITO MAIS' no 1º quadro"}]}

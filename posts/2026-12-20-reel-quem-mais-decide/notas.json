@@ -1,0 +1,25 @@
+{
+ "potencia": null,
+ "copy": 8.58,
+ "qualidade": 9,
+ "copy_obs": "A5 independente, 3 rodadas (um revisor novo em cada): 7,89 (reprova: a resposta vinha antes do problema) → 8,43 (reprova: uma frase repetida) → 8,58, menor nota 8 (passa).",
+ "qualidade_obs": "revisor de vídeo independente, 3 rodadas: 7 → 8 → 9 em todos os critérios (libera).",
+ "predictor": {
+  "ferramenta": "Virality Predictor (Higgsfield)",
+  "viralizacao": 56,
+  "gancho": 45,
+  "retencao": 80,
+  "trecho": "15 s iniciais da versão 2 (a final só mudou as aspas na fala do quadro 0 nesse trecho)",
+  "job": "240fda43-e6c5-47d5-b8ea-29dbefc18c0e",
+  "comparacao": {
+   "abertura": "1ª versão, abrindo em 'Então, antes de qualquer reunião, pergunta'",
+   "viralizacao": 47,
+   "gancho": 27,
+   "retencao": 99,
+   "job": "8a2a00e7-eea7-4aa7-98d7-371780fbac9f"
+  },
+  "creditos": 0,
+  "em": "2026-12-18T08:05-03:00",
+  "obs": "nota da ferramenta, estimativa. Registrada aqui porque otahstudio-brutos (previsoes-virais.md) não está liberado nesta tarefa."
+ }
+}

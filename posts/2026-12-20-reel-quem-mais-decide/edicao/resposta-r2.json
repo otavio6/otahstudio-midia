@@ -1,0 +1,6 @@
+[{"id":"geral","resposta":"feito","detalhe":"o revisor de copy pediu para tirar a frase repetida 'Então, na próxima vez que você for vender ou apresentar alguma coisa, faz essa pergunta no começo'. O vídeo foi de 34,6 para 29,5 s; emenda nova em 20,0 s ('...pra vocês dois.' | 'Assim você explica...'). Círculos trocados: CLIENTE + SÓCIO na tela '1 REUNIÃO SÓ'; SUA EXPLICAÇÃO -> QUEM DECIDE na tela da pergunta, que agora está entre aspas."},
+{"id":"N1","resposta":"feito","detalhe":"uma linha só, caixa justa, de 22,458 a 24,333 s. A legenda antiga que entrava 8 quadros antes foi coberta com a parede do quadro anterior, alinhada (24,0 a 24,333 s)"},
+{"id":"N2","resposta":"feito","detalhe":"sem aspas, como instrução: 'Antes de marcar: quem mais decide?'"},
+{"id":"N3","resposta":"feito","detalhe":"fade de entrada de 20 ms"},
+{"id":"N4","resposta":"não feito","detalhe":"opcional; a linha a mais deixava a tela acima de 30 caracteres por segundo"},
+{"id":"N5","resposta":"não feito","detalhe":"opcional"}]

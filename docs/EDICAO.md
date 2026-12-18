@@ -192,6 +192,10 @@ Antes do storyboard, leia `roteiro.batidas` no registro e `docs/ROTEIRO.md` → 
 
 - **Começo do corte também é emenda (criação, 16/12, recorte do E19):** o `checar.py` só mede emendas internas, e o recorte abriu com a sílaba "pal" de "principal". Transcreva os 3 primeiros segundos com 0,5 s de silêncio colado antes: é assim que a sobra aparece. Se as duas palavras foram ditas coladas, comece na frase seguinte.
 
+- **Recorte pode mudar a ordem (criação, 18/12, 2º recorte do E19):** abrir na solução ("antes de qualquer reunião, pergunta…") reprovou na copy, porque a dica acabava no 1º terço. Com a fala do cliente primeiro e a pergunta depois, passou. Antes de montar, marque onde a pessoa já poderia parar satisfeita.
+- **Camada de motion sobre vídeo:** intermediário em `.mkv` arredonda o tempo em milésimos e repete 1 em cada 3 quadros do motion. Use `.mp4` com `-video_track_timescale 24000` e confira que a animação avança em todos os quadros.
+- **Sobra de legenda do reel de origem:** confira quadro a quadro os 5 primeiros e os 5 últimos quadros de cada trecho; a legenda gravada troca até 0,3 s fora da palavra.
+
 ## 7. Aprender com as métricas (a edição evolui)
 
 Cada reel é um experimento. A esteira guarda **como** ele foi editado e, depois, **como** ele performou. Com o tempo, ela descobre o formato que mais segura e espalha, e o mapeamento de edição (etapa 4) passa a partir dele.

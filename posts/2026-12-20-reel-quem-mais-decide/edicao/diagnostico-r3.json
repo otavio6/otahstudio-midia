@@ -1,0 +1,57 @@
+{
+ "revisor": "agente separado",
+ "rodada": 3,
+ "notas": {
+  "1. Áudio": 9,
+  "2. Imagem": 9,
+  "3. Corte": 9,
+  "4. A edição explica": 9,
+  "5. Variedade": 9,
+  "6. Composição": 9,
+  "7. Identidade": 9,
+  "8. Nível da referência": 9,
+  "9. Propósito": 9
+ },
+ "nota_final": 9,
+ "decisao": "LIBERA",
+ "itens": [
+  {
+   "id": "R1",
+   "tempo": "0,00 a 3,75 s e capa",
+   "tipo": "ouvir",
+   "evidencia": "risco cinza translúcido sobre a barba, à direita da boca; igual no reel já aprovado, vem da gravação ou do tratamento antigo",
+   "acao": "o Otávio olha a capa; se incomodar, trocar só a capa"
+  },
+  {
+   "id": "R2",
+   "tempo": "24,125 a 24,333 s",
+   "tipo": "sugestao",
+   "evidencia": "degrau de 2 a 8 px na borda de luz da cortina, por 0,2 s"
+  },
+  {
+   "id": "R3",
+   "tempo": "12,125 e 17,083 s",
+   "tipo": "sugestao",
+   "evidencia": "o 1º quadro de cada cena se repete uma vez (42 ms)"
+  },
+  {
+   "id": "R4",
+   "tempo": "20,0 a 22,458 s",
+   "tipo": "sugestao",
+   "evidencia": "'EXPLICAÇÃO' com 13 px até a borda do círculo"
+  },
+  {
+   "id": "R5",
+   "tempo": "18,95 a 20,0 s",
+   "tipo": "sugestao",
+   "evidencia": "9 px entre a etiqueta '1 REUNIÃO SÓ' e os círculos"
+  },
+  {
+   "id": "R6",
+   "tempo": "vídeo inteiro",
+   "tipo": "sugestao",
+   "evidencia": "29,54 s; a tabela do REVISOR.md diz até 28 s para Reel de Teste e o checar.py usou 90 s (reel normal)"
+  }
+ ],
+ "fecho": "Nenhum item reprova. 9 em todos os critérios, liberado na rodada 3. O revisor mediu e transcreveu o áudio, não ouviu."
+}
