@@ -13,6 +13,7 @@
    "interacoes": 5,
    "respostas_story": 1,
    "aberto": true,
+   "releitura_guardiao": "18/12 ~04h40 (conector): alcance 23, views 35, visitas 5; talvez ainda aberto. Os números acima são os das 23h24.",
    "obs": "Dia ainda aberto (leitura das 23h24). Nada saiu pelo painel, mas a API conta 1 resposta a story e 5 interações, e só 1 delas é das peças relidas (Teste 02, +1 curtida). Story do painel não há desde 13/12: o mais provável é um story postado pelo app (inferência; a API do conector não lista stories e o Metricool veio vazio)."
   },
   "ganho_dia": 0,
@@ -1018,6 +1019,8 @@
  },
  "alcance_7d": {
   "unico_11_a_17_12": 82,
+  "unico_04_a_10_12": 167,
+  "unico_04_a_10_12_obs": "acrescentado pelo Guardião em 18/12 (conector): semana anterior sem dias em comum, com 5 reels",
   "por_dia": {
    "2026-12-11": 57,
    "2026-12-12": 10,

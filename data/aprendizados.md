@@ -9,7 +9,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: ta
 - Quem entrou e quem saiu (Metricool, aproximado): **8 entraram e 5 saíram** de 01 a 15/12; 16 e 17/12 ainda sem valor.
 - Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed; a API não dá follows por reel).
 - **Saiu hoje: nada** (4º dia seguido). O recorte das 18h e o story das 20h estavam prontos e ficaram sem aprovação.
-- Alcance da conta: 33 em 16/12 (dia fechado) e 22 em 17/12 (parcial, 23h24). Alcance único de 11 a 17/12: 82 contas. Na semana anterior lida (10 a 16/12) eram 123.
+- Alcance da conta: 33 em 16/12 (dia fechado) e 22 em 17/12 (parcial, 23h24). Alcance único de 11 a 17/12: **82** contas, contra **167** de 04 a 10/12, a semana dos 5 reels: **−51%** (Guardião, 18/12; a comparação anterior, 123 de 10 a 16/12, tinha 6 dias em comum com esta).
 - **1 resposta a story hoje**, e o painel não posta story desde 13/12. O mais provável é um story que o Otávio postou pelo app (inferência: a API não lista stories). Os 11 stories medidos da esteira tiveram 0 respostas.
 - **Gravação:** 0 brutos desde 30/11 (17 dias). 7º dia seguido sem reel; 14 dos 17 dias de dezembro.
 - **Aprovação:** nenhuma decisão no painel desde 11/12 13h12. 1º pedido do E20: 0 de 5 em 16 h.

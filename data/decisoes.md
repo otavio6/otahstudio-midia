@@ -55,6 +55,7 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 5. C4 v4 e os stories de 20 e 21/12 só entram no painel quando ele esvaziar a fila de 5.
 6. Gravação em 1 linha, fora do pedido: "Se der 10 minutos até domingo 12h: 'depois das festas', 45 s, celular na mão."
 7. Nenhum carrossel novo e nenhum story novo enquanto a fila de 5 não andar: já há 8 peças prontas esperando. Se alguém comentar VERDADES ou MARCA, o PDF não sai sozinho (o servidor lê a lista antiga): avise o Otávio em 1 linha só se houver comentário.
+8. **PDF da palavra VERDADES (Guardião, 18/12):** a 2ª página ainda diz "As mesmas do carrossel de 16/12", data em que o C5 não saiu. Troque por "As mesmas do carrossel de preço", sem data, para não vencer de novo. Só o material muda; a peça no painel fica como está.
 
 **Edição (quando chegar bruto)**
 1. Ordem: **"depois das festas"**, Coca, Natura, Havaianas, Cacau Show, Nike, Baly, Jobs.
@@ -78,7 +79,7 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 
 **Guardião (18/12, 04h37)**
 - As 5 peças do painel têm de estar como `rascunho`, com as datas novas (C5 18/12 12h, recorte 18/12 18h, Hering 18/12 20h, precinho 19/12 20h, sabor concorrente 22/12 20h) e nenhum story com `chama`.
-- Reler o alcance de 17/12 (22 às 23h24, dia aberto).
+- Reler o alcance de 17/12 (22 às 23h24, dia aberto). **Feito em 18/12 ~04h40: 23, com 5 visitas.**
 - Roteirista e Estrategista seguem sem rastro; hoje à noite vale a contingência do placar.
 
 **Análise (18/12, sexta, 23h17)**
