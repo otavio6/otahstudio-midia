@@ -1228,6 +1228,15 @@
         "regras_novas": 0,
         "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
       }
+    },
+    {
+      "id": "criacao-2026-12-18T06:51",
+      "tarefa": "criacao",
+      "inicio": "2026-12-18T06:51:22-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
