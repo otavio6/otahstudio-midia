@@ -1,0 +1,28 @@
+# 3º recorte (E19) e 1º reel do E22 · plano de corte, ainda sem vídeo
+
+Origem: `posts/2026-11-24-reel-concorrente/reel.mp4` (36,6 s; 87 de alcance, pulo de 66,3%).
+
+**Parado na transcrição (19/12, criação).** A fala abaixo veio das legendas gravadas na tela e do registro. Não é transcrição. O som de sala é alto e só há 2 vales abaixo de -38 dB no vídeo inteiro (23,04 a 23,17 s e 33,64 a 33,74 s), então a forma de onda não mostra onde as palavras acabam. O manual manda parar sem transcrição (`docs/EDICAO.md`, regras da esteira), e foi assim que o 1º recorte abriu com a sílaba "pal".
+
+## Corte proposto (tempos da origem, a confirmar palavra por palavra)
+
+| Trecho | O que ele diz (pela tela) | O que muda |
+|---|---|---|
+| ~4,4 a ~7,9 s | o cliente não tem como testar antes | vira a abertura; título novo no quadro 0: **TE PEDEM DESCONTO. TALVEZ SEJA ISSO.** |
+| ~7,9 a ~13,4 s | abre o Insta, entra no seu perfil e no do concorrente, decide por ali | telas refeitas |
+| ~13,4 a ~17,0 s | qual parece mais caro? | igual |
+| ~17,0 a ~20,9 s | não é cobrar mais caro, é parecer | igual |
+| ~21,0 a ~24,2 s | se o dele parecer mais caro, pronto, você já tem a resposta | igual |
+| ~24,2 a ~26,4 s | talvez seja por isso que te pedem desconto | paga o título, é a última fala; meio segundo de respiro depois |
+| cartela nova, ~3 s | (sem fala) | **Te pediram desconto? Me conta nos comentários o que a pessoa falou.** Sem botão Seguir: o E22 pede uma chamada só |
+
+Sai: a abertura de 0 a ~4,4 s (onde a origem perde gente) e o "manda pro seu amigo" de ~30,25 a ~33,3 s (seria um segundo CTA). Sai também "o que você precisa de verdade é de posicionamento" (~26,4 a ~30,2 s): o revisor de copy apontou que o assunto saía do desconto e voltava na cartela. Duração estimada: cerca de 25 s.
+
+## Antes de montar
+
+1. Transcrever `reel.mp4` com tempo por palavra e conferir as pontas do trecho em ~4,4 e ~26,4 s, e o "talvez" que sustenta o título.
+2. Conferir se a 1ª frase começa inteira em "o cliente" (a edição de origem teve defeito bem nesse ponto, rodadas 11 e 12 de `revisoes.json`).
+3. Cobrir a sobra de legenda da origem nos 5 quadros de cada ponta.
+4. Virality Predictor nos 15 s iniciais, `checar.py` com MAX_DUR=90 e revisor separado (final mínima 9).
+
+Se não ficar pronto até 22/12 12h, o horário das 18h é do recorte do E19 que não tiver saído (`data/decisoes.md`).

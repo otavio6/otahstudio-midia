@@ -1280,10 +1280,27 @@
       "id": "criacao-2026-12-19T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-19T06:51:25-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-19T07:00:51-03:00",
+      "resumo": "C5 v4 pronto no painel para 23/12 12h (só a chamada mudou: sai o PDF, entra seguir; copy 8,56, arte 8,67). 3º recorte com copy aprovada (8,69), mas SEM VÍDEO: o auto mode bloqueou a instalação do Whisper nesta sessão e o transcritor do servidor só lê o otahstudio-brutos (403 nesta tarefa); plano em posts/2026-12-22-reel-pedem-desconto/edicao/plano.md, prazo 22/12 12h, reserva é o recorte do E19 que sobrar. E20 fechado (deu errado, 0 de 10). Stories sabor concorrente (22/12) e CBF (23/12) voltaram ao painel para o pacote do E21: 7 peças lá. Sem peça nova de feed nem story e sem radar, por ordem de decisoes.md. Servidor no ar, 142 seguidores, 0 ideias, 0 comentários, 0 leads, nenhuma decisão desde 11/12. add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "ideias": 0,
+        "pecas": 1,
+        "pecas_refeitas": 1,
+        "reels": 0,
+        "reels_so_copy": 1,
+        "stories_novos": 0,
+        "rascunhos": 7,
+        "revisores": {
+          "A5": 3,
+          "A7": 1
+        },
+        "seguidores": 142,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }

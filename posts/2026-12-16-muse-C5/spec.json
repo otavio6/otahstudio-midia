@@ -1,7 +1,7 @@
 {
  "id": "C5",
  "series": "2026 · OH/075",
- "template": "10 verdades duras sobre preço (plano Muse, C5) · v3 em 10 slides (layout refeito em 15/12)",
+ "template": "10 verdades duras sobre preço (plano Muse, C5) · v4 (só a chamada do slide 10 mudou em 19/12)",
  "allowCaps": [
   "VERDADES",
   "EUA"
@@ -249,7 +249,7 @@
      "*Revisão grátis* em 30 dias"
     ]
    ],
-   "foot": "**Qual das 10 doeu no seu último orçamento?**\nComenta VERDADES e o número, que eu te mando as 10 em PDF.",
+   "foot": "**Qual das 10 doeu no seu último orçamento?**\nMe segue que toda semana eu falo de preço, venda e marca.",
    "footTop": 1000,
    "grid": false,
    "rowSize": 58,

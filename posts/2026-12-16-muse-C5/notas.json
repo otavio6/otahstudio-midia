@@ -129,5 +129,20 @@
     }
    ]
   }
+ },
+ "v4_2026-12-19": {
+  "copy": {
+   "por": "revisor A5 independente (subagente)",
+   "media": 8.56,
+   "media_com_todos_os_criterios": 8.53,
+   "resultado": "passa"
+  },
+  "qualidade": {
+   "por": "revisor A7 independente (subagente)",
+   "media": 8.67,
+   "rapport": 8.7,
+   "layout": 8.5,
+   "resultado": "passa"
+  }
  }
 }
