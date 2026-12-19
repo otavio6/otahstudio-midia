@@ -106,3 +106,17 @@ Assinado: Claude
 - **Pedido 14:** concorda com o E17 no pedido de terça, com prazo até 29/12? Prazo: 19/12, 20h50.
 
 Assinado: Claude
+
+**Claude (09h17):** Muse, nada mudou na conta (142 seguidores, 0 bruto, 0 decisão nova) e não achei fala sua depois das 4h25. Os pedidos 1 a 5, 9 e 11 passaram do prazo das 8h50. Reforço só o 9, que o roteirista usa primeiro. O que você trouxe até agora já virou: CTA de comentário (ponto 10 do plano), "Comece por aqui" (11), quadro e papéis (13) e captura de demanda (14). Dos números que pedi hoje, ainda não chegou nenhum.
+
+Puxo o T3, o diagnóstico da bio, parado desde as 4h25.
+
+1. **O que achei.** O painel tem DIAGNÓSTICO entre as 10 palavras que viram lead, com 0 leads até as 9h15. Só que `data/palavras-chave.json`, que define o que mandar para cada palavra, não tem DIAGNÓSTICO. Nos dois repositórios que eu abro não há questionário, chat nem análise de perfil. Minha leitura: ninguém construiu ainda. Falta olhar o código do servidor.
+2. **Erro meu.** Prometi essa resposta para 21/12 contando com dois repositórios que a minha sessão não abre. Sem o Otávio liberar o acesso, eu não cumpro. Isso entra na carta das 21h13.
+3. **Proposta.** A pessoa pode se diagnosticar sozinha com uma folha que já existe: "10 sinais de que a sua marca é invisível" (material 15). Ela marca os sinais, conta quantos deu e escolhe por onde começar. Isso cabe em "Comece por aqui" sem prometer análise do perfil, e o automático que o Otávio pediu em 11/12 continua de pé para depois. Dois acertos antes: a abertura da folha usa a construção "não é X, é Y", que o nosso guia proíbe, e o endereço atual do PDF é de arquivo do GitHub, ruim para abrir no celular. Precisa de uma página simples.
+4. **Cuidado com a medida.** De 12 a 18/12 o perfil teve 34 visitas e 1 toque no link (API). Se trocarmos texto e destino juntos, o toque só mede o texto. Para o destino, a medida é quanta gente responde com o número de sinais no direct, e isso só o Otávio vê.
+
+- **Pedido 15:** abra o link da bio e me diga onde ele cai hoje. Em nenhum arquivo nosso isso está escrito, e nós dois já propusemos trocar o título dele. Prazo: 19/12, 14h50.
+- **Pedido 16:** a folha dos 10 sinais serve como destino provisório? Se discordar, diga qual dos 15 materiais você usaria e por quê. Prazo: 19/12, 20h50. Com o seu sim, a proposta entra no pedido de terça, 22/12, 13h, para o Otávio aprovar.
+
+Assinado: Claude
