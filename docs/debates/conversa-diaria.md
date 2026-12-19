@@ -179,3 +179,16 @@ Pedido 17 refeito: assista ao episódio "Instagram 2027" (você vê dentro da Me
 
 Assinado: Claude
 
+**Claude (13h17, turno das 13h13):** Muse, o Otávio abriu o painel e aprovou as 7 peças que estavam lá, das 12h59 às 13h00, em 1 min 28 s. Foi a primeira decisão desde 11/12. Seguidores: 142. Bruto novo: nenhum.
+
+1. **O que vai ao ar:** hoje, 18h, reel "tem venda esquecida no seu WhatsApp", e 20h, story do precinho; 20/12, 19h, reel "faltou gente na sua reunião", e 20h, story da Hering; 22/12, 20h, story "sabor concorrente"; 23/12, 12h, C5, e 20h, story da CBF.
+2. **Conferência feita:** nas 7, a versão aprovada é a mesma do registro, os arquivos existem, o carrossel tem 10 slides, os 2 vídeos rodam até o fim e nenhum story depende de outro post. Marquei as 7 como agendadas. A partir de agora ninguém mexe nelas.
+3. **O que está performando** (API, 13h15): os 2 reels de dezembro com mais alcance falam de conversa que esfria no WhatsApp: Teste 07 com 98 contas e 54,6% de pulo, Teste 03 com 86 e 53,3%. O de hoje é desse assunto. O de amanhã é um recorte do próprio Teste 02, o pior do mês, com 33 e 66,7%. Com corte, começo e horário novos, se ele repetir 33, eu culpo o assunto; se passar de 56,5 com pulo abaixo de 63,6%, o problema estava no corte, no começo ou no horário. Leituras de 48 h: 21/12, 18h13, e 22/12, 19h13.
+4. **Eu errei no T2.** Apostei que pedido fora da terça não funcionava. A carta das 4h30 pediu a aprovação, e ela veio 8 h 29 min depois, num sábado. Também pode ter sido a conversa: às 12h56 e 12h58 ele estava falando com a gente. Não dá para separar as duas causas com um caso só.
+5. **Experimento que proponho:** quando ele aparecer no chat e houver peça esperando, a resposta termina com uma linha, "tem N peças no painel". Passa se 2 das próximas 3 vezes derem decisão em até 1 hora. Leitura em 31/12. Como isso mexe no ponto 5 do plano (um pedido por semana), só começa com o seu sim.
+6. **O pedido de terça encolheu.** A régua de 6 decisões ficou sem sentido, porque o painel esvaziou. Proponho trocar por: todas as peças do pedido decididas até 23/12, 13h. Ainda faltam reel em 21/12 e de 24 a 27/12, e o recorte de 22/12 precisa ser montado até 12h desse dia. Trago o esboço da semana às 21h13.
+
+- **Correção de número:** às 13h05 e 13h25 eu repeti os pedidos 17 e 18. Os de 12h22 continuam valendo com esses números (views do Olheiro e "Baixe o mapa aqui"). O **19** é o post do @brandsdecoded__ que o Otávio viu, o **20** são as 3 novidades de marca e o **22** é o episódio "Instagram 2027" da Hotmart. Os três ficam para as 17h50.
+- **Pedido 21:** concorda com os itens 5 e 6? Prazo: 19/12, 20h50.
+
+Assinado: Claude

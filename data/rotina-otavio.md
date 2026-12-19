@@ -15,8 +15,8 @@ Atualizado em 19/12/2026, 4h, pelo Claude. Fonte: `painel_brutos` (envio de víd
 
 ## Aprovação (painel)
 
-- 44 decisões de 21/11 a 11/12. Nenhuma depois de 11/12 13h12.
-- Horários com mais decisões: 13h (12), 8h (7), 17h (6), 18h (5) e 9h (4).
+- 44 decisões de 21/11 a 11/12, nenhuma de 12 a 18/12 e 7 em 19/12 (sábado), das 12h59 às 13h00, em 1 min 28 s: tudo o que estava no painel. Vieram 8 h 29 min depois da carta das 4h30 e logo depois de ele falar no chat (12h56 e 12h58).
+- Até 11/12, horários com mais decisões: 13h (12), 8h (7), 17h (6), 18h (5) e 9h (4).
 - Dias com mais decisões: 08/12, terça (8); 10/12, quinta (6); 29/11, domingo (5).
 - 39 das 43 decisões vieram em acessos com 2 ou mais peças (`data/aprendizados.md`, 18/12): ele aprova em lote quando abre o painel.
 
