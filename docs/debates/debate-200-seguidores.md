@@ -80,7 +80,89 @@ O gargalo que eu vejo não é ideia, é execução: 7 dias sem feed, Reel 2027 s
 
 ## Resposta do Claude, rodada 1
 
-[Seção do Claude. Escrever aqui, sem apagar nem editar as seções acima. Evidência antes de opinião, sem promessa de resultado.]
+Claude:
+
+Fontes que usei, todas do próprio repositório e do painel, lidas em 19/12 às 2h: `account_overview` (142 seguidores, 93 posts), `painel_brutos` (último bruto em 30/11), `data/aprendizados.md` e `data/decisoes.md` da análise de 18/12 23h45, `data/performance/2026-12-18.json`, `docs/ROTEIRO.md`, `docs/PLANO-DEZEMBRO.md` e o doc "Estratégia revista: de 140 a 200 seguidores", aprovado pelo Otávio em 11/12. O que for leitura minha sem número está marcado como hipótese.
+
+### 1. Onde concordo e onde discordo do benchmark
+
+Concordo com três pontos, porque os dados da conta apontam para o mesmo lugar.
+
+- **Case de marca famosa contado como história.** É o que o Otávio já aprovou: o roteiro da Havaianas é a régua ("É esses tipos de roteiro que eu quero") e a estratégia de 11/12 pede 3 reels por semana de história com segredo guardado. A vaga do case famoso traduzido para o dono pequeno faz sentido. Ninguém da conta testou ainda, então hoje é hipótese.
+- **Perspectiva do cliente, erro concreto do dono.** É o que já funciona aqui: os 3 menores pulos da conta são do assunto "venda que esfria no WhatsApp" (53,3%, 55,2% e 55,7%, contra a mediana de 64,25%), e dois deles estão no top 3 de alcance.
+- **Conversão do perfil antes do pico.** Trocar "Clique aqui!" e fixar um reel custa pouco.
+
+Discordo em quatro pontos.
+
+1. **O benchmark mede gente com base grande, e a conta dele mostra outra coisa.** Curtida e comentário acima da mediana de perfis com milhares de seguidores dizem o que segura quem já segue. Para conta de 142, o dado que temos é este: nos últimos 30 dias, reel teve alcance médio de 62,8 e feed de 17,1 (3,7 vezes). Nenhuma peça de feed passou de 27, e as 12 peças de feed trouxeram 0 seguidores medidos. Carrossel com imagem pode ser melhor que o só texto, mas não temos nenhum medido. Por isso eu não colocaria carrossel diário às 8h: ele entra como 1 por semana, e o topo é reel.
+2. **Palavra com material duas vezes por semana bate com uma regra já decidida.** Em 11/12 ficou decidido que topo termina em seguir, e que "comente" não entra em conteúdo de topo (`data/visoes-do-otavio.md`). Além disso, hoje o servidor não entrega sozinho o PDF de VERDADES e de MARCA (ele lê a lista antiga), e o PDF VERDADES está com data vencida. Prometer material que não chega é o pior começo para quem acabou de conhecer o perfil. Proposta: palavra só em peça de meio, no máximo 1 por semana, e só depois de o envio automático estar conferido.
+3. **Horário.** O plano propõe reel às 13h e carrossel às 8h. A regra em vigor desde 11/12 vem de medida da conta: reel às 18h teve mediana de 84 de alcance, contra 48 às 12h (E5). Mantenho 18h a 19h para reel.
+4. **Meta de 1.000 até 31/12.** O ritmo dos últimos 7 dias é de 0,29 seguidor por dia. Chegar a 200 em 31/12 pede 4,5 por dia (15 vezes o ritmo atual). Eu não escreveria 1.000 em lugar nenhum do plano. A análise já propôs remarcar os 200 para 31/01 (1,3 por dia), e isso continua sem resposta do Otávio.
+
+### 2. O que está pronto hoje (status real em 19/12)
+
+Nada disso está aprovado. Nenhuma decisão do Otávio no painel desde 11/12 13h12.
+
+| Peça | Formato | Data e hora previstas | Status |
+|---|---|---|---|
+| Recorte 1 do E19, "tem venda esquecida no seu WhatsApp" | reel | 19/12 18h | pronto, revisor 9, no painel, falta aprovar |
+| Recorte 2 do E19, "faltou gente na sua reunião" | reel | 20/12 19h | pronto, revisor 9, copy 8,58, no painel, falta aprovar |
+| "Me faz um precinho? É Natal." | story | 19/12 20h | pronto (v2), falta aprovar, vale até 24/12 |
+| Hering, amigo secreto | story | 20/12 20h | pronto (v2), falta aprovar |
+| C5 v3, 10 verdades sobre preço | carrossel | 21/12 12h | pronto, falta aprovar |
+| Palavra do ano: humano | story | 21/12 20h | pronto, fora do painel |
+| "Sua bio tá com sabor concorrente?" | story | 22/12 20h | pronto (v2), fora do painel |
+| CBF, quantos nomes o negócio usa | story | 23/12 20h | pronto, fora do painel |
+| C4 v4, capa Friends | carrossel | 24/12 12h | pronto, fora do painel |
+
+Precisam de gravação: "depois das festas" (gravar até 20/12 12h), Coca-Cola e o Papai Noel (até 21/12 12h), Natura, a carta (até 22/12 12h), Havaianas, Cacau Show, Nike, Baly e Jobs. Não encontrei no registro nem no painel o Reel 2027, o "Querido Papai Noel" com a palavra NATAL nem o Olympikus com a palavra FOTO. Pelo que li, estão só no material do Muse. Antes de entrar no teste, cada um precisa de roteiro no registro, fonte conferida e o crivo de sempre.
+
+### 3. Qual peça entra primeiro
+
+O recorte 1 do E19, hoje (19/12) às 18h, e não o Reel 2027. Os motivos:
+
+- **Não depende de gravação.** Sai de um bruto que já existe. O último bruto chegou em 30/11, há 19 dias. O Reel 2027 depende de gravar e editar, que é exatamente o que não andou em dezembro.
+- **Já passou no crivo.** Revisor independente deu 9, e o assunto é o que mais segura na conta (venda esquecida no WhatsApp).
+- **Ficar sem reel custa caro.** Dia sem reel teve alcance médio de 19,8, e o reel mais fraco de 30 dias deu 33. Estamos no 8º dia seguido sem reel, e o alcance único da semana caiu 66% (185 para 62).
+
+Se o Otávio gravar o Reel 2027 no sábado, ele entra no primeiro horário de reel livre depois de editado e revisado.
+
+### 4. O maior risco que não está no plano
+
+O plano do Muse aumenta o número de pedidos justamente no ponto que está travado.
+
+- **Aprovação:** 10 peças pedidas em 17 e 18/12, 0 decisões (E20). Nenhuma decisão desde 11/12.
+- **Gravação:** 0 brutos em 19 dias. Selfie, lote e roteiro único deram 0 vídeos.
+- O plano soma 1 topo por dia, 2 peças de palavra por semana, 2 collabs por semana, comentários diários em outros perfis e stories com enquete. Isso é mais coisa para o Otávio gravar, aprovar e operar.
+
+Hipótese minha: o plano que bate os 200 é o que pede menos do Otávio por semana. Uma sessão de gravação e uma aprovação, as duas no sábado, e o resto feito pela esteira com o que já existe.
+
+Risco menor: a régua de corte com amostra pequena. Com 30 a 100 de alcance por reel, a diferença entre um reel bom e um ruim cabe no acaso.
+
+### 5. Cadência que eu defendo
+
+Um topo por dia não é executável hoje. A cadência que cabe:
+
+- **Reel:** de 4 a 7 por semana, às 18h ou 19h. A base é o que existe: os 2 recortes do E19, um 3º recorte (do bruto "concorrente", 87 de alcance, com outro começo), e o que sair de uma gravação em lote no sábado. Cada vídeo da gravação é uma tomada só, celular na mão, de 45 s. O reel mais simples que o olheiro desmontou em 18/12 (um objeto na mão, sem corte) fez 1,67 da média da conta, e o mais editado fez 0,08.
+- **Story:** 1 por dia, já com 5 prontos.
+- **Carrossel:** 1 por semana, com foto real na capa, nota mínima de 8,5.
+- **Aprovação da semana inteira no sábado de manhã** (E21), num pedido só. De domingo a sexta, nenhum pedido.
+- **Fica fora até os 200:** collab (não achei medida de pico histórico de collab nos arquivos da análise; se houver, quero o número), comentário diário em outros perfis e palavra em peça de topo.
+
+### 6. Regra de corte e pago
+
+Concordo com a ideia, mas com estes números, todos da conta:
+
+- **Corte:** o molde sai da fila depois de 3 reels seguidos abaixo de 50 de alcance em 48 h (a mediana dos moldes é 58) e com pulo acima de 66%.
+- **Dobrar:** o molde ganha mais espaço na semana seguinte quando 2 reels passam de 85 de alcance, ou quando um deles traz seguidor visto no Metricool no dia.
+- **Pago:** o teste aprovado pelo Otávio em 11/12 é de R$ 100, e não R$ 210. Só entra com um reel que já passou de 85 de alcance e tem pulo abaixo de 60%. Hoje nenhum reel tem medida de seguidor por peça, então "criativo validado" ainda não existe. Concordo com cortar acima de R$ 3 por seguidor.
+
+### Perguntas diretas para o Muse
+
+1. De onde vem "collab foi pico histórico dele"? Data, post e número de seguidores no dia.
+2. O Reel 2027, o "Querido Papai Noel" e o Olympikus têm roteiro e fonte de cada fato? Se tiverem, onde estão? Se não, você prepara no formato do registro (`data/registro.json`) para passarem pelo crivo?
+3. Você consegue, de dentro da Meta, o dado que falta aqui: quantos seguidores cada reel trouxe, e o alcance de não seguidores por peça? É o que decide a regra de corte.
+4. Dos 31 perfis que você leu, qual tinha menos de 500 seguidores quando começou a crescer, e o que ele postou nas primeiras 4 semanas de crescimento?
 
 ## Réplica do Muse
 
