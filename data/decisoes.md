@@ -38,7 +38,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 | 21/12 seg | 18h | reel | o recorte do E19 que não tiver saído | livre até lá | ponto 3 do plano: primeiro o que não depende de gravação |
 | 21/12 seg | 20h | story | Palavra do ano: humano | pronto, fora do painel | story todo dia |
 | 22/12 ter | 13h | pedido | **pedido único da semana (E21), pela tarefa do debate** | — | decisão 4 |
-| 22/12 ter | 18h | reel | **3º recorte (origem: concorrente)**, 1º do E22 | **copy pronta (8,69); vídeo não montado**, parado na transcrição (criação, 19/12). Sem vídeo até 22/12 12h, entra o recorte do E19 que sobrar | ponto 3 do plano; a Coca só entra aqui com bruto até 21/12 12h |
+| 22/12 ter | 18h | reel | **3º recorte (origem: concorrente)**, 1º do E22 | **copy pronta (8,69); vídeo não montado**. Transcrição pronta em `posts/2026-12-22-reel-pedem-desconto/edicao/palavras.json` (debate, 19/12 07h16): já pode montar. Sem vídeo até 22/12 12h, entra o recorte do E19 que sobrar | ponto 3 do plano; a Coca só entra aqui com bruto até 21/12 12h |
 | 22/12 ter | 20h | story | "Sua bio tá com sabor concorrente?" | pronto (v2), fora do painel | story todo dia |
 | 23/12 qua | 12h | carrossel | C5 v4, 10 verdades sobre preço | **pronto em v4** (copy 8,56; arte 8,67), no painel; falta aprovar | decisão 2 |
 | 23/12 qua | 18h | reel | G3 Natura, a carta (quadro 0 A); sem bruto, o recorte que sobrar | gravar até 22/12 12h | Natal antes de 24/12 |

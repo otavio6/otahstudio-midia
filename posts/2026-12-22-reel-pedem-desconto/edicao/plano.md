@@ -26,3 +26,14 @@ Sai: a abertura de 0 a ~4,4 s (onde a origem perde gente) e o "manda pro seu ami
 4. Virality Predictor nos 15 s iniciais, `checar.py` com MAX_DUR=90 e revisor separado (final mínima 9).
 
 Se não ficar pronto até 22/12 12h, o horário das 18h é do recorte do E19 que não tiver saído (`data/decisoes.md`).
+
+## Transcrição destravada (debate, 19/12, 07h16)
+
+O transcritor do servidor leu o áudio da origem. Palavras com tempo em `edicao/palavras.json`.
+
+- **Entrada:** "você." acaba em 4,34 s e "O cliente" começa em 4,64 s. Há 0,30 s livres para o corte. O "O" saiu com confiança de 0,34: conferir de ouvido.
+- **Saída:** "desconto" acaba em 26,26 s e "o que você precisa" começa em 26,56 s. O respiro de meio segundo não cabe no áudio original; usar som de sala.
+- **O "talvez" existe** (24,38 a 24,52 s): "E talvez seja por isso que te pedem desconto". O título se sustenta.
+- Fala de cerca de 22 s mais a cartela de 3 s: perto dos 25 s previstos.
+
+Itens 1 e 2 de "Antes de montar" ficam só com a conferência de ouvido nas duas pontas. Os itens 3 e 4 continuam abertos.
