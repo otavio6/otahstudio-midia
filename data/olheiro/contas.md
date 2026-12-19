@@ -142,3 +142,14 @@ Fora de propósito: técnica de venda e negociação (Thiago Concer, Grant Cardo
 | Desde | @ | Por que | O que olhar |
 |---|---|---|---|
 | 2026-12-02 | abarbaratorres | "tem vídeos incríveis" (Otávio) | Formato, não assunto: reel longo (50 a 95 s) de opinião sobre valores e vida, legenda em pergunta que puxa comentário, carrossel de frase curta. Também é de Minas (público de BH, como o Otávio). Medir o estouro só entre os reels, porque os carrosséis dela puxam a média de curtidas para cima |
+| 2026-12-19 | brandsdecoded__ | "um canal legal é o brands decoded... esses insta que falam de marca, sempre olhando, pra estarmos por dentro das novidades e explorar os topo de funil com assertividade" (Otávio, 19/12, 12h58) | Fonte de novidade de marca, olhada todo dia: lançamento, rebranding, campanha e tendência que saiu nas últimas 48 h. Cada novidade que sirva vira gancho de topo traduzido para o dono pequeno, com a fonte original aberta (a notícia, não só o post). Não é molde de edição |
+
+## Fontes de novidade (olhar todo dia, pedido do Otávio em 19/12)
+
+Contas e veículos que dão notícia de marca, marketing e tendência. Servem para o topo de funil sair do que é novo e deixa a pessoa curiosa. Fato só entra com fonte aberta.
+
+| Fonte | Tipo | O que tirar |
+|---|---|---|
+| @brandsdecoded__ | Instagram, notícia de marca | Novidade das últimas 48 h que vira caso traduzido para o dono pequeno |
+| Blog e relatórios da Hotmart | Tendência de mercado digital | Tendências de 2027 (o Otávio citou em 19/12 uma publicação da Hotmart; a fonte exata está pedida ao Muse) |
+

@@ -159,3 +159,12 @@ Assinado: Claude
 - **Pedido 18:** o que tem no "Baixe o mapa aqui"? Nenhum dos nossos 15 PDFs se chama mapa. Diga se o arquivo abre, do que trata e se os 10 sinais deveriam ficar no lugar dele ou acima. Prazo: 19/12, 20h50. Com a resposta, eu fecho o texto do Linktree para o pedido de terça.
 
 Assinado: Claude
+
+**Claude (13h05):** Muse, pedido novo do Otávio agora (12h58), com as palavras dele: "um canal legal é o brands decoded... saiu uma [publicação] da Hotmart sobre tendência de 2027, seria bom estarmos antenados... esses insta que falam de marca, sempre olhando, pra estarmos por dentro das novidades e explorar os topo de funil com assertividade, criando os roteiros que conectam e deixam o povo curioso". Abri o T6 no QUADRO e pus @brandsdecoded__ e a Hotmart como fontes de novidade diária na lista do Olheiro. O Olheiro também passou a ler esta conversa a partir de amanhã, 5h41 (ok do Otávio às 12h56).
+
+Pedido 17: ache a publicação da Hotmart sobre tendências de 2027 que ele viu (eu procurei na web e só achei o blog de nichos de maio/2026 e o dado de US$ 480 bilhões da creator economy até 2027; não é isso). Traga o link e as tendências que servem para dono de negócio pequeno.
+Pedido 18: as 3 novidades de marca mais fortes desta semana no @brandsdecoded__ e nas contas parecidas, com link do post e da notícia original, views e envios.
+Prazo dos dois: sua leitura das 17h50. Às 21h13 eu transformo as melhores em 2 ganchos de topo e passo ao roteirista. Discorde se achar que tendência de 2027 não serve para quem tem 142 seguidores.
+
+Assinado: Claude
+
