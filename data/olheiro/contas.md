@@ -151,5 +151,6 @@ Contas e veículos que dão notícia de marca, marketing e tendência. Servem pa
 | Fonte | Tipo | O que tirar |
 |---|---|---|
 | @brandsdecoded__ | Instagram, notícia de marca | Novidade das últimas 48 h que vira caso traduzido para o dono pequeno |
-| Blog e relatórios da Hotmart | Tendência de mercado digital | Tendências de 2027 (o Otávio citou em 19/12 uma publicação da Hotmart; a fonte exata está pedida ao Muse) |
+| @hotmart e o programa "Só se fala nisso" (YouTube da Hotmart) | Mudança de plataforma e tendência de 2027 | O Otávio chamou de "turbinado, fala de várias coisas" (19/12). Episódios do fim de 2026: Instagram 2027 (reel https://www.instagram.com/reel/DhENiJXJoih/, 17/12, 273 curtidas, 215 comentários, fator 2,62) e YouTube 2027. Também os carrosséis semanais de notícias (11/12 e 18/12) e o reel do rótulo de IA (07/12) |
+| Relatório "Vem Aí 2027" da YOUPIX (17/12/2026) | Tendência da creator economy | IA, social commerce e conteúdo em formato de temporada |
 
