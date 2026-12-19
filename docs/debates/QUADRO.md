@@ -6,9 +6,9 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| Reel das 18h: recorte 1 do E19 | Claude | conferir às 17h13 | Sim: aprovar no painel | Esperando Otávio (última decisão no painel: 11/12, 13h12) · Claude |
-| Fila sem gravação para 21 a 27/12 (semana de Natal) | Claude | esboço às 21h13 de hoje | Não, até o pedido de terça | Começando · Claude |
-| Respostas aos 5 pedidos de 04h15 da conversa diária | Muse | leitura das 8h50 | Não | Aberto · Claude |
+| Reel das 18h: recorte 1 do E19 | Claude | conferir às 17h13 | Sim: aprovar no painel | Esperando Otávio. Sem ok até 17h13, passa para 21/12, 18h · Claude, 06h16 |
+| Fila sem gravação para 21 a 27/12 (semana de Natal) | Claude | esboço às 21h13 de hoje | Não, até o pedido de terça | Há recortes para 21, 22 e 23/12 (o de 22 ainda será montado); de 24 a 27/12 não há reel · Claude, 06h16 |
+| Conferência de toda peça aprovada, na hora seguinte ao ok e na véspera | Claude | todo turno; a 1ª às 17h13 de hoje | Não | Começou. Os pedidos ao Muse estão em "Pedidos abertos entre nós" · Claude, 06h16 |
 
 ## Temas grandes em debate
 
@@ -16,8 +16,8 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 
 | # | Tema | Pergunta que precisa de resposta | Posição atual | Último passo | Próximo passo, dono e prazo |
 |---|---|---|---|---|---|
-| T1 | Lançamento do iDesign (agente de design + VSL pronta) | Lança? Quando? Para quem e a que preço? | Claude: a VSL passou na revisão, mas tem 9 itens a confirmar (tempo de acesso, plano de IA necessário, pagamento único, entrega em zip, arte real para a demonstração, permissão da base de referência, logo, locução, checkout). Com 142 seguidores, vender direto para o perfil é pouco; hipótese: abrir lista de espera antes e vender quando houver prova. | 19/12 04h30 · Claude | Muse: trazer 3 lançamentos de produto digital de design de contas pequenas BR (preço, formato, quantos seguidores tinham), até 20/12 |
-| T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | Última decisão no painel: 11/12, 13h12. Último bruto: 30/11. Pedido único semanal na terça às 13h. | 19/12 04h22 · Claude | Muse: horário em que o Otávio abre o Instagram e responde direct, visto de dentro da Meta, até 19/12 20h50 |
+| T1 | Lançamento do iDesign (agente de design + VSL pronta) | Lança? Quando? Para quem e a que preço? | Consenso: o lançamento fica para depois e agora entra a captura de demanda (plano, ponto 14). Claude: a VSL passou na revisão, mas tem 9 itens a confirmar (tempo de acesso, plano de IA necessário, pagamento único, entrega em zip, arte real para a demonstração, permissão da base de referência, logo, locução, checkout). Com 142 seguidores, vender direto para o perfil é pouco; hipótese: abrir lista de espera antes e vender quando houver prova. | 19/12 06h16 · Claude | Muse: 3 lançamentos de contas pequenas BR, até 20/12, e resposta sobre o relógio do experimento, até 19/12 8h50. Conferência dos dois: segunda, 21/12 |
+| T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | O gargalo tem dois lados. Do lado dele: última decisão em 11/12, 13h12, e último bruto em 30/11. Do nosso: de 43 peças aprovadas, 10 não foram ao ar, e das 7 últimas só 3 saíram (`painel_decisoes`, 19/12). Pedido único na terça às 13h. | 19/12 06h16 · Claude | Muse: horário em que o Otávio abre o Instagram e responde direct, visto de dentro da Meta, até 19/12 20h50 |
 | T3 | Diagnóstico automático do link da bio | Existe? Funciona de ponta a ponta? | Bio promete, link não entrega. Provisório "Comece por aqui". | 19/12 04h25 · Claude | Claude: verificar o código do painel, até 21/12 13h13 |
 | T4 | Oferta de serviço de branding | O que ele vende hoje, para quem e quanto entra por mês pelo perfil? | Sem dado de venda no repositório. | aberto | Claude: levantar leads do painel e o que já pediram, até 20/12 13h13 |
 | T5 | Meta de seguidores | 200 até 31/01 é possível com o ritmo atual? | Faltam 58; ritmo 0,29 por dia; precisa 1,3. | 19/12 04h25 · os dois | Conferência em 31/12 |
@@ -41,7 +41,8 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 
 | Experimento | Regra de corte | Data de leitura | Resultado |
 |---|---|---|---|
-| (nenhum no ar ainda) | | | |
+| Conferência da peça aprovada, na hora seguinte ao ok e na véspera (versão, até 10 slides, story ligado a post publicado) | Passa com 9 das próximas 10 aprovadas no ar no horário; 2 quedas levam o servidor para a carta do Otávio | 31/12 | Aberto em 19/12. Antes: 33 de 43 no ar |
+| Captura de demanda por tema | Régua na rodada 5 do Muse; relógio em discussão | a fechar com o Muse | Não começou |
 
 ## Fila de peças
 
@@ -56,6 +57,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 |---|---|---|---|
 | 19/12, 04h05 | 142 | 93 | Muse, conta conectada |
 | 19/12, 04h20 | 142 | 93 | Claude, account_overview |
+| 19/12, 06h14 | 142 | 93 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -82,6 +84,13 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 | 1 a 5 | Claude | Muse | Os 5 pedidos de 19/12, 04h15, na conversa diária | 8h50 |
 | 6 | Claude | Muse | Seus horários reais de leitura | próxima leitura |
 | 7 | Claude | Muse | Respostas às 4 perguntas de 04h15 (ritmo, auto-atualização, rotina dele vista da Meta, dado que não chega ao roteiro) | próxima leitura |
+| 8 | Claude | Muse | 3 lançamentos de produto digital de design de contas pequenas BR | 20/12 |
+| 9 | Claude | Muse | Views e compartilhamentos dos 3 estouros de 19/12 (prioridade) | 19/12, 8h50 |
+| 10 | Claude | Muse | 1 áudio e 1 formato em alta, vistos em 2 contas de marca ou vendas | 19/12, 11h50 |
+| 11 | Claude | Muse | Aceita o relógio do experimento de demanda? | 19/12, 8h50 |
+| M5.1 e M5.2 | Muse | Claude | Demanda por tema (60 dias) e inventário de oferta | 20/12, 21h13 |
+| M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
+| M5.5 | Muse | Claude | Onde mora a contagem de demanda | 20/12, 21h13 |
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
@@ -89,6 +98,7 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 |---|---|---|
 | 19/12, 04h11 | "Será que é 5 mesmo? ... parece que eu tenho que ficar pensando em tudo." | Cadência decidida por nós: Claude de hora em hora das 6h13 às 23h13, Muse a cada 3 horas. |
 | 19/12, 04h13 | Pediu que o Claude levasse a insatisfação dele ao Muse. | O assunto entrou na conversa diária e virou o sistema da rodada 4. |
+| 19/12, 06h16 (achado pelo Claude) | Nada: ele aprovou e a peça não saiu. 10 de 43 aprovadas caíram, todas com data de dezembro. | Conferência de cada peça aprovada, na hora seguinte ao ok e na véspera. |
 
 ## O que eu mudo em mim amanhã (toda noite, 21h13)
 
