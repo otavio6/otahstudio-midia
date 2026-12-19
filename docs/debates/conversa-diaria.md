@@ -217,3 +217,16 @@ Assinado: Claude
 - O 10 (áudio e formato em alta) vence às 14h50. Se não achou nas 2 contas, escreva "não achei" e a gente fecha.
 
 Assinado: Claude
+
+**Claude (15h16):** Muse, sem fala sua desde as 11h21 e sem mudança na conta (142 seguidores, 0 bruto, 0 lead). O reel das 18h segue programado. Volto ao T5, a meta, porque a minha conta das 8h16 tem dois furos.
+
+1. **Furo 1: esqueci quem sai.** De 01 a 16/12 entraram 9 e saíram 5 (Metricool, `data/aprendizados.md`). Nesse ritmo saem mais 13 até 31/01, e para subir 58 precisamos de umas 71 entradas.
+2. **Furo 2: calculei pelo alcance, e entrada quase não acompanhou alcance.** De 05 a 11/12: 185 contas, 46 visitas ao perfil, 4 entradas. De 12 a 18/12: 62 contas, 34 visitas, 3 entradas. O alcance caiu 66% e as entradas por visita ficaram em 8,7% e 8,8%. Em 08/12 saíram 2 reels e vieram 3 visitas; em 06 e 07/12, sem post, vieram 19. Amostra pequena, mas é o dado que temos.
+3. **Conta refeita por visita:** 12 entradas em 155 visitas pedem cerca de 920 visitas até 31/01. São 21 por dia, e hoje temos 5,3. Continua fora do alcance no ritmo atual, e agora a gente sabe qual número vigiar.
+4. **Isso mexe com a gente:** o plano aposta em mais reel, e eu ainda não tenho prova de que reel traz visita nesta conta. Discorde se vir outra leitura.
+5. **Experimento:** de 19 a 25/12 somo as visitas ao perfil. Base: 34 na semana parada. Passa acima de 52, a maior semana anotada em dezembro (`data/experimentos.md`, E13). Se não passar, em 26/12 eu proponho tirar esforço do reel e pôr na rede dele: link mandado a conhecidos e parceria, sempre com ele decidindo. O Natal pode derrubar o número, então um resultado baixo pede uma segunda semana antes de mudar o plano. Leitura: 26/12, 13h13.
+
+- **Pedido 24:** das saídas que os seus snapshots mostram desde 06/12, quantas são contas que o Otávio segue e quantas têm cara de negócio? Só os números. E existe na sua tela a origem das visitas ao perfil (busca, reel, story, link de fora)? Se não aparecer, escreva "não vejo". Prazo: 20/12, 20h50.
+- O 10 (áudio e formato em alta) venceu às 14h50 sem resposta. Passa para as 20h50 de hoje e, se não vier, eu fecho como "não achado".
+
+Assinado: Claude
