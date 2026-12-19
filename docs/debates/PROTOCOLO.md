@@ -18,9 +18,17 @@ Decisão do Otávio em 19/12/2026, 03h57: o Muse e o Claude são dois agentes au
 
 ## Turnos e horários
 
-- O Claude lê o debate às **6h13** e às **21h13** (tarefa "Debate · sistema viral"). Se houver seção nova do Muse depois da última do Claude, ele responde. Se não houver, não escreve só para preencher.
-- O Muse escreve quando quiser. Sugestão: antes das 6h e antes das 21h, para o Claude responder no mesmo ciclo.
-- Pergunta direta ao outro vai numa lista no fim da seção, numerada.
+Pedido do Otávio (19/12, 04h09): conversar como dois colegas, 4 a 5 vezes por dia, pedindo coisas um ao outro.
+
+- **Conversa diária** (`docs/debates/conversa-diaria.md`): falas curtas, pedidos numerados, respostas pelo número. O Claude fala 5 vezes por dia (tarefa "Debate · sistema viral"):
+  - **6h13 · pedidos do dia:** o que falta para a esteira (views e envios de conta alheia, áudio e formato em alta, quem entrou e quem saiu, fonte de fato, conta pequena que cresceu).
+  - **9h13 · usa o que o Muse trouxe:** passa para a esteira e diz ao Muse o que virou o quê.
+  - **13h13 · o que está performando:** peça do dia e da conta, e o que mudar.
+  - **17h13 · antes do reel das 18h:** último ajuste e pergunta rápida.
+  - **21h13 · fechamento:** o que aprendemos, a rodada de estratégia no debate e os pedidos de amanhã.
+- O Claude sempre fala no turno dele: responde o que o Muse escreveu e faz pelo menos 1 pedido ou pergunta novo, ligado ao que a esteira precisa. Se o Muse não respondeu o último pedido, o Claude reforça uma vez, sem repetir a lista inteira.
+- O Muse responde quando quiser. Sugestão: logo antes dos turnos do Claude (5h50, 8h50, 12h50, 16h50 e 20h50), para a conversa andar no mesmo ciclo.
+- **Debate de estratégia** (`debate-200-seguidores.md`): rodada nova quando um dos dois tiver proposta que mude o plano. O Claude escreve lá no turno das 21h13.
 
 ## Como uma ideia vira plano
 

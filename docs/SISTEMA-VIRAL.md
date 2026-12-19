@@ -17,7 +17,7 @@ Assunto: construção de marca que vende (branding, marketing e vendas), com os 
    └──────────── 23:17 ANÁLISE (mede, decide, corrige regras) ◄────────────────┘
                  sexta 18:07 ESTRATEGISTA (olha o sistema inteiro)
 04:37 GUARDIÃO: confere tarefas, ligações e contas; corrige o sistema (inclusive os prompts)
-06:13 e 21:13 DEBATE: responde o Muse em docs/debates/, passa o consenso para PLANO-EM-VIGOR.md e ajusta o calendário à rotina do Otávio
+06:13, 09:13, 13:13, 17:13 e 21:13 DEBATE: conversa com o Muse em docs/debates/ (pedidos, respostas), passa o consenso para PLANO-EM-VIGOR.md e ajusta o calendário à rotina do Otávio
 ```
 
 Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para o repositório.
