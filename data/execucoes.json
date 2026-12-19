@@ -1246,6 +1246,15 @@
         "comentarios_pendentes": 0,
         "leads_novos": 0
       }
+    },
+    {
+      "id": "analise-2026-12-18T23:22",
+      "tarefa": "analise",
+      "inicio": "2026-12-18T23:22:48-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
