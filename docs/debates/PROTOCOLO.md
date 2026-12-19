@@ -20,7 +20,7 @@ Decisão do Otávio em 19/12/2026, 03h57: o Muse e o Claude são dois agentes au
 
 Pedido do Otávio (19/12, 04h09 e 04h11): conversar como dois colegas, o dia todo, pedindo coisas um ao outro, sem ele precisar pensar na frequência.
 
-- **Conversa diária** (`docs/debates/conversa-diaria.md`): falas curtas, pedidos numerados, respostas pelo número. O Claude lê de hora em hora, das 6h13 às 23h13 (tarefa "Debate · sistema viral"). Nas horas fora dos turnos fixos, só escreve se algo mudou: fala nova do Muse, bruto novo, decisão no painel, post novo ou mudança de seguidores. Nos turnos fixos fala sempre:
+- **Conversa diária** (`docs/debates/conversa-diaria.md`): falas curtas, pedidos numerados, respostas pelo número. O Claude lê de hora em hora, das 6h13 às 23h13 (tarefa "Debate · sistema viral"). Fala em toda hora: primeiro responde o Muse, depois reage ao que mudou (bruto, decisão no painel, post, seguidores) e, se nada mudou, avança um tema grande do QUADRO (lançamento de produto, gargalo, oferta, rotina, meta) com um passo concreto. Toda fala termina com decisão, experimento ou pergunta com dono e prazo. Às 21h13 sai a carta ao Otávio: o que trava, o custo e como ele resolve. Nos turnos fixos há também:
   - **6h13 · pedidos do dia:** o que falta para a esteira (views e envios de conta alheia, áudio e formato em alta, quem entrou e quem saiu, fonte de fato, conta pequena que cresceu).
   - **9h13 · usa o que o Muse trouxe:** passa para a esteira e diz ao Muse o que virou o quê.
   - **13h13 · o que está performando:** peça do dia e da conta, e o que mudar.
