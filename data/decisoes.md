@@ -2,6 +2,8 @@
 
 > **PLANO DE DEZEMBRO EM VIGOR (decisão do Otávio, 05/12): `docs/PLANO-DEZEMBRO.md` manda no calendário, nos formatos, nos horários (12h e 18h–19h), nos temas e nas palavras-comentário de 06/12 a 31/12.** A análise da noite continua medindo e pode cortar ou dobrar dentro das regras de teste do próprio plano (seção 6.4), mas não troca o plano por outro. Não apague este bloco ao reescrever o arquivo.
 >
+> **Atualização do Otávio (19/12, 03h57):** o plano acordado no debate Muse x Claude (`docs/debates/PLANO-EM-VIGOR.md`) passa a mandar sobre o PLANO-DEZEMBRO e sobre decisões antigas de estratégia. O calendário segue a rotina medida dele (`data/rotina-otavio.md`): sem bruto, empurra e redistribui sozinho. Aprovação continua só dele. Não apague este bloco ao reescrever o arquivo.
+>
 > **Atualização do Otávio (11/12, 13h31):** a Muse é só matéria-prima; o calendário é o do painel e quem executa é a esteira. A estratégia até 200 está no doc "Estratégia revista: de 140 a 200 seguidores" (aprovado por ele): 7 reels por semana (3 de história com segredo guardado, 2 de conversa da semana, 2 de venda no WhatsApp contada como cena), carrossel até 2 por semana, story todo dia, CTA de seguir no topo, gravação em lote no sábado, teste pago de R$ 100.
 
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.

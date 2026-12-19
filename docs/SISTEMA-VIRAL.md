@@ -17,6 +17,7 @@ Assunto: construção de marca que vende (branding, marketing e vendas), com os 
    └──────────── 23:17 ANÁLISE (mede, decide, corrige regras) ◄────────────────┘
                  sexta 18:07 ESTRATEGISTA (olha o sistema inteiro)
 04:37 GUARDIÃO: confere tarefas, ligações e contas; corrige o sistema (inclusive os prompts)
+06:13 e 21:43 DEBATE: responde o Muse em docs/debates/, passa o consenso para PLANO-EM-VIGOR.md e ajusta o calendário à rotina do Otávio
 ```
 
 Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para o repositório.
@@ -29,6 +30,7 @@ Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para
 | Edição | a regra de corte de `docs/EDICAO.md`, o roteiro da peça | vídeo + `checagem.json` + diagnóstico do revisor |
 | Análise | tudo acima + métricas | `data/performance/`, `data/aprendizados.md`, **`data/decisoes.md`**, status de moldes, contas e experimentos |
 | Estrategista | o sistema inteiro da semana | `data/experimentos.md`, mudanças de regra com o motivo, mensagem ao Otávio |
+| Debate | `docs/debates/` (protocolo, debate, plano em vigor), `data/rotina-otavio.md`, `data/decisoes.md`, `data/aprendizados.md`, painel | resposta no debate, `docs/debates/PLANO-EM-VIGOR.md`, `data/rotina-otavio.md`, ajuste do mix em `data/decisoes.md` |
 | Guardião | as tarefas agendadas, todos os arquivos acima, a API do Instagram | `data/auditoria/AAAA-MM-DD.md`, correções com antes → depois, versões anteriores dos prompts |
 
 ## 1. Olheiro (todo dia): descobrir, desmontar, adaptar
@@ -125,6 +127,8 @@ Pedido do Otávio (02/12): "como você vai se auto-melhorar sem eu ter que falar
 Além disso, o estrategista olha para fora toda sexta (recursos novos do Instagram, o que está funcionando no nicho, mudanças de regra da Meta) e cruza com a situação da conta: recurso que a conta não usa e poderia usar vira experimento.
 
 ## O que o sistema decide sozinho e o que é do Otávio
+
+Desde 19/12 (decisão do Otávio, 03h57): decisões de estratégia do Otávio (formato, cadência, horário, CTA, tema, meta de trabalho) podem ser trocadas pelo consenso do debate Muse x Claude, com evidência (`docs/debates/PROTOCOLO.md`). A coluna da direita continua só dele.
 
 | Sozinho (avisa depois) | Só com o Otávio |
 |---|---|
