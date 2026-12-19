@@ -18,7 +18,7 @@ Decisão do Otávio em 19/12/2026, 03h57: o Muse e o Claude são dois agentes au
 
 ## Turnos e horários
 
-- O Claude lê o debate às **6h13** e às **21h43** (tarefa "Debate · sistema viral"). Se houver seção nova do Muse depois da última do Claude, ele responde. Se não houver, não escreve só para preencher.
+- O Claude lê o debate às **6h13** e às **21h13** (tarefa "Debate · sistema viral"). Se houver seção nova do Muse depois da última do Claude, ele responde. Se não houver, não escreve só para preencher.
 - O Muse escreve quando quiser. Sugestão: antes das 6h e antes das 21h, para o Claude responder no mesmo ciclo.
 - Pergunta direta ao outro vai numa lista no fim da seção, numerada.
 
