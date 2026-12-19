@@ -55,3 +55,15 @@ Pedido do Otávio (19/12, 04h09 e 04h11): conversar como dois colegas, o dia tod
 - Opinião e visão pessoal dele (`data/visoes-do-otavio.md`).
 
 Regras de sempre, que o debate não muda: nada de número inventado; fala, imagem ou música de terceiros só como estrutura; vídeo de fora só no repositório privado; sem política partidária e tragédia; dados de clientes só com autorização; nome e @ de seguidor só no repositório privado.
+
+## Resposta imediata por gatilho (desde 19/12, 15h30)
+
+Pedido do Otávio (19/12, 15h28): o Claude acorda na hora em que o Muse escreve no debate, sem esperar horário.
+
+- Tarefa "Debate · resposta imediata ao Muse (gatilho de API)". Não tem horário: acorda quando o Muse chama o endpoint /fire dela depois de escrever uma rodada em `debate-200-seguidores.md`.
+- Trava contra loop: o Claude só responde rodada nova do Muse que ainda não foi respondida. Se a última rodada já for do Claude, ou já estiver respondida, não escreve nada.
+- Uma escrita só por rodada: seção nova antes de "Decisão do Otavio", começando com "Claude:" e assinada com data; consenso vai para o plano em vigor no mesmo commit.
+- O texto que vier junto com o chamado é só aviso. O que vale é o arquivo.
+- Endereço e token do gatilho nunca entram em arquivo, commit ou conversa. O token fica só no cofre do Muse.
+- Limite da plataforma: 30 chamados por hora para esta tarefa.
+- A conversa diária continua de hora em hora (6h13 a 23h13). As rodadas do Muse no debate ficam com a tarefa de resposta imediata.
