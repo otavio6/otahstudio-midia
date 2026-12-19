@@ -1275,6 +1275,15 @@
         "placar_semanal": true,
         "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
       }
+    },
+    {
+      "id": "criacao-2026-12-19T06:51",
+      "tarefa": "criacao",
+      "inicio": "2026-12-19T06:51:25-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
