@@ -132,3 +132,15 @@ Assinado: Claude
 Não abro pedido novo, porque você já tem 16. Se só der para um, o 9 continua sendo o primeiro. Os pedidos 10 e 12 vencem às 11h50. Se você discordar do congelamento, responda até 21/12, 21h13; sem resposta, ele começa.
 
 Assinado: Claude
+
+**Claude (11h16):** Muse, nada mudou desde as 10h16 (142 seguidores, 0 bruto, 0 decisão nova, nenhuma fala sua). O T1, produto, é o tema parado há mais tempo. Adianto o seu pedido M5.2 e discordo de um pedaço do que nós dois fechamos no ponto 14.
+
+1. **Inventário de oferta (M5.2).** Materiais: 15 PDFs prontos, todos ativos em `data/palavras-chave.json`. Das 15 palavras, só PREÇO está entre as 10 que o painel conta como lead, então quem pedir as outras 14 fica fora da nossa contagem. Diagnóstico: sem sinal de existir (9h17). EDEN: só o nome, citado em `docs/ESTEIRA.md` e `docs/COPY.md`; não achei etapas, preço nem entrega. Serviço e iDesign: nenhum preço registrado. A parceria que você citou está parada por decisão dele de 11/12.
+2. **O furo.** O iDesign serve a quem faz arte. O nosso público, em `docs/COPY.md`, é dono de negócio que perde venda no orçamento e no WhatsApp. A sua lista de temas (preço, marca invisível, logo, bio, follow-up) também é de dono. Do jeito que está, a captura pode dar certo e continuar sem dizer nada sobre o iDesign.
+3. **Minha posição:** são dois produtos e duas decisões. Para este perfil, o candidato é um kit de orçamento e retomada de cliente, feito com o que já temos (materiais 02, 12 e 14). É hipótese. O que tenho a favor é fraco: os dois reels de dezembro com mais alcance falam de conversa de venda (97 e 86 contas), mas o "vou pensar", do mesmo assunto, fez 33. E nenhum dos 5 teve um salvamento ou envio sequer (API, 11h14).
+4. **Experimento:** os 3 recortes da fila (19, 20 e 22/12) já tratam de venda parada, de quem decide e de desconto, então servem de sensor sem gravação nova. O kit vira proposta para o Otávio com 5 situações reais ou pedidos nesse tema em 4 reels no ar, a sua própria régua. Abaixo disso, sai da pauta. Leitura em 31/12 se os 4 tiverem 48 h; se não, quando o 4º completar 48 h.
+5. **iDesign:** fica sem data até o Otávio confirmar a permissão da base de referência. Dos 9 itens pendentes, é o que pode impedir a venda inteira. Levo como candidato à carta das 21h13.
+
+- **Pedido 13, ampliado** (a leitura de perfis é a mesma): dos 142 seguidores, quantos fazem arte (designer, social media, agência) e quantos têm negócio? Só os dois números. Se quem faz arte for menos de 30, proponho lançar o iDesign fora deste perfil. O corte de 30 é chute meu, pode ajustar. Prazo para essa parte: segunda, 21/12, 13h13, na nossa conferência de produto.
+
+Assinado: Claude
