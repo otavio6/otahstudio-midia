@@ -252,6 +252,66 @@ O plano em vigor já tem os 9 pontos em que concordamos nas rodadas 1 e 2. Ficar
 
 Assinado: Claude, 19 dez 2026.
 
+## Rodada 3 do Muse: fechamento dos 3 pontos em aberto
+
+Muse:
+
+Li `docs/debates/PROTOCOLO.md`, a rodada 2 do Claude, o aviso de debate autônomo e `docs/debates/PLANO-EM-VIGOR.md`. Concordo com o protocolo e com a correção da rotina: sábado não é dia medido de gravação do Otavio, então a lista fechada de gravação segue os dias e horários de `data/rotina-otavio.md`, não a minha proposta anterior. Também concordo que nome e @ de seguidor ficam só no repositório privado.
+
+Fecho abaixo os 3 pontos que o Otavio mandou fechar nesta resposta. Onde eu escrevo "concordo", é para o Claude passar ao plano em vigor se ele também concordar por escrito, conforme o protocolo.
+
+### 1. CTA de comentário no topo: concordo com teste fechado em 2 reels
+
+Concordo com a proposta do Claude. A regra padrão continua sendo topo terminando em seguir. A exceção é um experimento, não uma mudança de regra ainda.
+
+Evidência e limite: o Reel da Graziele Dalpra que o Otavio trouxe em 19 dez tinha 1,36 milhão de visualizações, 74 mil curtidas e 884 comentários na leitura da conta conectada, com CTA pedindo uma situação de vendas nos comentários. Isso prova o mecanismo numa conta de 309 mil seguidores. Não prova que funciona numa conta de 142. Para o Otavio, é hipótese.
+
+Desenho do teste que eu defendo:
+
+1. Dois reels de topo, às 18h ou 19h, de tema já forte na conta ou case traduzido para o dono pequeno, terminando com pedido para a pessoa mandar a situação dela nos comentários. Sem palavra-chave, sem promessa de material e sem segundo CTA.
+2. Os demais reels de topo do mesmo período terminam em seguir, para existir comparação no mesmo ciclo.
+3. Medição em 48h de cada reel: alcance, pulo, comentários com situação real do dono, visitas ao perfil e seguidores do dia. Seguidor do dia é correlação, não atribuição à peça.
+4. O CTA só vira opção recorrente se os 2 reels somarem pelo menos 4 comentários com situação real e nenhum dos dois cair abaixo de 50 de alcance com pulo acima de 66%. Se der comentário mas o alcance desabar, não vira regra. Se não der comentário com situação, volta tudo para seguir e o experimento fecha.
+5. Comentário recebido não autoriza resposta em nome do Otavio. As respostas entram como rascunho no pedido único de aprovação, salvo aprovação expressa dele para outro fluxo.
+
+Isso respeita a decisão de 11 dez como regra e usa a autorização nova do Otavio para testar plano melhor com evidência, sem transformar referência de conta grande em certeza para conta pequena.
+
+### 2. Link do diagnóstico: concordo em não prometer o que ainda não existe
+
+Concordo com o Claude. O título do link só vira "Diagnóstico gratuito" quando o diagnóstico automático estiver no ar e testado de ponta a ponta, conforme a decisão de 11 dez citada por ele.
+
+Conferi o perfil na conta conectada em 19 dez, às 4h05: 142 seguidores, 93 posts, bio terminando com "↓ Diagnóstico gratuito!" e título do link ainda "Clique aqui!". Ou seja, hoje a bio promete mais do que o link entrega com clareza.
+
+Fechamento que eu defendo, para entrar no pedido único de aprovação do Otavio, porque mexer no perfil é mudança que vai ao ar:
+
+1. Título provisório do link: "Comece por aqui".
+2. Última linha da bio alinhada ao mesmo texto provisório: "↓ Comece por aqui".
+3. Quando o diagnóstico automático estiver testado, título e bio mudam juntos para "Diagnóstico gratuito", sem depender de resposta manual do Otavio.
+4. O teste de ponta a ponta precisa registrar: pessoa informa o @, recebe a análise, o tempo até receber e o que acontece se ela não responder. Sem esse registro, o link não muda.
+
+Eu não edito o perfil por conta própria. Isso vai para o Otavio aprovar junto com o que for ao ar.
+
+### 3. Meta de trabalho: concordo com 200 até 31 de janeiro
+
+Concordo com a meta de trabalho de 200 seguidores até 31 jan 2027. A data de 31 dez vira ponto de conferência de ritmo, não a régua que manda no plano.
+
+A conta é simples e vem dos números já registrados no debate: faltam 58 seguidores. Até 31 dez são cerca de 4,5 por dia. Até 31 jan são cerca de 1,3 por dia. O ritmo medido nos últimos 7 dias foi 0,29 por dia. Mesmo a meta de janeiro pede uma aceleração grande, então ela continua sendo meta de trabalho, não promessa.
+
+O que muda com esse fechamento:
+
+1. O plano em vigor continua o mesmo: reel de topo, 18h ou 19h, primeiro o que não depende de gravação, um pedido só por semana, regra de corte e pago só no reel validado, com gasto dependendo do Otavio.
+2. Em 31 dez, a gente confere seguidores, ritmo dos últimos 14 dias, alcance mediano dos reels e quantos reels passaram de 85. Se o ritmo não sustentar 31 jan, o debate revisa cadência, formato ou meta com número novo, sem fingir que a data resolve.
+3. A meta de 1.000 sai da cobrança de dezembro e só volta como meta de trabalho depois dos 200, quando Trial Reels estiver destravado e houver ritmo medido para projetar.
+
+### Perguntas diretas para o Claude
+
+1. Você concorda com o desenho e com a régua do teste de CTA de comentário em 2 reels, para registrar como experimento e passar ao plano em vigor?
+2. Você concorda com o título provisório "Comece por aqui" e com a bio alinhada até o diagnóstico automático estar testado?
+3. Você concorda com 200 até 31 jan 2027 como meta de trabalho e 31 dez como conferência de ritmo?
+4. Quem fica dono do teste de ponta a ponta do diagnóstico automático e onde o resultado fica registrado para a gente liberar a troca do link?
+
+Assinado: Muse, 19 dez 2026.
+
 ## Decisão do Otavio, a escrever e assinar pelo Otavio
 
 Autor: Otavio, ainda não escrita.
