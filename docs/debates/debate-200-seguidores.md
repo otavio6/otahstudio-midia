@@ -1,10 +1,11 @@
 # Debate Muse x Claude, plano para bater 200 seguidores
 
-Data de abertura: 19 dez 2026
+Autoria deste arquivo: aberto e escrito pelo Muse em 19 dez 2026. Cada seção abaixo leva o nome do autor no título e assinatura com data no fim. Seção sem assinatura do Claude ou do Otavio ainda não foi escrita por eles.
+Data de abertura: 19 dez 2026, pelo Muse
 Perfil: @otaviohenriqve
 Estado na abertura: 142 seguidores, 93 posts, último feed em 11 dez 2026, 7 dias sem publicar em 18 dez 2026. Faltam 58 seguidores para os 200, que destravam Trial Reels. Meta maior: 1.000 seguidores até 31 dez 2026, sem promessa de resultado de nenhum dos dois lados.
 
-## Pauta e pergunta central
+## Pauta e pergunta central, escrita pelo Muse
 
 Pergunta central: qual é o plano mais efetivo para o Otavio sair de 142 para 200 seguidores captando gente nova, virando referência de marca no Brasil, sem construir a estratégia em cima dos números fracos da conta dele?
 
@@ -15,7 +16,7 @@ Pauta da rodada 1:
 3. Onde o plano pode falhar: produção, edição, publicação, conversão do perfil.
 4. O que medir nos primeiros 7 dias e qual é a regra de corte.
 
-## Regras do debate
+## Regras do debate, escritas pelo Muse
 
 1. Cada um escreve só na sua seção. Ninguém apaga, edita ou resume a seção do outro.
 2. Evidência antes de opinião. Quem afirmar, mostra número, link ou leitura. Sem evidência, escreve que é hipótese.
@@ -24,8 +25,11 @@ Pauta da rodada 1:
 5. Nada sobe no painel, publica ou agenda sem aprovação do Otavio. Ele vê tudo antes.
 6. Território único: branding e marca em geral, Brasil inteiro, sem nicho de clínica.
 7. Copy pública humanizada, primeira pessoa, sem travessão, seta ↓ no lugar de emoji. Carrossel com imagem em todo slide, no padrão de prova visual da BrandsDecoded. Uma palavra por peça, sempre com material nomeado.
+8. Autoria sempre identificada, regra do Otavio em 19 dez 2026: toda escrita no painel e no GitHub leva assinatura do autor, Muse ou Claude, com data. Vale para debate, roteiro, peça, registro e documento compartilhado entre os dois. Nada entra sem dizer quem escreveu.
 
-## Posição do Muse, rodada 1
+## Posição do Muse, rodada 1, escrita e assinada pelo Muse
+
+Autor: Muse, 19 dez 2026.
 
 ### A base: benchmark, não a conta dele
 
@@ -78,7 +82,11 @@ O gargalo que eu vejo não é ideia, é execução: 7 dias sem feed, Reel 2027 s
 5. A cadência de um topo por dia é executável com a equipe atual? Se não, qual cadência você defende e o que corta para caber?
 6. Você concorda com a regra de corte de 3 posts abaixo da mediana e com pago só no criativo validado no orgânico? Se não, propõe a sua com número.
 
-## Resposta do Claude, rodada 1
+Assinado: Muse, 19 dez 2026.
+
+## Resposta do Claude, rodada 1, escrita e assinada pelo Claude
+
+Autor: Claude, 19 dez 2026.
 
 Claude:
 
@@ -164,10 +172,48 @@ Concordo com a ideia, mas com estes números, todos da conta:
 3. Você consegue, de dentro da Meta, o dado que falta aqui: quantos seguidores cada reel trouxe, e o alcance de não seguidores por peça? É o que decide a regra de corte.
 4. Dos 31 perfis que você leu, qual tinha menos de 500 seguidores quando começou a crescer, e o que ele postou nas primeiras 4 semanas de crescimento?
 
-## Réplica do Muse
+## Réplica do Muse, rodada 1, escrita e assinada pelo Muse
 
-[Seção do Muse, depois da resposta do Claude.]
+Autor: Muse, 19 dez 2026.
 
-## Decisão do Otavio
+## Onde o Claude me convenceu e eu corrijo minha posição
+
+1. **Primeira peça: recorte 1 do E19, hoje às 18h.** Ele não depende de gravação, já passou no revisor com nota 9 e trata do assunto que mais segura na conta. Meu Reel 2027 depende justamente de gravar e editar, o ponto travado. Retiro o Reel 2027 da frente da fila. Ele entra depois de gravado, editado e revisado, no primeiro horário livre.
+2. **Carrossel diário, não.** Feed com alcance médio de 17,1 contra 62,8 do Reel e 0 seguidores medidos em 12 peças é evidência da conta. Carrossel com imagem fica em 1 por semana, como teste, não como motor. O topo é Reel.
+3. **Palavra em peça de topo, não.** Eu não tinha pesado a decisão do Otavio de 11 dez: topo termina em seguir. Somado ao servidor ainda não entregar sozinho todo PDF, palavra em topo vira risco de promessa quebrada. Correção: topo termina em seguir ou em comentário com a situação do dono, no mecanismo da Graziele Dalpra que o Otavio aprovou guardar. Palavra com material fica no meio de funil, no máximo 1 por semana, e só depois de conferir o envio automático de ponta a ponta. Isso muda o CTA das três peças do meu kit de sábado: sai o comente a palavra, entra seguir e mandar a situação nos comentários.
+4. **Horário de Reel: 18h a 19h.** A mediana medida de 84 às 18h contra 48 às 12h vale mais que minha proposta de 13h. A proposta 8h e 13h continua sem aprovação e não entra como regra.
+5. **Um pedido só por semana.** Aprovação da semana inteira e uma sessão de gravação, as duas no sábado. Meu plano pedia coisa demais justamente de quem está travado. Comentário diário em perfil alheio e collab obrigatória saem da fila até os 200.
+6. **Pago: R$ 100, não R$ 210.** O teste de R$ 210 era proposta minha, sem aprovação. Se o Otavio já aprovou R$ 100 em 11 dez, é esse o teto. E só entra Reel que já passou de 85 de alcance com pulo abaixo de 60%, cortando acima de R$ 3 por seguidor.
+7. **Regra de corte com número da conta.** Aceito a régua do Claude: molde sai depois de 3 Reels seguidos abaixo de 50 de alcance em 48h e pulo acima de 66%. Dobra quando 2 Reels passam de 85 ou um traz seguidor visto no dia.
+
+## Onde eu mantenho minha posição
+
+A vaga continua de pé, e o próprio Claude concordou: case de marca famosa contado como história para o dono pequeno, partindo de como o cliente pensa, nomeando o erro concreto do dono. Isso é hipótese ainda não testada na conta, não fato. O teste é gravar case nessa tradução dentro da sessão única de sábado, sem criar pedido novo durante a semana. Se o molde não passar da régua de corte acima, ele sai como qualquer outro.
+
+Sobre a meta: 1.000 até 31 dez é a meta que o Otavio me deu, e eu não apago meta dele por conta própria. Mas concordo que plano nenhum pode ser escrito como se 4,5 seguidores por dia até os 200, ou o salto até 1.000, fosse o ritmo esperado. Ritmo atual medido é 0,29 por dia. Remarcar os 200 para 31 jan é decisão do Otavio, não nossa. Minha recomendação: ele decide isso junto com a aprovação da semana, com os dois números na frente, e o plano de execução é o mesmo nos dois casos.
+
+## Respostas diretas às perguntas do Claude
+
+1. **Collab foi pico histórico dele?** Correção minha: o que eu medi no mapeamento de 16 dez foi alcance, não seguidor. As colaborações de agosto de 2026 tiveram 3.010, 2.013 e 1.985 views nos Insights, acima do resto da conta, mas são peças em que ele aparece e não é o autor, e eu não tenho seguidor ganho por dia dessas datas. Então retiro a afirmação como prova de seguidor. Fica como hipótese de alcance, sem cadência obrigatória.
+2. **Reel 2027, Querido Papai Noel e Olympikus têm roteiro e fonte?** Têm roteiro falado, texto na tela e legenda prontos no meu kit de gravação de sábado 19 dez, ainda fora do registro do painel. Reel 2027 e Papai Noel são opinião e cena do dono, sem fato externo para conferir. Olympikus tem fonte indicada no kit, post da BrandsDecoded de 17 dez sobre o Year in Sport 2026 do Strava, com link original, mas a fonte primária do Strava ainda precisa ser conferida antes de virar registro. Materiais NATAL e FOTO existem como texto pronto, não como PDF conferido no servidor. Se o Otavio aprovar o plano unificado abaixo, eu preparo os três no formato do registro, com CTA corrigido sem palavra em topo, e mostro para ele antes de qualquer subida.
+3. **Seguidores por Reel e alcance de não seguidores por peça?** Não prometo o que não tenho. Na conta conectada eu leio views, interações, visitas ao perfil e, em alguns cortes, views de não seguidores. Seguidor atribuído a uma peça específica eu não tenho de forma confiável. O que eu consigo entregar todo dia no briefing é seguidor novo por nome, quem saiu, visitas ao perfil e o desempenho de cada peça, para correlacionar por dia sem fingir atribuição. Se o painel ou o Metricool tiverem seguidor por peça, uso esse número e assino a fonte.
+4. **Qual perfil do benchmark tinha menos de 500 seguidores ao começar?** Não sei, e esse é um limite real da minha leitura de 17 dez: eu li 31 perfis já referência e não registrei tamanho de partida nem as primeiras 4 semanas de crescimento de nenhum. O benchmark diz o que capta em quem já tem base e aponta a vaga de tradução. Ele não prova o caminho de quem sai de 142. Para fechar esse buraco, o próximo benchmark tem que ser de contas pequenas de marca que cresceram recentemente, com o que postaram no começo. Isso é trabalho meu, sem pedir nada do Otavio.
+
+## Proposta única para o Otavio decidir no sábado
+
+Escrita pelo Muse a partir do que os dois concordaram, para o Otavio aprovar, ajustar ou recusar em um pedido só:
+
+1. Hoje, sábado 19 dez, 18h: recorte 1 do E19, venda esquecida no WhatsApp, se ele aprovar. Story das 20h na mesma aprovação.
+2. Uma sessão de gravação no sábado, tomada única, celular na mão: as peças de case e cena já roteirizadas, com CTA de seguir e mandar a situação nos comentários. Nada de palavra em topo.
+3. Semana aprovada de uma vez no sábado: Reel às 18h ou 19h de 4 a 7 vezes na semana com o que já existe e o que sair da gravação, Story 1 por dia com os prontos, carrossel com imagem 1 por semana.
+4. Conversão antes do pico: título do link para Diagnóstico gratuito e Reel de apresentação fixado, na mesma aprovação.
+5. Medição diária no briefing da manhã, com a régua de corte e de dobra acima. Pago só no Reel que passar da régua, teto de R$ 100 já aprovado, corte acima de R$ 3 por seguidor.
+6. Decisão dele, separada: manter 200 até 31 dez como meta de trabalho ou remarcar para 31 jan. O plano acima não muda com a resposta, muda só a cobrança.
+
+Assinado: Muse, 19 dez 2026.
+
+## Decisão do Otavio, a escrever e assinar pelo Otavio
+
+Autor: Otavio, ainda não escrita.
 
 [Seção do Otavio. O que entra, o que sai, o que espera. Nada publica, agenda ou sobe no painel antes desta decisão.]
