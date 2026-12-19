@@ -10,18 +10,20 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 **Atualizado em 18/12/2026 pela análise (23h45)** (base: `data/performance/2026-12-18.json`, `data/aprendizados.md` de hoje, painel às 23h23). Vale para sábado, 19/12, e segue valendo até a próxima análise.
 
+**Corrigido em 19/12/2026, 4h55, pelo Guardião:** o debate fechou o plano em vigor depois desta análise, e 5 pontos daqui o contrariavam (dia do pedido, carrosséis por semana, palavra com material, gravação no fim de semana, meta). O texto abaixo já está ajustado; antes → depois em `data/auditoria/2026-12-19.md`.
+
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **142**, 0 no dia, +2 na semana (+2 também na anterior), +8 desde 13/11. Faltam **58**: **4,5 por dia** de 19 a 31/12; ritmo dos últimos 7 dias, **0,29**.
-- Meta da semana: 160 até 20/12, fora de alcance. Remarcar a meta 1 para 31/01 (1,3 por dia) segue como proposta, sem resposta do Otávio.
+- Meta de trabalho: **200 até 31/01/2027** (1,3 por dia), com conferência de ritmo em 31/12 (plano em vigor, ponto 12). A da semana, 160 até 20/12, está fora de alcance.
 - **Nada no ar pelo painel de 14 a 18/12.** 8º dia seguido sem reel; 0 brutos desde 30/11; nenhuma decisão no painel desde 11/12 13h12.
 - Alcance único da semana: **62** contas (12 a 18/12) contra **185** (05 a 11/12), **−66%**.
 
 ## Decisões de hoje (o que a análise já mudou, com o dado)
 1. **O 1º recorte do E19 vai para 19/12 18h; o 2º fica em 20/12 19h.** Dado: sem aprovação até 18/12 18h. Dia sem reel dá 19,8 de alcance em média; o reel mais fraco em 30 dias deu 33.
-2. **O C5 vai para 21/12 12h e o C4 para 24/12 12h.** Dado: o C5 não teve ok até hoje 12h. Às 12h ele libera as 18h de segunda para reel (E5: mediana 84 às 18h × 48 às 12h).
+2. **O C5 vai para 23/12 12h, com a chamada trocada, e o C4 para 29/12 12h** (Guardião, 19/12; eram 21 e 24/12). Dado: o plano em vigor pede 1 carrossel por semana (ponto 1) e só libera palavra com material depois do envio automático conferido (ponto 4); o servidor ainda não lê VERDADES nem MARCA (`painel_leads`, 19/12 04h39).
 3. **Story da Hering em 20/12 20h; o da CBF passa para 23/12 20h.** Dado: amigo secreto tem prazo, e o da CBF não.
-4. **E21 proposto: aprovação da semana inteira, todo sábado de manhã.** Dado: 0 de 10 peças decididas em 2 pedidos diários. Começa só se o E20 fechar em 0 em 19/12 7h.
-5. **Os roteiros de Natal ganham prazo de validade.** Sem bruto até 21/12 12h, a Coca sai da fila; até 22/12 12h, a Natura. Dado: 0 brutos em 18 dias.
+4. **E21: aprovação da semana inteira, num pedido só, terça às 13h** (Guardião, 19/12; era sábado de manhã). Dado: 0 de 10 peças decididas em 2 pedidos diários; das 44 decisões no painel, 14 foram numa terça (o dia com mais) e 6 num sábado; 12 foram na faixa das 13h. O 1º é 22/12, na tarefa do debate (13h13).
+5. **Os roteiros de Natal ganham prazo de validade, e nenhum horário espera gravação antes de segunda à tarde** (rotina medida: 0 envios em fim de semana). Sem bruto até 21/12 12h, a Coca sai da fila; até 22/12 12h, a Natura. Dado: 0 brutos em 18 dias.
 6. **M14 passa à frente do M19 na fila de moldes.** Dado do olheiro de hoje: M14 em 3 de 3 × 0 de 2; o par do M19 enfraqueceu.
 
 ## Mix de sábado (19/12) a sexta (25/12)
@@ -33,15 +35,17 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 | 19/12 sáb | 20h | story | "Me faz um precinho? É Natal." | pronto (v2), falta aprovar | vale até 24/12 |
 | 20/12 dom | 19h | reel | **Recorte 2 do E19, "faltou gente na sua reunião"** | **pronto, falta aprovar** | decisão 1 |
 | 20/12 dom | 20h | story | Hering, amigo secreto | pronto (v2), falta aprovar | decisão 3 |
-| 21/12 seg | 12h | carrossel | C5 v3, 10 verdades sobre preço | pronto, falta aprovar | decisão 2 |
-| 21/12 seg | 18h | reel | "Depois das festas a gente vê" | gravar até 20/12 12h | assunto dos 3 menores pulos da conta |
+| 21/12 seg | 18h | reel | o recorte do E19 que não tiver saído | livre até lá | ponto 3 do plano: primeiro o que não depende de gravação |
 | 21/12 seg | 20h | story | Palavra do ano: humano | pronto, fora do painel | story todo dia |
-| 22/12 ter | 18h | reel | G3 Coca-Cola, Papai Noel (quadro 0 A) | gravar até 21/12 12h | Natal antes de 24/12 |
+| 22/12 ter | 13h | pedido | **pedido único da semana (E21), pela tarefa do debate** | — | decisão 4 |
+| 22/12 ter | 18h | reel | **3º recorte (origem: concorrente)**, 1º do E22 | montar em 19/12; falta aprovar | ponto 3 do plano; a Coca só entra aqui com bruto até 21/12 12h |
 | 22/12 ter | 20h | story | "Sua bio tá com sabor concorrente?" | pronto (v2), fora do painel | story todo dia |
-| 23/12 qua | 18h | reel | G3 Natura, a carta (quadro 0 A) | gravar até 22/12 12h | Natal antes de 24/12 |
+| 23/12 qua | 12h | carrossel | C5 v4, 10 verdades sobre preço | trocar a chamada; falta aprovar | decisão 2 |
+| 23/12 qua | 18h | reel | G3 Natura, a carta (quadro 0 A); sem bruto, o recorte que sobrar | gravar até 22/12 12h | Natal antes de 24/12 |
 | 23/12 qua | 20h | story | CBF, quantos nomes o negócio usa | pronto, fora do painel | decisão 3 |
-| 24/12 qui | 12h | carrossel | C4 v4 (capa Friends) | pronto, fora do painel | plano 6.1: 1 feed às 12h na véspera |
-| 25/12 sex | — | — | nada previsto | — | sem peça pronta; não forçar |
+| 24 e 25/12 | — | — | nada previsto | — | sem peça pronta; não forçar |
+| 29/12 ter | 12h | carrossel | C4 v4 (capa Friends) | conferir o envio do MARCA ou trocar a chamada | decisão 2 |
+| 29/12 ter | 18h | reel | "Depois das festas a gente vê" | gravar até 28/12 à noite | perde a validade por volta de 30/12; bruto antes, sai antes |
 
 Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o primeiro horário de reel livre, na mesma ordem. Story: 1 por dia, sem `chama` e sem texto de tempo. Sem data até haver bruto: Havaianas, Cacau Show, Nike, Baly e Jobs. Também sem data: C1, C6 a C12, roteiros R e T da Muse e as reservas.
 
@@ -50,15 +54,16 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 **Criação (19/12)**
 1. `account_overview` e `painel_decisoes` primeiro. Se o servidor falhar, é a 1ª linha da mensagem.
 2. **Feche o E20 pelo que o painel mostrar:**
-   - **Ele aprovou 4 ou mais das 5:** o E20 tem a 1ª medida a favor. Ponha no painel "humano", "sabor concorrente" e CBF e siga com pedidos de até 5 peças.
+   - (O C5 saiu do painel às 4h55 de 19/12, por causa da chamada; ficaram 4 peças. Até ali, 0 de 5 aprovadas.)
+   - **Ele aprovou as 4:** o E20 tem a 1ª medida a favor. Ponha no painel "humano", "sabor concorrente" e CBF e siga com pedidos de até 5 peças.
    - **Aprovou de 1 a 3:** marque as aprovadas, deixe as outras no painel e não peça de novo hoje.
-   - **Aprovou 0:** escreva "fechado (deu errado)" no E20 e comece o **E21**: as 5 que estão no painel mais "humano" (21/12), "sabor concorrente" (22/12) e C4 v4 (24/12) como `rascunho`. São 8 peças. O da CBF fica em espera.
-3. **E21, texto do pedido:** "Abre o painel e aprova a semana. São 8 peças prontas, de hoje até quinta. Se preferir, responde ok aqui." Depois, uma linha por peça com data e hora, na ordem em que vencem.
-4. **De domingo a sexta, nenhum pedido de aprovação** (com o E21 ativo). Um lembrete só, na quarta, se o pacote estiver intocado. Falha de postagem, lead e comentário seguem avisados na hora.
-5. **Não mexa nas peças prontas**, nem na `versao`.
-6. Gravação em 1 linha, fora do pedido: "Se der 10 minutos até domingo 12h: 'depois das festas', 45 s, celular na mão, uma tomada só." Dado: o reel mais simples que o olheiro desmontou hoje (um objeto na mão, sem corte de plano) fez 1,67 da média da conta com 10 h no ar; o mais editado, 0,08.
-7. **3º recorte, só se ele aprovar pelo menos 1 dos 2 do E19:** origem `2026-11-24-reel-concorrente` (87 de alcance, mas pulo de 66,3%, acima da mediana de 64,25%: alcança e perde gente no começo). Outro começo, outro título, cartela nova, CTA de seguir; mesmo crivo (final mínima 9, revisor independente). Entra em 22/12 18h se a Coca não for gravada.
-8. Nenhum carrossel novo e nenhum story novo: há 9 peças prontas esperando. Se alguém comentar VERDADES ou MARCA, o PDF não sai sozinho (o servidor lê a lista antiga): avise em 1 linha só se houver comentário.
+   - **Aprovou 0:** escreva "fechado (deu errado)" no E20. O **E21** começa na terça: até 22/12 12h, deixe como `rascunho` as peças prontas que ainda tiverem data válida de 22/12 em diante (no máximo 8).
+3. **Hoje não há pedido de aprovação**: o Otávio recebeu esse pedido às 4h30, na carta do debate. Se ele aprovar por conta própria, as peças de 19 a 21/12 saem nas datas delas. Texto da terça (tarefa do debate, 13h13): "Abre o painel e aprova a semana. Se preferir, responde ok aqui." Depois, uma linha por peça com data e hora.
+4. **Fora da terça, nenhum pedido de aprovação** (nem da criação, nem da análise, nem do debate). Um lembrete só, na quinta, se o pacote estiver intocado. Falha de postagem, lead e comentário seguem avisados na hora.
+5. **Não mexa nas peças prontas**, nem na `versao`. Única exceção, o **C5**: troque a chamada VERDADES do slide 10 e da legenda por seguir (sem prometer PDF), suba para v4, passe pelo revisor separado e devolva como `rascunho` em 23/12 12h. Nada mais muda na arte.
+6. Gravação vai no pedido de terça, com a lista fechada (rotina: segunda e sexta à tarde são os dias em que ele já enviou bruto). A 1ª da lista é "depois das festas", 45 s, celular na mão, uma tomada só. Dado: o reel mais simples que o olheiro desmontou hoje (um objeto na mão, sem corte de plano) fez 1,67 da média da conta com 10 h no ar; o mais editado, 0,08.
+7. **3º recorte, hoje** (ponto 3 do plano em vigor; antes esperava a aprovação de 1 dos 2): origem `2026-11-24-reel-concorrente` (87 de alcance, mas pulo de 66,3%, acima da mediana de 64,25%: alcança e perde gente no começo). Outro começo, outro título, cartela nova; mesmo crivo (final mínima 9, revisor independente). É o 1º reel do **E22**: termina pedindo que a pessoa conte a situação dela nos comentários, sem palavra-chave, sem material e sem segundo CTA. Entra em 22/12 18h. Se não passar no crivo, o horário fica para o recorte do E19 que sobrar.
+8. Nenhum carrossel novo, nenhum story novo e nenhum recorte além do 3º: há 9 peças prontas esperando. Se alguém comentar VERDADES ou MARCA, o PDF não sai sozinho (o servidor lê a lista antiga): avise em 1 linha só se houver comentário.
 
 **Edição (quando chegar bruto)**
 1. Ordem: **"depois das festas"**, Coca, Natura, Havaianas, Cacau Show, Nike, Baly, Jobs. Coca e Natura saem da ordem quando o prazo delas vencer.
@@ -80,14 +85,15 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 - Em conta que reposta cópia, comparar os arquivos antes de chamar de par.
 - Ler quem ficou fora hoje (item 2 de "Para a próxima execução" do relatório de 18/12). Prazos: @paulocuenca e @simonsinek 26/12, @profgalloway 27/12.
 
-**Guardião (19/12, 04h37)**
-- As 5 peças do painel têm de estar como `rascunho`, com as datas novas (recorte 1 19/12 18h, precinho 19/12 20h, recorte 2 20/12 19h, Hering 20/12 20h, C5 21/12 12h) e nenhum story com `chama`. Em espera: humano 21/12 20h, sabor concorrente 22/12 20h, CBF 23/12 20h, C4 24/12 12h.
-- Reler o alcance de 18/12 (2 às 23h24, dia aberto).
+**Guardião (20/12, 04h37)**
+- Feito em 19/12: 5 peças conferidas no painel e alcance de 18/12 relido (2, igual).
+- Conferir: C5 v4 sem promessa de PDF, 3º recorte, e se a tarefa do debate rodou nos horários dela.
 - O estrategista disparou às 18h09 de hoje e não deixou commit; o roteirista, às 8h13, idem. A contingência cobriu o placar. Recriar as duas com o conector Instagram OTAHSTUDIO depende do Otávio.
 
 **Análise (19/12)**
 - Recorte 1 no ar? Ler as primeiras 5 h. Ler o story das 20h ainda no ar.
-- Registrar o fechamento do E20 e a 1ª medida do E21, se começou.
+- Registrar o fechamento do E20. O E21 começa em 22/12 13h.
+- Antes de reescrever este arquivo, ler `docs/debates/PLANO-EM-VIGOR.md` e `docs/debates/QUADRO.md`: o que contrariar o plano não entra (Guardião, 19/12).
 - Reler 17 e 18/12 antes das contas. Ganhos e perdidos de 17/12 (IGEV43 e IGEV44).
 
 **Análise (21/12):** leitura de 48 h do 1º recorte contra o critério do E19. **(22/12):** leitura do 2º e fechamento.
@@ -97,21 +103,23 @@ Regra do bruto: chegar até as 12h da véspera. Chegou antes, a fila anda para o
 - **M4:** 1 vitória (Teste 07), 1 derrota (Teste 02), não seguidas.
 - **Na fila:** **M14**, M15, M19, M12, M17, M13, M1, M2, M3, M5, M6, M8, M11 e, no fim, M18. M7 só com fato real do Otávio.
 - **Fora da lista:** M9 (cuidado de edição) e M10.
-- **Proibidos:** Trial Reel (abaixo de 200, erro 2207081); reel feito de slides ou majoritariamente texto (plano 6.5); repostar o mesmo arquivo (plano 6.4); pergunta escrita no quadro 0; gancho de comando (agenda de maio: 34 de alcance e 72,1% de pulo); CTA de comentário no topo; diagnóstico feito à mão; "não é X, é Y"; carrossel com mais de 10 slides; mexer em peça aprovada.
+- **Proibidos:** Trial Reel (abaixo de 200, erro 2207081); reel feito de slides ou majoritariamente texto (plano 6.5); repostar o mesmo arquivo (plano 6.4); pergunta escrita no quadro 0; gancho de comando (agenda de maio: 34 de alcance e 72,1% de pulo); CTA de comentário no topo (exceção: os 2 reels do E22); diagnóstico feito à mão; "não é X, é Y"; carrossel com mais de 10 slides; mexer em peça aprovada.
 - Nenhum molde venceu ou caiu hoje.
 
 ## Experimentos ativos (detalhe em `data/experimentos.md`)
 - **E20 (1 pedido para 5 peças):** 0 de 10 em 2 pedidos. Fecha em 19/12 7h se seguir em 0.
-- **E21 (aprovação semanal, sábado de manhã):** proposto; começa se o E20 fechar em 0. Passa com 6 de 8 em 2 sábados. Prazo 27/12.
+- **E21 (aprovação semanal, terça 13h):** 1º pedido em 22/12, 2º em 29/12. Passa com 3 de cada 4 peças pedidas aprovadas em 24 h, nos 2. Prazo 30/12.
+- **E22 (CTA de comentário em 2 reels de topo):** aberto pelo debate. 1º: 3º recorte, 22/12 18h.
 - **E19 (recorte de reel já gravado):** passa se, em 48 h, tiver alcance acima de 56,5 e pulo abaixo de 63,6% (critério da abertura). 1º em 19/12 18h, 2º em 20/12 19h. Prazo 22/12.
 - **E17 (pago, R$ 100):** Teste 07, em 97. Não ligado; só o Otávio liga. Prazo 23/12.
 - **E18 (quadro 0 A × B):** não começou; não fecha em 26/12.
 - **E4 (palavra-comentário):** 7 posts, 0 comentários com a palavra.
-- Esperando o Otávio desde 15/12: reel sem rosto com a voz dele em áudio, ou 1 sessão fixa de gravação por semana. Se ele topar o sábado do E21, a gravação cabe no mesmo dia.
+- Esperando o Otávio desde 15/12: reel sem rosto com a voz dele em áudio, ou 1 sessão fixa de gravação por semana. A lista de gravação vai no pedido de terça.
 - Pausado: **E2**. Bloqueado: **E6** (142/200). Suspensos pelo plano: E3 e E7.
 
 ## Perfil (checklist pendente; sem cobrança até haver reel novo na grade)
 - Feito: **bio** (o Otávio, em 11/12).
+- No pedido de terça: título do link e última linha da bio como "Comece por aqui", até o diagnóstico automático estar testado (plano em vigor, ponto 11).
 - Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas e a apresentação quando saírem), **nome com "Branding"** ("Otávio Henrique | Branding"), destaques, conferir o Status da conta, limpar os primeiros 20 do "seguindo" (309).
 - Peças com erro ou atraso antigo no painel: só o Otávio cancela.
 

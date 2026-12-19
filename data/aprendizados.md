@@ -5,7 +5,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: ta
 ## Placar · meta atual: 200
 - Seguidores: **142**. Faltam **58** para 200 (e 858 para 1.000).
 - Ganho do dia: **0**. Semana (11/12 → 18/12): **+2**, igual à anterior (04 → 11/12). Desde 13/11: **+8** (134 → 142).
-- Ritmo: **0,29 por dia** em 7 dias. Para 200 em 31/12: **4,5 por dia** em 13 dias, 15 vezes o ritmo de hoje. Para 31/01 (proposta do Guardião, sem resposta): 1,3 por dia.
+- Ritmo: **0,29 por dia** em 7 dias. Para 200 em 31/12: **4,5 por dia** em 13 dias, 15 vezes o ritmo de hoje. Para 31/01, meta de trabalho desde 19/12 (plano em vigor, ponto 12): 1,3 por dia.
 - Quem entrou e quem saiu (Metricool, aproximado): **9 entraram e 5 saíram** de 01 a 16/12; 17 e 18/12 ainda sem valor.
 - Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed; a API não dá follows por reel). Os últimos 3 que entraram (14, 15 e 16/12) vieram em dias sem nada no ar pelo painel; a origem não é conhecida.
 - **Saiu hoje: nada** (5º dia seguido). C5 (12h), recorte (18h) e story (20h) estavam prontos e ficaram sem aprovação.
@@ -27,7 +27,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: ta
 
 - **Campeão e pior da semana:** não há; nenhum reel ou post saiu. Nos 30 dias, campeão Teste 07 (97) e pior reel Teste 02 (33).
 - **Onde o ciclo travou:** na aprovação e na gravação. Há 9 peças prontas (2 reels, 2 carrosséis, 5 stories) e 8 roteiros.
-- **3 ajustes:** (1) aprovar a semana de uma vez, aos sábados (E21, se o E20 fechar em 0); (2) os 2 recortes do E19 no fim de semana, porque não precisam de gravação; (3) gravar em uma tomada só, celular na mão, começando por "depois das festas".
+- **3 ajustes:** (1) aprovar a semana de uma vez, às terças, 13h (E21; era sábado, corrigido pelo Guardião em 19/12); (2) os 2 recortes do E19 no fim de semana, porque não precisam de gravação; (3) gravar em uma tomada só, celular na mão, começando por "depois das festas".
 
 ## Por andar
 | Andar | Formato | Peças novas | O que mede | Resultado | Falta |
@@ -82,7 +82,7 @@ Janela 19/11–18/12.
 
 ## O que testar a seguir (até 3)
 1. **Dois recortes de reels já gravados (E19):** 19/12 18h e 20/12 19h.
-2. **Aprovação semanal no sábado (E21)**, se o E20 fechar em 0.
+2. **Aprovação semanal na terça, 13h (E21)**, se o E20 fechar em 0.
 3. **3º reel M4 como cena de WhatsApp:** "depois das festas a gente vê", 1º da fila de gravação, em uma tomada só. Perde a validade por volta de 30/12.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)

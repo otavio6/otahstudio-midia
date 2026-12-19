@@ -204,7 +204,16 @@
    },
    "obs": "Metricool IGEV43/IGEV44; 17 e 18/12 ainda sem valor. Aproximado."
   },
-  "ganho_semana_anterior": 2
+  "ganho_semana_anterior": 2,
+  "releitura_guardiao": {
+   "em": "2026-12-19T04:40-03:00",
+   "alcance_18_12": 2,
+   "views_18_12": 10,
+   "alcance_17_12": 23,
+   "unico_12_a_18_12": 62,
+   "unico_05_a_11_12": 185,
+   "obs": "Conector. Igual à leitura das 23h24."
+  }
  },
  "posts": [
   {

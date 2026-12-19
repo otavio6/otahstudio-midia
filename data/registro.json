@@ -4426,7 +4426,7 @@
  },
  {
   "id": "2026-12-14-muse-C4",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "horario": "12:00",
   "formato": "carrossel",
   "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
@@ -4482,6 +4482,11 @@
     "em": "2026-12-18T23:40-03:00",
     "por": "análise 18/12",
     "o_que": "2026-12-21 18:00 → 2026-12-24 12:00: cede 21/12 ao C5, para os 2 carrosséis da semana não ficarem no mesmo dia. O plano (6.1) pede 1 feed às 12h em 24/12. Versão igual (4)."
+   },
+   {
+    "em": "2026-12-19T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "2026-12-24 12:00 → 2026-12-29 12:00. Motivo: plano em vigor, ponto 1 (1 carrossel por semana; o de 21 a 27/12 é o C5) e ponto 4 (a palavra MARCA também está fora da lista que o servidor lê). Antes de ir ao painel, trocar a chamada ou conferir o envio. Versão igual (4)."
    }
   ],
   "versao": 4,
@@ -4660,14 +4665,14 @@
  },
  {
   "id": "2026-12-16-muse-C5",
-  "data": "2026-12-21",
+  "data": "2026-12-23",
   "horario": "12:00",
   "formato": "carrossel",
   "titulo": "C5 · 10 verdades duras sobre preço (Doritos)",
   "plano": "muse-dezembro",
   "codigo": "C5",
   "cta_palavra": "VERDADES",
-  "status": "rascunho",
+  "status": "em_espera",
   "andar": "fundo",
   "obs": "Material da palavra VERDADES ganhou a 2ª página (10 de preço) no mesmo PDF; DM atualizada em data/palavras-chave.json. Crédito das imagens na arte: foto Daniel Acker/Bloomberg (via InvestNews) e print da InvestNews. | 12/12: repaginado com imagem do Pinterest (slide 6, foto em otahstudio-brutos/imagens/2026-12-16-muse-C5/s06p.jpg), capa encurtada ('Até o Doritos teve que baixar o preço.') e slide 11 em antes × depois. Revisor independente: 8,68. Aprovado pelo Otávio no chat ('Ok', 12/12 15h19). Versão anterior em otahstudio-brutos/imagens/2026-12-16-muse-C5/v1_aprovada/. | 13/12: v3 em 10 slides (verdades 02 e 03 num slide D2 com 2 blocos; verdade 09 virou linha do tempo; slide de chamada saiu, pergunta foi pro slide 10; temas claro/escuro dos slides 4–10 invertidos para manter a alternância). Foto do slide 05 recortada do render v2 (fotos/s06p_crop.png), porque o original fica no repositório privado. Legenda aprovada sem mudança. v2 guardada no histórico do git.",
   "fonte": "https://marketeer.sapo.pt/apos-criticas-dos-clientes-pepsico-reduz-os-precos-e-muda-de-estrategia-para-recuperar-consumidores/ · https://investnews.com.br/negocios/pepsico-anuncia-corte-de-ate-15-nos-precos-de-lays-e-doritos-para-impulsionar-vendas/ · https://www.cbsnews.com/amp/news/pepsico-cuts-prices-doritos-cheetos-lays-tostitos · https://www.larepublica.co/consumo/a-casi-70-de-los-clientes-les-indigna-mas-que-bajen-la-calidad-a-que-suban-el-precio-4470385",
@@ -4717,6 +4722,11 @@
     "em": "2026-12-18T23:40-03:00",
     "por": "análise 18/12",
     "o_que": "2026-12-18 12:00 → 2026-12-21 12:00: sem aprovação da v3 até 18/12 12h. Segunda às 12h deixa as 18h para o reel (E5). Arte, legenda e versão iguais (3)."
+   },
+   {
+    "em": "2026-12-19T04:55-03:00",
+    "por": "guardiao",
+    "o_que": "rascunho → em_espera e 2026-12-21 12:00 → 2026-12-23 12:00. Motivo: a chamada promete o PDF de VERDADES e o servidor segue com a lista antiga de palavras (painel_leads, 19/12 04h39), então o envio automático não acontece; o ponto 4 do plano em vigor só libera palavra com material depois do envio conferido. A criação de 19/12 troca só a chamada (slide 10 e legenda) por seguir, vira v4, passa pelo revisor e volta como rascunho. 23/12 fica depois do pedido de terça, 22/12 13h. Arte e versão iguais (3) nesta mudança."
    }
   ],
   "versao": 3,

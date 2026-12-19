@@ -1,6 +1,8 @@
 # Sistema viral · o ciclo que roda sozinho todo dia
 
 > **PLANO DE DEZEMBRO EM VIGOR (decisão do Otávio, 05/12): `docs/PLANO-DEZEMBRO.md` manda no calendário, nos formatos, nos horários (12h e 18h–19h), nos temas e nas palavras-comentário de 06/12 a 31/12.** Olheiro, roteirista, criação e análise seguem o plano: o roteirista escreve os roteiros R15 a R35 a partir dos temas da seção 7 do plano (não do ouro), originais e com fonte; a criação faz os carrosséis C1 a C12 do plano; a análise continua medindo e pode cortar ou dobrar dentro das regras de teste do próprio plano (seção 6.4), mas não troca o plano por outro. Não apague este bloco ao reescrever o arquivo.
+>
+> **Desde 19/12 (decisão do Otávio, 03h57):** `docs/debates/PLANO-EM-VIGOR.md` manda sobre o plano de dezembro. Onde os dois divergirem, vale o plano em vigor.
 
 
 Pedido do Otávio (02/12/2026): "não é só um painel, é um sistema viral". Todo dia o sistema vê o que viralizou lá fora (inclusive em perfis que ninguém mandou olhar), faz a engenharia reversa completa, adapta para o nosso assunto, revisa todos os roteiros pendentes, mede o que funcionou aqui e corrige as próprias regras. **Ele age como o assessor da marca: propõe estratégia, testa e conta o resultado sem esperar o Otávio pedir.**
@@ -17,7 +19,7 @@ Assunto: construção de marca que vende (branding, marketing e vendas), com os 
    └──────────── 23:17 ANÁLISE (mede, decide, corrige regras) ◄────────────────┘
                  sexta 18:07 ESTRATEGISTA (olha o sistema inteiro)
 04:37 GUARDIÃO: confere tarefas, ligações e contas; corrige o sistema (inclusive os prompts)
-06:13, 09:13, 13:13, 17:13 e 21:13 DEBATE: conversa com o Muse em docs/debates/ (pedidos, respostas), passa o consenso para PLANO-EM-VIGOR.md e ajusta o calendário à rotina do Otávio
+06:13 a 23:13, de hora em hora, DEBATE (turnos fixos 6h, 9h, 13h, 17h e 21h): conversa com o Muse em docs/debates/ (pedidos, respostas), passa o consenso para PLANO-EM-VIGOR.md e ajusta o calendário à rotina do Otávio
 ```
 
 Cada etapa lê o que a anterior gravou. Nada fica só na conversa: tudo vai para o repositório.
@@ -106,6 +108,8 @@ Pedido do Otávio (02/12): um agente que vê se o sistema está rodando certo, s
 6. **Foto nos carrosséis (regra de 03/12):** todo carrossel dos próximos 7 dias tem foto ou print real na capa (`docs/FOTO.md`)? O que não tiver vai para o relatório e o pedido de foto vai para o Otávio.
 7. **Limites do servidor (análise, 12/12):** todo carrossel dos próximos 7 dias tem de 2 a 10 slides (campo `slides`) e toda peça programada tem a mesma `versao` no registro e no painel (`painel_decisoes`). O C1 aprovado caiu em 12/12 18h por ter 12 slides; o C5 tinha o mesmo problema e ainda a aprovação presa na v1.
 8. **Falha coletiva (Guardião, 15/12):** se várias tarefas falharem no mesmo dia, leia o `failure_reason` em `list_triggers` antes de mexer em prompt (em 14/12 foi limite de uso). Se o conector der "fetch failed", veja em `painel_decisoes` se outro destino (GitHub) também falhou: dois destinos fora apontam para a rede do servidor, e não para o acesso do Instagram. Se a análise não rodou, atualize `decisoes.md` para o dia.
+
+9. **Plano do debate × ordem do dia (Guardião, 19/12):** o debate e a análise escrevem em horas diferentes. Compare `docs/debates/PLANO-EM-VIGOR.md` e `QUADRO.md` com `data/decisoes.md` (dia do pedido, carrosséis por semana, palavra com material, experimentos). Em conflito vale o plano em vigor. Confira também a tarefa "Debate · sistema viral" no item 1.
 
 **O que ele pode fazer sozinho:**
 - corrigir documentos e arquivos de dados (com data e motivo);
