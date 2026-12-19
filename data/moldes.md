@@ -2,6 +2,8 @@
 
 Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
 
+**Análise 18/12:** nenhum reel novo (8º dia; 0 brutos desde 30/11): **nenhum molde venceu ou caiu.** Releitura: Teste 07 (M4) 97 de alcance, pulo 55,7%, 13,8 s (21,7%); Teste 02 (M4) 33, 66,7%, 5,8 s (10,0%). Medianas (8 reels, fora os M4): alcance **58**, tempo médio 8,8 s, 20,6% assistido, pulo **64,25%**. M4 segue 1 × 1; M16 sem reel. **Fila mudou: M14 passa à frente do M19.** O olheiro de hoje reforçou o M14 em 3 contas (3 de 3 × 0 de 2), e o par que sustenta o M19 ficou mais fraco (@calebralston fez 1.816 e 26 com o mesmo arquivo).
+
 **Análise 17/12:** nenhum reel novo (7º dia; 0 brutos desde 30/11): **nenhum molde venceu ou caiu.** Releitura: Teste 07 (M4) 96 de alcance, pulo 55,7%, 13,8 s (21,7%); Teste 02 (M4) 33, 65,8%, 5,8 s (10,0%). Medianas (8 reels, fora os M4): alcance **57,5**, tempo médio 8,8 s, 20,6% assistido, pulo **64,2%**. M4 segue 1 × 1; M16 sem reel. **M19** (olheiro de hoje) vai para o começo da fila, atrás de M4 e M16, porque vem do par mais parecido do acervo; **M18** segue no fim.
 
 **Análise 16/12:** nenhum reel novo (6º dia; 0 brutos desde 30/11): **nenhum molde venceu ou caiu.** Releitura: Teste 07 (M4) 95 de alcance, pulo 55,2%, 13,9 s (21,9%); Teste 02 (M4) 31, 64,9%, 6,2 s (10,7%). Medianas (8 reels, fora os M4): alcance **57**, tempo médio 8,8 s, 20,6% assistido, pulo **63,9%**. M4 segue 1 × 1 e o 3º reel dele ('depois das festas') passa a ser o 1º da fila de gravação. M16 sem reel. M18 (olheiro de hoje) entra no fim da fila. O recorte do E19 conta como controle.

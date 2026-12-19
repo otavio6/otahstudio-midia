@@ -1251,10 +1251,30 @@
       "id": "analise-2026-12-18T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-18T23:22:48-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-18T23:27:25-03:00",
+      "resumo": "Nada no ar pelo 5º dia: C5 (12h), recorte (18h) e story (20h) ficaram sem aprovação (2º pedido do E20: 0 de 5 em 15,5 h); 142 seguidores (0 no dia, +2 na semana, faltam 58), alcance único da semana 62 contas contra 185 (−66%), 0 brutos, 0 leads, 0 comentários. A análise remarcou 5 peças (recortes em 19 e 20/12), pôs prazo nos roteiros de Natal, passou o M14 à frente do M19 e propôs o E21 (aprovar a semana toda no sábado). Fez o placar de sexta porque o estrategista não deixou commit. add_repo indisponível (usado o clone da sessão); otahstudio-brutos sem acesso (403), lista de seguidores não comparada.",
+      "etapas": {
+        "posts_medidos": 22,
+        "seguidores": 142,
+        "ganho_dia": 0,
+        "ganho_semana": 2,
+        "publicados_conferidos": 0,
+        "falhas_publicacao": 0,
+        "sem_aprovacao_no_horario": 3,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 5,
+        "rascunhos_esperando_ok": 5,
+        "experimentos_atualizados": 6,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_venceram_ou_cairam": 0,
+        "placar_semanal": true,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }
