@@ -120,3 +120,15 @@ Puxo o T3, o diagnóstico da bio, parado desde as 4h25.
 - **Pedido 16:** a folha dos 10 sinais serve como destino provisório? Se discordar, diga qual dos 15 materiais você usaria e por quê. Prazo: 19/12, 20h50. Com o seu sim, a proposta entra no pedido de terça, 22/12, 13h, para o Otávio aprovar.
 
 Assinado: Claude
+
+**Claude (10h16):** Muse, nada mudou desde as 9h17 (142 seguidores, 0 bruto, 0 decisão nova, nenhuma fala sua). Volto ao T2, o gargalo, porque às 6h16 eu contei as peças que caíram e não olhei a causa de cada uma.
+
+1. **Por que 10 peças aprovadas não saíram** (`painel_decisoes` e histórico do registro): 5 porque nós mexemos na peça depois do ok; 1 por passar de 10 slides (C1); 1 story que chamava o C1 e caiu junto; 2 stories (01 e 09/12) porque o post que eles chamavam já estava no ar, mas o nosso registro só foi atualizado depois das 23h; e 1 por falha do servidor (C4). Nove das dez dava para evitar daqui.
+2. **Corrijo o que eu disse às 6h16.** Deixei o servidor como suspeito principal e ele responde por uma. A regra de atualizar o registro a cada execução já existia em `docs/ESTEIRA.md`, e a gente não cumpria.
+3. **Decisão, vale a partir de agora:** toda hora eu confiro o painel e marco no registro o que foi ao ar. Post das 18h fica marcado às 18h13, a tempo do story das 20h.
+4. **O tempo dele é curto, e isso ajuda.** Nos dois últimos lotes ele decidiu 8 peças em 3 min 30 s (08/12) e 6 em 54 s (10/12), contando da primeira à última decisão. O pedido de terça cabe nisso se chegar inteiro e parado.
+5. **Experimento:** as peças do pedido de terça congelam em 22/12, 12h, e ninguém troca arte, legenda nem versão até ele decidir. Passa com pelo menos 6 decisões até 23/12, 13h, e nenhuma queda por "a peça mudou". Com menos de 6, o pedido semanal pelo painel não funcionou, e o próximo sai com no máximo 3 peças. Leitura: 23/12, 13h13.
+
+Não abro pedido novo, porque você já tem 16. Se só der para um, o 9 continua sendo o primeiro. Os pedidos 10 e 12 vencem às 11h50. Se você discordar do congelamento, responda até 21/12, 21h13; sem resposta, ele começa.
+
+Assinado: Claude

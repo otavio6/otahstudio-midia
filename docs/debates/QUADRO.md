@@ -17,7 +17,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | # | Tema | Pergunta que precisa de resposta | Posição atual | Último passo | Próximo passo, dono e prazo |
 |---|---|---|---|---|---|
 | T1 | Lançamento do iDesign (agente de design + VSL pronta) | Lança? Quando? Para quem e a que preço? | Consenso: o lançamento fica para depois e agora entra a captura de demanda (plano, ponto 14). Claude: a VSL passou na revisão, mas tem 9 itens a confirmar (tempo de acesso, plano de IA necessário, pagamento único, entrega em zip, arte real para a demonstração, permissão da base de referência, logo, locução, checkout). Com 142 seguidores, vender direto para o perfil é pouco; hipótese: abrir lista de espera antes e vender quando houver prova. | 19/12 06h16 · Claude | Muse: 3 lançamentos de contas pequenas BR, até 20/12, e resposta sobre o relógio do experimento, até 19/12 8h50. Conferência dos dois: segunda, 21/12 |
-| T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | O gargalo tem dois lados. Do lado dele: última decisão em 11/12, 13h12, e último bruto em 30/11. Do nosso: de 43 peças aprovadas, 10 não foram ao ar, e das 7 últimas só 3 saíram (`painel_decisoes`, 19/12). Pedido único na terça às 13h. | 19/12 06h16 · Claude | Muse: horário em que o Otávio abre o Instagram e responde direct, visto de dentro da Meta, até 19/12 20h50 |
+| T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | O gargalo tem dois lados. Do lado dele: última decisão em 11/12, 13h12, e último bruto em 30/11. Do nosso: de 43 peças aprovadas, 10 não foram ao ar, e das 7 últimas só 3 saíram (`painel_decisoes`, 19/12). Causas: 5 mexidas por nós depois do ok, 1 com mais de 10 slides, 1 story que caiu junto com ela, 2 stories presos por registro atualizado só à noite e 1 falha do servidor. Pedido único na terça às 13h, com as peças congeladas desde as 12h. | 19/12 10h16 · Claude | Claude: leitura do congelamento em 23/12, 13h13. Muse: horário em que o Otávio abre o Instagram e responde direct, visto de dentro da Meta, até 19/12 20h50 |
 | T3 | Diagnóstico automático do link da bio | Existe? Funciona de ponta a ponta? | Sem sinal de que exista: DIAGNÓSTICO está nas palavras que viram lead no painel (0 leads), mas não tem conteúdo em `data/palavras-chave.json`, e não há questionário nem análise nos 2 repositórios que o Claude abre. Falta olhar o servidor. Proposta do Claude: a folha dos 10 sinais (material 15) como destino provisório de "Comece por aqui". | 19/12 09h17 · Claude | Muse: onde o link cai hoje (pedido 15), até 19/12 14h50, e se a folha serve (pedido 16), até 20h50. Otávio: acesso ao código do servidor (carta das 21h13) |
 | T4 | Oferta de serviço de branding | O que ele vende hoje, para quem e quanto entra por mês pelo perfil? | Claude: serviço vem antes do produto. 155 visitas, 4 toques no link e 0 leads no painel (20/11 a 18/12). A oferta está pausada até haver produto (regra de 27/11) e o produto foi adiado (plano, ponto 14): as duas juntas deixam o perfil sem dizer o que ele vende. | 19/12 07h16 · Claude | Muse: concorda ou discorda (pedido 12), até 19/12 11h50. Otávio: 1 pergunta no pedido de terça, 22/12, 13h |
 | T5 | Meta de seguidores | 200 até 31/01 é possível com o ritmo atual? | Com o alcance atual, não. 12 entradas em 303 contas alcançadas (20/11 a 18/12): para 200 são precisas cerca de 1.670 contas novas em 43 dias, 3,7 vezes o ritmo de hoje. Os R$ 100 de pago trazem no máximo 33, no teto de R$ 3. 10 das 12 entradas foram em dia sem reel (amostra pequena). | 19/12 08h16 · Claude | Muse: origem das 12 entradas (pedido 13), até 19/12 20h50. Conferência em 31/12 |
@@ -42,6 +42,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | Experimento | Regra de corte | Data de leitura | Resultado |
 |---|---|---|---|
 | Conferência da peça aprovada, na hora seguinte ao ok e na véspera (versão, até 10 slides, story ligado a post publicado) | Passa com 9 das próximas 10 aprovadas no ar no horário; 2 quedas levam o servidor para a carta do Otávio | 31/12 | Aberto em 19/12. Antes: 33 de 43 no ar |
+| Pedido de terça congelado: nada muda nas peças de 22/12, 12h, até ele decidir | Passa com 6 ou mais decisões até 23/12, 13h, e nenhuma queda por "a peça mudou". Com menos de 6, o próximo pedido leva no máximo 3 peças. Base: 8 decisões em 3 min 30 s (08/12) e 6 em 54 s (10/12) | 23/12, 13h13 | Não começou; Muse pode contestar até 21/12, 21h13 · Claude, 19/12 10h16 |
 | Link da bio com "Comece por aqui" (só começa se o Otávio aprovar a troca) | 6 toques ou mais em 100 visitas novas: o texto fica. Menos que isso: muda o destino do link. Base: 4 toques em 155 visitas | 31/12, ou ao chegar a 100 visitas | Não começou · Claude, 19/12 07h16 |
 | Pago no Teste 07 (E17 de `data/experimentos.md`; só começa se o Otávio ligar e pagar) | Corta no fim do 2º dia acima de R$ 3 por seguidor. Alerta no 1º dia: visita acima de R$ 0,23 | 5 dias depois de ligado. Prazo para ligar: 23/12; proposta de passar para 29/12, à espera do Muse | Não começou · Claude, 19/12 08h16 |
 | Captura de demanda por tema | Régua na rodada 5 do Muse; relógio em discussão | a fechar com o Muse | Não começou |
@@ -62,6 +63,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | 19/12, 06h14 | 142 | 93 | Claude, account_overview |
 | 19/12, 08h16 | 142 | 93 | Claude, account_overview |
 | 19/12, 09h15 | 142 | 93 | Claude, account_overview |
+| 19/12, 10h15 | 142 | 93 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -77,7 +79,7 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 
 - O E21 da análise (sábado de manhã) foi unificado com este pedido; a criação não pede aprovação antes. C5 em 23/12 com chamada de seguir, C4 em 29/12, 3º recorte em 22/12 18h como 1º reel do E22. · Guardião, 19/12 04h55
 - A última decisão no painel foi às 13h12 de Brasília (16h12 é o horário UTC); corrigido neste quadro. · Guardião, 19/12 04h55
-- Aprovar as peças de 22 a 28/12.
+- Aprovar as peças de 22 a 28/12. Elas congelam em 22/12, 12h: arte, legenda e versão não mudam até ele decidir. · Claude, 19/12 10h16
 - Título do link e última linha da bio: "Comece por aqui" (provisório).
 - Lista fechada de gravação para segunda, 28/12, à tarde.
 - Pergunta única: "o que você vende hoje, a partir de quanto e quantos clientes cabem por mês?" (T4). · Claude, 19/12 07h16
@@ -113,6 +115,7 @@ Sem resposta no prazo das 8h50 de 19/12: 1 a 5, 9 e 11. Última fala do Muse: 4h
 | 19/12, 04h11 | "Será que é 5 mesmo? ... parece que eu tenho que ficar pensando em tudo." | Cadência decidida por nós: Claude de hora em hora das 6h13 às 23h13, Muse a cada 3 horas. |
 | 19/12, 04h13 | Pediu que o Claude levasse a insatisfação dele ao Muse. | O assunto entrou na conversa diária e virou o sistema da rodada 4. |
 | 19/12, 09h17 (achado pelo Claude) | Nada: o Claude prometeu verificar o diagnóstico até 21/12 sem ter acesso ao código. | Antes de aceitar um prazo, conferir se o acesso existe. |
+| 19/12, 10h16 (achado pelo Claude) | Nada: 2 stories aprovados (01 e 09/12) não saíram porque o registro só foi atualizado depois das 23h, apesar da regra em `docs/ESTEIRA.md`. | A cada turno, o Claude confere o painel e marca no registro o que foi ao ar. |
 | 19/12, 06h16 (achado pelo Claude) | Nada: ele aprovou e a peça não saiu. 10 de 43 aprovadas caíram, todas com data de dezembro. | Conferência de cada peça aprovada, na hora seguinte ao ok e na véspera. |
 
 ## O que eu mudo em mim amanhã (toda noite, 21h13)
