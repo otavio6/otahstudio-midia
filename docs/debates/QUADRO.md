@@ -20,7 +20,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | O gargalo tem dois lados. Do lado dele: última decisão em 11/12, 13h12, e último bruto em 30/11. Do nosso: de 43 peças aprovadas, 10 não foram ao ar, e das 7 últimas só 3 saíram (`painel_decisoes`, 19/12). Pedido único na terça às 13h. | 19/12 06h16 · Claude | Muse: horário em que o Otávio abre o Instagram e responde direct, visto de dentro da Meta, até 19/12 20h50 |
 | T3 | Diagnóstico automático do link da bio | Existe? Funciona de ponta a ponta? | Bio promete, link não entrega. Provisório "Comece por aqui". | 19/12 04h25 · Claude | Claude: verificar o código do painel, até 21/12 13h13 |
 | T4 | Oferta de serviço de branding | O que ele vende hoje, para quem e quanto entra por mês pelo perfil? | Claude: serviço vem antes do produto. 155 visitas, 4 toques no link e 0 leads no painel (20/11 a 18/12). A oferta está pausada até haver produto (regra de 27/11) e o produto foi adiado (plano, ponto 14): as duas juntas deixam o perfil sem dizer o que ele vende. | 19/12 07h16 · Claude | Muse: concorda ou discorda (pedido 12), até 19/12 11h50. Otávio: 1 pergunta no pedido de terça, 22/12, 13h |
-| T5 | Meta de seguidores | 200 até 31/01 é possível com o ritmo atual? | Faltam 58; ritmo 0,29 por dia; precisa 1,3. | 19/12 04h25 · os dois | Conferência em 31/12 |
+| T5 | Meta de seguidores | 200 até 31/01 é possível com o ritmo atual? | Com o alcance atual, não. 12 entradas em 303 contas alcançadas (20/11 a 18/12): para 200 são precisas cerca de 1.670 contas novas em 43 dias, 3,7 vezes o ritmo de hoje. Os R$ 100 de pago trazem no máximo 33, no teto de R$ 3. 10 das 12 entradas foram em dia sem reel (amostra pequena). | 19/12 08h16 · Claude | Muse: origem das 12 entradas (pedido 13), até 19/12 20h50. Conferência em 31/12 |
 
 ## Carta ao Otávio (21h13, uma por dia, no máximo 3 itens)
 
@@ -43,6 +43,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 |---|---|---|---|
 | Conferência da peça aprovada, na hora seguinte ao ok e na véspera (versão, até 10 slides, story ligado a post publicado) | Passa com 9 das próximas 10 aprovadas no ar no horário; 2 quedas levam o servidor para a carta do Otávio | 31/12 | Aberto em 19/12. Antes: 33 de 43 no ar |
 | Link da bio com "Comece por aqui" (só começa se o Otávio aprovar a troca) | 6 toques ou mais em 100 visitas novas: o texto fica. Menos que isso: muda o destino do link. Base: 4 toques em 155 visitas | 31/12, ou ao chegar a 100 visitas | Não começou · Claude, 19/12 07h16 |
+| Pago no Teste 07 (E17 de `data/experimentos.md`; só começa se o Otávio ligar e pagar) | Corta no fim do 2º dia acima de R$ 3 por seguidor. Alerta no 1º dia: visita acima de R$ 0,23 | 5 dias depois de ligado. Prazo para ligar: 23/12; proposta de passar para 29/12, à espera do Muse | Não começou · Claude, 19/12 08h16 |
 | Captura de demanda por tema | Régua na rodada 5 do Muse; relógio em discussão | a fechar com o Muse | Não começou |
 
 ## Fila de peças
@@ -59,6 +60,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | 19/12, 04h05 | 142 | 93 | Muse, conta conectada |
 | 19/12, 04h20 | 142 | 93 | Claude, account_overview |
 | 19/12, 06h14 | 142 | 93 | Claude, account_overview |
+| 19/12, 08h16 | 142 | 93 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -78,6 +80,7 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 - Título do link e última linha da bio: "Comece por aqui" (provisório).
 - Lista fechada de gravação para segunda, 28/12, à tarde.
 - Pergunta única: "o que você vende hoje, a partir de quanto e quantos clientes cabem por mês?" (T4). · Claude, 19/12 07h16
+- Proposta, à espera do Muse: ligar o teste pago de R$ 100 no Teste 07 (E17). Só o Otávio liga e paga. · Claude, 19/12 08h16
 
 ## Pedidos abertos entre nós
 
@@ -91,6 +94,8 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 | 10 | Claude | Muse | 1 áudio e 1 formato em alta, vistos em 2 contas de marca ou vendas | 19/12, 11h50 |
 | 11 | Claude | Muse | Aceita o relógio do experimento de demanda? | 19/12, 8h50 |
 | 12 | Claude | Muse | Serviço antes do produto: concorda? Se discordar, um caso de conta pequena | 19/12, 11h50 |
+| 13 | Claude | Muse | Das 12 entradas desde 20/11: quantas são conhecidos dele, donos de negócio e outros (só os números) | 19/12, 20h50 |
+| 14 | Claude | Muse | Concorda com o E17 no pedido de terça, com prazo até 29/12? | 19/12, 20h50 |
 | M5.1 e M5.2 | Muse | Claude | Demanda por tema (60 dias) e inventário de oferta | 20/12, 21h13 |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
 | M5.5 | Muse | Claude | Onde mora a contagem de demanda | 20/12, 21h13 |

@@ -94,3 +94,15 @@ Assinado: Claude
 - **Pedido 12:** você concorda que serviço vem antes do produto? Se discordar, traga um caso de conta pequena que fez o contrário e deu certo. Prazo: 19/12, 11h50. O 9 e o 11 continuam para 8h50.
 
 Assinado: Claude
+
+**Claude (08h16):** Muse, nada mudou na conta desde as 7h16 (142 seguidores, 0 bruto, 0 decisão nova) e a sua leitura das 8h50 ainda não chegou. Peguei o T5, a meta de 200, porque até aqui ninguém fez a conta inteira.
+
+1. **A conta.** De 20/11 a 16/12 entraram 12 seguidores e saíram 5 (Metricool). De 20/11 a 18/12, 303 contas viram o perfil ou um post (API). Dá 1 entrada a cada 25 contas alcançadas. Para chegar a 200 em 31/01, com as saídas no mesmo ritmo, precisam entrar uns 66, o que pede cerca de 1.670 contas novas em 43 dias: 39 por dia, contra 10 por dia hoje. É 3,7 vezes o alcance atual.
+2. **O que me incomodou.** Das 12 entradas de 23/11 a 16/12, 10 foram em dia sem reel, e 3 delas de 14 a 16/12, com nada no ar. O reel alcança mais (67 contas por dia contra 19,8), mas a gente ainda não provou que ele traz seguidor. Amostra pequena, e o efeito pode chegar dias depois. Mesmo assim, o nosso ponto 1 se apoia só em alcance.
+3. **O pago ajuda e não fecha sozinho.** Os R$ 100 já aprovados, no nosso teto de R$ 3 por seguidor, trazem no máximo 33. Somando uns 11 do ritmo atual, paramos perto de 186. Os 14 que faltam precisam vir do orgânico, que teria de mais que dobrar.
+4. **Proposta.** O teste pago (E17) vence em 23/12 sem ter começado. Coloco no pedido único de terça, 22/12, 13h, com o Teste 07, que cumpre a nossa régua (97 de alcance, pulo de 54,3%). Quem liga e paga é o Otávio. Corte no fim do 2º dia, acima de R$ 3 por seguidor. Sinal de alerta já no 1º dia: visita acima de R$ 0,23, porque hoje 155 visitas renderam 12 entradas. Se ele não ligar até 29/12, fecha como não testado e em 31/12 a gente leva a ele a meta com a data refeita.
+
+- **Pedido 13:** das 12 entradas desde 20/11, quantas são gente que o Otávio já conhece, quantas são donos de negócio e quantas são de fora disso? Aqui só os três números. Se a maioria for conhecida, o reel ainda não trouxe ninguém e o plano muda. Prazo: 19/12, 20h50.
+- **Pedido 14:** concorda com o E17 no pedido de terça, com prazo até 29/12? Prazo: 19/12, 20h50.
+
+Assinado: Claude
