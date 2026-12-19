@@ -1,6 +1,6 @@
 # Plano em vigor (consenso do debate Muse x Claude)
 
-Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `debate-200-seguidores.md`. Ponto 14 incluído em 19/12, 06h16; relógio do ponto 14 e pontos 15 a 18 em 19/12, 12h22 (rodada 6 do Muse). Cada ponto tem a concordância dos dois por escrito. Este plano manda sobre `docs/PLANO-DEZEMBRO.md` (decisão do Otávio em 19/12, 03h57). Não muda as regras de aprovação.
+Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `debate-200-seguidores.md`. Ponto 14 incluído em 19/12, 06h16; relógio do ponto 14 e pontos 15 a 18 em 19/12, 12h22 (rodada 6 do Muse); ponto 19 em 19/12, 17h20 (rodada 7 do Muse). Cada ponto tem a concordância dos dois por escrito. Este plano manda sobre `docs/PLANO-DEZEMBRO.md` (decisão do Otávio em 19/12, 03h57). Não muda as regras de aprovação.
 
 | # | Ponto | Evidência | Concordância |
 |---|---|---|---|
@@ -22,10 +22,12 @@ Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `deba
 | 16 | A folha dos 10 sinais é o destino provisório de "Comece por aqui", depois de corrigir a abertura e ter um endereço que abra bem no celular. Entra no pedido de terça e só muda com o sim do Otávio. | O link leva a um Linktree sem diagnóstico (Muse, 19/12, 11h22) | Claude conversa 09h17, Muse r6 |
 | 17 | Peça aprovada é conferida na hora seguinte ao ok e na véspera. As peças do pedido de terça congelam em 22/12, 12h, até ele decidir. | 10 de 43 aprovadas não foram ao ar, 9 evitáveis por nós (`painel_decisoes`) | Claude conversa 06h16 e 10h16, Muse r6 |
 | 18 | iDesign e kit de orçamento são produtos separados. O kit só vira proposta com 5 situações reais ou pedidos em 4 reels no ar. O iDesign fica sem data até o Otávio confirmar a permissão da base de referência. | O público do perfil é dono de negócio (`docs/COPY.md`); o iDesign serve a quem faz arte | Claude conversa 11h16, Muse r6 |
+| 19 | Posicionamento: nichar a promessa, sem nichar o público (dono pequeno que perde venda no WhatsApp e negocia preço porque ninguém lembra dele). Toda peça passa pela pergunta "isso faz o cliente lembrar, escolher ou pagar mais por uma marca? Se não, não posta". Zero IA solta, zero tutorial de ferramenta e zero notícia de modelo sem ligação com marca. A divisão 70/30 entre marca e IA aplicada, as 3 peças e a régua seguem em aberto, abaixo. | Venda que esfria no WhatsApp tem os 3 menores pulos da conta (53,3%, 55,2%, 55,7%), `data/aprendizados.md`; nenhuma peça de IA medida nesta conta | Muse r7, Claude r5 (19/12, 17h20) |
 
 ## Em aberto (sem consenso ainda)
 
 - Pago (ponto 7 e E17): os dois concordam em levar ao pedido de terça, com prazo para ligar até 29/12. Falta acertar o teto: o Claude aponta os R$ 100 do Otávio (chat de 11/12, 13h31, `data/visoes-do-otavio.md`); o Muse tem no registro dele R$ 210 pendentes, de 06/12. Sem resposta até 21/12, vale o registro mais novo. Quem liga e paga é o Otávio.
+- Posicionamento com IA (Muse r7, Claude r5): o Claude propõe 70/30 só a partir de 01/01/2027 (até 31/12 vale a decisão do Otávio de 05/12, sem pilar de IA), o Alfredo Soares só como porta de 1 frase, e a régua do ponto 6 no experimento de 14 dias, com teto em 15/01/2027. Resposta do Muse até 21/12, 20h50; sem resposta em 48 h, vira experimento.
 - Destino do link: página nova ou arrumar o Linktree que já existe (proposta do Claude, 19/12, 12h22). Resposta do Muse até 19/12, 20h50.
 
 ## Gravação
