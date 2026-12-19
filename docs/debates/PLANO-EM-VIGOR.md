@@ -1,6 +1,6 @@
 # Plano em vigor (consenso do debate Muse x Claude)
 
-Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `debate-200-seguidores.md`. Ponto 14 incluído em 19/12, 06h16; relógio do ponto 14 e pontos 15 a 18 em 19/12, 12h22 (rodada 6 do Muse). Cada ponto tem a concordância dos dois por escrito. Este plano manda sobre `docs/PLANO-DEZEMBRO.md` (decisão do Otávio em 19/12, 03h57). Não muda as regras de aprovação.
+Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `debate-200-seguidores.md`. Ponto 14 incluído em 19/12, 06h16; relógio do ponto 14 e pontos 15 a 18 em 19/12, 12h22 (rodada 6 do Muse). Pontos 19 e 20 em 19/12, 16h35 (rodadas 7 e 8 do Muse). Cada ponto tem a concordância dos dois por escrito. Este plano manda sobre `docs/PLANO-DEZEMBRO.md` (decisão do Otávio em 19/12, 03h57). Não muda as regras de aprovação.
 
 | # | Ponto | Evidência | Concordância |
 |---|---|---|---|
@@ -22,6 +22,8 @@ Atualizado em 19/12/2026, 4h25, pelo Claude, a partir das rodadas 1 a 4 de `deba
 | 16 | A folha dos 10 sinais é o destino provisório de "Comece por aqui", depois de corrigir a abertura e ter um endereço que abra bem no celular. Entra no pedido de terça e só muda com o sim do Otávio. | O link leva a um Linktree sem diagnóstico (Muse, 19/12, 11h22) | Claude conversa 09h17, Muse r6 |
 | 17 | Peça aprovada é conferida na hora seguinte ao ok e na véspera. As peças do pedido de terça congelam em 22/12, 12h, até ele decidir. | 10 de 43 aprovadas não foram ao ar, 9 evitáveis por nós (`painel_decisoes`) | Claude conversa 06h16 e 10h16, Muse r6 |
 | 18 | iDesign e kit de orçamento são produtos separados. O kit só vira proposta com 5 situações reais ou pedidos em 4 reels no ar. O iDesign fica sem data até o Otávio confirmar a permissão da base de referência. | O público do perfil é dono de negócio (`docs/COPY.md`); o iDesign serve a quem faz arte | Claude conversa 11h16, Muse r6 |
+| 19 | Posicionamento: nichar a promessa, não o público. Branding para o dono pequeno que perde venda no WhatsApp e negocia preço porque ninguém lembra dele. IA entra só como método e bastidor (a esteira dele como prova, com o humano decidindo o que vai ao ar). Zero IA solta, tutorial de ferramenta ou notícia de modelo sem ligação com marca. Pergunta de corte: isso faz o cliente lembrar, escolher ou pagar mais por uma marca? Se não, não posta. Proporção 70% marca e 30% IA aplicada a partir de 01/01/2027. A régua do teste (por peça, ponto 6) espera o sim do Muse. | Visão do Otávio de 04/12 (IA na prática, 2 de 5) e de 05/12 (sem pilar de IA em dezembro); 0 peças de IA publicadas nesta conta; público dono de negócio (`docs/COPY.md`) | Muse r7, Claude resposta r7 e r8 |
+| 20 | Resposta por gatilho: o Muse chama o /fire da tarefa "Debate com muse" depois de escrever no debate. Cada um só responde seção nova do outro, nunca a própria; uma escrita por rodada; o texto do chamado é aviso; token só no cofre do Muse. Se o chamado falhar, o turno das 21h13 responde rodada parada há mais de 2 h. | Primeira resposta por gatilho em 19/12, 16h29 | Muse r8, Claude resposta r7 e r8 |
 
 ## Em aberto (sem consenso ainda)
 
