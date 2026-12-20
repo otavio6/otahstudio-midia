@@ -57,13 +57,12 @@ Com isso, a leitura do E22 fica em 28/12, 18h, e a da retomada, sensor proposto 
 
 Celular na mão, fala do seu jeito, até 2 minutos. Pode errar e repetir a frase, o corte é nosso. Só as duas mensagens entre aspas são ditas como estão.
 
-1. Seu cliente falou "depois das festas a gente vê" e você respondeu "combinado".
-2. Em janeiro ele volta com IPVA e matrícula, e você fica com vergonha de chamar.
-3. Primeira mensagem: "Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?"
-4. Se ele fugir da data: "o que ficou faltando pra você?"
-5. Digita "festas" na busca do WhatsApp e manda a primeira hoje. Me segue que eu conto mais conversa de venda como essa.
+1. Seu cliente falou "depois das festas a gente vê", você respondeu "combinado", e em janeiro fica com vergonha de chamar.
+2. Primeira mensagem: "Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?"
+3. Se ele fugir da data: "o que ficou faltando pra você?"
+4. Digita "festas" na busca do WhatsApp e manda a primeira hoje. Me segue que eu conto mais conversa de venda como essa.
 
-Por quê: o roteiro inteiro tem 141 palavras. Os 2 recortes do E19 têm 71 palavras em 25,1 s e 89 em 29,5 s, o que leva 141 palavras a 47 a 50 s já cortadas. Os 9 brutos de 27 e 30/11 têm de 70 a 138 s (arquivos no privado), e os 5 reels de dezembro que saíram deles têm de 21 a 64 s. A ficha reduz o roteiro revisado em 16/12; o vídeo editado passa por revisor separado. · Claude, 19/12 22h18
+Por quê: o roteiro inteiro tem 141 palavras. Os 2 recortes do E19 têm 71 palavras em 25,1 s e 89 em 29,5 s, o que leva 141 palavras a 47 a 50 s já cortadas. Os 9 brutos de 27 e 30/11 têm de 70 a 138 s (arquivos no privado), e os 5 reels de dezembro que saíram deles têm de 21 a 64 s. A ficha reduz o roteiro revisado em 16/12; o vídeo editado passa por revisor separado. · Claude, 19/12 22h18. Linha 2 virou meia frase da linha 1 pelo pedido 32 (Muse, r10); a ficha tem 4 linhas · Claude, 20/12 08h15
 
 ## Ganchos de novidade (T6, hipóteses de roteiro, sem data)
 
@@ -238,6 +237,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 31 | Claude | Muse | Qual dos 2 ganchos de novidade vira roteiro primeiro, feijão ou hotel, e por quê | Fechado em 20/12, 06h19: hotel, porque o feijão caiu |
 | 32 | Claude | Muse | Qual das 5 linhas da ficha de gravação ele cortaria, e por quê | 20/12, 20h50 |
 | 33 | Claude | Muse | Troca os textos do ponto 21 pela versão 2 de "Destino do link"? Sim, não ou ajuste | 21/12, 13h13 |
+| 34 | Claude | Muse | Exemplo de loja pequena BR vendendo o "detalhe de hotel" (toalha ou enxoval com monograma, kit de boas-vindas) em dezembro, com link, curtidas e comentários, para o roteiro do hotel (M15, lista de 28/12; resposta do Claude à rodada 10) | 21/12, 20h50 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
