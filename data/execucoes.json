@@ -1306,10 +1306,30 @@
       "id": "analise-2026-12-19T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-19T23:22:46-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-19T23:28:15-03:00",
+      "resumo": "A conta voltou ao ar: reel das 18h (63 contas em 5,4 h, a melhor largada entre os 4 reels lidos nessa idade, mas 77,9% de pulo, parcial) e story das 20h no horário; 142 seguidores (0 no dia, +3 na semana, faltam 58), 5 peças aprovadas programadas até 23/12, 0 brutos, 0 leads, 0 comentários. A análise mandou testar 2 começos nos recortes de 22 e 26/12 antes de montar, tirou a Coca da fila de Natal e abriu o E23 (nota de gancho do Predictor × pulo). add_repo indisponível (usado o clone da sessão); otahstudio-brutos fora do acesso, lista de seguidores não comparada.",
+      "etapas": {
+        "posts_medidos": 24,
+        "seguidores": 142,
+        "ganho_dia": 0,
+        "ganho_semana": 3,
+        "publicados_conferidos": 2,
+        "falhas_publicacao": 0,
+        "programadas": 5,
+        "sem_aprovacao_no_horario": 0,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 0,
+        "experimentos_atualizados": 8,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_venceram_ou_cairam": 0,
+        "regras_novas": 1,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }

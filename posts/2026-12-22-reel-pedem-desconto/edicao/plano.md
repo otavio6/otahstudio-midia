@@ -37,3 +37,12 @@ O transcritor do servidor leu o áudio da origem. Palavras com tempo em `edicao/
 - Fala de cerca de 22 s mais a cartela de 3 s: perto dos 25 s previstos.
 
 Itens 1 e 2 de "Antes de montar" ficam só com a conferência de ouvido nas duas pontas. Os itens 3 e 4 continuam abertos.
+
+## Teste de começo antes de montar (análise, 19/12, 23h45 · E23)
+
+Compare no Virality Predictor, nos 15 s iniciais:
+
+- **A:** o começo do plano, "O cliente não tem como testar o seu serviço antes".
+- **B:** abrir em "talvez seja por isso que te pedem desconto" (24,38 a 26,26 s da origem) e só depois a explicação. A frase não se repete no fim, então confira se o fecho ainda se entende.
+
+Fica o de maior nota de gancho. Em empate, o B, porque diz a dor do dono na 1ª frase (`docs/ROTEIRO.md`, Degrau 2). Se o B ganhar, o texto volta ao revisor de copy. O título não muda. Motivo e dados em `data/experimentos.md`, E23.

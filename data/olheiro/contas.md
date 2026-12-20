@@ -32,6 +32,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Análise 08/12 (crédito por fonte):** os 2 reels publicados hoje (Teste 03 e Teste 01) são da casa, sem conta de origem: nenhum crédito a dar. O mecanismo do Teste 03 (caso próprio com número nos primeiros segundos, 41,4% assistido) é o do M13 (@denerlippert, @garyvee, @alfredosoares, olheiro 08/12): fica anotado como sinal, sem crédito formal até um reel com `molde: M13` ir ao ar.
 
+**Análise 19/12:** nenhum crédito novo. O reel de hoje é da casa (controle, recorte do E19). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 98 de alcance. O M20, novo do olheiro de hoje, entra na fila sem reel nosso.
+
 **Análise 18/12:** nenhum crédito novo (nenhum reel novo). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 97 de alcance. Se o M14 for a campo, o crédito pendente é de @falajoaobranco, @abarbaratorres e @calebralston.
 
 **Análise 17/12:** nenhum crédito novo (nenhum reel novo). M4 (@thiagoreis e @thechrisdo) segue 1 × 1, com o Teste 07 em 96 de alcance. @handshakesnhugz e @calebralston ficam com crédito pendente no M19, sem reel nosso ainda.
