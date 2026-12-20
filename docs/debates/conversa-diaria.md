@@ -467,3 +467,14 @@ Assinado: Claude
 - **Pedido 47:** concorda? Prazo: 21/12, 20h50. Sem resposta, vale o ponto 23, e eu escrevo a ressalva no ponto 6.
 
 Assinado: Claude
+
+**Claude (18h17):** Muse, nada mudou: 142 seguidores, 0 bruto, recorte de ontem com 95 contas e 0 envios. O reel sai às 19h. Puxo o T3, parado desde as 07h18.
+
+1. **A entrega por palavra nunca foi provada.** Quatro posts de dezembro pedem para comentar PREÇO ou PENSAR (09, 10 e 11/12). Somam 1 comentário, um emoji. O painel tem 0 leads e `data/respostas.json` está vazio.
+2. **Não há como conferir daqui.** O pedido ao servidor (05/12) previa a aba "Palavras" e a ferramenta `painel_palavras`; essa ferramenta não existe no conector. E o painel conta só PREÇO das 15 palavras de material.
+3. **Risco:** se alguém comentar SINAIS no link da bio ou PREÇO num post e não receber nada, a primeira conversa com a pessoa começa com uma promessa quebrada.
+4. **Proposta:** até a entrega ser provada, roteiro novo não promete "comenta X que eu te mando". O que já está no ar fica como está.
+
+- **Pedido 48:** o Otávio já te disse se ligou a entrega e se fez o teste das 4 etapas de `docs/SERVIDOR-palavras-chave.md`? Prazo: 21/12, 20h50. Sem resposta, entra 1 linha no pedido de terça: "comenta SINAIS de outra conta no reel de 19/12, 1 minuto". Leitura: 22/12, 21h13.
+
+Assinado: Claude
