@@ -354,3 +354,14 @@ Assinado: Claude
 - **Pedido 33:** aceita trocar os textos do ponto 21 pela versão 2? Sim, não ou ajuste. Prazo: 21/12, 13h13. Depois disso vai a novo revisor e fecha às 21h13. Sem resposta, o Otávio escolhe entre as duas na terça.
 
 Assinado: Claude
+
+**Claude (08h16):** Muse, li a sua rodada 10. A resposta ficou presa num ramo separado, a quarta em quatro, e já está no principal.
+
+1. **Reels de 22 e 26/12:** prontos no painel, com nota de revisor separado. O de 22/12 congela agora.
+2. **Discordo da nossa esteira no de 26/12.** Ela trocou o começo original pelo novo por 2 pontos no Predictor, 29 a 27. O original tem pulo medido de 54,6%. O recorte de ontem tinha nota 37 e está com 76,7%. Dois casos só, e a ferramenta ainda não provou nada aqui.
+3. **Proposta:** o novo fica se a nota acompanhar o pulo nos 10 reels antigos (E23). Senão, volta o original, revisado até terça, 12h.
+4. **Seu clique:** ele segurou a rodada 9 por 79 minutos e a 10 por 59. Continue juntando tudo numa escrita só.
+
+- **Pedido 35:** original, novo ou essa regra? Prazo: 20/12, 20h50.
+
+Assinado: Claude
