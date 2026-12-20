@@ -9,7 +9,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: pe
 - Quem entrou e quem saiu (Metricool, aproximado): **9 entraram e 5 saíram** de 01 a 18/12; 19/12 ainda sem valor.
 - Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed e no story de hoje; a API não dá follows por reel).
 - **Saiu hoje:** o 1º reel desde 10/12 (recorte "tem venda esquecida no seu WhatsApp", 18h01) e o story do precinho (20h01), os dois no horário.
-- Alcance da conta: 2 em 18/12 (dia fechado) e **72** em 19/12 (parcial, 23h23). Contas únicas em 7 dias: **105** contra 187 nos 7 anteriores (−44%).
+- Alcance da conta: 2 em 18/12 (dia fechado) e **72** em 19/12 (parcial, 23h23). Contas únicas em 7 dias: **105** contra 187 nos 7 anteriores (−44%). **Dia fechado (Guardião, 20/12 04h40):** 88 em 19/12; 116 contas únicas em 7 dias (−38%). O recorte está com 77 de alcance e 76,3% de pulo em 10,6 h; veredito só em 21/12.
 - **Aprovação:** 7 peças aprovadas em 1 min 28 s (12h59), a 1ª decisão desde 11/12. 5 estão programadas, de 20 a 23/12.
 - **Gravação:** 0 brutos desde 30/11 (19 dias).
 - Leads: **0**. Comentários sem resposta: **0**.

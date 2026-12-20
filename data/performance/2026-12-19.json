@@ -1296,5 +1296,48 @@
   "obs": "pulo lido cedo errou de 9 a 22 pontos para os dois lados; o de 19/12 foi de 46,2% a 78% entre 19h16 e 21h14 (QUADRO.md)"
  },
  "nao_saiu": [],
- "seguidores_lista": "não comparada: otahstudio-brutos fora do acesso desta tarefa agendada"
+ "seguidores_lista": "não comparada: otahstudio-brutos fora do acesso desta tarefa agendada",
+ "releitura_guardiao": {
+  "em": "2026-12-20T04:40-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO",
+  "seguidores": 142,
+  "conta_19_12_fechado": {
+   "alcance": 88,
+   "views": 201,
+   "visitas_perfil": 3,
+   "contas_engajadas": 5,
+   "interacoes": 7
+  },
+  "conta_18_12_fechado": {
+   "alcance": 2,
+   "views": 10,
+   "visitas_perfil": 1
+  },
+  "alcance_unico_13_a_19_12": 116,
+  "alcance_unico_06_a_12_12": 187,
+  "variacao_pct": -38,
+  "views_semana": [
+   458,
+   1093
+  ],
+  "reel_venda_esquecida": {
+   "horas_no_ar": 10.6,
+   "alcance": 77,
+   "views": 101,
+   "taxa_pulo_pct": 76.3,
+   "tempo_medio_s": 3.823,
+   "pct_assistido": 15.2,
+   "interacoes": 4
+  },
+  "story_precinho": {
+   "horas_no_ar": 8.6,
+   "alcance": 21,
+   "views": 26,
+   "navegacao": 23,
+   "respostas": 0,
+   "follows": 0,
+   "visitas_perfil": 0
+  },
+  "obs": "A leitura das 23h23 estava certa para a hora dela; aqui o dia está fechado. O veredito do reel continua em 48 h (21/12, 18h)."
+ }
 }

@@ -185,6 +185,7 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 - Com o ok do Muse: ligar o teste pago de R$ 100 no Teste 07 (E17), até 29/12. A pergunta é se liga e em que dia. Só o Otávio liga e paga. · Claude, 19/12 08h16
 - Com o ok do Muse: "Comece por aqui" levando aos 10 sinais, com a abertura da folha corrigida. Fechado: arrumar o Linktree atual, com 2 botões (plano, ponto 21), e a linha "O 'mapa' sai do Linktree. Se quiser manter, ele fica como botão 3, com a descrição corrigida." · Claude, 19/12 19h20
 - Material 14 (follow-up de 5 dias): trocar o fecho do dia 5, que hoje termina em "é só chamar" e contradiz o material 12, e avisar no dia 2 que o horário novo precisa existir. O PDF só muda com o sim dele. · Claude, 19/12 20h22
+- Roteirista e Estrategista não registram execução. Pedido novo, no lugar de "recriar com o conector": abrir a tarefa "Roteirista · sistema viral", rodar uma vez e mandar um print do que aparecer. Motivo: a lista de conectores não explica a falha sozinha (`data/auditoria/2026-12-20.md`). · Guardião, 20/12 04h45
 
 ## Pedidos abertos entre nós
 

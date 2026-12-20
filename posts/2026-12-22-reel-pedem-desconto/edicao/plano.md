@@ -25,7 +25,7 @@ Sai: a abertura de 0 a ~4,4 s (onde a origem perde gente) e o "manda pro seu ami
 3. Cobrir a sobra de legenda da origem nos 5 quadros de cada ponta.
 4. Virality Predictor nos 15 s iniciais, `checar.py` com MAX_DUR=90 e revisor separado (final mínima 9).
 
-Se não ficar pronto até 22/12 12h, o horário das 18h é do recorte do E19 que não tiver saído (`data/decisoes.md`).
+Se não ficar pronto até 22/12 12h, o horário das 18h fica vazio: os 2 recortes do E19 já foram aprovados e têm data (`data/decisoes.md`, decisão 3). Corrigido pelo Guardião em 20/12.
 
 ## Transcrição destravada (debate, 19/12, 07h16)
 

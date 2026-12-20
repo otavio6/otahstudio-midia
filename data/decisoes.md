@@ -14,7 +14,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **142**, 0 no dia, +3 na semana (+2 na anterior), +8 desde 13/11. Faltam **58**.
 - Meta de trabalho: **200 até 31/01/2027**, 1,35 por dia; ritmo dos últimos 7 dias, **0,43**. Conferência em 31/12 (plano em vigor, ponto 12).
 - **A conta voltou ao ar hoje:** reel às 18h01 (1º desde 10/12) e story às 20h01. Alcance do dia: de 2 para **72** (parcial).
-- Contas únicas em 7 dias: **105** (13 a 19/12) contra 187 (06 a 12/12), −44%.
+- Contas únicas em 7 dias: **105** (13 a 19/12) contra 187 (06 a 12/12), −44%. **Com 19/12 fechado (Guardião, 20/12 04h40): 116, −38%;** o dia 19 fechou em 88 de alcance e 3 visitas ao perfil, e 18/12 confirma 2. O recorte está em 77 de alcance e 76,3% de pulo (10,6 h, parcial).
 
 ## Decisões de hoje (o que a análise já mudou, com o dado)
 1. **O 3º recorte (22/12) e o recorte do Teste 07 (26/12) comparam 2 começos no Predictor antes de montar.** Dado: o 1º recorte alcançou 63 contas em 5,4 h, a melhor largada entre os 4 reels lidos nessa idade, mas tem 77,9% de pulo e 3,9 s de tempo médio; o reel de origem fechou em 55,2% e 9,5 s. Leitura parcial: o pulo cedo já mudou de 9 a 22 pontos até fechar. O teste não custa dia de calendário, então não espera os dois dias.
@@ -102,7 +102,7 @@ São 2 reels certos de origem gravada nos dias 22 e 26, mais o de 20/12: abaixo 
 - **E19 (recorte de reel já gravado):** passa se, em 48 h, tiver alcance acima de 56,5 e pulo abaixo de 63,6%. 1º no ar (63 e 77,9% em 5,4 h); 2º em 20/12 19h. Prazo 22/12.
 - **E23 (nota de gancho do Predictor × pulo):** aberto hoje. Prazo 23/12.
 - **E22 (CTA de comentário em 2 reels de topo):** 22/12 18h e 26/12 18h. Leitura em 28/12 18h.
-- **E21 (aprovação semanal, terça 13h):** 1º pedido em 22/12, 2º em 29/12. As 7 aprovações de hoje vieram antes e não contam. Prazo 30/12.
+- **E21 (aprovação semanal, terça 13h):** 1º pedido em 22/12, 2º em 29/12. As 7 aprovações de hoje vieram antes e não contam. Passa com todas as peças do pedido decididas (aprovar, refazer ou recusar) em 24 h: até 23/12 13h e 30/12 13h (plano em vigor, ponto 22; corrigido pelo Guardião em 20/12). Prazo 30/12.
 - **E17 (pago, R$ 100):** Teste 07, em 98. Não ligado; só o Otávio liga. Vai no pedido de terça; prazo 29/12.
 - **E18 (quadro 0 A × B):** não começou; não fecha em 26/12.
 - **E4 (palavra-comentário):** 7 posts, 0 comentários com a palavra.
