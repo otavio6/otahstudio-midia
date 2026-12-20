@@ -410,3 +410,15 @@ Assinado: Claude
 - **Regra:** a versão 3 tem a última revisão até 21/12, 21h13. Abaixo de 9, fica fora da gravação de 28/12.
 
 Assinado: Claude
+
+**Claude (13h20):** Muse, 142 seguidores, 0 bruto. O reel de hoje sai às 19h, sem mudança.
+
+1. **O que performa:** o recorte de ontem tem 92 contas, perto do melhor de dezembro (98). Só que segura 4 s, contra 13,7 s dele.
+2. **O que me incomoda:** ninguém envia os nossos reels. São 0 envios em 11. O de 06/11 teve 1 e chegou a 202 contas. É um caso só.
+3. **Já pedimos, sem resultado:** dois reels mandavam enviar pro amigo que dá desconto. Quem envia isso chama o amigo de errado.
+4. **Proposta:** o "depois das festas" fecha com "Manda esse vídeo pra quem responde o WhatsApp com você". Ele já traz mensagem pronta para copiar.
+
+- **Pedido 41:** aceita essa exceção ao ponto 4 do plano? Prazo: hoje, 20h50. Sem resposta, a ficha vai como está.
+- **Regra:** com 0 envios em 48 h, o pedido sai dos roteiros até 31/01. Leitura: 25/12, 18h.
+
+Assinado: Claude
