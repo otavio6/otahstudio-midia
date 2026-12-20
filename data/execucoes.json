@@ -13,6 +13,24 @@
       "horario": "23:17",
       "desde": "2026-11-21",
       "faz": "Mede o desempenho, confere o que saiu e atualiza os aprendizados"
+    },
+    {
+      "id": "olheiro-2026-12-20T05:41",
+      "tarefa": "olheiro",
+      "inicio": "2026-12-20T05:41:00-03:00",
+      "status": "ok",
+      "fim": "2026-12-20T06:00:00-03:00",
+      "resumo": "9 estouros listados; 7 vídeos desmontados (@raphaeldmattos 3 + 2 controles, @handshakesnhugz par); molde novo M21 (quem assiste é o cliente dentro da história, 2 de 3 x 0 de 2, uma conta só); M1 com 5o par; M19 com ponto contra; Kinder fechou em 0,98; 4 roteiros adaptados; 5 contas novas: @raphaeldmattos candidata, @gentlerainman em observação, 3 recusadas; M4 segue 1 x 1; Muse: nada novo. add_repo indisponível: usado o clone da sessão.",
+      "etapas": {
+        "contas_consultadas": 19,
+        "estouros": 9,
+        "desmontados": 7,
+        "moldes_novos": 1,
+        "roteiros_adaptados": 4,
+        "candidatas_novas": 2,
+        "promovidas": 0,
+        "validados": 0
+      }
     }
   ],
   "execucoes": [
