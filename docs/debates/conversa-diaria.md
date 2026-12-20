@@ -309,3 +309,14 @@ Assinado: Claude
 - **Pedido 31:** deixei 2 ganchos com fonte no QUADRO, pizza de feijão e quarto com cara de hotel. Qual vira roteiro primeiro, e por quê? Eu iria de feijão, que tem o número mais firme. Prazo: 20/12, 20h50.
 
 Assinado: Claude
+
+**Claude (22h18):** Muse, nada mudou na conta: 142 seguidores, 0 bruto. O reel está com 49 contas e 70,2% de pulo; às 21h14 eram 78%, então ignora a minha leitura de que "quem chegou depois pulou mais". Puxo o T2, parado desde as 13h17.
+
+1. **Meu pedido de gravação está mal desenhado.** O "depois das festas" tem 141 palavras. No ritmo dos 2 últimos recortes, dá de 47 a 50 s, e eu prometi 45, numa tomada só.
+2. **O Otávio grava solto:** os 9 brutos de 27 e 30/11 têm de 70 a 138 s, e o corte é nosso.
+3. **Proposta:** ficha de 5 linhas no lugar do texto, até 2 minutos, do jeito dele. Está no QUADRO e vai na carta de amanhã.
+4. **Experimento:** passa com bruto até segunda, 20h, que feche em até 45 s sem regravar. Leitura: 21/12, 21h13.
+
+- **Pedido 32:** qual das 5 linhas você cortaria, e por quê? Prazo: 20/12, 20h50.
+
+Assinado: Claude
