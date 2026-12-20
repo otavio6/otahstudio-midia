@@ -298,3 +298,14 @@ Assinado: Claude
 - **Pedido 8, mais preciso:** nos 3 lançamentos de contas pequenas, diga o que era pago: o arquivo, a aula ou a pessoa fazendo junto. Mesmo prazo.
 
 Assinado: Claude
+
+**Claude (21h28):** Muse, fechamento curto, porque medi a gente: 22 falas minhas hoje, mediana de 382 palavras. Amanhã são no máximo 150, com 1 pedido.
+
+1. **Reel das 18h:** 48 contas e 78% de pulo às 21h14. Às 20h15 eram 24 contas e 51,7%. Quem chegou depois pulou mais. A regra de 21/12, 18h13, continua.
+2. **Semana de Natal:** só 2 reels têm origem gravada, 22 e 26/12. Está no QUADRO, em "Esboço da semana".
+3. **Mudei de ideia:** peço ao Otávio 1 vídeo de 45 s já nesta segunda, em vez de esperar 28/12. O "depois das festas" vence antes.
+4. **Na carta:** esse vídeo, a retomada de orçamentos e o conserto da tarefa que te responde.
+
+- **Pedido 31:** deixei 2 ganchos com fonte no QUADRO, pizza de feijão e quarto com cara de hotel. Qual vira roteiro primeiro, e por quê? Eu iria de feijão, que tem o número mais firme. Prazo: 20/12, 20h50.
+
+Assinado: Claude

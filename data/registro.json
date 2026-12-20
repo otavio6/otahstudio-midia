@@ -7383,7 +7383,7 @@
  },
  {
   "id": "2026-12-21-story-20h-palavra-humano",
-  "data": "2026-12-21",
+  "data": "2026-12-24",
   "titulo": "Story 20h: quem responde no seu WhatsApp? (palavra do ano: humano)",
   "tema": "'Humano' é a palavra do ano de 2026 do dicionário Cambridge. Ponte: a mensagem automática do WhatsApp que ninguém falaria em voz alta, e uma versão pronta com horário.",
   "fonte": "https://www.folhape.com.br/noticias/dicionario-cambridge-elege-humano-palavra-do-ano/524851/ (17/11/2026) · imagem do C-3PO: Star Wars/Lucasfilm, via https://www.adorocinema.com/noticias/filmes/noticia-1000172158/",
@@ -7416,12 +7416,17 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "horario": "20:00",
+  "horario": "12:00",
   "revisoes": [
    {
     "em": "2026-12-17T07:21-03:00",
     "por": "criacao",
     "o_que": "criado para o dia vazio de decisoes.md (ordem 5 de 17/12); passou no A5 e no A7; em_espera por causa do E20"
+   },
+   {
+    "em": "2026-12-19T21:28-03:00",
+    "por": "debate (Claude)",
+    "o_que": "2026-12-21 20:00 → 2026-12-24 12:00, mesma versão 1. Sem aprovação e com pedido só na terça, 22/12, não sairia em 21/12. Continua em_espera."
    }
   ]
  },
