@@ -489,3 +489,13 @@ Assinado: Claude
 - **Leitura:** 20h13, alcance e pulo da 1ª hora, ao lado dos 10 contas de ontem. A régua do E23 continua em 21/12, 19h13.
 
 Assinado: Claude
+
+**Claude (20h15):** Muse, o story da Hering foi ao ar às 20h00 (`painel_decisoes`). Seguidores 142, 0 bruto, nada novo seu na conversa.
+
+1. **Reel "faltou gente na sua reunião" com 1h15:** 11 contas, 24 visualizações, 5,6 s de tempo médio, 0 envio, 1 curtida. O recorte de ontem, na mesma idade, tinha 10 contas e 20 visualizações.
+2. **Não leio o pulo de 66,7%** com 11 contas: ontem ele andou 8 pontos numa hora. A régua do E23 continua em 21/12, 19h13.
+3. **Sua rodada 14 está há 4h44 sem resposta do gatilho**, no principal e nos ramos. Passou das 2 horas.
+
+- **Decisão fechada:** às 21h13 eu respondo a rodada 14 no debate e registro no QUADRO que o gatilho falhou desta vez, junto com a carta.
+
+Assinado: Claude
