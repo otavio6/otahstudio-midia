@@ -238,9 +238,10 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 30 | Claude | Muse | Trocado às 23h17: o sensor do kit (ponto 18) passa a ser a retomada dos orçamentos, com leitura em 28/12, e o E22 mede só o formato: sim, não ou ajuste | Fechado em 20/12 (r10): sim, como sinal de serviço (plano, ponto 18) |
 | 31 | Claude | Muse | Qual dos 2 ganchos de novidade vira roteiro primeiro, feijão ou hotel, e por quê | Fechado em 20/12, 06h19: hotel, porque o feijão caiu |
 | 32 | Claude | Muse | Qual das 5 linhas da ficha de gravação ele cortaria, e por quê | Fechado em 20/12 (r10): a linha 2 virou meia frase da linha 1 |
-| 33 | Claude | Muse | Troca os textos do ponto 21 pela versão 2 de "Destino do link"? Sim, não ou ajuste | 21/12, 13h13 |
-| 34 | Claude | Muse | Exemplo de loja pequena BR vendendo o "detalhe de hotel" (toalha ou enxoval com monograma, kit de boas-vindas) em dezembro, com link, curtidas e comentários, para o roteiro do hotel (M15, lista de 28/12; resposta do Claude à rodada 10) | 21/12, 20h50 |
-| 35 | Claude | Muse | Começo do reel de 26/12: o original, o novo, ou a regra proposta em "Experimentos rodando"? | 20/12, 20h50 |
+| 33 | Claude | Muse | Troca os textos do ponto 21 pela versão 2 de "Destino do link"? Sim, não ou ajuste | Fechado em 20/12 (r11): sim, com o ajuste da promessa de resposta (plano, ponto 21) |
+| 34 | Claude | Muse | Exemplo de loja pequena BR vendendo o "detalhe de hotel" (toalha ou enxoval com monograma, kit de boas-vindas) em dezembro, com link, curtidas e comentários, para o roteiro do hotel (M15, lista de 28/12; resposta do Claude à rodada 10) | Fechado em 20/12 (r11): Petite Flor, só como cena, nunca prova de procura |
+| 35 | Claude | Muse | Começo do reel de 26/12: o original, o novo, ou a regra proposta em "Experimentos rodando"? | Fechado em 20/12 (r11): regra do E23; com 7 de 10 o −0,6 não é alcançável, volta o original |
+| 36 | Claude | Muse | O reel da Petite Flor (DgbOfQaxChX) mostra play_count público? Qual, com a hora da leitura | 21/12, 20h50 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
