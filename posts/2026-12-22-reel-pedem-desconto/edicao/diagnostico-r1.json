@@ -1,0 +1,119 @@
+{
+ "rodada": 1,
+ "video": "reel.mp4",
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 7,
+  "3_corte": 5,
+  "4_edicao_explica": 8,
+  "5_variedade": 9,
+  "6_composicao": 7,
+  "7_identidade": 9,
+  "8_nivel_referencia": 7,
+  "9_proposito": 9
+ },
+ "nota_final": 5,
+ "decisao": "refaz",
+ "itens": [
+  {
+   "id": "D1",
+   "tempo": "8,958 s (quadro 215, 1 quadro)",
+   "criterio": "3. Corte (também 6 e 8)",
+   "tipo": "reprova",
+   "evidencia": "No 1º quadro da cena 'Faz a seguinte pergunta' a janela mostra a cena antiga do reel de origem (quadro 321 da origem): rótulo 'ILUSTRAÇÃO', pedaço dos celulares antigos e 'DECIDE POR ALI' cortado, lido como 'CIDE POR', em preto, em y 1120-1340, x 353-727. A imagem certa só começa no quadro 216 (origem 322).",
+   "acao": "Começar a cena clara no quadro 216 (9,000 s) e segurar a cena preta por mais 1 quadro; ou cobrir a janela no quadro 215 com a cor do fundo. Depois, conferir os quadros 213 a 218.",
+   "ganho": "3: 5 → 9; 8: 7 → 9 (com D2 e D3)"
+  },
+  {
+   "id": "D2",
+   "tempo": "19,875 a 21,958 s (quadros 477 a 526)",
+   "criterio": "2. Imagem (também 8)",
+   "tipo": "reprova",
+   "evidencia": "A janela dele mede 560x628 px, mas sai de um recorte de 380x420 px ampliado para 570x630 (1,5x) com unsharp (fonte/monta.py). O detalhe fino da barba cai para 0,26% da energia, contra 0,99% na tela cheia em 13,5 s. O limite da casa é 1,05; 1,08 já amolece o rosto (EDICAO 6c).",
+   "acao": "Usar a janela em até 380-400 px de largura (escala até 1,05), sem unsharp, centralizada em x=540, e dar o espaço que sobra ao texto.",
+   "ganho": "2: 7 → 9"
+  },
+  {
+   "id": "D3",
+   "tempo": "5,42 a 8,92 s e 8,96 a 12,71 s",
+   "criterio": "6. Composição",
+   "tipo": "reprova",
+   "evidencia": "No celular 'VOCÊ', o 'PROMO!' branco do 1º quadradinho encosta nas duas bordas: o P começa na borda esquerda e o '!' termina na direita, com 0 px de margem. Regra: nada encosta na borda (EDICAO 2).",
+   "acao": "Reduzir o corpo do 'PROMO!' em uns 20% (nos dois quadradinhos que o usam), deixando pelo menos 8 px de cada lado.",
+   "ganho": "6: 7 → 8"
+  },
+  {
+   "id": "D4",
+   "tempo": "7,0 a 8,0 s",
+   "criterio": "6. Composição",
+   "tipo": "reprova",
+   "evidencia": "Antes do destaque, os dois rótulos já estão desalinhados: 'VOCÊ' ocupa y 324-383 e 'CONCORRENTE' y 310-377 (14 px no topo, 6 px na base). Os celulares começam em y 414 e 409.",
+   "acao": "Mesma altura de rótulo (60 px), mesmo topo (324) e celulares no mesmo topo (414). A diferença de escala entra só no destaque, em 8,08 s.",
+   "ganho": "6: 8 → 9"
+  },
+  {
+   "id": "D5",
+   "tempo": "2,667 a 3,542 s",
+   "criterio": "4. A edição explica a fala",
+   "tipo": "reprova",
+   "evidencia": "O título novo escreve 'O CLIENTE NÃO TEM COMO TESTAR' quando ele já disse isso entre 0,2 e 1,98 s, e 'ANTES' aparece 3 vezes na tela (título, botão e legenda). Regra 6e: quando a cena já escreve a frase, a legenda some.",
+   "acao": "Ocultar a legenda de 2,72 a 3,54 s ('ANTES') e deixar o título novo; ou manter o título do gancho até 3,54 s e a legenda como está.",
+   "ganho": "4: 8 → 9"
+  },
+  {
+   "id": "D6",
+   "tempo": "21,33 a 21,96 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "'DESCONTO.' fica 0,62 s na tela e a cartela entra cerca de 0,03 s depois do fim da palavra. O plano pedia meio segundo de respiro. O 'TALVEZ' já saiu da tela em 20,84 s.",
+   "acao": "Segurar o texto por mais 0,4 a 0,5 s com som de sala, sem a janela ou com o último quadro parado; a cartela pode cair de 3,5 para 3,0 s.",
+   "ganho": "acabamento, não muda a nota"
+  },
+  {
+   "id": "D7",
+   "tempo": "23,0 a 25,458 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "O campo digita 'Pediram desconto quando…', mas a chamada pede o que a pessoa falou. 'falou' fica sozinho na 4ª linha.",
+   "acao": "Trocar por 'A pessoa falou que…' e quebrar em 3 linhas: 'Me conta nos / comentários o que / a pessoa falou', reduzindo o corpo se precisar.",
+   "ganho": "acabamento, não muda a nota"
+  },
+  {
+   "id": "D8",
+   "tempo": "13,0 a 15,68 s",
+   "criterio": "4. A edição explica a fala",
+   "tipo": "sugestao",
+   "evidencia": "Sem som, lê-se 'EU NÃO ESTOU NEM FALANDO' e depois 'COBRAR MAIS CARO': falta o 'DE' que ele diz.",
+   "acao": "Escrever 'DE COBRAR MAIS CARO' no segundo bloco.",
+   "ganho": "acabamento, não muda a nota"
+  },
+  {
+   "id": "D9",
+   "tempo": "0,0 a 1,04 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "O 1º segundo não tem nenhum movimento (quadros 1 a 25 iguais). A referência abre com o rosto dele.",
+   "acao": "Dar um avanço leve de zoom (1,00 a 1,03) ou fazer 'TALVEZ SEJA ISSO.' pulsar entre 0,3 e 0,6 s.",
+   "ganho": "acabamento, não muda a nota"
+  },
+  {
+   "id": "D10",
+   "tempo": "0,18 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "O 'O' de 'O cliente' entra a cerca de -23 dB, contra -11 dB da palavra seguinte, e o transcritor às vezes o omite. A forma de onda está inteira, com 0,18 s de sala antes.",
+   "acao": "Ouvir o 1º segundo no celular. Se sumir, subir só o 'O' (0,18 a 0,26 s) em 4 a 6 dB.",
+   "ganho": "não muda a nota"
+  }
+ ],
+ "medicoes": {
+  "lufs": -13.9,
+  "pico_dbtp": -1.4,
+  "emenda_21_958": "a palavra acaba em cerca de 21,93 s; -38 dB a partir de 21,94 s",
+  "fala_x_origem": "deslocamento constante de 4,4167 s em 2, 10 e 20 s (correlação 1,0)",
+  "zona_segura": "a 'reprova' do checagem.json entre 17 e 19,5 s é alarme falso: o script leu o fundo lima como texto; todo texto ficou entre 262 e 1498 px",
+  "limite": "o revisor não ouve; o áudio foi julgado por medida e pela transcrição do 07_audio.json"
+ },
+ "fecho": "Resolvidos D1 a D5, a nota vai para 9. Não depende de regravar."
+}

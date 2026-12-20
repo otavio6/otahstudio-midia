@@ -1,0 +1,17 @@
+[
+ {
+  "id": "N1",
+  "resposta": "feito",
+  "o_que": "legenda 'O SEU SERVIÇO' fora da cena"
+ },
+ {
+  "id": "N2",
+  "resposta": "feito",
+  "o_que": "'PRONTO,' entra em 22,46 s e sai em 23,10 s da origem (15 ou 16 quadros), sem quadro vazio antes de 'VOCÊ'"
+ },
+ {
+  "id": "N3",
+  "resposta": "feito",
+  "o_que": "celular e legenda adiantados para a troca de cena"
+ }
+]

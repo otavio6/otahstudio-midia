@@ -1,0 +1,52 @@
+[
+ {
+  "id": "D1",
+  "resposta": "feito",
+  "o_que": "cena clara começa no quadro 216 (9,000 s); a preta segura 1 quadro a mais"
+ },
+ {
+  "id": "D2",
+  "resposta": "feito",
+  "o_que": "janela de 400 px de largura (1,05x), sem unsharp, centralizada"
+ },
+ {
+  "id": "D3",
+  "resposta": "feito",
+  "o_que": "os dois 'PROMO!' reduzidos para 26 px"
+ },
+ {
+  "id": "D4",
+  "resposta": "feito",
+  "o_que": "rótulos no mesmo topo (y 320) e celulares no mesmo topo (y 412), com contorno visível nos dois; a escala e a subida só entram no destaque"
+ },
+ {
+  "id": "D5",
+  "resposta": "feito",
+  "o_que": "legenda 'ANTES' fora; o título completo entra em 1,98 s e fica 1,6 s"
+ },
+ {
+  "id": "D6",
+  "resposta": "feito",
+  "o_que": "10 quadros de pausa com som de sala depois de 'desconto'; a janela escurece nos 4 últimos quadros da fala e o texto fica"
+ },
+ {
+  "id": "D7",
+  "resposta": "feito",
+  "o_que": "campo digita 'A pessoa falou que…'; chamada em 3 linhas"
+ },
+ {
+  "id": "D8",
+  "resposta": "feito",
+  "o_que": "'DE COBRAR MAIS CARO'"
+ },
+ {
+  "id": "D9",
+  "resposta": "feito",
+  "o_que": "placa do título cresce de 1,00 a 1,03 em 1,6 s"
+ },
+ {
+  "id": "D10",
+  "resposta": "feito",
+  "o_que": "só o 'O' inicial subiu até 5 dB, com curva suave (0,17 a 0,27 s)"
+ }
+]

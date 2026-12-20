@@ -1,0 +1,6 @@
+{"como":"vídeo final transcrito de novo (faster-whisper small, 0,5 s de silêncio antes), comparado com a transcrição da origem",
+ "texto":"Os atendentes, no caso, mandam o valor e, de repente, a pessoa some. É muito comum que, quando você envia o valor, você envia o valor já fechando a conversa. Em vez disso, você pode tentar fazer o contrário. Se você presta serviço, no caso, você pode enviar o valor e já perguntar para quando a pessoa deseja realizar o procedimento ou fazer aquele agendamento. Com isso, você obriga a pessoa a te responder e você consegue manter a conversa.",
+ "emendas":[{"tempo":0.0,"o_que":"começo em 15,458 s da origem","medida":"-31 dB antes de 'atendentes'; 15,458 s já era um corte do reel de origem","explicacao":"o Whisper ouve 'Os atendentes' inteiro"},
+ {"tempo":3.875,"o_que":"Otávio → João","medida":"'some' acaba em 19,28 s (-36 dB); João entra em 27,02 s (-37 dB antes)","explicacao":"corte em silêncio dos dois lados"},
+ {"tempo":25.9,"o_que":"fim da fala","medida":"'conversa' acaba em 48,98 s; vale de -30 dB de 49,00 a 49,04 s; corte em 49,025 s","explicacao":"a palavra seguinte ('e') começa em 49,04 s; a transcrição do trecho termina em 'conversa.' inteira"}],
+ "problemas":[]}

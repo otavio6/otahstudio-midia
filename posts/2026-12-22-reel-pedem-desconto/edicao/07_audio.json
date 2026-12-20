@@ -1,0 +1,5 @@
+{"como":"vídeo final transcrito de novo (faster-whisper small, 0,5 s de silêncio antes), comparado com a transcrição da origem",
+ "texto":"[O] cliente não tem como testar o seu serviço antes. Ele abre o Insta, ele entra no seu perfil, entra no concorrente e decide por ali. Faz a seguinte pergunta: qual parece mais caro? E aqui eu não estou nem falando de cobrar mais caro, eu estou falando de parecer. Se o dele parecer mais caro, pronto, você já tem a resposta. E talvez seja por isso que te pedem desconto.",
+ "emendas":[{"tempo":0.0,"o_que":"começo em 4,417 s da origem","medida":"sala a -35 dB de 4,38 a 4,60 s; 'O' entra em 4,60 s","explicacao":"o 'O' é dito fraco na gravação (-20 dB) e o Whisper às vezes o omite; está inteiro, com 0,18 s de sala antes"},
+ {"tempo":21.958,"o_que":"fim da fala, entra a cartela","medida":"'desconto' acaba em 26,34 s da origem; corte em 26,417 s, com -36 a -42 dB","explicacao":"única emenda do vídeo; a fala de 0 a 21,96 s é contínua na gravação"}],
+ "problemas":[]}

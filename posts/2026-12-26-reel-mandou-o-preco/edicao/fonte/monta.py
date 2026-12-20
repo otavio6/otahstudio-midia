@@ -1,6 +1,6 @@
 import subprocess,numpy as np,sys
 V="/home/claude/otahstudio-midia/posts/2026-12-01-teste-07-termina-a-conversa-com-uma-data/video.mp4"; SR=48000; sp=SR//24
-m=sys.argv[1]; S={'B1':[(371,464),(648,1176)],'B2':[(432,464),(648,1176)],'A':[(0,93),(648,1176)]}[m]; tail=120
+m=sys.argv[1]; S={'B1':[(371,464),(648,1176)],'B2':[(432,464),(648,1176)],'A':[(0,93),(648,1176)]}[m]; tail=138
 x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',V,'-ac','2','-ar','48000','-f','f32le','-'],capture_output=True).stdout,np.float32).reshape(-1,2).copy()
 room=x[int(61.3*SR):int(63.55*SR)]
 def sala(n):

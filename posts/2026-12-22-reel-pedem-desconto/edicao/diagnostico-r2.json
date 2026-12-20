@@ -1,0 +1,110 @@
+{
+ "rodada": 2,
+ "video": "reel.mp4",
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 8,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
+ },
+ "nota_final": 8,
+ "decisao": "refaz",
+ "conferencia_r1": [
+  {
+   "id": "D1",
+   "situacao": "resolvido",
+   "evidencia": "quadros 213 a 220: a cena preta vai até o 215 e a clara começa no 216, sem sobra da cena antiga na janela"
+  },
+  {
+   "id": "D2",
+   "situacao": "resolvido",
+   "evidencia": "janela visível de 392x434 px, escala 1,05, sem unsharp; detalhe fino na barba de 0,53 a 0,60% contra 0,63 a 0,75% no mesmo trecho da origem"
+  },
+  {
+   "id": "D3",
+   "situacao": "resolvido",
+   "evidencia": "'PROMO!' de x 120 a 221 num quadradinho de 105 a 237: 15 e 16 px de margem"
+  },
+  {
+   "id": "D4",
+   "situacao": "resolvido",
+   "evidencia": "quadro 190: rótulos dos dois lados em y 318-385 e celulares em y 409-1294; a diferença só entra no destaque"
+  },
+  {
+   "id": "D5",
+   "situacao": "resolvido em parte",
+   "evidencia": "a legenda 'ANTES' saiu; sobrou a legenda 'O SEU SERVIÇO' junto do título novo, não citada na resposta nem listada no 03_cortes.json (ver N1)"
+  },
+  {
+   "id": "D6",
+   "situacao": "resolvido",
+   "evidencia": "quadros 527 a 536 seguram o texto por 0,42 s com sala a cerca de -39 dB; 'DESCONTO.' fica 1,04 s na tela"
+  },
+  {
+   "id": "D7",
+   "situacao": "resolvido",
+   "evidencia": "chamada em 3 linhas; campo digita 'A pessoa falou que…'"
+  },
+  {
+   "id": "D8",
+   "situacao": "resolvido",
+   "evidencia": "'DE COBRAR MAIS CARO' na tela desde 13,958 s"
+  },
+  {
+   "id": "D9",
+   "situacao": "resolvido",
+   "evidencia": "placa cresce de 940 para 968 px de largura até 1,6 s"
+  },
+  {
+   "id": "D10",
+   "situacao": "resolvido",
+   "evidencia": "'O' em 0,18 s foi de -22,9 para -18,7 dB, sem estalo; de ouvido, só o Otávio confirma"
+  }
+ ],
+ "itens": [
+  {
+   "id": "N1",
+   "tempo": "2,083 a 2,667 s (quadros 50 a 63)",
+   "criterio": "4. A edição explica a fala",
+   "tipo": "reprova",
+   "evidencia": "A legenda 'O SEU SERVIÇO' fica 14 quadros = 0,583 s; a régua reprova abaixo de 0,6 s. Ela aparece junto do título novo e repete o 'SEU SERVIÇO' do cartão. Não está no 03_cortes.json (que declara um bloco único de 1,983 a 3,603 s), por isso o checar.py não mediu.",
+   "acao": "Tirar a legenda 'O SEU SERVIÇO' do modo A em cena.html (cena s2, título novo). O cartão já escreve 'SEU SERVIÇO'.",
+   "ganho": "4: 8 → 9 (com N2)"
+  },
+  {
+   "id": "N2",
+   "tempo": "18,083 a 18,667 s (quadros 434 a 447)",
+   "criterio": "4. A edição explica a fala",
+   "tipo": "reprova",
+   "evidencia": "'PRONTO,' fica 14 quadros = 0,583 s, o primeiro ainda translúcido; a régua reprova abaixo de 0,6 s. O checagem.json mostra 0,60 s porque usa o tempo declarado (18,083 a 18,683), não o quadro. O quadro 448 fica sem nenhuma das duas frases.",
+   "acao": "Em cena.html (cena s6), trocar a virada de 23.08 para 23.10: 'PRONTO,' ganha o quadro 448 (15 quadros = 0,625 s) e some o quadro vazio.",
+   "ganho": "4: 8 → 9 (com N1)"
+  },
+  {
+   "id": "N3",
+   "tempo": "3,542 a 3,583 s (quadros 85 e 86)",
+   "criterio": "3. Corte",
+   "tipo": "sugestao",
+   "evidencia": "Dois quadros totalmente pretos entre a cena clara e o celular (0,083 s).",
+   "acao": "Adiantar em 2 quadros a entrada do celular e da legenda (8.0 → 7.92 e 8.02 → 7.95 em cena.html).",
+   "ganho": "acabamento, não muda a nota"
+  }
+ ],
+ "medicoes": {
+  "lufs": -13.9,
+  "pico_dbtp": -1.4,
+  "emenda_21_958": "a palavra acaba em cerca de 21,93 s; -39,5 dB a partir de 21,94 s; maior salto entre amostras na emenda 0,002 (sem estalo)",
+  "fala_x_origem": "correlação de 0,9998 a 1,0 em 1, 5, 10, 15 e 20 s, sem deslocamento",
+  "silencio_digital_max_ms": 2.3,
+  "sincronia": "'DE COBRAR' entra 0,255 s depois do 'de' pela transcrição (palavras.json), mas o espectro mostra o 'de' em cerca de 13,86 s, 0,1 s antes do bloco: passa. 'E DECIDE' também: o 'e' soa em cerca de 7,97 s e o bloco entra em 7,917 s",
+  "zona_segura": "texto e caixas entre y 254 e 1499; a janela dele vai até 1536. A 'reprova' do checagem.json de 17 a 19,5 s é alarme falso (fundo lima lido como texto; conteúdo real de y 304 a 1457 em 19,58 s)",
+  "limite": "o revisor não ouve; o áudio foi julgado por medida e pela transcrição do 07_audio.json, que é anterior a este render, mas a fala é a mesma da origem"
+ },
+ "fecho": "Resolvidos N1 e N2, a nota vai para 9. Não depende de regravar."
+}

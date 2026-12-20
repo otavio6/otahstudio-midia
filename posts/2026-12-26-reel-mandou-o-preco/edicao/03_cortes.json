@@ -10,7 +10,7 @@
   },
   {
    "ini": 0,
-   "fim": 5.0
+   "fim": 5.75
   }
  ],
  "palavras": [
@@ -87,12 +87,12 @@
   {
    "texto": "PREÇO E PERGUNTA NA MESMA MENSAGEM.",
    "inicio": 25.84,
-   "fim": 27.375
+   "fim": 27.875
   },
   {
    "texto": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
-   "inicio": 27.375,
-   "fim": 30.875
+   "inicio": 27.875,
+   "fim": 31.625
   }
  ]
 }

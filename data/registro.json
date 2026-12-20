@@ -7544,7 +7544,7 @@
   "versao": 1,
   "titulo": "Reel: te pedem desconto, talvez seja isso (recorte)",
   "tema": "3º recorte, do reel do concorrente (29/11): o cliente não consegue testar o serviço, compara os dois perfis e talvez por isso peça desconto",
-  "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (~4,4 a ~26,4 s, a confirmar) · https://www.instagram.com/reel/DgVx76zhImX/",
+  "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (4,417 a 26,417 s) · https://www.instagram.com/reel/DgVx76zhImX/",
   "recorte_de": "2026-11-24-reel-concorrente",
   "experimento": "E22",
   "andar": "topo",
@@ -7561,11 +7561,11 @@
    "tela": "TE PEDEM DESCONTO. TALVEZ SEJA ISSO.",
    "fala": [
     "O cliente não tem como testar o seu serviço antes.",
-    "Ele abre o Insta, entra no seu perfil, entra no do concorrente e decide por ali.",
-    "Qual parece mais caro?",
-    "Eu não tô nem falando de cobrar mais caro, tô falando de parecer.",
+    "Ele abre o Insta, ele entra no seu perfil, entra no concorrente e decide por ali.",
+    "Faz a seguinte pergunta: qual parece mais caro?",
+    "E aqui eu não estou nem falando de cobrar mais caro, estou falando de parecer.",
     "Se o dele parecer mais caro, pronto, você já tem a resposta.",
-    "Talvez seja por isso que te pedem desconto."
+    "E talvez seja por isso que te pedem desconto."
    ],
    "cartela": "Te pediram desconto? Me conta nos comentários o que a pessoa falou.",
    "tipo": "comentário (E22)"
@@ -7574,16 +7574,45 @@
   "copy_skill": "copythinkers/viral",
   "notas": {
    "copy": 8.69,
-   "qualidade": null,
+   "qualidade": 9,
    "potencia": null,
-   "copy_obs": "A5 independente, só textos e ordem da fala: 8,26 (reprova) → 8,69 (passa, menor nota 8). Depois da nota entraram 3 trocas opcionais com o texto que o próprio revisor sugeriu (título e 2 frases da legenda)."
+   "copy_obs": "A5 independente, só textos e ordem da fala: 8,26 (reprova) → 8,69 (passa, menor nota 8). Depois da nota entraram 3 trocas opcionais com o texto que o próprio revisor sugeriu (título e 2 frases da legenda).",
+   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 5 (1 quadro da cena antiga, rosto ampliado demais) → 8 (2 blocos 1 quadro abaixo do mínimo) → 9 em todos os critérios (libera)",
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 48,
+    "gancho": 28,
+    "retencao": 100,
+    "trecho": "15 s iniciais da montagem da rodada 1 (a final mudou detalhes de acabamento nesse trecho)",
+    "job": "e2a9af53-7194-4e5d-9e34-67a8ae2f1e22",
+    "comparacao_comecos": {
+     "A": {
+      "abertura": "O cliente não tem como testar o seu serviço antes",
+      "gancho": 29,
+      "viralizacao": 49,
+      "retencao": 100,
+      "job": "e5751eb4-3bca-4512-a0cb-d3e6f2a94bdb"
+     },
+     "B": {
+      "abertura": "Talvez seja por isso que te pedem desconto",
+      "gancho": 26,
+      "viralizacao": 45,
+      "retencao": 93,
+      "job": "2a2e0944-031e-401e-a955-a0bb33625e7f"
+     },
+     "escolhido": "A"
+    },
+    "creditos": 0,
+    "em": "2026-12-20T08:25-03:00",
+    "obs": "nota da ferramenta, estimativa"
+   }
   },
-  "status": "em_espera",
-  "video": null,
+  "status": "rascunho",
+  "video": "reel.mp4",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Sem vídeo. Fala lida das legendas da tela, não transcrita. Montagem parada na transcrição por palavra; plano em edicao/plano.md.",
+  "obs": "Rascunho no painel; entra no pedido único de terça, 22/12, 13h (E21). Nada muda nele depois de 22/12 12h. Para o Otávio ouvir: o 'O' de 'O cliente', em 0,2 s, é dito baixo na gravação.",
   "revisoes": [
    {
     "em": "2026-12-19T06:57-03:00",
@@ -7594,6 +7623,143 @@
     "em": "2026-12-19T23:28-03:00",
     "por": "análise 19/12",
     "o_que": "antes de montar, comparar 2 começos no Predictor (E23): A, o do plano ('O cliente não tem como testar o seu serviço antes'); B, abrindo em 'talvez seja por isso que te pedem desconto', com a explicação depois. Motivo: A abre explicando, como o Teste 02 (33 de alcance, 66,7% de pulo), e o 1º recorte, que também não abriu pela dor, está com 77,9% de pulo em 5,4 h (parcial). Se B ganhar, o texto volta ao revisor de copy. Não há mais recorte do E19 de reserva para 22/12 18h: os dois foram aprovados."
+   },
+   {
+    "em": "2026-12-20T08:25-03:00",
+    "por": "criacao",
+    "o_que": "montado. Teste de começo do E23 no Predictor: A 29 × B 26 de gancho; ficou o A, que é a ordem da copy aprovada (8,69), então não voltou ao revisor de copy. Saiu do plano: a frase 'faz a seguinte pergunta' ficou, porque a fala é contínua."
+   }
+  ],
+  "capa": "capa.jpg",
+  "ficha": {
+   "edicao": {
+    "gancho": {
+     "tipo": "dor na tela + explicação falada",
+     "texto_tela": "TE PEDEM DESCONTO. TALVEZ SEJA ISSO.",
+     "primeira_frase": "O cliente não tem como testar o seu serviço antes",
+     "visual": "placa lima + cartão do serviço com botão travado",
+     "duracao_s": 1.98
+    },
+    "gancho_tipo": "explicação do mecanismo",
+    "duracao_s": 25.9,
+    "tecnicas": [
+     "botão testar que trava",
+     "busca e dois perfis no celular",
+     "comparação com a pessoa em janela",
+     "etiquetas de preço",
+     "cartela com campo de comentário"
+    ],
+    "som": "mesmo áudio do reel de origem, fala contínua, -13,9 LUFS",
+    "cta": "comentário com a situação (E22)",
+    "variavel_testada": "CTA de comentário",
+    "trial_reel": false
+   }
+  }
+ },
+ {
+  "id": "2026-12-26-reel-mandou-o-preco",
+  "data": "2026-12-26",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: viu o preço e não respondeu (recorte)",
+  "tema": "Recorte do Teste 07 (10/12), com outro começo, outro título, telas refeitas e cartela nova: o atendente manda o preço e a pessoa some; a saída é mandar o preço e a pergunta na mesma mensagem",
+  "fonte": "posts/2026-12-01-teste-07-termina-a-conversa-com-uma-data/video.mp4 (15,458 a 19,333 s; 27,0 a 49,025 s) · https://www.instagram.com/reel/DgyEg8IIoCG/",
+  "recorte_de": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
+  "experimento": "E22",
+  "andar": "topo",
+  "molde": "controle",
+  "historia": "sem história: cena do WhatsApp com frase pronta",
+  "angulo": "bolso",
+  "metodo": "PAS",
+  "pensamento": "Cliente só pergunta o preço e some.",
+  "gancho": "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some.",
+  "ganchos_reserva": [
+   "Mandou o preço e ele sumiu"
+  ],
+  "roteiro": {
+   "tela": "VIU O PREÇO E NÃO RESPONDEU.",
+   "fala": [
+    "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some.",
+    "(João) É muito comum que, quando você envia o valor, você envia o valor já fechando a conversa.",
+    "(João) Em vez disso, você pode tentar fazer o contrário.",
+    "(João) Se você presta serviço, no caso, você pode enviar o valor e já perguntar para quando a pessoa deseja realizar o procedimento ou fazer aquele agendamento.",
+    "(João) Com isso, você obriga a pessoa a te responder e você consegue manter a conversa."
+   ],
+   "cartela": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
+   "tipo": "comentário (E22)"
+  },
+  "assinatura": "reel",
+  "copy_skill": "copythinkers/viral",
+  "notas": {
+   "potencia": null,
+   "copy": 8.58,
+   "qualidade": 9,
+   "copy_obs": "A5 independente, um revisor por rodada: 8,30 (reprova: 'e a pessoa não some' prometia demais) → 8,58 (passa; menor nota 8,0 em prova). Depois entraram ajustes opcionais sugeridos pelos revisores de copy e de vídeo (uma mensagem só com preço e pergunta; falas inventadas de cliente fora).",
+   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 7 → 9 em todos os critérios (libera)",
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "trecho": "15 s iniciais",
+    "comparacao_comecos": {
+     "A": {
+      "abertura": "começo original: 'Quando seu cliente fala qualquer coisa me chama, é aí que ele some'",
+      "gancho": 27,
+      "viralizacao": 50,
+      "retencao": 97,
+      "job": "70eebc32-267b-43d9-bd91-dd03600cc379"
+     },
+     "B": {
+      "abertura": "Os atendentes mandam o valor e de repente a pessoa some",
+      "gancho": 29,
+      "viralizacao": 47,
+      "retencao": 99,
+      "job": "fee78ca8-39ff-44a1-a9cd-bc128937af6e"
+     },
+     "escolhido": "B",
+     "obs": "as duas com a mesma tela, 'MANDOU O PREÇO E ELE SUMIU', trocada depois pelo revisor de copy"
+    },
+    "creditos": 0,
+    "em": "2026-12-20T08:25-03:00",
+    "obs": "nota da ferramenta, estimativa"
+   }
+  },
+  "status": "rascunho",
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "ficha": {
+   "edicao": {
+    "gancho": {
+     "tipo": "dor do dono",
+     "texto_tela": "VIU O PREÇO E NÃO RESPONDEU.",
+     "primeira_frase": "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some",
+     "visual": "tela dividida, conversa que fica sem resposta",
+     "duracao_s": 3.9
+    },
+    "gancho_tipo": "dor do dono",
+    "duracao_s": 31.6,
+    "tecnicas": [
+     "tela dividida",
+     "conversa de WhatsApp",
+     "mensagem apagada letra por letra",
+     "celular em tela cheia com digitação",
+     "conclusão em tela cheia",
+     "cartela com campo de comentário"
+    ],
+    "som": "mesmo áudio do reel de origem, 1 emenda em silêncio, -14,1 LUFS",
+    "cta": "comentário com a situação (E22)",
+    "variavel_testada": "CTA de comentário",
+    "trial_reel": false
+   }
+  },
+  "obs": "Rascunho no painel; entra no pedido único de terça, 22/12, 13h (E21). Para o Otávio ouvir: 0 a 0,5 s ('Os atendentes').",
+  "revisoes": [
+   {
+    "em": "2026-12-20T08:25-03:00",
+    "por": "criacao",
+    "o_que": "montado a partir do vídeo publicado. O começo original perdeu no teste do Predictor (27 × 29 de gancho), então saiu (decisão 2 de 19/12). A diferença é de 2 pontos: indício fraco. A fala termina em 'manter a conversa' porque o revisor de copy reprovou a promessa 'a pessoa não some'."
    }
   ]
  }

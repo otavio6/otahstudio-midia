@@ -19,7 +19,7 @@
    "item": "duração",
    "nivel": "ok",
    "ok": true,
-   "valor": 25.46,
+   "valor": 25.88,
    "regra": "até 90 s"
   },
   {
@@ -60,19 +60,13 @@
    "item": "bloco mínimo",
    "nivel": "atencao",
    "ok": true,
-   "valor": "2 blocos abaixo de 0,8 s",
+   "valor": "1 blocos abaixo de 0,8 s",
    "regra": "reprova abaixo de 0,6 s; atenção de 0,6 a 0,8 s",
    "onde": [
     {
-     "tempo": 1.98,
-     "texto": "O SEU SERVIÇO",
-     "s": 0.74,
-     "reprova": false
-    },
-    {
-     "tempo": 18.08,
+     "tempo": 18.04,
      "texto": "PRONTO,",
-     "s": 0.6,
+     "s": 0.64,
      "reprova": false
     }
    ]
@@ -81,9 +75,15 @@
    "item": "leitura",
    "nivel": "atencao",
    "ok": true,
-   "valor": "2 blocos acima de 20 car/s",
+   "valor": "3 blocos acima de 20 car/s",
    "regra": "reprova acima de 30 caracteres por segundo; atenção de 20 a 30",
    "onde": [
+    {
+     "tempo": 1.98,
+     "texto": "O CLIENTE NÃO TEM COMO TESTAR ANTES",
+     "car_por_s": 22.6,
+     "reprova": false
+    },
     {
      "tempo": 13.03,
      "texto": "EU NÃO ESTOU NEM FALANDO",
@@ -102,7 +102,7 @@
    "item": "gancho no quadro 0",
    "nivel": "ok",
    "ok": true,
-   "valor": 102830,
+   "valor": 102866,
    "regra": "texto/caixa da marca visível no quadro 0"
   },
   {

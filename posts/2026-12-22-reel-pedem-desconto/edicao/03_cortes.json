@@ -6,7 +6,7 @@
   },
   {
    "ini": 0,
-   "fim": 3.5
+   "fim": 3.9167
   }
  ],
  "palavras": [
@@ -21,18 +21,13 @@
    "fim": 1.983
   },
   {
-   "texto": "O SEU SERVIÇO",
+   "texto": "O CLIENTE NÃO TEM COMO TESTAR ANTES",
    "inicio": 1.983,
-   "fim": 2.723
-  },
-  {
-   "texto": "ANTES",
-   "inicio": 2.723,
-   "fim": 3.603
+   "fim": 3.533
   },
   {
    "texto": "ELE ABRE O INSTA",
-   "inicio": 3.603,
+   "inicio": 3.533,
    "fim": 5.063
   },
   {
@@ -66,7 +61,7 @@
    "fim": 13.958
   },
   {
-   "texto": "COBRAR MAIS CARO",
+   "texto": "DE COBRAR MAIS CARO",
    "inicio": 13.958,
    "fim": 15.683
   },
@@ -78,11 +73,11 @@
   {
    "texto": "SE O DELE PARECER MAIS CARO",
    "inicio": 16.583,
-   "fim": 18.083
+   "fim": 18.043
   },
   {
    "texto": "PRONTO,",
-   "inicio": 18.083,
+   "inicio": 18.043,
    "fim": 18.683
   },
   {
@@ -102,8 +97,8 @@
   },
   {
    "texto": "Te pediram desconto? Me conta nos comentários o que a pessoa falou",
-   "inicio": 21.96,
-   "fim": 25.458
+   "inicio": 22.375,
+   "fim": 25.875
   }
  ]
 }

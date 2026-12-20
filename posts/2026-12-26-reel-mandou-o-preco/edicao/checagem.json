@@ -19,14 +19,14 @@
    "item": "duração",
    "nivel": "ok",
    "ok": true,
-   "valor": 30.88,
+   "valor": 31.62,
    "regra": "até 90 s"
   },
   {
    "item": "volume",
    "nivel": "ok",
    "ok": true,
-   "valor": -14.0,
+   "valor": -14.1,
    "regra": "-15 a -13 LUFS"
   },
   {
@@ -40,7 +40,7 @@
    "item": "emendas",
    "nivel": "atencao",
    "ok": true,
-   "valor": "2 emendas; ruído de sala -44 dBFS; 1 com voz ainda soando no corte",
+   "valor": "2 emendas; ruído de sala -45 dBFS; 1 com voz ainda soando no corte",
    "regra": "corte com som até 12 dB acima do ruído de sala; acima disso, confirmar na transcrição que o corte cai entre duas palavras",
    "onde": [
     {
@@ -75,19 +75,13 @@
    "item": "leitura",
    "nivel": "atencao",
    "ok": true,
-   "valor": "2 blocos acima de 20 car/s",
+   "valor": "1 blocos acima de 20 car/s",
    "regra": "reprova acima de 30 caracteres por segundo; atenção de 20 a 30",
    "onde": [
     {
-     "tempo": 25.84,
-     "texto": "PREÇO E PERGUNTA NA MESMA MENSAGEM.",
-     "car_por_s": 22.8,
-     "reprova": false
-    },
-    {
-     "tempo": 27.38,
+     "tempo": 27.88,
      "texto": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
-     "car_por_s": 26.6,
+     "car_por_s": 24.8,
      "reprova": false
     }
    ]
@@ -103,7 +97,7 @@
    "item": "zona segura",
    "nivel": "reprova",
    "ok": false,
-   "valor": "17 quadros fora",
+   "valor": "18 quadros fora",
    "regra": "texto entre 250 e 1580 px",
    "onde": [
     {
@@ -188,6 +182,11 @@
     },
     {
      "tempo": 27.0,
+     "topo": 0,
+     "base": 1918
+    },
+    {
+     "tempo": 27.5,
      "topo": 0,
      "base": 1918
     }

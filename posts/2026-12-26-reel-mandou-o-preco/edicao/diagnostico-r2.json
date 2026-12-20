@@ -1,0 +1,100 @@
+{
+ "rodada": 2,
+ "revisor": "agente separado",
+ "peca": "posts/2026-12-26-reel-mandou-o-preco/reel.mp4",
+ "notas": {
+  "1. Áudio": 9,
+  "2. Imagem": 9,
+  "3. Corte": 9,
+  "4. A edição explica o que está sendo dito": 9,
+  "5. Variedade": 9,
+  "6. Composição": 9,
+  "7. Identidade": 9,
+  "8. Nível da referência": 9,
+  "9. Propósito": 9
+ },
+ "nota_final": 9,
+ "decisao": "libera",
+ "itens_r1": [
+  {
+   "id": "D1",
+   "situacao": "resolvido",
+   "medida": "quadro 93: duas linhas completas; linha 1 x 234 a 845 (centro 540), linha 2 x 103 a 977 (centro 540); placa x 73 a 1007, y 496 a 661"
+  },
+  {
+   "id": "D2",
+   "situacao": "resolvido",
+   "medida": "balão cresce nos quadros 490 a 493 sem o cartão; cartão entra no 494, já inteiro dentro do balão (cartão y 783 a 918, balão até y 944)"
+  },
+  {
+   "id": "D3",
+   "situacao": "resolvido",
+   "medida": "cedilha termina em y 1089 e 'NA MESMA' começa em y 1116: 26 px livres (eram 2); entre a 2ª e a 3ª linha, 33 px"
+  },
+  {
+   "id": "D4",
+   "situacao": "resolvido",
+   "medida": "23,3 a 25,875 s: resposta do cliente são duas linhas sem texto; selo 'CONVERSA ABERTA' entra em 24,5 s; nenhuma fala inventada de cliente"
+  },
+  {
+   "id": "D5",
+   "situacao": "resolvido",
+   "medida": "borda interna até o texto: 'Tenho terça' 34 px e 34 px; 'CONVERSA ENCERRADA' 28 e 29 px, cadeado a 21 px; 'CONVERSA ABERTA' 30 e 30 px, cadeado a 21 px"
+  },
+  {
+   "id": "D6",
+   "situacao": "resolvido",
+   "medida": "conclusão completa na tela de cerca de 26,36 a 27,875 s: 1,5 s (era 1,06 s)"
+  },
+  {
+   "id": "D7",
+   "situacao": "resolvido",
+   "medida": "linha de x 98 a 981: margem de 98 px (era 45)"
+  },
+  {
+   "id": "D8",
+   "situacao": "aberto para o Otávio (não derruba nota)",
+   "medida": "começo em -36 dB nos primeiros 20 ms, subindo a -10 dB em 100 ms, sem degrau; o 07_audio.json lê 'Os atendentes'. O revisor não ouve"
+  }
+ ],
+ "itens": [
+  {
+   "id": "N1",
+   "tempo": "20,54 a 21,083 s",
+   "criterio": "4. A edição explica o que está sendo dito",
+   "tipo": "sugestao",
+   "evidencia": "A mensagem completa (preço, pergunta e horários no mesmo balão) fica 13 quadros (0,54 s) na tela. O preço e a pergunta já estavam lá desde 18,6 s e 'Tenho terça de manhã ou quinta à tarde.' continua legível na cena seguinte até 25,875 s, por isso não reprova.",
+   "acao": "Adiantar 0,4 s: balão cresce em t=43,10 e cartão entra em t=43,28 (origem), para a mensagem completa ficar cerca de 0,95 s.",
+   "ganho": "não muda a nota"
+  },
+  {
+   "id": "N2",
+   "tempo": "6,5 s e 21,083 s (quadros 156 e 506)",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "A legenda entra 1 quadro (42 ms) depois da troca de cena; EDICAO.md §6c pede legenda contínua na troca.",
+   "acao": "Em cena.html, trocar o início de 'VOCÊ ENVIA O VALOR' de 29.66 para 29.62 e o de 'COM ISSO VOCÊ OBRIGA' de 44.24 para 44.20.",
+   "ganho": "não muda a nota"
+  },
+  {
+   "id": "N3",
+   "tempo": "0,0 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "Continuação do D8: a medida não mostra corte, mas só o ouvido confirma o 'Os' inteiro.",
+   "acao": "O Otávio ouve o primeiro segundo; se o 'Os' soar inteiro, nada a fazer.",
+   "ganho": "não muda a nota"
+  }
+ ],
+ "conferido_ok": [
+  "Áudio: -14,1 LUFS, pico real -1,4 dBTP; emenda de 3,875 s em -42 dB; fim da fala em 25,875 s cai de -30 para -43 dB em 40 ms, sem estalo; som de sala estável perto de -46 dB na conclusão e na cartela",
+  "Imagem: contra a origem, PSNR mínimo de 49,8 dB na metade de baixo do trecho do Otávio; no trecho do João só as telas cheias diferem",
+  "8 trocas de cena vistas 2 quadros antes e 3 depois: nenhuma sobra da legenda da origem, nenhum quadro solto",
+  "Zona segura: o 'reprova' da checagem.json continua sendo falso positivo (mede o fundo lima); todo texto fica entre 250 e 1580 px",
+  "Cartela só com a chamada de comentário, como pedido; 3,75 s"
+ ],
+ "limites": [
+  "O revisor não ouve: palavra inteira nas emendas foi conferida pelo 07_audio.json e pela medida de volume, sem nova transcrição"
+ ],
+ "fechamento": "D1 a D7 resolvidos, a nota é 9. Nenhum item novo reprova. Este vídeo está pronto para cumprir o propósito dele; falta só o Otávio ouvir o 'Os' em 0,0 s."
+}

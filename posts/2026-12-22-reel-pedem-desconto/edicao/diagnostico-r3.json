@@ -1,0 +1,66 @@
+{
+ "rodada": 3,
+ "video": "reel.mp4",
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 9,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
+ },
+ "nota_final": 9,
+ "decisao": "libera",
+ "conferencia_r2": [
+  {
+   "id": "N1",
+   "situacao": "resolvido",
+   "evidencia": "quadros 48 a 84: nenhum pixel de texto abaixo de y 1380; ficam só o título e o cartão 'SEU SERVIÇO'"
+  },
+  {
+   "id": "N2",
+   "situacao": "resolvido",
+   "evidencia": "'PRONTO,' nos quadros 434 a 448 = 15 quadros = 0,625 s (mínimo 0,6 s); 'VOCÊ' entra no 449, sem quadro vazio"
+  },
+  {
+   "id": "N3",
+   "situacao": "resolvido",
+   "evidencia": "no quadro 85 (3,542 s), o primeiro da cena preta, a legenda já está inteira e o celular já aparece em fusão; não há mais quadro todo preto"
+  }
+ ],
+ "itens": [
+  {
+   "id": "S1",
+   "tempo": "10,583 s (quadro 254) e 19,875 s (quadro 477)",
+   "criterio": "3. Corte",
+   "tipo": "sugestao",
+   "evidencia": "1 quadro (0,042 s) sem texto em cada troca: entre 'FAZ A SEGUINTE PERGUNTA' e 'QUAL', e entre a cena lima e 'TALVEZ'. A imagem dele continua na tela.",
+   "acao": "Se houver outro render, adiantar 'QUAL' e 'TALVEZ' em 1 quadro (0,042 s). Não vale um render só para isso.",
+   "ganho": "acabamento, não muda a nota"
+  },
+  {
+   "id": "O1",
+   "tempo": "0,18 a 0,27 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "O 'O' de 'O cliente' está a -18,7 dB e a palavra seguinte a -11 dB; forma de onda inteira, sem estalo. O revisor mede, não ouve.",
+   "acao": "Ouvir o 1º segundo no celular; se o 'O' sumir, subir mais 2 a 3 dB só nesse trecho.",
+   "ganho": "não muda a nota"
+  }
+ ],
+ "medicoes": {
+  "lufs": -13.9,
+  "pico_dbtp": -1.4,
+  "emenda_21_958": "a palavra cai para -27 dB em 21,93 s e -37 dB em 21,94 s; -39 a -49 dB na emenda; maior salto entre amostras 0,003 (sem estalo)",
+  "fala_x_origem": "correlação de 0,9998 a 1,0 em 7 pontos, sem deslocamento",
+  "silencio_digital_max_ms": 2.3,
+  "imagem_x_origem": "rosto em tela cheia: PSNR de 43 a 48 dB e detalhe fino entre 95 e 99% da origem em 6 quadros; nenhum quadro repetido de 12,75 a 16,54 s",
+  "zona_segura": "texto e caixas entre y 254 e 1499; janela dele até 1536. A 'reprova' do checagem.json (17 a 19,5 s) é alarme falso: o fundo lima foi lido como texto; o conteúdo real vai de y 304 a 1457",
+  "limite": "o revisor não ouve; a transcrição do 07_audio.json é anterior a este render, mas a fala é a mesma da origem"
+ },
+ "fecho": "Nenhum item de reprova aberto. N1 a N3 resolvidos, a nota é 9 e o vídeo está liberado."
+}

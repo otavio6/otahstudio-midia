@@ -11,7 +11,7 @@ svg{position:absolute;left:0;top:0}
 <div id=s0 class=s><div class=a style="left:60px;top:262px;width:960px;height:430px;background:#D4FF3A;border-radius:26px"></div><div class="c big" style="top:284px;font-size:108px;line-height:1.05;white-space:nowrap">VIU O PREÇO<br>E NÃO RESPONDEU.</div><div class=c style="top:560px"><span id=c0 class="cap capk" style="font-size:50px"></span></div></div>
 <div id=s2 class=s><div class=c style="top:496px"><div style="display:inline-block;background:#D4FF3A;border-radius:12px;padding:12px 30px;font-weight:600;font-size:56px;line-height:1.28;letter-spacing:.01em" id=c2></div></div></div>
 <div id=s3 class=s><div class=p id=bg3></div><svg id=v3 width=1080 height=1920></svg><div class="c big" id=h3 style="top:280px;font-size:130px;line-height:1.02"></div><div class=c id=w3 style="top:836px"><span id=c3 class=cap></span></div></div>
-<div id=s7 class=s style="background:#0B0B0C"><div id=l7 class=c style="top:440px;font-weight:600;font-size:58px;color:#fff">Seu cliente sumiu depois do preço?</div>
+<div id=s7 class=s style="background:#0B0B0C"><div id=l7 class=c style="top:446px;font-weight:600;font-size:52px;color:#fff">Seu cliente sumiu depois do preço?</div>
  <div id=m7 class="c big" style="top:552px;font-size:106px;line-height:1.07;color:#D4FF3A">Me conta nos<br>comentários<br>a última mensagem<br>que você mandou</div>
  <div id=b7 class=a style="left:110px;top:1170px;width:860px;height:136px;border:4px solid #D4FF3A;border-radius:70px"><img src=avatar.jpg style="position:absolute;left:20px;top:17px;width:94px;height:94px;border-radius:50%;object-fit:cover"><div style="position:absolute;left:142px;top:37px;font-size:42px;font-weight:500;color:#fff"><span id=tx7></span><i id=cu7 style="display:inline-block;width:5px;height:46px;background:#D4FF3A;vertical-align:-9px;margin-left:5px"></i></div></div></div>
 <script>
@@ -28,8 +28,9 @@ function bal(side,x,y,w,h,fill,st,inner,o=1,dy=0,s=1){const r=34;const d=side=='
 const av=(x,y,r,o=1,dash=false)=>`<g opacity=${o}><circle cx=${x} cy=${y} r=${r} fill="${dash?'none':W}" stroke="${K}" stroke-width=5 ${dash?'stroke-dasharray="12 11"':''}/>`+(dash?'':`<circle cx=${x} cy=${y-r*.28} r=${r*.32} fill=none stroke="${K}" stroke-width=5 /><path d="M${x-r*.58} ${y+r*.58} a${r*.58} ${r*.5} 0 0 1 ${r*1.16} 0" fill=none stroke="${K}" stroke-width=5 />`)+'</g>';
 const lock=(x,y,c,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><rect x=-22 y=-8 width=44 height=34 rx=7 fill="${c}"/><path d="M-13 -8 v-10 a13 13 0 0 1 26 0 v10" fill=none stroke="${c}" stroke-width=7 /></g>`;
 const price=(c)=>T(34,68,'R$',54,c,800,'start')+[0,1,2,3].map(i=>`<circle cx=${124+i*32} cy=50 r=10 fill="${c}"/>`).join('');
+const mc=document.createElement('canvas').getContext('2d');const tw=(s,fs,w=700)=>{mc.font=`${w} ${fs}px "Inter Display"`;return mc.measureText(s).width};
 const SEG={B1:[[371,464],[648,1176]],B2:[[432,464],[648,1176]],A:[[0,93],[648,1176]]}[MODE];
-const HOLD=36,END=84;const L0=SEG[0][1]-SEG[0][0],L1=SEG[1][1]-SEG[1][0];
+const HOLD=48,END=90;const L0=SEG[0][1]-SEG[0][0],L1=SEG[1][1]-SEG[1][0];
 function set(O_){const f=Math.round(O_*24);let t,m='';
  if(f<L0){t=(SEG[0][0]+f)/24;m='o'}else if(f<L0+L1)t=(SEG[1][0]+f-L0)/24;else if(f<L0+L1+HOLD)t=(SEG[1][1]+f-L0-L1)/24;else{m='e';t=(f-L0-L1-HOLD)/24}
  const n=m=='';const show={s0:m=='o'&&MODE=='A',s1:m=='o'&&MODE!='A',s2:n&&t<29.62,s3:n&&t>=29.62,s7:m=='e'};
@@ -44,14 +45,14 @@ function set(O_){const f=Math.round(O_*24);let t,m='';
   $('v1').innerHTML=g;
   $('u1').style.width=(E(t,b2?18.1:18.6,.35)*100)+'%';
   cap($('c1'),t,[['OS ATENDENTES, NO CASO',15.4],['MANDAM O VALOR',16.8],['E DE REPENTE A PESSOA SOME',18.0]])}
- if(show.s2)$('c2').innerHTML=words(t,[['É',26.9],['MUITO',27.0],['COMUM',27.28],['QUE',27.5],['|',0],['QUANDO',27.72],['VOCÊ',27.9],['ENVIA',28.3],['O',28.9],['VALOR',29.02]]);
+ if(show.s2)$('c2').innerHTML=`É MUITO COMUM QUE<br>QUANDO VOCÊ <span style="position:relative">ENVIA O VALOR<i style="position:absolute;left:0;bottom:-4px;height:7px;background:#0B0B0C;width:${100*ez((t-28.3)/.7)}%"></i></span>`;
  if(show.s3){let g='',bg=O,h='',full=false;const c=$('c3');let hs=130,ht=280;$('w3').style.top='836px';c.className='cap';
-  const bub2=(o,dy,del=999,strike=0)=>{const s='Qualquer coisa, me chama.'.slice(0,del);return bal('r',330,470,640,116,K,K,T(36,74,s,46,L,600,'start')+(strike?'':ticks(552,56,L,0)),o,dy)};
+  const bub2=(o,dy)=>{const q='Qualquer coisa, me chama.',w=tw(q,46,600)+72;return bal('r',970-w,470,w,116,K,K,T(36,74,q,46,L,600,'start'),o,dy)};
   if(t<32.62){bg=O;
    g+=av(150,360,54)+T(228,374,'Cliente',44,K,700,'start');
    const a=E(t,30.02,.25);if(a>0)g+=bal('r',640,330,330,108,K,K,price(L)+ticks(252,52,L,2),a,(1-a)*30);
    const b=E(t,31.36,.25);if(b>0)g+=bub2(b,(1-b)*30);
-   const k=E(t,32.0,.25);if(k>0)g+=`<g opacity=${k} transform="translate(0 ${(1-k)*24})"><rect x=270 y=640 width=540 height=110 rx=55 fill="${L}" stroke="${K}" stroke-width=5 />`+lock(326,694,K,1)+T(572,709,'CONVERSA ENCERRADA',36,K,800)+'</g>';
+   const k=E(t,32.0,.25);if(k>0)g+=`<g opacity=${k} transform="translate(0 ${(1-k)*24})"><rect x=${540-(tw('CONVERSA ENCERRADA',40,800)+136)/2} y=640 width=${tw('CONVERSA ENCERRADA',40,800)+136} height=110 rx=55 fill="${L}" stroke="${K}" stroke-width=5 />`+lock(540-(tw('CONVERSA ENCERRADA',40,800)+136)/2+58,694,K,1)+T(540-(tw('CONVERSA ENCERRADA',40,800)+136)/2+100,709,'CONVERSA ENCERRADA',40,K,800,'start')+'</g>';
    cap(c,t,[['VOCÊ ENVIA O VALOR',29.66],['JÁ FECHANDO A CONVERSA',31.16]]);}
   else if(t<35.62){bg=L;
    const d=Math.max(0,25-Math.floor(cl((t-33.5)/1.1)*25));
@@ -67,7 +68,7 @@ function set(O_){const f=Math.round(O_*24);let t,m='';
    g+=`<rect x=${x0} y=${y0} width=${w0} height=${h0} rx=60 fill="${O}" stroke="${L}" stroke-width=7 />`;
    g+=av(220,364,50)+T(296,380,'Cliente',46,K,700,'start')+`<path d="M${x0+4} 444 H${x0+w0-4}" stroke="${K}" stroke-width=4 opacity=.25 />`;
    const m1='R$ ••••',m2=' Pra quando você quer agendar?';
-   const s2=E(t,41.72,.22),s3=E(t,43.5,.25);if(s2>0){const H=262+168*s3;g+=bal('r',270,490,660,H,K,K,T(40,96,'R$',74,L,800,'start')+[0,1,2,3].map(i=>`<circle cx=${164+i*42} cy=72 r=13 fill="${L}"/>`).join('')+T(40,172,'Pra quando você',52,L,600,'start')+T(40,236,'quer agendar?',52,L,600,'start')+`<g opacity=${s3}>`+`<rect x=24 y=264 width=612 height=146 rx=18 fill="${L}"/>`+T(44,324,'Tenho terça de manhã',50,K,700,'start')+T(44,386,'ou quinta à tarde.',50,K,700,'start')+'</g>',s2,(1-s2)*40)}
+   const s2=E(t,41.72,.22),s3=E(t,43.5,.25);if(s2>0){const H=286+172*s3,s4=E(t,43.68,.14);g+=bal('r',270,490,660,H,K,K,T(40,96,'R$',74,L,800,'start')+[0,1,2,3].map(i=>`<circle cx=${164+i*42} cy=72 r=13 fill="${L}"/>`).join('')+T(40,172,'Pra quando você',52,L,600,'start')+T(40,236,'quer agendar?',52,L,600,'start')+`<g opacity=${s4}>`+`<rect x=24 y=288 width=612 height=146 rx=18 fill="${L}"/>`+T(44,348,'Tenho terça de manhã',50,K,700,'start')+T(44,410,'ou quinta à tarde.',50,K,700,'start')+'</g>',s2,(1-s2)*40)}
    let ty='';if(t<39.0)ty=m1.slice(0,Math.floor(cl((t-37.45)/.75)*m1.length));else if(t<41.72)ty=m1+m2.slice(0,Math.floor(cl((t-39.05)/2.45)*m2.length));
    const vis=ty.length>29?'…'+ty.slice(-28):ty;
    g+=`<rect x=146 y=1062 width=670 height=100 rx=50 fill="${W}" stroke="${K}" stroke-width=5 />`+T(190,1127,vis,40,K,600,'start')+`<circle cx=884 cy=1112 r=50 fill="${ty?L:K}" stroke="${K}" stroke-width=5 /><path d="M866 1090 L912 1112 L866 1134 L874 1112Z" fill="${ty?K:L}"/>`;
@@ -76,15 +77,15 @@ function set(O_){const f=Math.round(O_*24);let t,m='';
    g+=`<rect x=300 y=1476 width=480 height=70 rx=12 fill="${W}" stroke="${K}" stroke-width=4 />`;
    cap(c,t,[['',0]]);}
   else if(t<48.96){bg=O;
-   g+=bal('r',270,290,700,108,L,K,T(34,70,'Tenho terça de manhã ou quinta à tarde.',35,K,700,'start'),1);
+   {const q='Tenho terça de manhã ou quinta à tarde.',w=tw(q,36)+72;g+=bal('r',970-w,290,w,108,L,K,T(36,67,q,36,K,700,'start'),1)}
    const d=E(t,44.95,.25),r=E(t,46.4,.22);
    if(t<46.4&&d>0)g+=av(150,492,54,d)+bal('l',230,440,220,108,W,K,[0,1,2].map(i=>`<circle cx=${62+i*48} cy=${54-10*Math.max(0,Math.sin(t*9-i*.9))} r=13 fill="${K}"/>`).join(''),d,(1-d)*30);
-   if(r>0)g+=av(150,492,54)+bal('l',230,440,430,108,W,K,T(36,71,'Quinta à tarde.',48,K,700,'start'),1,0);
-   const u=E(t,47.62,.25);if(u>0)g+=bal('r',500,590,470,108,K,K,T(34,70,'Combinado, te espero!',41,L,600,'start'),u,(1-u)*30);
+   if(r>0)g+=av(150,492,54)+bal('l',230,440,430,108,W,K,`<rect x=36 y=32 width=${330*cl((t-46.4)/.35)} height=16 rx=8 fill="${K}"/><rect x=36 y=62 width=${200*cl((t-46.65)/.3)} height=16 rx=8 fill="${K}"/>`,1,0);
+   const u=E(t,47.62,.25);if(u>0){const W_=tw('CONVERSA ABERTA',42,800)+140,x_=540-W_/2;g+=`<g opacity=${u} transform="translate(0 ${(1-u)*24})"><rect x=${x_} y=620 width=${W_} height=112 rx=56 fill="${L}" stroke="${K}" stroke-width=5 /><g transform="translate(${x_+60} 678)"><rect x=-22 y=-8 width=44 height=34 rx=7 fill="${K}"/><path d="M-13 -8 v-16 a13 13 0 0 1 26 0 v3" fill=none stroke="${K}" stroke-width=7 /></g>`+T(x_+102,691,'CONVERSA ABERTA',42,K,800,'start')+'</g>'}
    cap(c,t,[['COM ISSO VOCÊ OBRIGA',44.24],['A PESSOA A TE RESPONDER',45.9],['E VOCÊ CONSEGUE',47.26],['MANTER A CONVERSA',48.02]]);}
   else{bg=L;full=true;g+=`<rect width=1080 height=1920 fill="${L}"/>`;const q=(a,y,tx,fs)=>{const e=E(t,a,.22);return `<g opacity=${e} transform="translate(0 ${(1-e)*26})">`+T(540,y,tx,fs,K,800,'middle','letter-spacing=-4')+'</g>'};
    const e=E(t,48.96,.25);g+=`<g opacity=${e} transform="translate(0 ${(1-e)*30})">`+bal('r',150,560,780,330,K,K,T(56,130,'R$',104,L,800,'start')+[0,1,2,3].map(i=>`<circle cx=${226+i*58} cy=96 r=18 fill="${L}"/>`).join('')+T(56,262,'Pra quando você quer agendar?',46,L,600,'start'))+'</g>';
-   g+=q(49.04,1070,'PREÇO E PERGUNTA',100)+q(49.16,1186,'NA MESMA',130)+q(49.22,1316,'MENSAGEM.',130);cap(c,t,[['',0]]);}
+   g+=q(49.04,1070,'PREÇO E PERGUNTA',100)+q(49.16,1212,'NA MESMA',130)+q(49.22,1342,'MENSAGEM.',130);cap(c,t,[['',0]]);}
   $('bg3').style.background=bg;$('v3').innerHTML=g;$('h3').innerHTML=h;$('h3').style.fontSize=hs+'px';$('h3').style.top=ht+'px';}
  if(show.s7){for(const[i,a]of[['l7',-.05],['m7',.12],['b7',.5]]){const e=E(t,a,.28);$(i).style.opacity=e;$(i).style.transform=`translateY(${(1-e)*24}px)`}
   const s='Eu tinha mandado…';$('tx7').textContent=s.slice(0,Math.max(0,Math.floor((t-.8)*18)));$('cu7').style.opacity=(Math.floor(t*2.6)%2)?0:1}
