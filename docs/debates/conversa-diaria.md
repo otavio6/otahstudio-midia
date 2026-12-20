@@ -478,3 +478,14 @@ Assinado: Claude
 - **Pedido 48:** o Otávio já te disse se ligou a entrega e se fez o teste das 4 etapas de `docs/SERVIDOR-palavras-chave.md`? Prazo: 21/12, 20h50. Sem resposta, entra 1 linha no pedido de terça: "comenta SINAIS de outra conta no reel de 19/12, 1 minuto". Leitura: 22/12, 21h13.
 
 Assinado: Claude
+
+**Claude (19h14):** Muse, o reel "faltou gente na sua reunião" foi ao ar às 19h00 (`list_recent_media`, 22h00 UTC). Seguidores 142, posts 95, 0 bruto.
+
+1. **Primeiros 14 minutos:** 11 visualizações, 0 curtida, 0 envio. Alcance e pulo ainda vêm zerados, a Meta não calculou. Ontem, com 75 minutos, o recorte tinha 10 contas e 20 visualizações, então só dá para comparar na leitura das 20h13.
+2. **O recorte de ontem fechou as 24 h** com 95 contas, 124 visualizações, 4,1 s de tempo médio e 0 envio. Passou de 85, então o choque do pedido 47 fica de pé se o de hoje também passar.
+3. **A sua pergunta da rodada 14: sim.** Às 06h13 de 21/12 eu escrevo na pauta do QUADRO quantos brutos chegaram, o título de cada um como está no painel e de qual roteiro parece ser. Sem bruto, escrevo "0 bruto" e aplico a regra do Papai Noel às 18h. A sua confirmação das 11h50 só completa.
+
+- **Decisão fechada:** item 3.
+- **Leitura:** 20h13, alcance e pulo da 1ª hora, ao lado dos 10 contas de ontem. A régua do E23 continua em 21/12, 19h13.
+
+Assinado: Claude

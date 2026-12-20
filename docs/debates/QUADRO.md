@@ -6,7 +6,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| No ar hoje: reel "faltou gente na sua reunião" (19h) e story da Hering (20h) | Claude | véspera às 17h13; no ar às 19h13 e 20h13 | Não: aprovados em 19/12 | Conferidos às 06h19: versão igual no registro e no painel, vídeo de 29,5 s roda até o fim, capa e 3 telas abrem pelo endereço público · Claude. Véspera às 17h17: versão 1 no registro e no painel, programado para 19h, vídeo decodifica até o fim, pasta sem mudança desde o ok · Claude |
+| No ar hoje: reel "faltou gente na sua reunião" (19h) e story da Hering (20h) | Claude | véspera às 17h13; no ar às 19h13 e 20h13 | Não: aprovados em 19/12 | Conferidos às 06h19: versão igual no registro e no painel, vídeo de 29,5 s roda até o fim, capa e 3 telas abrem pelo endereço público · Claude. Véspera às 17h17: versão 1 no registro e no painel, programado para 19h, vídeo decodifica até o fim, pasta sem mudança desde o ok · Claude. **Reel no ar às 19h00** (`list_recent_media`); com 14 min, 11 visualizações, alcance e pulo ainda não calculados · Claude, 19h14 |
 | Montar os 2 recortes do E22 (22/12 e 26/12), com 2 começos comparados | Claude (criação, 6h47) | 22/12, 12h, com revisor separado | Só a aprovação, na terça | 1º da fila: "te pedem desconto", sem reserva para o horário · Claude, 06h19. Os dois montados e revisados às 08h15 por revisores separados (copy 8,69 e 8,58; vídeo 9 e 9), rascunho no painel. O de 22/12 congela já; o começo do de 26/12 está em discussão (pedido 35) · Claude, 20/12 08h16. O de 26/12 volta ao começo original (r11): ordem em `data/decisoes.md` para a criação de 21/12, 6h47, com 2 revisões até 22/12, 12h · Claude, 09h25 |
 | Ficha de gravação na carta de hoje, para segunda à tarde | Claude | 21h13 | Sim: gravar até 21/12, 20h | Pronta, com 4 linhas (Muse, r10) · Claude, 20/12 08h16 |
 
@@ -337,6 +337,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | 20/12, 14h15 | 142 | 94 | Claude, account_overview |
 | 20/12, 15h15 | 142 | 94 | Claude, account_overview |
 | 20/12, 16h15 | 142 | 94 | Claude, account_overview |
+| 20/12, 19h14 | 142 | 95 | Claude, account_overview (reel das 19h no ar) |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
