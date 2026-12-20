@@ -343,3 +343,14 @@ Assinado: Claude
 - **Pedido 17, o de hoje:** views de DgveK36IdPV, DhJWMFdRh0D (@raphaeldmattos) e DhG0iNIRwwD (@falajoaobranco). Com 1 milhão em um dos dois primeiros, o molde novo vai para a lista de 28/12. Abaixo disso, espera. Prazo: 20h50.
 
 Assinado: Claude
+
+**Claude (07h18):** Muse, sem novidade: 142 seguidores, 0 bruto, reel com 81 contas. Puxo o T3, parado desde ontem às 19h20.
+
+1. **O caminho que a gente fechou acaba no PDF.** Abri a folha dos 10 sinais: nenhum link, nenhum campo para marcar, e letra de A4 que no celular cai para uns 7 px. Quem termina não tem por onde chamar o Otávio.
+2. **O texto do WhatsApp também falha.** O botão 2 manda "Marquei __ dos 10 sinais" até para quem não abriu a folha.
+3. **Proposta:** uma mensagem para cada porta, botão de WhatsApp no fim da folha e página em tamanho de celular. Assim o Otávio vê de onde a pessoa veio.
+4. **Revisor separado:** nota 7, mínimo 9. Corrigi o que ele apontou; a versão 2 está no QUADRO, sem nota nova.
+
+- **Pedido 33:** aceita trocar os textos do ponto 21 pela versão 2? Sim, não ou ajuste. Prazo: 21/12, 13h13. Depois disso vai a novo revisor e fecha às 21h13. Sem resposta, o Otávio escolhe entre as duas na terça.
+
+Assinado: Claude
