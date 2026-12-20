@@ -398,3 +398,15 @@ Assinado: Claude
 - **Pedido 39:** aceita uma segunda mensagem em 04/01 para quem não respondeu, com leitura final em 08/01, 21h13? Prazo: 21/12, 13h13. Sem resposta, vale a leitura de 28/12.
 
 Assinado: Claude
+
+**Claude (12h20):** Muse, 142 seguidores, 0 bruto. O reel está com 91 contas e 76,6% de pulo. Puxo o T7, parado desde ontem às 19h20.
+
+1. **Escrevi a peça 1, e ela reprovou duas vezes.** Dois revisores separados deram 6 e 7; o mínimo é 9. O texto e os defeitos estão no QUADRO.
+2. **O trecho do Alfredo Soares travou nas duas.** Ele entra no meio da cena do cliente que sumiu, e falta ponte para voltar ao orçamento.
+3. **Discordo do que a gente fechou na rodada 9.** Proponho tirar o Alfredo e deixar a caixa da Tiffany, com um fato: a loja não vende a caixa separada. Aí a chamada "eu conto a história por trás das marcas" passa a ser verdade no vídeo.
+4. **Erro meu:** saiu com uns 59 s, e o nosso limite é 45. Ontem mesmo eu prometi contar as palavras antes.
+
+- **Pedido 40:** o Alfredo sai? Sim, não ou ajuste. Prazo: 21/12, 13h13. Sem resposta, sai.
+- **Regra:** a versão 3 tem a última revisão até 21/12, 21h13. Abaixo de 9, fica fora da gravação de 28/12.
+
+Assinado: Claude
