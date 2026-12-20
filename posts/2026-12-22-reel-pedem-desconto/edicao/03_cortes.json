@@ -1,0 +1,109 @@
+{
+ "segmentos": [
+  {
+   "ini": 4.416667,
+   "fim": 26.375
+  },
+  {
+   "ini": 0,
+   "fim": 3.5
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "O CLIENTE NÃO TEM",
+   "inicio": 0.0,
+   "fim": 1.003
+  },
+  {
+   "texto": "COMO TESTAR",
+   "inicio": 1.003,
+   "fim": 1.983
+  },
+  {
+   "texto": "O SEU SERVIÇO",
+   "inicio": 1.983,
+   "fim": 2.723
+  },
+  {
+   "texto": "ANTES",
+   "inicio": 2.723,
+   "fim": 3.603
+  },
+  {
+   "texto": "ELE ABRE O INSTA",
+   "inicio": 3.603,
+   "fim": 5.063
+  },
+  {
+   "texto": "ENTRA NO SEU PERFIL",
+   "inicio": 5.063,
+   "fim": 6.483
+  },
+  {
+   "texto": "ENTRA NO CONCORRENTE",
+   "inicio": 6.483,
+   "fim": 7.883
+  },
+  {
+   "texto": "E DECIDE POR ALI",
+   "inicio": 7.883,
+   "fim": 9.023
+  },
+  {
+   "texto": "FAZ A SEGUINTE PERGUNTA",
+   "inicio": 9.023,
+   "fim": 10.563
+  },
+  {
+   "texto": "QUAL PARECE MAIS CARO?",
+   "inicio": 10.563,
+   "fim": 12.75
+  },
+  {
+   "texto": "EU NÃO ESTOU NEM FALANDO",
+   "inicio": 13.033,
+   "fim": 13.958
+  },
+  {
+   "texto": "COBRAR MAIS CARO",
+   "inicio": 13.958,
+   "fim": 15.683
+  },
+  {
+   "texto": "PARECER",
+   "inicio": 15.683,
+   "fim": 16.583
+  },
+  {
+   "texto": "SE O DELE PARECER MAIS CARO",
+   "inicio": 16.583,
+   "fim": 18.083
+  },
+  {
+   "texto": "PRONTO,",
+   "inicio": 18.083,
+   "fim": 18.683
+  },
+  {
+   "texto": "VOCÊ JÁ TEM A RESPOSTA",
+   "inicio": 18.683,
+   "fim": 19.883
+  },
+  {
+   "texto": "TALVEZ SEJA POR ISSO",
+   "inicio": 19.883,
+   "fim": 20.843
+  },
+  {
+   "texto": "QUE TE PEDEM DESCONTO.",
+   "inicio": 20.843,
+   "fim": 21.958
+  },
+  {
+   "texto": "Te pediram desconto? Me conta nos comentários o que a pessoa falou",
+   "inicio": 21.96,
+   "fim": 25.458
+  }
+ ]
+}

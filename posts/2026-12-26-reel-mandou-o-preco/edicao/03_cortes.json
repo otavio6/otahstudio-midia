@@ -1,0 +1,98 @@
+{
+ "segmentos": [
+  {
+   "ini": 15.458333,
+   "fim": 19.333333
+  },
+  {
+   "ini": 27.0,
+   "fim": 49.0
+  },
+  {
+   "ini": 0,
+   "fim": 5.0
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "OS ATENDENTES, NO CASO",
+   "inicio": 0,
+   "fim": 1.342
+  },
+  {
+   "texto": "MANDAM O VALOR",
+   "inicio": 1.342,
+   "fim": 2.542
+  },
+  {
+   "texto": "E DE REPENTE A PESSOA SOME",
+   "inicio": 2.542,
+   "fim": 3.875
+  },
+  {
+   "texto": "É MUITO COMUM QUE QUANDO VOCÊ ENVIA O VALOR",
+   "inicio": 3.875,
+   "fim": 6.535
+  },
+  {
+   "texto": "VOCÊ ENVIA O VALOR",
+   "inicio": 6.535,
+   "fim": 8.035
+  },
+  {
+   "texto": "JÁ FECHANDO A CONVERSA",
+   "inicio": 8.035,
+   "fim": 9.495
+  },
+  {
+   "texto": "EM VEZ DISSO",
+   "inicio": 9.495,
+   "fim": 10.695
+  },
+  {
+   "texto": "TENTA FAZER O CONTRÁRIO",
+   "inicio": 10.695,
+   "fim": 12.535
+  },
+  {
+   "texto": "SE VOCÊ PRESTA SERVIÇO",
+   "inicio": 12.535,
+   "fim": 14.325
+  },
+  {
+   "texto": "R$ •••• Pra quando você quer agendar? Tenho terça de manhã ou quinta à tarde.",
+   "inicio": 14.325,
+   "fim": 21.115
+  },
+  {
+   "texto": "COM ISSO VOCÊ OBRIGA",
+   "inicio": 21.115,
+   "fim": 22.775
+  },
+  {
+   "texto": "A PESSOA A TE RESPONDER",
+   "inicio": 22.775,
+   "fim": 24.135
+  },
+  {
+   "texto": "E VOCÊ CONSEGUE",
+   "inicio": 24.135,
+   "fim": 24.895
+  },
+  {
+   "texto": "MANTER A CONVERSA",
+   "inicio": 24.895,
+   "fim": 25.835
+  },
+  {
+   "texto": "PREÇO E PERGUNTA NA MESMA MENSAGEM.",
+   "inicio": 25.84,
+   "fim": 27.375
+  },
+  {
+   "texto": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
+   "inicio": 27.375,
+   "fim": 30.875
+  }
+ ]
+}
