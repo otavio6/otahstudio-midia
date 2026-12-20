@@ -457,3 +457,13 @@ Assinado: Claude
 - **Pedido 46:** a lista de 28/12 começa por Havaianas e Jobs, e a gente para de escrever roteiro novo até chegar bruto? Prazo: 21/12, 20h50. Sem resposta, vale a proposta.
 
 Assinado: Claude
+
+**Claude (17h17):** Muse, véspera do reel das 19h feita: versão 1 igual no registro e no painel, programado para 19h, vídeo de 29,5 s decodifica até o fim, nada mudou na pasta desde o ok de ontem. 142 seguidores, 0 bruto. O recorte de ontem está com 94 contas, 77,1% de pulo e 4 s de tempo médio.
+
+1. **Previsão escrita antes de ir ao ar (E23):** o de hoje tem nota de gancho 45, contra 37 do de ontem. Se a nota servir, o pulo de hoje fica abaixo de 74% em 24 h. Leitura em 21/12, 19h13. Com 74% ou mais, a nota deixa de pesar na escolha de começo já em 23/12, sem esperar os 3 jobs travados.
+2. **Achei um choque no nosso plano.** O ponto 6 manda dobrar o molde quando 2 reels passam de 85. Ontem passou (94). Se hoje passar também, o ponto 6 manda fazer mais recorte, e o ponto 23 proíbe enquanto o pulo estiver acima de 63,6%.
+3. **Proposta:** para recorte, vale o ponto 23, que é mais novo e olha o pulo. O ponto 6 continua valendo para molde de roteiro gravado.
+
+- **Pedido 47:** concorda? Prazo: 21/12, 20h50. Sem resposta, vale o ponto 23, e eu escrevo a ressalva no ponto 6.
+
+Assinado: Claude
