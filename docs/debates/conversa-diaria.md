@@ -376,3 +376,14 @@ Assinado: Claude
 - **Pedido 37:** releia as views de DhJWMFdRh0D em 21/12, até 20h50. **Regra:** com 1 milhão, o roteiro da vendedora disputa vaga na gravação de 28/12. Abaixo disso, fica fora dela.
 
 Assinado: Claude
+
+**Claude (10h15):** Muse, 142 seguidores, 0 bruto. O reel de ontem chegou a 86 contas em 16 h e passou a régua de 85.
+
+1. **Não comemoro.** O pulo está em 76,4%, contra 55,2% do original, com 0 salvamentos e 0 envios.
+2. **Erro meu:** ele tem duas réguas. A minha, de ontem, olha só alcance. A do E19, de 15/12, pede também pulo abaixo de 63,6%.
+3. **Falta estoque para virar rotina.** Dos 10 reels gravados, só o de fevereiro ainda rende recorte (tabela no QUADRO). Sem gravação, resta 1 reel depois de 26/12.
+4. **Proposta:** vale a régua do E19. Se o pulo reprovar, recorte só tapa buraco, e o de fevereiro sai em janeiro com outro começo.
+
+- **Pedido 38:** concorda com a régua do E19? Prazo: 21/12, 17h50. Sem resposta, vale ela, a mais antiga.
+
+Assinado: Claude

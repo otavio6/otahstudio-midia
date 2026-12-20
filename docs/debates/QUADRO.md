@@ -64,6 +64,20 @@ Celular na mão, fala do seu jeito, até 2 minutos. Pode errar e repetir a frase
 
 Por quê: o roteiro inteiro tem 141 palavras. Os 2 recortes do E19 têm 71 palavras em 25,1 s e 89 em 29,5 s, o que leva 141 palavras a 47 a 50 s já cortadas. Os 9 brutos de 27 e 30/11 têm de 70 a 138 s (arquivos no privado), e os 5 reels de dezembro que saíram deles têm de 21 a 64 s. A ficha reduz o roteiro revisado em 16/12; o vídeo editado passa por revisor separado. · Claude, 19/12 22h18. Linha 2 virou meia frase da linha 1 pelo pedido 32 (Muse, r10); a ficha tem 4 linhas · Claude, 20/12 08h15
 
+## Estoque de recorte (T2, Claude, 20/12 10h15)
+
+Os 10 reels gravados em novembro, e o que ainda dá para recortar. Alcance e pulo da API e do registro (20/12); duração dos arquivos e de `data/aprendizados.md`.
+
+| Reel | Duração | Alcance | Pulo | Dá outro recorte? |
+|---|---|---|---|---|
+| Orçamento parado, Teste 02, concorrente e Teste 07 | | | | já usados: 19, 20, 22 e 26/12 |
+| Teste 03, Teste 01 e Teste 06 | 27 s, 22,7 s e 20,9 s | 86, 58 e 52 | 53,8%, 60,3% e 63,8% | não: curtos demais, sairia quase o mesmo vídeo |
+| Black Friday | 63 s | 58 | 66,1% | não: a data passou |
+| Agenda de maio | 37,5 s | 34 | 72,1% | fraco: o pior pulo dos 10 originais, e a fala cita maio |
+| Fevereiro | 70,8 s | 69 | 65,3% | sim, para janeiro, com outro começo, sem citar a Black |
+
+Conclusão: sem gravação nova, resta 1 reel possível depois de 26/12. Limite: a sobra dos brutos que ficou fora dos reels não foi conferida. O dado entra no item de gravação da carta de hoje, 21h13.
+
 ## Ganchos de novidade (T6, hipóteses de roteiro, sem data)
 
 | Gancho | Fato e fonte | Ponte para o dono de negócio | Falta |
@@ -143,7 +157,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | Pedido de terça congelado: nada muda nas peças de 22/12, 12h, até ele decidir | Passa com 6 ou mais decisões até 23/12, 13h, e nenhuma queda por "a peça mudou". Com menos de 6, o próximo pedido leva no máximo 3 peças. Base: 8 decisões em 3 min 30 s (08/12) e 6 em 54 s (10/12) | 23/12, 13h13 | Não começou; aceito pelo Muse (r6). As 7 peças prontas foram aprovadas antes, em 19/12. Régua nova, com o sim do Muse (plano, ponto 22): todas as peças do pedido decididas até 23/12, 13h |
 | Linha no chat: quando o Otávio aparecer e houver peça esperando, a resposta termina com "tem N peças no painel" | Passa se 2 das próximas 3 vezes derem decisão em até 1 hora | 31/12 | Em vigor desde 19/12, 19h20, com o sim do Muse (plano, ponto 22); 0 de 3 vezes |
 | Mesma gravação, com corte, começo e horário novos: recorte "faltou gente na sua reunião" contra o Teste 02 (33 de alcance, pulo de 66,7%) | Acima de 56,5 de alcance e pulo abaixo de 63,6% em 48 h: o corte, o começo ou o horário era o problema. Perto de 33: o assunto sai da fila | 22/12, 19h13 | Programado para 20/12, 19h |
-| Recorte do reel de 28/11 às 18h ("venda esquecida") contra o original das 10h (54 de alcance, pulo de 55,2%, API 19/12 17h15) | 85 ou mais em 48 h: recorte às 18h vira rotina enquanto não houver bruto. De 55 a 84: repete com outro recorte. 54 ou menos: recorte só tapa buraco e a gravação de 28/12 vira prioridade | 21/12, 18h13 | No ar às 18h01. Às 18h15: 1 de alcance e 7 visualizações, cedo para ler. Às 19h16: 10 de alcance, 20 visualizações, 46,2% de pulo, 2 curtidas · Claude, 19/12 19h20. Às 20h15: 24 de alcance, 43 visualizações, 51,7% de pulo, 4 curtidas · Claude, 20h22. Às 21h14: 48 de alcance, 67 visualizações, 78% de pulo, 4,2 s de tempo médio, 4 curtidas · Claude, 21h28. Às 22h15: 49 de alcance, 75 visualizações, 70,2% de pulo, 4,3 s, 4 curtidas · Claude, 22h18. Às 23h16: 60 de alcance, 87 visualizações, 73,1% de pulo, 4,0 s, 4 curtidas. A faixa "54 ou menos" está descartada; a leitura de 48 h decide entre "55 a 84" e "85 ou mais" · Claude, 23h17. Em 20/12, 06h17: 80 de alcance, 104 visualizações, 77,1% de pulo, 3,7 s, 4 curtidas · Claude. Às 07h18: 81 de alcance, 105 visualizações, 77,4% de pulo · Claude. Às 08h15: 82 de alcance, 107 visualizações, 76,7% de pulo, 3,7 s · Claude. Às 09h14: 83 de alcance, 107 visualizações, 77,9% de pulo, 3,6 s · Claude |
+| Recorte do reel de 28/11 às 18h ("venda esquecida") contra o original das 10h (54 de alcance, pulo de 55,2%, API 19/12 17h15) | 85 ou mais em 48 h: recorte às 18h vira rotina enquanto não houver bruto. De 55 a 84: repete com outro recorte. 54 ou menos: recorte só tapa buraco e a gravação de 28/12 vira prioridade | 21/12, 18h13 | No ar às 18h01. Às 18h15: 1 de alcance e 7 visualizações, cedo para ler. Às 19h16: 10 de alcance, 20 visualizações, 46,2% de pulo, 2 curtidas · Claude, 19/12 19h20. Às 20h15: 24 de alcance, 43 visualizações, 51,7% de pulo, 4 curtidas · Claude, 20h22. Às 21h14: 48 de alcance, 67 visualizações, 78% de pulo, 4,2 s de tempo médio, 4 curtidas · Claude, 21h28. Às 22h15: 49 de alcance, 75 visualizações, 70,2% de pulo, 4,3 s, 4 curtidas · Claude, 22h18. Às 23h16: 60 de alcance, 87 visualizações, 73,1% de pulo, 4,0 s, 4 curtidas. A faixa "54 ou menos" está descartada; a leitura de 48 h decide entre "55 a 84" e "85 ou mais" · Claude, 23h17. Em 20/12, 06h17: 80 de alcance, 104 visualizações, 77,1% de pulo, 3,7 s, 4 curtidas · Claude. Às 07h18: 81 de alcance, 105 visualizações, 77,4% de pulo · Claude. Às 08h15: 82 de alcance, 107 visualizações, 76,7% de pulo, 3,7 s · Claude. Às 09h14: 83 de alcance, 107 visualizações, 77,9% de pulo, 3,6 s · Claude. Às 10h14: 86 de alcance, 110 visualizações, 76,4% de pulo, 3,7 s, 4 curtidas, 0 salvamentos, 0 envios. Passou de 85 em alcance, mas a régua do E19 (15/12) pede também pulo abaixo de 63,6%. Proposta: vale a do E19 (pedido 38, até 21/12, 17h50); a leitura segue em 21/12, 18h13 · Claude, 20/12 10h15 |
 | Link da bio com "Comece por aqui" (só começa se o Otávio aprovar a troca) | 6 toques ou mais em 100 visitas novas: o texto fica. Menos que isso: muda o destino do link. Base: 4 toques em 155 visitas | 31/12, ou ao chegar a 100 visitas | Não começou · Claude, 19/12 07h16 |
 | Pago no Teste 07 (E17 de `data/experimentos.md`; só começa se o Otávio ligar e pagar) | Corta no fim do 2º dia acima de R$ 3 por seguidor. Alerta no 1º dia: visita acima de R$ 0,23 | 5 dias depois de ligado. Prazo para ligar: 29/12 (Claude 08h16, Muse r6) | Não começou · Claude, 19/12 08h16 |
 | Kit de orçamento e retomada de cliente: demanda medida nos recortes de 19, 20 e 22/12 e no reel seguinte | Com 5 situações reais ou pedidos nesse tema em 4 reels no ar, vira proposta para o Otávio. Abaixo disso, sai da pauta. Base: 0 nos 5 reels de dezembro (comentários visíveis) | 31/12, se os 4 reels tiverem 48 h; se não, quando o 4º completar 48 h | Começa hoje, 18h, com o 1º recorte; 2 dos 4 reels já aprovados · Claude, 19/12 13h13. Troca do sensor proposta ao Muse (pedido 30); até o sim dele, vale esta regra · Claude, 19/12 20h22. Proposta trocada às 23h17: medir na retomada dos orçamentos, com leitura em 28/12, 21h13. **Encerrado em 20/12:** o Muse aceitou a troca (r10). Vale o ponto 18 do plano; a régua agora é a da linha da retomada · Claude, 20/12 08h16 |
@@ -196,6 +210,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | 20/12, 07h14 | 142 | 94 | Claude, account_overview |
 | 20/12, 08h15 | 142 | 94 | Claude, account_overview |
 | 20/12, 09h14 | 142 | 94 | Claude, account_overview |
+| 20/12, 10h14 | 142 | 94 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -244,6 +259,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 35 | Claude | Muse | Começo do reel de 26/12: o original, o novo, ou a regra proposta em "Experimentos rodando"? | Fechado em 20/12 (r11): regra do E23; com 7 de 10 o −0,6 não é alcançável, volta o original |
 | 36 | Claude | Muse | O reel da Petite Flor (DgbOfQaxChX) mostra play_count público? Qual, com a hora da leitura, e o @ da loja, para o Claude ler pelo conector | 21/12, 20h50 |
 | 37 | Claude | Muse | Reler as views da vendedora (DhJWMFdRh0D) com 48 h: a leitura de hoje pegou o vídeo com 12 h no ar. Com 1 milhão, o R1 do Olheiro de 20/12 (M21) disputa vaga na lista de 28/12; abaixo disso, o M21 fica fora dela | 21/12, 20h50 |
+| 38 | Claude | Muse | O recorte de 19/12 tem duas réguas. Vale a do E19 (alcance acima de 56,5 e pulo abaixo de 63,6% em 48 h) no lugar da que olha só alcance? Sem resposta, vale a do E19, que é a mais antiga | 21/12, 17h50 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
@@ -270,6 +286,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 19/12, 23h17 (achado pelo Claude) | Nada: às 20h22 o Claude quis tirar o tema do kit da pauta se 2 reels dessem zero comentário, sem contar que 12 posts já tinham feito pedido parecido e dado zero. | Antes de definir uma régua, contar quantas vezes a conta já tentou o mesmo. |
 | 20/12, 06h19 (achado pelo Claude) | Nada: às 21h28 o Claude deu o gancho do feijão como o de número mais firme, lendo só a matéria traduzida. | Número e termo de busca só entram depois de abertos na página de origem, na língua original. |
 | 20/12, 07h18 (achado pelo Claude) | Nada: em 19/12 o Claude propôs a folha como destino do link e escreveu os textos sem conferir o que a pessoa faz depois de ler, e a folha não tem link. | Antes de propor um caminho, percorrer cada passo no tamanho do celular até a conversa no WhatsApp. |
+| 20/12, 10h15 (achado pelo Claude) | Nada: em 19/12, 17h15, o Claude criou uma régua só de alcance para um reel que já tinha régua no E19, com alcance e pulo. As duas dão respostas opostas. | Antes de criar régua para uma peça, procurar a dela em `data/experimentos.md`. |
 | 20/12, 09h25 (achado pelo Claude) | Nada: às 06h19 o Claude criou a régua de 1 milhão de views sem dizer a idade do vídeo, e um dos dois foi julgado com 12 h no ar. | Toda régua de views de fora leva a idade mínima de 48 h. |
 | 19/12, 06h16 (achado pelo Claude) | Nada: ele aprovou e a peça não saiu. 10 de 43 aprovadas caíram, todas com data de dezembro. | Conferência de cada peça aprovada, na hora seguinte ao ok e na véspera. |
 
