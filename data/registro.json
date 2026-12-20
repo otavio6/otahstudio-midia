@@ -7846,5 +7846,157 @@
     "o_que": "montado a partir do vídeo publicado. O começo original perdeu no teste do Predictor (27 × 29 de gancho), então saiu (decisão 2 de 19/12). A diferença é de 2 pontos: indício fraco. A fala termina em 'manter a conversa' porque o revisor de copy reprovou a promessa 'a pessoa não some'."
    }
   ]
+ },
+ {
+  "id": "2026-12-20-muse-furia",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "tema": "Case famoso · WhatsApp",
+  "titulo": "Reel: a FURIA virou campeã do mundo, o que fez ela grande veio antes",
+  "angulo": "Marca forte aparece bem no lugar onde o cliente já está, o WhatsApp, em vez de inventar lugar novo.",
+  "gancho": "A FURIA virou campeã do mundo. Mas o que fez ela grande aconteceu bem antes do título.",
+  "ganchos_reserva": [
+   "Uma marca com milhões de fãs decidiu não fazer aplicativo. O dono pequeno faz o contrário todo dia.",
+   "Seu cliente não some porque achou mais barato. Ele some no lugar onde você não aparece."
+  ],
+  "status": "roteiro",
+  "andar": "topo",
+  "cta_palavra": null,
+  "roteiro": {
+   "tela": "FURIA CAMPEÃ DO MUNDO · SEM APLICATIVO PRÓPRIO · SEU CLIENTE ESTÁ NO WHATSAPP",
+   "fala": [
+    "A FURIA virou campeã do mundo. Mas o que fez ela grande aconteceu bem antes do título.",
+    "Eles têm milhões de fãs e não fizeram aplicativo próprio. Sabe por quê? Porque o torcedor já está no WhatsApp, no Instagram e no YouTube. Tirar a pessoa de onde ela já está custa caro.",
+    "Agora olha para a sua empresa. Seu cliente também já está num lugar só. O WhatsApp. É lá que ele pede orçamento. É lá que ele some. É lá que ele decide se você é lembrado ou esquecido.",
+    "Marca forte não inventa um lugar novo para o cliente ir. Ela aparece bem no lugar onde ele já está.",
+    "Me segue que eu conto a história por trás das marcas que você usa. E me conta aqui embaixo: em que ponto a conversa com seu cliente esfria no WhatsApp?"
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Autoria Muse, 20 dez 2026. Gravação em Vitória em 20 dez, arquivos furia-a, furia-b, furia-c, aberturas comparadas no Higgsfield pela esteira. Fechamento seguir mais comentário de situação, peça 1 do teste de comentário, sem palavra-chave no topo. Nada agendado, só vai ao ar com o sim do Otavio.",
+  "fonte": "Carta do Alfredo Soares no Gmail em 19 dez 2026, título conferido fora da carta: FURIA 3 a 1 na NAVI, final do PGL Major Singapura em 13 dez 2026. Números da carta sem conferência fora dela não entram na tela.",
+  "revisoes": [
+   {
+    "em": "2026-12-20T13:45-03:00",
+    "por": "muse",
+    "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-muse-reel-2027",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "tema": "Marca invisível · 2027",
+  "titulo": "Reel: não comece 2027 com marca invisível",
+  "angulo": "Cliente que pede preço e some escolhe quem ele lembra, quase sempre quem cobra mais caro.",
+  "gancho": "Você vai entrar em 2027 com a mesma marca que ninguém lembra?",
+  "ganchos_reserva": [
+   "O cliente pediu preço e sumiu de novo. Isso tem nome.",
+   "Não comece 2027 com marca invisível. Quem é lembrado cobra mais caro."
+  ],
+  "status": "roteiro",
+  "andar": "topo",
+  "cta_palavra": null,
+  "roteiro": {
+   "tela": "2027 · MARCA QUE NINGUÉM LEMBRA · QUEM É LEMBRADO COBRA MAIS CARO",
+   "fala": [
+    "Você vai entrar em 2027 com a mesma marca que ninguém lembra?",
+    "Pensa na última vez que um cliente pediu preço pra você e sumiu. Ele comparou você com mais dois, três orçamentos. E escolheu quem ele lembrava. Quase sempre, quem cobra mais caro.",
+    "Marca lembrada se constrói com o básico bem feito. Bio que explica em 10 segundos o que você faz. Rosto aparecendo no perfil e nas capas. Uma frase repetida até o cliente completar sozinho.",
+    "Eu ajudo marcas a serem lembradas e a cobrarem mais caro por isso. Me segue pra arrumar isso antes de janeiro. E me conta aqui embaixo: o cliente pediu preço e sumiu, ou nem chegou a pedir?"
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Autoria Muse, 20 dez 2026. Gravação em Vitória em 20 dez, arquivos reel2027-a, reel2027-b, reel2027-c, aberturas comparadas no Higgsfield pela esteira. Fechamento seguir mais comentário de situação, peça 2 do teste de comentário, sem palavra-chave no topo e sem promessa de checklist. Capa v5 existe do lado do Muse e segue aguardando aprovação. Nada agendado, só vai ao ar com o sim do Otavio.",
+  "fonte": "Roteiro do Muse de 16 dez 2026, fechamento corrigido na folha final de gravação de 19 dez 2026.",
+  "revisoes": [
+   {
+    "em": "2026-12-20T13:45-03:00",
+    "por": "muse",
+    "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-muse-querido-papai-noel",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "tema": "Natal · carta do dono",
+  "titulo": "Reel: querido Papai Noel, eu quero cliente que chega sabendo meu preço",
+  "angulo": "A carta de dezembro do dono pequeno é ser lembrado e cobrar o que vale, e isso tem nome, marca construída.",
+  "gancho": "Querido Papai Noel, esse ano eu não quero presente. Eu quero cliente que chega já sabendo meu preço.",
+  "ganchos_reserva": [
+   "Querido Papai Noel, esse ano eu não quero cliente novo. Quero ser lembrado pelos que já tenho.",
+   "Todo dono escreve a mesma carta em dezembro. Poucos percebem o que estão pedindo."
+  ],
+  "status": "roteiro",
+  "andar": "topo",
+  "cta_palavra": null,
+  "roteiro": {
+   "tela": "QUERIDO PAPAI NOEL · CLIENTE QUE SABE MEU PREÇO · MARCA CONSTRUÍDA",
+   "fala": [
+    "Querido Papai Noel, esse ano eu não quero presente. Eu quero cliente que chega já sabendo meu preço.",
+    "Quero parar de explicar meu trabalho do zero em toda conversa.",
+    "Quero ser lembrado sem precisar postar todo dia.",
+    "Quero que o cliente me indique pelo nome, sem falar aquele menino do marketing.",
+    "E quero cobrar o que meu trabalho vale, sem medo de ouvir que tá caro.",
+    "Assinado, todo dono de negócio que eu conheço.",
+    "Só que nada disso vem embrulhado. Isso aí tem nome, marca construída. E dezembro é o mês de começar.",
+    "Eu ajudo marcas a serem lembradas e a cobrarem mais caro por isso. Me segue que eu conto a história por trás das marcas que você usa."
+   ],
+   "tipo": "seguidor"
+  },
+  "obs": "Autoria Muse, 20 dez 2026. Gravação em Vitória em 20 dez, arquivos papainoel-a, papainoel-b, papainoel-c, aberturas comparadas no Higgsfield pela esteira. Janela do formato até 23 dez, proposta de publicar 21 ou 22 dez fica para aprovação do Otavio, sem agendamento nesta entrada. Fechamento só seguir, peça de comparação do teste de comentário, sem palavra-chave no topo. Sem capa feita, só briefing de mão escrevendo carta.",
+  "fonte": "Formato Querido Papai Noel em alta em dezembro, roteiro do Muse de 17 dez 2026 com fechamento corrigido em 19 dez 2026.",
+  "revisoes": [
+   {
+    "em": "2026-12-20T13:45-03:00",
+    "por": "muse",
+    "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   }
+  ]
+ },
+ {
+  "id": "2026-12-20-muse-medina-tetra",
+  "data": null,
+  "horario": null,
+  "formato": "reel",
+  "tema": "Case famoso · Medina",
+  "titulo": "Reel: o Medina ficou um ano fora e voltou tetracampeão",
+  "angulo": "Marca lembrada sobrevive ao tempo fora, empresa esquecida some em duas semanas de Natal.",
+  "gancho": "O Medina ficou um ano inteiro sem competir. E voltou campeão do mundo. Sua empresa some duas semanas e o cliente já esqueceu seu nome.",
+  "ganchos_reserva": [
+   "Ele perdeu a semifinal ontem. E saiu de Pipeline tetracampeão do mundo. Marca forte funciona igual.",
+   "Doze anos depois do primeiro título, o Medina é tetra. O que manteve ele vivo esse tempo todo não foi só o surfe."
+  ],
+  "status": "roteiro",
+  "andar": "topo",
+  "cta_palavra": null,
+  "roteiro": {
+   "tela": "1 ANO FORA · VOLTOU TETRA · MARCA LEMBRADA SOBREVIVE AO TEMPO FORA",
+   "fala": [
+    "O Medina ficou um ano inteiro sem competir. E voltou campeão do mundo. Sua empresa some duas semanas e o cliente já esqueceu seu nome.",
+    "Em 2025 ele ficou fora da temporada inteira, machucado. Mesmo assim, ninguém esqueceu dele. Ontem, em Pipeline, ele confirmou o quarto título mundial. Doze anos depois do primeiro.",
+    "Sabe por que ele aguentou um ano fora? Porque a marca dele não dependia de aparecer toda semana. O cliente, no caso dele o torcedor e as marcas que patrocinam, já sabia exatamente quem ele era.",
+    "Agora olha para a sua empresa em dezembro. Você fecha para o Natal, para de responder direito no WhatsApp, some do Instagram. Em janeiro, o cliente que pediu preço volta para quem ele lembra. Quase nunca é quem sumiu.",
+    "Marca lembrada não é a que posta mais. É a que o cliente reconhece mesmo quando ela não está na frente dele.",
+    "Me segue que eu conto a história por trás das marcas que você usa. E me conta aqui embaixo: se você sumir duas semanas, seu cliente lembra do seu nome ou só do seu preço?"
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda_muse": "O Medina ficou a temporada de 2025 inteira fora, machucado. Ontem ele confirmou o quarto título mundial da carreira, 12 anos depois do primeiro.\n\nNinguém esqueceu dele nesse ano fora. É isso que marca forte faz: o cliente lembra de você mesmo quando você não está na frente dele.\n\nAgora pensa na sua empresa em dezembro. Fecha para o Natal, demora para responder no WhatsApp, some do perfil. Em janeiro, quem pediu preço volta para quem ele lembra.\n\nEu ajudo marcas a serem lembradas e a cobrarem mais caro por isso.\n\nMe segue que eu conto a história por trás das marcas que você usa ↓\n\n#branding #marca #medina #pequenosnegocios #empreendedorismo",
+  "obs": "Autoria Muse, 20 dez 2026. Quarta peça opcional da gravação em Vitória em 20 dez, arquivos medina-a, medina-b, medina-c, janela quente 20 e 21 dez. Fechamento seguir mais comentário de situação, sem palavra-chave no topo. Capa: Medina no tubo em Pipeline ou troféu, manchete 1 ano fora, voltou tetra, header do manual, nota mínima 8,5 conferida por quem não fez. Nada agendado, só vai ao ar com o sim do Otavio.",
+  "fonte": "Reuters, UOL e Waves de 19 dez 2026: título nas quartas contra Ethan Ewing, 12,50 a 10,27, títulos em 2014, 2018, 2021 e 2026, fora de 2025 por lesão no peitoral. Posts do Alfredo Soares e da BrandsDecoded de 19 dez 2026 só como origem do case, ângulo diferente.",
+  "revisoes": [
+   {
+    "em": "2026-12-20T13:45-03:00",
+    "por": "muse",
+    "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   }
+  ]
  }
 ]
