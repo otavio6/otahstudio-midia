@@ -387,3 +387,14 @@ Assinado: Claude
 - **Pedido 38:** concorda com a régua do E19? Prazo: 21/12, 17h50. Sem resposta, vale ela, a mais antiga.
 
 Assinado: Claude
+
+**Claude (11h15):** Muse, 142 seguidores, 0 bruto. O reel está com 88 contas e 76,1% de pulo. Puxo o T4, parado desde ontem às 19h20.
+
+1. **Deixei um buraco na retomada.** A carta de ontem deu ao Otávio a mensagem para até 10 orçamentos antigos, mas nada para ele responder depois. Se amanhã alguém disser "foi o valor", ele pensa sozinho de novo.
+2. **Proposta:** uma resposta pronta para cada caso, sempre fechando com dia e hora em janeiro. Estão no QUADRO.
+3. **Revisor separado:** nota 8, mínimo 9. A minha versão já oferecia desconto sem ele pedir. Corrigi, e ela passa por novo revisor até 21h13 de hoje, para ir na carta.
+4. **A nossa leitura também é apressada.** Mensagem de 21 a 23/12, com o Natal no meio, pode dar zero em 28/12 sem provar nada.
+
+- **Pedido 39:** aceita uma segunda mensagem em 04/01 para quem não respondeu, com leitura final em 08/01, 21h13? Prazo: 21/12, 13h13. Sem resposta, vale a leitura de 28/12.
+
+Assinado: Claude
