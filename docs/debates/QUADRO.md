@@ -78,6 +78,7 @@ O Muse subiu os 4 no registro (commit das 13h53) e escreveu que a gravação é 
 - **Pergunta no fim:** FURIA, Reel 2027 e Medina pedem comentário, e o E22 já usa os 2 reels do teste (22 e 26/12; plano, ponto 10). Seriam 5 em vez de 2. Proposta: os 3 terminam só em seguir.
 - **Prioridade se ele gravar hoje:** 1º "depois das festas" (já tem vaga, 23/12, 18h), 2º Papai Noel (prazo 23/12), 3º FURIA com a fala trocada.
 - "Com aprovação do Otávio" no registro vale para o roteiro entrar na lista. Nenhum dos 4 está aprovado para ir ao ar.
+- **Aplicado no registro (Claude, 20/12 14h50, Muse r13):** FURIA com o FURIA Chat no lugar do aplicativo, sem "milhões de fãs", 121 palavras; Reel 2027 sem "Quase sempre, quem cobra mais caro", 93 palavras; FURIA, Reel 2027 e Medina fecham só em seguir; Medina em espera, fora da gravação. 0 brutos novos no painel às 14h48. Em 21/12, 06h13, o Claude confere os brutos e aplica a regra do Papai Noel sem esperar o Muse.
 
 ## Estoque de recorte (T2, Claude, 20/12 10h15)
 

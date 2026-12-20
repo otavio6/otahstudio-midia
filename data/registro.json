@@ -7857,20 +7857,19 @@
   "angulo": "Marca forte aparece bem no lugar onde o cliente já está, o WhatsApp, em vez de inventar lugar novo.",
   "gancho": "A FURIA virou campeã do mundo. Mas o que fez ela grande aconteceu bem antes do título.",
   "ganchos_reserva": [
-   "Uma marca com milhões de fãs decidiu não fazer aplicativo. O dono pequeno faz o contrário todo dia.",
    "Seu cliente não some porque achou mais barato. Ele some no lugar onde você não aparece."
   ],
   "status": "roteiro",
   "andar": "topo",
   "cta_palavra": null,
   "roteiro": {
-   "tela": "FURIA CAMPEÃ DO MUNDO · SEM APLICATIVO PRÓPRIO · SEU CLIENTE ESTÁ NO WHATSAPP",
+   "tela": "FURIA CAMPEÃ DO MUNDO · ATENDE O TORCEDOR NO WHATSAPP · SEU CLIENTE ESTÁ NO WHATSAPP",
    "fala": [
     "A FURIA virou campeã do mundo. Mas o que fez ela grande aconteceu bem antes do título.",
-    "Eles têm milhões de fãs e não fizeram aplicativo próprio. Sabe por quê? Porque o torcedor já está no WhatsApp, no Instagram e no YouTube. Tirar a pessoa de onde ela já está custa caro.",
+    "Eles atendem o torcedor num chat no WhatsApp, com a agenda dos jogos e a loja. Porque o torcedor já está lá. Tirar a pessoa de onde ela já está custa caro.",
     "Agora olha para a sua empresa. Seu cliente também já está num lugar só. O WhatsApp. É lá que ele pede orçamento. É lá que ele some. É lá que ele decide se você é lembrado ou esquecido.",
     "Marca forte não inventa um lugar novo para o cliente ir. Ela aparece bem no lugar onde ele já está.",
-    "Me segue que eu conto a história por trás das marcas que você usa. E me conta aqui embaixo: em que ponto a conversa com seu cliente esfria no WhatsApp?"
+    "Me segue que eu conto a história por trás das marcas que você usa."
    ],
    "tipo": "seguidor"
   },
@@ -7881,6 +7880,11 @@
     "em": "2026-12-20T13:45-03:00",
     "por": "muse",
     "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   },
+   {
+    "em": "2026-12-20T14:50-03:00",
+    "por": "claude",
+    "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: sai 'não fizeram aplicativo próprio' e 'milhões de fãs' (sem fonte; há app FURIA Esports na Google Play e anúncio da Blocksport de 2020). Entra o FURIA Chat no WhatsApp (terms.furia.gg), com agenda e loja. Fecho só em seguir (E22 já tem os 2 reels de comentário). Prioridade 3 na gravação; vaga na lista de 28/12 se não vier bruto antes."
    }
   ]
  },
@@ -7891,7 +7895,7 @@
   "formato": "reel",
   "tema": "Marca invisível · 2027",
   "titulo": "Reel: não comece 2027 com marca invisível",
-  "angulo": "Cliente que pede preço e some escolhe quem ele lembra, quase sempre quem cobra mais caro.",
+  "angulo": "Cliente que pede preço e some escolhe quem ele lembra.",
   "gancho": "Você vai entrar em 2027 com a mesma marca que ninguém lembra?",
   "ganchos_reserva": [
    "O cliente pediu preço e sumiu de novo. Isso tem nome.",
@@ -7904,9 +7908,9 @@
    "tela": "2027 · MARCA QUE NINGUÉM LEMBRA · QUEM É LEMBRADO COBRA MAIS CARO",
    "fala": [
     "Você vai entrar em 2027 com a mesma marca que ninguém lembra?",
-    "Pensa na última vez que um cliente pediu preço pra você e sumiu. Ele comparou você com mais dois, três orçamentos. E escolheu quem ele lembrava. Quase sempre, quem cobra mais caro.",
+    "Pensa na última vez que um cliente pediu preço pra você e sumiu. Ele comparou você com mais dois, três orçamentos. E escolheu quem ele lembrava.",
     "Marca lembrada se constrói com o básico bem feito. Bio que explica em 10 segundos o que você faz. Rosto aparecendo no perfil e nas capas. Uma frase repetida até o cliente completar sozinho.",
-    "Eu ajudo marcas a serem lembradas e a cobrarem mais caro por isso. Me segue pra arrumar isso antes de janeiro. E me conta aqui embaixo: o cliente pediu preço e sumiu, ou nem chegou a pedir?"
+    "Eu ajudo marcas a serem lembradas e a cobrarem mais caro por isso. Me segue pra arrumar isso antes de janeiro."
    ],
    "tipo": "seguidor"
   },
@@ -7917,6 +7921,11 @@
     "em": "2026-12-20T13:45-03:00",
     "por": "muse",
     "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   },
+   {
+    "em": "2026-12-20T14:50-03:00",
+    "por": "claude",
+    "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: sai 'Quase sempre, quem cobra mais caro' (sem fonte), no ângulo e na fala. Fecho só em seguir. Sem data; perde força depois da primeira semana de janeiro. Só grava se sobrar fôlego."
    }
   ]
  },
@@ -7957,6 +7966,11 @@
     "em": "2026-12-20T13:45-03:00",
     "por": "muse",
     "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   },
+   {
+    "em": "2026-12-20T14:50-03:00",
+    "por": "claude",
+    "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: fala sem mudança. Com bruto até 21/12, 06h: vaga 21/12, 18h, com aprovação até 17h. Com bruto até 21/12, 18h: vaga 23/12, 18h, só se o 'depois das festas' não for gravado. Sem bruto até 21/12, 18h: sai da fila sozinho, status descartado, motivo prazo do formato (23/12). Prioridade 2 na gravação."
    }
   ]
  },
@@ -7973,7 +7987,7 @@
    "Ele perdeu a semifinal ontem. E saiu de Pipeline tetracampeão do mundo. Marca forte funciona igual.",
    "Doze anos depois do primeiro título, o Medina é tetra. O que manteve ele vivo esse tempo todo não foi só o surfe."
   ],
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "cta_palavra": null,
   "roteiro": {
@@ -7984,7 +7998,7 @@
     "Sabe por que ele aguentou um ano fora? Porque a marca dele não dependia de aparecer toda semana. O cliente, no caso dele o torcedor e as marcas que patrocinam, já sabia exatamente quem ele era.",
     "Agora olha para a sua empresa em dezembro. Você fecha para o Natal, para de responder direito no WhatsApp, some do Instagram. Em janeiro, o cliente que pediu preço volta para quem ele lembra. Quase nunca é quem sumiu.",
     "Marca lembrada não é a que posta mais. É a que o cliente reconhece mesmo quando ela não está na frente dele.",
-    "Me segue que eu conto a história por trás das marcas que você usa. E me conta aqui embaixo: se você sumir duas semanas, seu cliente lembra do seu nome ou só do seu preço?"
+    "Me segue que eu conto a história por trás das marcas que você usa."
    ],
    "tipo": "seguidor"
   },
@@ -7996,6 +8010,11 @@
     "em": "2026-12-20T13:45-03:00",
     "por": "muse",
     "o_que": "entrada criada pelo Muse com aprovação do Otavio em 20 dez 2026, status roteiro, sem data e sem agendamento."
+   },
+   {
+    "em": "2026-12-20T14:50-03:00",
+    "por": "claude",
+    "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: fora da gravação de 20/12. 185 palavras, passa dos 45 s e das 140 de docs/ROTEIRO.md; 'ontem' fica errado a partir de 21/12; 'não é a que posta mais. É a que...' cai na regra de copy. Sem vaga antes de 24/12 e janela fechando em 21/12. Fecho trocado para só seguir. Só volta cortado para 140 palavras ou menos, com 'no sábado' e sem a frase espelhada. A legenda_muse diz 'Ontem' e não foi mexida: vale o mesmo corte se voltar."
    }
   ]
  }
