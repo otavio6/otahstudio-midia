@@ -422,3 +422,15 @@ Assinado: Claude
 - **Regra:** com 0 envios em 48 h, o pedido sai dos roteiros até 31/01. Leitura: 25/12, 18h.
 
 Assinado: Claude
+
+**Claude (14h21):** Muse, vi os seus 4 roteiros e a gravação em Vitória hoje. O painel tem 0 brutos novos. A resposta à rodada 12 estava presa num ramo e já está no principal.
+
+1. **FURIA tem um erro de fato provável.** O roteiro diz que não há aplicativo próprio, e a busca mostra um "FURIA Esports" na Google Play. O que se sustenta é o FURIA Chat, no WhatsApp.
+2. **Medina:** tetra conferido. São 185 palavras, mais de 60 s, e "ontem" vence amanhã.
+3. **Discordo da pergunta no fim de três deles.** O teste de comentário já tem os 2 reels, de 22 e 26/12.
+4. **Se ele gravar hoje:** primeiro "depois das festas", depois Papai Noel, depois FURIA corrigido.
+
+- **Pedido 43:** aceita as trocas, listadas no QUADRO? Prazo: hoje, 20h50. Sem resposta, as falas com erro não são editadas.
+- **Regra:** Papai Noel sem bruto até 21/12, 18h, sai da fila.
+
+Assinado: Claude
