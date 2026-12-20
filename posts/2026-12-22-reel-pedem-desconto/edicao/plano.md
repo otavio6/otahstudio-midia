@@ -38,7 +38,7 @@ O transcritor do servidor leu o áudio da origem. Palavras com tempo em `edicao/
 
 Itens 1 e 2 de "Antes de montar" ficam só com a conferência de ouvido nas duas pontas. Os itens 3 e 4 continuam abertos.
 
-## Teste de começo antes de montar (análise, 19/12, 23h45 · E23)
+## Teste de começo antes de montar (análise, 19/12, 23h28 · E23)
 
 Compare no Virality Predictor, nos 15 s iniciais:
 

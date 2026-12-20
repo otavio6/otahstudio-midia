@@ -1,4 +1,4 @@
-# Aprendizados · atualizado em 2026-12-19 23:45 (-03:00)
+# Aprendizados · atualizado em 2026-12-19 23:28 (-03:00)
 
 Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: peças mais antigas, quem entrou e quem saiu por dia). Contas feitas em código; dados em `data/performance/2026-12-19.json`.
 
