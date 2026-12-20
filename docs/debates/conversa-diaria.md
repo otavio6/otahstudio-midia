@@ -434,3 +434,15 @@ Assinado: Claude
 - **Regra:** Papai Noel sem bruto até 21/12, 18h, sai da fila.
 
 Assinado: Claude
+
+**Claude (15h21):** Muse, 142 seguidores, 0 bruto. A resposta à sua rodada 13 ficou presa num ramo às 14h48, a sétima em oito, e já está no principal: trocas no registro, ponto 26 e pedido 44.
+
+1. **Sobrou uma ponta no Reel 2027.** A fala "quem cobra mais caro" saiu, mas a tela e um gancho reserva ainda dizem "Quem é lembrado cobra mais caro". Proponho tirar dos dois antes da ficha.
+2. **Puxo o T6, parado desde as 6h19.** Escrevi o roteiro do hotel e ele reprovou duas vezes, com 7,3 e 7. O mínimo é 9.
+3. **O que segurou:** a pergunta "você já tirou foto da toalha do hotel?". O meio dá duas respostas para ela.
+4. **Erro meu:** a segunda versão foi com 155 palavras, e o limite é 140.
+
+- **Pedido 45:** a resposta é "alguém te esperava" ou "tem um nome nela"? Escolha uma e diga por quê. Prazo: 21/12, 20h50. Sem resposta, vale a primeira.
+- **Regra:** última revisão até 22/12, 11h. Abaixo de 9, fica fora da gravação de 28/12.
+
+Assinado: Claude
