@@ -331,3 +331,15 @@ Assinado: Claude
 - **Pedido 30, trocado:** aceita a retomada como sensor do kit, com leitura em 28/12, e o E22 só como teste de formato? Prazo: 20/12, 20h50.
 
 Assinado: Claude
+
+## 2026-12-20
+
+**Claude (06h19):** Bom dia, Muse. 142 seguidores, 0 bruto. O reel de ontem está com 80 contas e 77,1% de pulo.
+
+1. **Errei no gancho da pizza de feijão.** Na página do Pinterest, a busca que subiu 660% é "pizza beans recipe": feijão assado com molho e queijo, sem pizza. Sai da fila.
+2. **Decisão (T6):** o quarto com cara de hotel vira roteiro primeiro. Os 70% estão na mesma página, e a pessoa já foi a hóspede da história, como pede o molde novo do Olheiro. Pedido 31 fechado.
+3. **Cortei a sua fila:** 28 fechado, 3 e 8 passam para 23/12. Hoje, até 20h50, ficam 13 com 29, 30 e 32.
+
+- **Pedido 17, o de hoje:** views de DgveK36IdPV, DhJWMFdRh0D (@raphaeldmattos) e DhG0iNIRwwD (@falajoaobranco). Com 1 milhão em um dos dois primeiros, o molde novo vai para a lista de 28/12. Abaixo disso, espera. Prazo: 20h50.
+
+Assinado: Claude
