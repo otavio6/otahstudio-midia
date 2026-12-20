@@ -98,7 +98,19 @@
   "notas": {
    "potencia": null,
    "copy": 8.4,
-   "qualidade": null
+   "qualidade": null,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 47,
+    "gancho": 29,
+    "retencao": 98,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 66.1,
+    "job": "79476202-6428-46cd-ab45-3e157ef3ec9b",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "status": "publicado",
   "metricool": null,
@@ -224,7 +236,19 @@
   "notas": {
    "potencia": null,
    "copy": null,
-   "qualidade": null
+   "qualidade": null,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 48,
+    "gancho": 30,
+    "retencao": 95,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 66.3,
+    "job": "d290a0f0-7ffc-43a9-bfcf-cfe23aa3aabc",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "status": "publicado",
   "metricool": null,
@@ -477,7 +501,19 @@
   "notas": {
    "potencia": null,
    "copy": 8.4,
-   "qualidade": null
+   "qualidade": null,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 55,
+    "gancho": 28,
+    "retencao": 87,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 65.3,
+    "job": "5c767320-470a-4d77-b6f8-5815e7426b8e",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "status": "publicado",
   "metricool": null,
@@ -613,7 +649,19 @@
   "notas": {
    "potencia": 8.5,
    "copy": 8.58,
-   "qualidade": null
+   "qualidade": null,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 54,
+    "gancho": 36,
+    "retencao": 85,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 55.2,
+    "job": "c213dd1d-5092-455f-86fd-1c832e7f470a",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "metricool": null,
   "status": "publicado",
@@ -685,7 +733,19 @@
   "notas": {
    "potencia": 7.67,
    "copy": 8.38,
-   "qualidade": null
+   "qualidade": null,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 50,
+    "gancho": 38,
+    "retencao": 90,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 72.1,
+    "job": "b590bfbb-f38b-4809-aa65-a827854be845",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "obs": "Reescrito em 24/11 após revisão independente (nota v2 do revisor: 7); ajustes sugeridos pelo revisor aplicados depois, sem nova nota. Data realocada: Otávio grava todos em 24/11. Versão mais abrangente (negócio em geral, não só clínica), pedido do Otávio em 24/11. Ajustes finais do revisor da versão abrangente aplicados (sem nova nota). Fala final reescrita a partir do áudio ditado pelo Otávio em 24/11 (palavras dele).",
   "metricool": null,
@@ -1963,7 +2023,19 @@
    "potencia": null,
    "copy": 8,
    "qualidade": null,
-   "copy_legenda": 8.58
+   "copy_legenda": 8.58,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 48,
+    "gancho": 30,
+    "retencao": 79,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 54.6,
+    "job": "af80f83c-3ab3-4bc1-89d1-aee1d71d111c",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "status": "publicado",
   "metricool": null,
@@ -2271,7 +2343,19 @@
    "potencia": null,
    "copy": 8,
    "qualidade": null,
-   "copy_legenda": 8.17
+   "copy_legenda": 8.17,
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "viralizacao": 50,
+    "gancho": 29,
+    "retencao": 100,
+    "trecho": "15 s iniciais do vídeo publicado",
+    "pulo_pct": 59.7,
+    "job": "e5efb525-9d70-4c87-8e0b-b951582d08c2",
+    "creditos": 0,
+    "em": "2026-12-20T08:30-03:00",
+    "experimento": "E23"
+   }
   },
   "status": "publicado",
   "metricool": null,

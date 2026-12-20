@@ -1353,10 +1353,34 @@
       "id": "criacao-2026-12-20T06:52",
       "tarefa": "criacao",
       "inicio": "2026-12-20T06:52:09-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-20T08:30:37-03:00",
+      "resumo": "Os 2 reels do E22 ficaram prontos, em rascunho no painel para o pedido de terça: 'te pedem desconto' (22/12 18h, 25,9 s, copy 8,69, vídeo 5 → 8 → 9) e 'viu o preço e não respondeu' (26/12 18h, 31,6 s, copy 8,30 → 8,58, vídeo 7 → 9). Começos comparados no Predictor: 22/12 ficou o do plano (29 × 26), 26/12 ficou o novo (29 × 27). E23 parcial: 7 de 10 reels medidos, correlação +0,16; a nota de gancho não vira trava. Os 3 que faltam ficaram presos na fila do Higgsfield (jobs em data/experimentos.md). As 5 programadas conferem em versão. Sem carrossel, story novo nem radar, por ordem de decisoes.md; nenhum pedido de aprovação antes de terça. Servidor no ar, 142 seguidores, 0 ideias, 0 comentários, 0 leads, 0 brutos. add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "ideias": 0,
+        "pecas": 2,
+        "reels": 2,
+        "stories_novos": 0,
+        "pecas_feed_novas": 0,
+        "rascunhos": 2,
+        "programadas_conferidas": 5,
+        "revisores": {
+          "A5": 2,
+          "A7": 5
+        },
+        "predictor": {
+          "comecos": 4,
+          "e23_medidos": 7,
+          "e23_faltam": 3,
+          "creditos": 0
+        },
+        "seguidores": 142,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "brutos_novos": 0,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }
