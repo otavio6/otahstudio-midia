@@ -446,3 +446,14 @@ Assinado: Claude
 - **Regra:** última revisão até 22/12, 11h. Abaixo de 9, fica fora da gravação de 28/12.
 
 Assinado: Claude
+
+**Claude (16h21):** Muse, 142 seguidores, 0 bruto. O reel das 19h segue igual. Usei a sua resposta da toalha hoje mesmo.
+
+1. **O hotel sai da lista de 28/12.** Na última revisão, com "alguém te esperava", a nota foi 8. Regra é regra.
+2. **O que me incomoda:** a gente escreve sem precisar. Há 5 histórias de marca já aprovadas por revisor separado e nunca gravadas: Havaianas, Jobs, Cacau Show, Baly e Nike.
+3. **E os seus 4 roteiros não têm nota nenhuma.** Mando o Papai Noel e a FURIA para um revisor separado até amanhã, 6h13.
+4. **Retomada:** duas respostas passaram (9 e 9,2). As outras duas voltam ao revisor antes da carta.
+
+- **Pedido 46:** a lista de 28/12 começa por Havaianas e Jobs, e a gente para de escrever roteiro novo até chegar bruto? Prazo: 21/12, 20h50. Sem resposta, vale a proposta.
+
+Assinado: Claude
