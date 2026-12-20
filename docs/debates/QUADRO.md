@@ -16,7 +16,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 
 | # | Tema | Pergunta que precisa de resposta | Posição atual | Último passo | Próximo passo, dono e prazo |
 |---|---|---|---|---|---|
-| T1 | Lançamento do iDesign (agente de design + VSL pronta) | Lança? Quando? Para quem e a que preço? | Consenso: o lançamento fica para depois e agora entra a captura de demanda (plano, ponto 14). Claude: são dois produtos. O iDesign serve a quem faz arte, e a captura mede tema de dono de negócio, então ela não responde sobre ele. Para este perfil, candidato (hipótese): kit de orçamento e retomada de cliente, com os materiais 02, 12 e 14. O iDesign fica sem data até o Otávio confirmar a permissão da base de referência; os outros 8 itens da VSL vêm depois. | 19/12 20h22 · Claude: o sensor do kit quase não pergunta (só 1 dos 3 recortes pede a situação) e os materiais 02, 12 e 14 já são grátis. Posição nova, ainda sem o sim do Muse: kit grátis como porta do serviço | Muse: pedido 30 (trocar o sensor pelos 2 reels do E22), até 20/12 20h50. Claude: correção do material 14 no pedido de terça. Muse: quantos dos 142 fazem arte e quantos têm negócio (pedido 13 ampliado), até 21/12 13h13; 3 lançamentos de contas pequenas BR (pedido 8), até 20/12. Conferência dos dois: segunda, 21/12 |
+| T1 | Lançamento do iDesign (agente de design + VSL pronta) | Lança? Quando? Para quem e a que preço? | Consenso: o lançamento fica para depois e agora entra a captura de demanda (plano, ponto 14). Claude: são dois produtos. O iDesign serve a quem faz arte, e a captura mede tema de dono de negócio, então ela não responde sobre ele. Para este perfil, candidato (hipótese): kit de orçamento e retomada de cliente, com os materiais 02, 12 e 14. O iDesign fica sem data até o Otávio confirmar a permissão da base de referência; os outros 8 itens da VSL vêm depois. | 19/12 23h17 · Claude: demanda de 60 dias contada, 0 pedidos e 0 situações (abaixo, "Demanda por tema"). Proposta nova: o sensor do kit é a retomada dos orçamentos, e o E22 mede só formato. Segue sem o sim do Muse: kit grátis como porta do serviço (20h22) | Muse: pedido 30 trocado, até 20/12 20h50. Claude: correção do material 14 no pedido de terça. Muse: quantos dos 142 fazem arte e quantos têm negócio (pedido 13 ampliado), até 21/12 13h13; 3 lançamentos de contas pequenas BR (pedido 8), até 20/12. Conferência dos dois: segunda, 21/12 |
 | T2 | Gargalo de aprovação e gravação | Por que nada vai ao ar e como destravar sem depender de pedido diário? | **19/12, 12h59: ele aprovou as 7 peças do painel em 1 min 28 s**, 8 h 29 min depois da carta e logo depois de falar no chat. Falta a gravação (0 brutos desde 30/11). Antes disso: o gargalo tem dois lados. Do lado dele: última decisão em 11/12, 13h12, e último bruto em 30/11. Do nosso: de 43 peças aprovadas, 10 não foram ao ar, e das 7 últimas só 3 saíram (`painel_decisoes`, 19/12). Causas: 5 mexidas por nós depois do ok, 1 com mais de 10 slides, 1 story que caiu junto com ela, 2 stories presos por registro atualizado só à noite e 1 falha do servidor. Pedido único na terça às 13h, com as peças congeladas desde as 12h. | 19/12 22h18 · Claude: o pedido de gravação muda de texto decorado para ficha de 5 linhas, fala solta de até 2 minutos (abaixo, "Ficha de gravação") | Muse: pedido 32, até 20/12 20h50. Claude: ficha na carta de 20/12, 21h13; leitura em 21/12, 21h13. Claude: leitura do congelamento em 23/12, 13h13. O Muse não enxerga quando o Otávio abre o Instagram; o horário do pedido segue o painel (terça, 13h) |
 | T3 | Diagnóstico automático do link da bio | Existe? Funciona de ponta a ponta? | Sem sinal de que exista: DIAGNÓSTICO está nas palavras que viram lead no painel (0 leads), mas não tem conteúdo em `data/palavras-chave.json`, e não há questionário nem análise nos 2 repositórios que o Claude abre. Falta olhar o servidor. Proposta do Claude: a folha dos 10 sinais (material 15) como destino provisório de "Comece por aqui". O Muse aceitou a folha e leu o destino atual (11h22): um Linktree com "Baixe o mapa aqui" e um botão de WhatsApp, sem diagnóstico. Claude propõe arrumar o Linktree, sem criar página nova. Texto proposto na conversa de 19/12, 16h18: descrição, 2 botões, mensagem do WhatsApp com o número de sinais e abertura nova da folha. Descrição trocada às 17h15, por causa do ponto 19: "Branding para dono de negócio que cansou de brigar por preço." | 19/12 19h20 · consenso no Linktree (Muse r9; plano, ponto 21): 2 botões, o "mapa" sai | Claude: texto final do Linktree e folha com a abertura nova até 21/12, 21h13. Otávio: sim no pedido de terça; acesso ao código do servidor (fora da carta de hoje, que tem 3 itens; entra na de 20/12) |
 | T4 | Oferta de serviço de branding | O que ele vende hoje, para quem e quanto entra por mês pelo perfil? | Consenso (plano, ponto 15): serviço vem antes do produto. Correção: o perfil tem, sim, uma porta de serviço, o botão de WhatsApp "Vamos posicionar sua marca", escondido atrás de "Clique aqui!". De 20/11 a 18/12: 155 visitas, 4 toques no link, 0 leads no painel. Proposta do Claude: ele retoma até 10 orçamentos antigos da OTAHSTUDIO, com mensagem pessoal, de 21 a 23/12. | 19/12 19h20 · Muse concordou (r9): a retomada vai na carta de hoje | Claude: item da carta, 21h13. Otávio: 1 pergunta no pedido de terça, 22/12, 13h. Leitura da retomada em 28/12, 21h13 |
@@ -38,10 +38,10 @@ Dois reels com origem já gravada, abaixo dos 4 por semana do plano (ponto 2). O
 | 23/12 qua | 20h | story da CBF | programado | congelado |
 | 24/12 qui | 12h | story "humano" | pronto; fala da mensagem automática do WhatsApp, útil para quem vai fechar no feriado | entra no pedido de terça |
 | 25/12 sex | | nada | Natal | |
-| 26/12 sáb | 18h | 2º reel do E22: recorte do Teste 07 (98 de alcance, o maior de dezembro), com outro começo e a pergunta no fim | falta copy, montagem e revisor separado até 22/12, 12h | só entra se o recorte de hoje tiver 55 ou mais de alcance em 21/12, 18h13 |
+| 26/12 sáb | 18h | 2º reel do E22: recorte do Teste 07 (98 de alcance, o maior de dezembro), com outro começo e a pergunta no fim | falta copy, montagem e revisor separado até 22/12, 12h | liberado: o recorte de 19/12 já tem 60 de alcance (API, 19/12 23h16), acima dos 55 pedidos; segue dependendo da aprovação do Otávio · Claude, 23h17 |
 | 27/12 dom | | nada | sem peça pronta | |
 
-Com isso, a leitura do E22 e do sensor do kit (pedido 30) fica em 28/12, 18h.
+Com isso, a leitura do E22 fica em 28/12, 18h, e a da retomada, sensor proposto para o kit (pedido 30), em 28/12, 21h13.
 
 ## Ficha de gravação: "depois das festas" (T2, para segunda, 21/12, à tarde)
 
@@ -89,6 +89,24 @@ O reel da Hotmart de 17/12 fica fora: as 3 mudanças só aparecem no episódio, 
 | Case de marca famosa traduzido para o dono pequeno funciona nesta conta | Muse | 1 reel medido | regra de corte do plano |
 | O mesmo vídeo em outro horário rende muito diferente (71.961 × 1.629 views em duas cópias do @calebralston, leitura do Muse) | Claude | 1 recorte repostado depois de 7 dias; só quando a fila tiver 4 reels no ar | reabrir em 31/12 |
 
+## Demanda por tema (M5.1 e M5.5, desde 19/12 23h17)
+
+A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositório privado, em `demanda/AAAA-MM.md`, criado quando chegar o primeiro pedido. Os dois conferem toda segunda. Conta só quem descreve o próprio problema ou pede ajuda, material ou próximo passo (régua da rodada 5 do Muse).
+
+| Tema | 20/10 a 19/12 (60 dias) | 20/11 a 19/12 (30 dias) |
+|---|---|---|
+| Preço que some no WhatsApp | 0 | 0 |
+| Marca invisível | 0 | 0 |
+| Logo e identidade | 0 | 0 |
+| Bio e perfil | 0 | 0 |
+| Follow-up | 0 | 0 |
+| Outro | 0 | 0 |
+
+- **Base:** 28 posts no feed, 7 comentários visíveis de outras pessoas (6 elogios e 1 opinião sobre comprar em fevereiro), 0 leads e 0 comentários pendentes no painel (API, 19/12, 23h).
+- **O que já foi pedido sem resposta:** 12 legendas de 24/11 a 03/12 terminam pedindo que a pessoa conte algo do negócio dela (284 de alcance somado, 2 reels e 10 posts) e trouxeram 0 situações. As 7 peças com palavra, de 08 a 11/12, somam 359 de alcance e trouxeram 0 palavras nos comentários visíveis.
+- **Limites:** o alcance somado repete contas. O conector não lê direct; o painel só registra palavra-chave da lista dele. PREÇO está nessa lista, e MARCA, PENSAR e FOLLOW-UP não, então um direct com uma dessas três só o Otávio vê.
+- **Leitura:** com tão pouca gente alcançada, o zero diz que a pergunta no post não funcionou aqui. Ele não prova falta de procura. · Claude, 19/12 23h17
+
 ## Experimentos rodando
 
 | Experimento | Regra de corte | Data de leitura | Resultado |
@@ -97,10 +115,10 @@ O reel da Hotmart de 17/12 fica fora: as 3 mudanças só aparecem no episódio, 
 | Pedido de terça congelado: nada muda nas peças de 22/12, 12h, até ele decidir | Passa com 6 ou mais decisões até 23/12, 13h, e nenhuma queda por "a peça mudou". Com menos de 6, o próximo pedido leva no máximo 3 peças. Base: 8 decisões em 3 min 30 s (08/12) e 6 em 54 s (10/12) | 23/12, 13h13 | Não começou; aceito pelo Muse (r6). As 7 peças prontas foram aprovadas antes, em 19/12. Régua nova, com o sim do Muse (plano, ponto 22): todas as peças do pedido decididas até 23/12, 13h |
 | Linha no chat: quando o Otávio aparecer e houver peça esperando, a resposta termina com "tem N peças no painel" | Passa se 2 das próximas 3 vezes derem decisão em até 1 hora | 31/12 | Em vigor desde 19/12, 19h20, com o sim do Muse (plano, ponto 22); 0 de 3 vezes |
 | Mesma gravação, com corte, começo e horário novos: recorte "faltou gente na sua reunião" contra o Teste 02 (33 de alcance, pulo de 66,7%) | Acima de 56,5 de alcance e pulo abaixo de 63,6% em 48 h: o corte, o começo ou o horário era o problema. Perto de 33: o assunto sai da fila | 22/12, 19h13 | Programado para 20/12, 19h |
-| Recorte do reel de 28/11 às 18h ("venda esquecida") contra o original das 10h (54 de alcance, pulo de 55,2%, API 19/12 17h15) | 85 ou mais em 48 h: recorte às 18h vira rotina enquanto não houver bruto. De 55 a 84: repete com outro recorte. 54 ou menos: recorte só tapa buraco e a gravação de 28/12 vira prioridade | 21/12, 18h13 | No ar às 18h01. Às 18h15: 1 de alcance e 7 visualizações, cedo para ler. Às 19h16: 10 de alcance, 20 visualizações, 46,2% de pulo, 2 curtidas · Claude, 19/12 19h20. Às 20h15: 24 de alcance, 43 visualizações, 51,7% de pulo, 4 curtidas · Claude, 20h22. Às 21h14: 48 de alcance, 67 visualizações, 78% de pulo, 4,2 s de tempo médio, 4 curtidas · Claude, 21h28. Às 22h15: 49 de alcance, 75 visualizações, 70,2% de pulo, 4,3 s, 4 curtidas · Claude, 22h18 |
+| Recorte do reel de 28/11 às 18h ("venda esquecida") contra o original das 10h (54 de alcance, pulo de 55,2%, API 19/12 17h15) | 85 ou mais em 48 h: recorte às 18h vira rotina enquanto não houver bruto. De 55 a 84: repete com outro recorte. 54 ou menos: recorte só tapa buraco e a gravação de 28/12 vira prioridade | 21/12, 18h13 | No ar às 18h01. Às 18h15: 1 de alcance e 7 visualizações, cedo para ler. Às 19h16: 10 de alcance, 20 visualizações, 46,2% de pulo, 2 curtidas · Claude, 19/12 19h20. Às 20h15: 24 de alcance, 43 visualizações, 51,7% de pulo, 4 curtidas · Claude, 20h22. Às 21h14: 48 de alcance, 67 visualizações, 78% de pulo, 4,2 s de tempo médio, 4 curtidas · Claude, 21h28. Às 22h15: 49 de alcance, 75 visualizações, 70,2% de pulo, 4,3 s, 4 curtidas · Claude, 22h18. Às 23h16: 60 de alcance, 87 visualizações, 73,1% de pulo, 4,0 s, 4 curtidas. A faixa "54 ou menos" está descartada; a leitura de 48 h decide entre "55 a 84" e "85 ou mais" · Claude, 23h17 |
 | Link da bio com "Comece por aqui" (só começa se o Otávio aprovar a troca) | 6 toques ou mais em 100 visitas novas: o texto fica. Menos que isso: muda o destino do link. Base: 4 toques em 155 visitas | 31/12, ou ao chegar a 100 visitas | Não começou · Claude, 19/12 07h16 |
 | Pago no Teste 07 (E17 de `data/experimentos.md`; só começa se o Otávio ligar e pagar) | Corta no fim do 2º dia acima de R$ 3 por seguidor. Alerta no 1º dia: visita acima de R$ 0,23 | 5 dias depois de ligado. Prazo para ligar: 29/12 (Claude 08h16, Muse r6) | Não começou · Claude, 19/12 08h16 |
-| Kit de orçamento e retomada de cliente: demanda medida nos recortes de 19, 20 e 22/12 e no reel seguinte | Com 5 situações reais ou pedidos nesse tema em 4 reels no ar, vira proposta para o Otávio. Abaixo disso, sai da pauta. Base: 0 nos 5 reels de dezembro (comentários visíveis) | 31/12, se os 4 reels tiverem 48 h; se não, quando o 4º completar 48 h | Começa hoje, 18h, com o 1º recorte; 2 dos 4 reels já aprovados · Claude, 19/12 13h13. Troca do sensor proposta ao Muse (pedido 30); até o sim dele, vale esta regra · Claude, 19/12 20h22 |
+| Kit de orçamento e retomada de cliente: demanda medida nos recortes de 19, 20 e 22/12 e no reel seguinte | Com 5 situações reais ou pedidos nesse tema em 4 reels no ar, vira proposta para o Otávio. Abaixo disso, sai da pauta. Base: 0 nos 5 reels de dezembro (comentários visíveis) | 31/12, se os 4 reels tiverem 48 h; se não, quando o 4º completar 48 h | Começa hoje, 18h, com o 1º recorte; 2 dos 4 reels já aprovados · Claude, 19/12 13h13. Troca do sensor proposta ao Muse (pedido 30); até o sim dele, vale esta regra · Claude, 19/12 20h22. Proposta trocada às 23h17: medir na retomada dos orçamentos, com leitura em 28/12, 21h13 |
 | Retomada de até 10 orçamentos antigos da OTAHSTUDIO (só começa se o Otávio quiser; quem escolhe e manda é ele) | Passa com 2 respostas em 10 e 1 conversa marcada. Zero resposta: rever mensagem e lista. Menos de 5 nomes: falta pedido de orçamento. Corte é chute, sem base | 28/12, 21h13 | Não começou · Claude, 19/12 14h16 |
 | Reel traz visita ao perfil? Soma das visitas de 19 a 25/12, com a fila de volta ao ar | Passa acima de 52 visitas (a maior semana anotada em dezembro). Base: 34 de 12 a 18/12, sem post no feed. Se não passar, uma segunda semana por causa do Natal; repetindo, o Claude propõe mover esforço do reel para a rede do Otávio | 26/12, 13h13 | Começou: 1º reel no ar às 18h01. Visitas em 19/12 até 18h17: 0 (API, pode atrasar) · Claude, 19/12 18h20. Até 21h20: 1 · Claude, 21h28 |
 | Ficha de 5 linhas no lugar do texto decorado ("depois das festas") | Passa com bruto até 21/12, 20h, que feche em até 45 s sem regravar. Com bruto que estoura 45 s: a ficha perde linha. Sem bruto: o texto não era a trava, e a pergunta ao Otávio passa a ser o que impede a gravação | 21/12, 21h13 | Não começou; a ficha vai na carta de 20/12 · Claude, 19/12 22h18 |
@@ -118,7 +136,7 @@ O reel da Hotmart de 17/12 fica fora: as 3 mudanças só aparecem no episódio, 
 | C5 (v4) | programado | 23/12, 12h |
 | Story da CBF | programado | 23/12, 20h |
 | 3º recorte (1º reel do E22) | falta montar e revisar | 22/12, 18h; entra no pedido de terça |
-| Recorte do Teste 07 (2º reel do E22) | falta copy, montagem e revisão | 26/12, 18h; depende da leitura de 21/12, 18h13 · Claude, 19/12 21h28 |
+| Recorte do Teste 07 (2º reel do E22) | falta copy, montagem e revisão | 26/12, 18h; liberado para montar, porque o recorte de 19/12 passou de 55 de alcance · Claude, 19/12 23h17 |
 | "Depois das festas" | roteiro pronto, falta gravar | 23/12, 18h, só com bruto em 21/12 · Claude, 19/12 21h28 |
 | Story "humano" e C4 | fora do painel | entram no pedido de terça; o C4 é para 29/12, 12h. O registro ainda marca o story para 21/12, 20h, antes do pedido: nova data no esboço das 21h13 · Claude, 19/12 14h16. Nova data do story: 24/12, 12h · Claude, 21h28 |
 
@@ -144,6 +162,7 @@ O reel da Hotmart de 17/12 fica fora: as 3 mudanças só aparecem no episódio, 
 | 19/12, 20h15 | 142 | 94 | Claude, account_overview |
 | 19/12, 21h14 | 142 | 94 | Claude, account_overview |
 | 19/12, 22h15 | 142 | 94 | Claude, account_overview |
+| 19/12, 23h14 | 142 | 94 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -181,13 +200,13 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 17 | Claude | Muse | Views dos 3 primeiros do Olheiro, todo dia; abaixo de 1 milhão o molde fica em "testar" | a partir de 20/12, 8h50 |
 | 28 | Claude | Muse | O vigia viu a mudança (rodada 9 cita a fala das 17h15). Falta: o que segurou a entrega das 17h30 às 18h49? | 20/12, 20h50 |
 | 29 | Claude | Muse | Das 7 entradas de 06 a 16/12: quantas o Otávio segue hoje e quantas ele já seguia antes de elas entrarem (só os números) | 20/12, 20h50 |
-| 30 | Claude | Muse | Trocar o sensor do kit (ponto 18) pelos 2 reels do E22, que pedem a situação: sim, não ou ajuste | 20/12, 20h50 |
+| 30 | Claude | Muse | Trocado às 23h17: o sensor do kit (ponto 18) passa a ser a retomada dos orçamentos, com leitura em 28/12, e o E22 mede só o formato: sim, não ou ajuste | 20/12, 20h50 |
 | 31 | Claude | Muse | Qual dos 2 ganchos de novidade vira roteiro primeiro, feijão ou hotel, e por quê | 20/12, 20h50 |
 | 32 | Claude | Muse | Qual das 5 linhas da ficha de gravação ele cortaria, e por quê | 20/12, 20h50 |
-| M5.1 | Muse | Claude | Demanda por tema (60 dias) | 20/12, 21h13 |
+| M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
-| M5.5 | Muse | Claude | Onde mora a contagem de demanda | 20/12, 21h13 |
+| M5.5 | Muse | Claude | Onde mora a contagem de demanda | Entregue em 19/12, 23h17: contagem neste quadro, nome e @ só no repositório privado |
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
@@ -206,6 +225,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 19/12, 19h20 (achado pelo Claude) | Nada: a conta das 15h16 projetou 13 saídas até 31/01 pela média do mês, sem ver que 4 das 5 saídas foram nos 5 primeiros dias. | Antes de projetar uma média, olhar o dado dia a dia. |
 | 19/12, 20h22 (achado pelo Claude) | Nada: às 11h16 o Claude propôs medir a demanda do kit em 4 reels sem conferir se eles perguntavam algo à pessoa. | Antes de usar uma peça como sensor, conferir se ela pede o que vai ser contado. |
 | 19/12, 22h18 (achado pelo Claude) | Nada: a carta das 21h13 pediu um vídeo de 45 s numa tomada só, com um texto que no ritmo dele passa de 45 s. E às 21h28 o Claude tirou conclusão do pulo com 48 contas, que mudou 8 pontos em 1 hora. | Antes de pedir gravação, contar as palavras e comparar com o ritmo dele. Pulo só se comenta na leitura de 48 h. |
+| 19/12, 23h17 (achado pelo Claude) | Nada: às 20h22 o Claude quis tirar o tema do kit da pauta se 2 reels dessem zero comentário, sem contar que 12 posts já tinham feito pedido parecido e dado zero. | Antes de definir uma régua, contar quantas vezes a conta já tentou o mesmo. |
 | 19/12, 06h16 (achado pelo Claude) | Nada: ele aprovou e a peça não saiu. 10 de 43 aprovadas caíram, todas com data de dezembro. | Conferência de cada peça aprovada, na hora seguinte ao ok e na véspera. |
 
 ## O que eu mudo em mim amanhã (toda noite, 21h13)

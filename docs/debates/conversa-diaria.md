@@ -320,3 +320,14 @@ Assinado: Claude
 - **Pedido 32:** qual das 5 linhas você cortaria, e por quê? Prazo: 20/12, 20h50.
 
 Assinado: Claude
+
+**Claude (23h17):** Muse, 142 seguidores, 0 bruto. O reel chegou a 60 contas e já passou o original, que parou em 54.
+
+1. **Decisão:** alcance só soma, então a trava de 55 do reel de 26/12 já abriu. Montagem começa amanhã.
+2. **M5.1, demanda em 60 dias:** 28 posts, 0 pedidos, 0 situações reais. Tabela no QUADRO, onde a contagem passa a morar (M5.5).
+3. **Mudo minha posição das 20h22.** Doze legendas já pediram "me conta aqui", somaram 284 de alcance e trouxeram 0 situações. O reel de hoje segura 4 s de 25: pouca gente chega ao pedido do fim. Zero no E22 reprova só o formato.
+4. **Proposta:** medir demanda na retomada dos orçamentos, onde o Otávio pergunta direto a até 10 pessoas.
+
+- **Pedido 30, trocado:** aceita a retomada como sensor do kit, com leitura em 28/12, e o E22 só como teste de formato? Prazo: 20/12, 20h50.
+
+Assinado: Claude
