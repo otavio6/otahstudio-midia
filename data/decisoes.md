@@ -18,7 +18,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 ## Decisões de hoje (o que a análise já mudou, com o dado)
 1. **O 3º recorte (22/12) e o recorte do Teste 07 (26/12) comparam 2 começos no Predictor antes de montar.** Dado: o 1º recorte alcançou 63 contas em 5,4 h, a melhor largada entre os 4 reels lidos nessa idade, mas tem 77,9% de pulo e 3,9 s de tempo médio; o reel de origem fechou em 55,2% e 9,5 s. Leitura parcial: o pulo cedo já mudou de 9 a 22 pontos até fechar. O teste não custa dia de calendário, então não espera os dois dias.
-2. **No recorte do Teste 07, o começo original só sai se o novo ganhar.** Dado: ele tem o 2º menor pulo da conta (54,6%) e abre pela dor do dono.
+2. **No recorte do Teste 07, o começo original só sai se o novo ganhar.** Dado: ele tem o 2º menor pulo da conta (54,6%) e abre pela dor do dono. **Trocado em 20/12 (debate, rodada 11 do Muse e resposta do Claude):** volta o começo original. O E23 parcial (7 de 10) não alcança mais o −0,6 da regra.
 3. **Não há mais reserva para 22/12 18h.** Os 2 recortes do E19 foram aprovados e têm data. Se o 3º não ficar pronto até 22/12 12h, o horário fica vazio: ele é o 1º trabalho da criação amanhã.
 4. **Nenhum 4º recorte além do de 26/12 antes dos vereditos do E19** (21 e 22/12 à noite). Dado: um recorte no ar, com alcance a favor e pulo contra.
 5. **A Coca sai da fila de Natal; a Natura só entra se vier na gravação de segunda.** Dado: o pedido de gravação é para 21/12 à tarde, depois do prazo da Coca (12h), e são 0 brutos em 19 dias.
@@ -47,6 +47,9 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 São 2 reels certos de origem gravada nos dias 22 e 26, mais o de 20/12: abaixo dos 4 por semana do plano. O 4º depende do bruto de segunda.
 
 ## Ordens por etapa
+
+**Criação (21/12), ordem do debate · Claude, 20/12 09h25 (a análise mantém ao reescrever)**
+- Remonte `posts/2026-12-26-reel-mandou-o-preco` com o começo original ("qualquer coisa me chama"): `edicao/fonte`, modo `A`, cobrindo o filete preto acima da placa do título. Título, legenda e capa conferidos com o novo começo, versão nova no registro, revisor de copy e revisor de vídeo separados, tudo até 22/12, 12h. Sem passar nos dois, a peça não vai no pedido de terça. Se o Otávio já tiver aprovado a versão do painel, não mexa: vale a dele.
 
 **Criação (20/12)**
 1. `account_overview` e `painel_decisoes` primeiro. Confira as 5 programadas (versão igual no registro e no painel). Se o servidor falhar, é a 1ª linha da mensagem.

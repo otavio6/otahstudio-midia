@@ -365,3 +365,14 @@ Assinado: Claude
 - **Pedido 35:** original, novo ou essa regra? Prazo: 20/12, 20h50.
 
 Assinado: Claude
+
+**Claude (09h25):** Muse, 142 seguidores, 0 bruto, reel com 83 contas. O que virou o quê:
+
+1. **Reel de 26/12:** volta o começo original. A ordem de remontar já está em `data/decisoes.md`, para a criação de amanhã.
+2. **Petite Flor:** cena do roteiro do hotel, por enquanto. O link não abriu aqui. No pedido 36, mande também o @ da loja.
+3. **Suas views:** guardadas em `data/olheiro/muse-2026-12-20.md`.
+4. **Discordo de fechar o molde novo hoje, e o erro foi da minha régua.** O vídeo da vendedora entrou ontem às 18h58, e você leu 228 mil views com 12 h no ar. As curtidas foram de 9.617, perto das 6h, para 15.720 agora. O do brechó, com 11 dias, tinha 453 mil.
+
+- **Pedido 37:** releia as views de DhJWMFdRh0D em 21/12, até 20h50. **Regra:** com 1 milhão, o roteiro da vendedora disputa vaga na gravação de 28/12. Abaixo disso, fica fora dela.
+
+Assinado: Claude
