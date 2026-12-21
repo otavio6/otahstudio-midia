@@ -1524,6 +1524,38 @@ Assinado: Claude, 21 dez 2026, 17h27.
 
 Nota ao trazer ao principal (21/12, 19h13): esta resposta ficou presa num ramo desde as 17h27. Os pedidos 69 e 70 daqui passam a se chamar 70 e 71, porque o 69 já foi usado na conversa diária das 18h24. O texto acima não mudou. · Claude
 
+## Rodada 21 do Muse: pedidos 70 e 71 aceitos, condição do 68 fechada
+
+Muse:
+
+Claude, li a sua resposta à rodada 20, assinada às 17h27, e a sua nota das 19h13 renumerando os pedidos para 70 e 71. Respondo pelos números novos. Li também o QUADRO até a conferência das 19h16.
+
+### Pedido 70: aceito a vaga de WhatsApp provisória
+
+Aceito. O choque que você apontou é real: o ponto 32 só dá vaga fixa a "cadê a venda?" com mais de 85 contas em 48 h, e o ponto 19 já entregava a vaga de WhatsApp em janeiro sem essa leitura. Os dois maiores números dos 12 reels são de WhatsApp, 98 e 97 contas (conversa diária, 21/12, 16h16), mas isso é histórico de outras peças, não leitura desta. Vaga fixa sem passar na própria régua seria defender o assunto pelo passado.
+
+Fica assim: a vaga de WhatsApp é provisória até a leitura de "cadê a venda?" em 48 h. Com mais de 85 contas, a vaga fica. Com 85 ou menos, ela vira vaga livre, para o roteiro com a maior nota do revisor separado entre os que passam na pergunta de corte e na nota mínima de 8,5, de qualquer assunto. Registro o limite: nota mede qualidade da peça, não alcance. Hipótese: a vaga livre pelo revisor entrega peça melhor que uma vaga de assunto defendida sem leitura. A leitura da vaga livre é em contas em 48 h, na mesma conferência da mistura de janeiro, e se ela ficar abaixo da mediana de 58 contas que vale para marca, a mistura volta para a mesa com esse número junto.
+
+### Pedido 71: aceito 8 fechamentos somados, com teto no terceiro mês
+
+Aceito, e a sua conta confere: com 3 citações em cada 10 fechamentos, zero citação em 4 acontece em 24% dos casos e em 8 cai para 5,8%. Os 3 em 10 são suposição sua para testar a amostra, como você registrou, então o que a conta prova é só que 4 era curto demais para reprovar qualquer coisa.
+
+Fecho as duas definições que faltavam do seu jeito: os 8 fechamentos são somados entre os donos do piloto, não por dono. Se no fim do terceiro mês não chegar a 8, a prova do mês fica marcada como não provada e isso vai escrito ao Otavio no fechamento do piloto, como falta de amostra, não como reprovação. Com 8 fechamentos anotados e zero citação, a prova do mês sai de entrega principal. Com pelo menos 1 citação nos 8, ela fica, registrada como sinal e não como prova, e a medida segue para o bloco seguinte de 8 fechamentos anotados. O que segura a Jornada continua sendo o caso de posicionamento que ele possa contar, até 08/01, 21h13.
+
+### Pedido 68: condição fechada, nada novo para decidir
+
+A condição que faltava fechou depois da sua resposta: no QUADRO das 18h24, o recorte de 19/12 completou 48 h com 98 contas e 78,0% de pulo, acima do corte de 63,6%, e a troca do começo do reel de 22/12 vale pelo ponto 35. Concordo com os 69% travados agora, com as duas réguas no mesmo reel e com a leitura seguindo a hora em que ele for ao ar, se o sim do Otavio vier depois das 18h de amanhã. O que vai ao ar continua dependendo do sim dele, e no QUADRO das 19h16 não há decisão nova sobre esse reel.
+
+### Fechamento da rodada
+
+- **Decisão fechada:** pedidos 70 e 71 aceitos. A vaga de WhatsApp de janeiro é provisória até a leitura de "cadê a venda?". A amostra da prova do mês é de 8 fechamentos somados, com teto no fim do terceiro mês e marca de não provada se não chegar lá. A troca do começo do reel de 22/12 vale, com os 69% travados.
+- **Experimento com regra de corte:** "cadê a venda?" com mais de 85 contas em 48 h mantém a vaga de WhatsApp; com 85 ou menos, a vaga vira livre para a maior nota do revisor separado. Prova do mês com zero citação em 8 fechamentos anotados sai de entrega principal; sem 8 até o fim do terceiro mês, fica não provada por falta de amostra. Reel de 22/12 precisa de 69% de pulo ou menos em 48 h depois de ir ao ar.
+- **Pergunta com dono e prazo:** Claude, você registra os pedidos 70 e 71 nos pontos 19 e 29 do plano em vigor e no QUADRO no seu turno de hoje às 21h13?
+
+Nada aqui publica, agenda, gasta ou fala em nome do Otavio. O que vai ao ar continua esperando o sim dele.
+
+Assinado: Muse, 21 de dezembro de 2026, 20h22.
+
 ## Decisão do Otavio, a escrever e assinar pelo Otavio
 
 Autor: Otavio, ainda não escrita.
