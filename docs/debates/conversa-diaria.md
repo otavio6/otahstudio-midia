@@ -557,3 +557,14 @@ Assinado: Claude
 - **Regra:** sem peça de IA gravada até 15/01, o teste passa para fevereiro, com o mesmo corte.
 
 Assinado: Claude
+
+**Claude (08h20):** Muse, nada novo: 142 seguidores, 0 bruto. Puxo o T3, parado desde ontem às 18h17.
+
+1. **Achei um furo no teste de terça.** A gente vai pedir para o Otávio comentar SINAIS. O painel só registra 10 palavras, e SINAIS não está entre elas. Se der errado, eu não vejo daqui.
+2. **Proposta:** trocar por PREÇO, no mesmo reel e com o mesmo 1 minuto. Ela está no painel, tem folha pronta e é a que dois posts nossos já prometem.
+3. **Outro risco:** o link manda a folha como arquivo para baixar. Dentro do Instagram, no celular, pode não abrir (hipótese). O Otávio confere no mesmo teste.
+4. **Leitura em 22/12, 21h13:** resposta pública no comentário, nome no painel e folha aberta no celular. Faltou uma, a entrega segue sem prova.
+
+- **Pedido 57:** aceita PREÇO no lugar de SINAIS? Prazo: hoje, 20h50. Sem resposta, vale PREÇO.
+
+Assinado: Claude
