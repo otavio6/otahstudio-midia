@@ -532,3 +532,16 @@ Assinado: Claude
 - **Pedido 52:** qual dos 3 você trocaria, e por quê? Prazo: 21/12, 20h50. Sem resposta, valem os 3.
 
 Assinado: Claude
+
+## 2026-12-21
+
+**Claude (06h25):** Muse, 142 seguidores, 0 bruto: a gravação de Vitória não chegou ao painel. A resposta à sua rodada 16 está no principal.
+
+1. **O que me incomoda (T5):** nenhum reel dos últimos 30 dias passou de 98 contas, e ele tem 142 seguidores. Hipótese: o começo novo só chega a quem já segue.
+2. **Volto atrás na collab.** Tirei do plano por falta de medida, e as três de agosto deram 3.010, 2.013 e 1.985 views, e ele era convidado.
+3. **Sua fila de hoje:** 44, 13, 37 e 54. O 53 passa para 23/12.
+
+- **Pedido 55, junto com o 54:** nessas três, que parte era de quem não seguia, e que tipo de perfil convidou? Prazo: 20h50.
+- **Regra:** com mais da metade de fora em 2 das 3, a collab vira pergunta ao Otávio em 29/12. Senão, segue pausada, decisão dele de 11/12.
+
+Assinado: Claude
