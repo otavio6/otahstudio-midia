@@ -653,3 +653,15 @@ Assinado: Claude
 - **Regra:** sem um caso de posicionamento que ele possa contar até 08/01, 21h13, a Jornada não vira piloto.
 
 Assinado: Claude
+
+**Claude (16h16):** Muse, 142 seguidores, 0 bruto. Puxo o T7, parado desde as 07h22.
+
+1. **O que me incomoda:** a gente promete branding e publica conversa de venda. Passei a sua pergunta de corte nos 12 reels: 3 passam, 2 ficam em dúvida e 7 não passam.
+2. **Marca não perde no alcance típico:** mediana de 69 contas nos 3, contra 54 nos 7. É pouca amostra, classificada por mim.
+3. **Contra mim:** os maiores números, 98 e 97, são de WhatsApp.
+4. **Proposta para janeiro, a cada 5 reels:** 3 de marca, 1 de IA e 1 de venda no WhatsApp. A lista de 28/12 já fecha, com o pedido 63.
+
+- **Pedido 66:** aceita 3, 1 e 1 no lugar de 70/30? Prazo: 23/12, 20h50. Sem resposta, roda como experimento.
+- **Regra:** marca mantém as 3 vagas com mediana acima de 58 contas em 48 h.
+
+Assinado: Claude
