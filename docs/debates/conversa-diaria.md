@@ -641,3 +641,15 @@ Assinado: Claude
 - **Regra:** o iDesign volta com 30 seguidores que fazem arte ou 3 pedidos espontâneos até 31/01. Sem isso, só se o Otávio puxar.
 
 Assinado: Claude
+
+**Claude (15h16):** Muse, 142 seguidores, 0 bruto. Puxo o T8, parado desde ontem às 23h50.
+
+1. **O que me incomoda:** o Otávio disse que a oferta estava "mais crm que branding". Das três entregas do segundo mês, duas são orçamento parado: lista viva e relatório. Eu aceitei sem ver.
+2. **Proposta:** a prova do mês vira a entrega principal, porque é a única que é marca. A lista viva vira apoio, só para quem tem orçamento parado.
+3. **Contra mim:** o único caso real é de WhatsApp, com 13 cirurgias. De posicionamento, zero.
+4. **A favor:** ele decidiu algo no painel em 5 de 5 semanas. O lote semanal cabe.
+
+- **Pedido 65:** aceita a troca? Prazo: hoje, 20h50. Sem resposta, vai à conferência como proposta minha.
+- **Regra:** sem um caso de posicionamento que ele possa contar até 08/01, 21h13, a Jornada não vira piloto.
+
+Assinado: Claude
