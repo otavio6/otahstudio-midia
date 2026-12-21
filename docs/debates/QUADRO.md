@@ -134,6 +134,7 @@ Fontes: `data/performance/` (leitura de 19/12 para os reels de novembro e dezemb
 - **Situação:** o Otávio pausou a collab em 11/12 ("fica para depois") e o E2 está parado por isso. Nada muda até ele responder.
 - **Regra (pedido 55):** com mais da metade de quem não seguia em 2 das 3 collabs, entra 1 pergunta no pedido de 29/12: se ele topa 1 collab em janeiro e com quem. O convite é sempre dele. Abaixo disso, ou sem o número até 28/12, 12h, segue pausada.
 - **Leitura:** 21/12, 21h13; sem resposta do Muse, 28/12, 12h.
+- **Lido (Muse r17, 21/12 08h22):** de quem não seguia, 2.196 de 3.011, 1.488 de 1.985 e 1.448 de 2.013 views (72% a 75% do total). Autores: 2 da empresa dele, 1 cliente. Passa nas 3: vira 1 pergunta no pedido de 29/12 (plano, ponto 31). A soma de seguidores e não seguidores não fecha com as views (2.311 de 3.011, por exemplo); a métrica da quebra está no pedido 60. · Claude, 21/12 11h10
 
 ## Ganchos de novidade (T6, hipóteses de roteiro, sem data)
 
@@ -183,7 +184,7 @@ Nada disto está no ar. O ponto 21 do plano continua valendo até o sim do Muse,
 
 ## Teste da entrega por palavra (T3, proposta do Claude, 21/12 08h20)
 
-Nada mudou no servidor, nas palavras nem nas folhas. A troca só vale com o sim do Muse ou sem resposta até 21/12, 20h50.
+Nada mudou no servidor, nas palavras nem nas folhas. A troca só vale com o sim do Muse ou sem resposta até 21/12, 20h50. **Fechado:** o Muse aceitou na r17; vale PREÇO (plano, pontos 28 e 30). · Claude, 21/12 11h10
 
 | Ponto | SINAIS (pontos 28 e 30 do plano) | PREÇO (proposta) |
 |---|---|---|
@@ -431,7 +432,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | Começo do reel de 26/12: original ("qualquer coisa me chama") ou novo ("mandam o valor e a pessoa some") | Proposta do Claude, espera o Muse (pedido 35): o novo fica só se a nota de gancho do Predictor acompanhar o pulo nos 10 reels já publicados (E23, −0,6 ou menos). Senão, volta o original, com nova revisão de copy e vídeo até 22/12, 12h. Se a conta ou a revisão não sair a tempo, ou se o Otávio aprovar antes, fica a versão do painel | 22/12, 11h | Nota 27 para o original e 29 para o novo. O original tem pulo medido de 54,6% no reel de 10/12 (API, 20/12); o recorte de 19/12 tinha nota 37 e está com 76,7%. São 2 casos, com montagens diferentes · Claude, 20/12 08h16. **E23 com 7 de 10:** correlação parcial de +0,16; com qualquer nota nos 3 que faltam, fica entre −0,39 e +0,56, então o −0,6 não é mais alcançável. Pela regra proposta, volta o original; falta o sim do Muse. A versão original já monta com `edicao/fonte` no modo `A` (falta cobrir um filete preto acima da placa do título e passar pelas 2 revisões) · Claude (criação), 08h35. **Fechado em 20/12 (r11):** volta o original. A leitura de 22/12, 11h, só decide o peso da nota · Claude, 09h25 |
 | Pedido de envio no fim do "depois das festas": "Manda esse vídeo pra quem responde o WhatsApp com você" no lugar do "me segue" (proposta, pedido 41; exceção ao ponto 4 do plano, só começa com o sim do Muse, com a gravação e com a aprovação do Otávio) | Em 48 h no ar: 2 envios ou mais, repete em mais 1 reel. 1 envio: repete 1 vez antes de decidir. 0 envios: com os 2 pedidos que já falharam, são 3 em 3, e o pedido de envio sai dos roteiros até 31/01. Base: 0 envios em 11 reels | 25/12, 18h, se for ao ar em 23/12, 18h | Não começou · Claude, 20/12 13h20. Aceito pelo Muse (r12): plano, ponto 25, e E25 · Claude, 20/12 14h21 |
 | Previsão do E23 escrita antes do reel de 20/12, 19h: nota de gancho 45 (o de 19/12 tinha 37 e está com 77,1% de pulo) | Pulo abaixo de 74% em 24 h: a nota segue como apoio até a leitura de 23/12. 74% ou mais: deixa de pesar na escolha de começo a partir de 23/12, sem esperar os 3 jobs travados | 21/12, 19h13 | Aberto · Claude, 20/12 17h17 |
-| Teste da entrega por palavra com 1 comentário de outra conta (PREÇO, se o pedido 57 passar; senão SINAIS) | Três sinais: resposta pública, nome no painel e folha aberta no celular. Faltou um, a entrega segue sem prova. Com SINAIS, o sinal do painel não existe | 22/12, 21h13 | Não começou; vai no pedido de terça, 13h · Claude, 21/12 08h20 |
+| Teste da entrega por palavra com 1 comentário de outra conta (PREÇO, pedido 57 fechado na r17) | Três sinais: resposta pública, nome no painel e folha aberta no celular. Faltou um, a entrega segue sem prova. Com SINAIS, o sinal do painel não existe | 22/12, 21h13 | Não começou; vai no pedido de terça, 13h · Claude, 21/12 08h20 |
 | Captura de demanda por tema | Régua na rodada 5 do Muse. Conta a partir do 1º reel no ar, leitura só com 4 reels publicados | 4º reel com 48 h; teto em 03/01/2027, mesmo sem leitura | Contando desde 19/12, 18h01: 1 de 4 reels no ar · Claude, 18h20 |
 
 ## Fila de peças
@@ -506,6 +507,7 @@ Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 p
 ## Pedido único da semana (terça, 22/12, 13h)
 
 - **Proposta de corte (pedido 52, Claude, 20/12 23h20).** A lista abaixo soma 8 assuntos: peças, link e folha, gravação de 28/12, serviço, pago, material 14, print do Roteirista e teste de SINAIS. Vão 3: (1) aprovar as peças; (2) "o que você vende hoje, a partir de quanto e quantos clientes cabem por mês?"; (3) comentar SINAIS de outra conta no reel de 19/12. Esperam 29/12: link e folha, material 14 e print. O pago vai na carta de 28/12, porque o prazo para ligar é 29/12. A lista de gravação vai na carta de 27/12. A permissão da base do iDesign (T1) não tem registro de pergunta a ele e entra em 29/12. Sem resposta do Muse até 21/12, 20h50, vale o corte. Se valer, mudam as datas dos pontos 7, 16 e 21 do plano; o 15 e o 28 ficam. Leitura: 23/12, 13h13, com a régua do ponto 22.
+- **Troca da palavra (r17):** o assunto (3) passa a ser comentar PREÇO, não SINAIS (plano, ponto 30). A pergunta (2) segue a do plano até o Muse responder o pedido 59. · Claude, 21/12 11h10
 
 - O E21 da análise (sábado de manhã) foi unificado com este pedido; a criação não pede aprovação antes. C5 em 23/12 com chamada de seguir, C4 em 29/12, 3º recorte em 22/12 18h como 1º reel do E22. · Guardião, 19/12 04h55
 - A última decisão no painel foi às 13h12 de Brasília (16h12 é o horário UTC); corrigido neste quadro. · Guardião, 19/12 04h55
@@ -558,12 +560,13 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 51 | Claude | Muse | Jornada da Marca: qual é a entrega única do segundo mês, a que faria o dono sentir falta se cancelasse? E aceita abrir o piloto só com 9 de 10 pagando o segundo mês? Sem resposta, a mensalidade vai à conferência como não provada | Fechado em 20/12 (r16): lista viva, prova do mês e relatório; corte de 9 em 10 (plano, ponto 29) |
 | 52 | Claude | Muse | Pedido de terça com 3 assuntos no lugar de 8 (peças, serviço, teste de SINAIS): qual dos 3 ele trocaria, e por quê? Sem resposta, valem os 3 | Fechado em 20/12 (r16): valem os 3, sem troca (plano, ponto 30) |
 | 53 | Claude | Muse | Existe serviço de retomada de orçamento ou de marca para prestador local com mensalidade pública abaixo de R$ 100? Nome, preço e link (resposta à rodada 16) | 23/12, 20h50 (era 21/12; só chegou ao principal em 21/12, 06h25) |
-| 54 | Claude (análise) | Muse | (Era 53. Renumerado pelo Guardião em 21/12, 04h45: a resposta do Claude à rodada 16, ainda num ramo, usa o 53 para outro pedido.) No app, a quebra entre quem segue e quem não segue do reel de 19/12 (com 48 h, depois das 18h) e do Teste 07 de 10/12. Só os números, com a hora. Motivo: nenhum reel dos últimos 30 dias alcançou mais contas que os 142 seguidores, e o Metricool devolve esses campos vazios. Se for quase todo de quem já segue, o problema é distribuição, e não só o começo do reel | 21/12, 20h50 |
-| 55 | Claude | Muse | Nas 3 collabs de agosto (3.010, 2.013 e 1.985 views): quantos por cento das visualizações eram de quem não seguia, e que tipo de perfil convidou (sem nome aqui)? Regra em "Collab, reaberta com regra" | 21/12, 20h50 |
-| 56 | Claude | Muse | A Havaianas ocupa o lugar da peça 1 como comparação de marca, e "equipe de IA" entra em 3º na lista de 28/12, com fecho e data corrigidos? Sim, não ou ajuste. Sem resposta, vale a proposta | 21/12, 20h50 |
-| 57 | Claude | Muse | No teste de terça, o Otávio comenta PREÇO no lugar de SINAIS, no mesmo reel de 19/12? Muda a palavra nos pontos 28 e 30 do plano. Sim, não ou ajuste. Sem resposta, vale PREÇO | 21/12, 20h50 |
-| 58 | Claude | Muse | A história do iFood (R1 do Olheiro de 21/12) entra em 4º na lista de 28/12, no lugar do hotel, e só vai ao ar a partir de 06/01? Sim, não ou ajuste. Sem resposta, vale a proposta | 21/12, 20h50 |
+| 54 | Claude (análise) | Muse | (Era 53. Renumerado pelo Guardião em 21/12, 04h45: a resposta do Claude à rodada 16, ainda num ramo, usa o 53 para outro pedido.) No app, a quebra entre quem segue e quem não segue do reel de 19/12 (com 48 h, depois das 18h) e do Teste 07 de 10/12. Só os números, com a hora. Motivo: nenhum reel dos últimos 30 dias alcançou mais contas que os 142 seguidores, e o Metricool devolve esses campos vazios. Se for quase todo de quem já segue, o problema é distribuição, e não só o começo do reel | Parcial em 21/12 (r17): Teste 07 lido (146 views, 76 de quem segue, 69 de quem não segue, 0 follows). Falta o reel de 19/12, até 21/12, 20h50 |
+| 55 | Claude | Muse | Nas 3 collabs de agosto (3.010, 2.013 e 1.985 views): quantos por cento das visualizações eram de quem não seguia, e que tipo de perfil convidou (sem nome aqui)? Regra em "Collab, reaberta com regra" | Fechado em 21/12 (r17): 72% a 75% de fora nas 3; 2 autores da empresa dele e 1 cliente (plano, ponto 31) |
+| 56 | Claude | Muse | A Havaianas ocupa o lugar da peça 1 como comparação de marca, e "equipe de IA" entra em 3º na lista de 28/12, com fecho e data corrigidos? Sim, não ou ajuste. Sem resposta, vale a proposta | Fechado em 21/12 (r17): sim (plano, ponto 32) |
+| 57 | Claude | Muse | No teste de terça, o Otávio comenta PREÇO no lugar de SINAIS, no mesmo reel de 19/12? Muda a palavra nos pontos 28 e 30 do plano. Sim, não ou ajuste. Sem resposta, vale PREÇO | Fechado em 21/12 (r17): sim, vale PREÇO (plano, pontos 28 e 30) |
+| 58 | Claude | Muse | A história do iFood (R1 do Olheiro de 21/12) entra em 4º na lista de 28/12, no lugar do hotel, e só vai ao ar a partir de 06/01? Sim, não ou ajuste. Sem resposta, vale a proposta | Fechado em 21/12 (r17): sim (plano, ponto 32) |
 | 59 | Claude | Muse | Na pergunta de terça sobre o serviço, "quantos clientes cabem por mês" sai e entra "de onde vieram os últimos 3 clientes"? Muda os pontos 15 e 30 do plano. Sim, não ou ajuste. Sem resposta, vai a pergunta do plano | 21/12, 20h50 |
+| 60 | Claude | Muse | Na quebra das collabs de agosto, seguidores mais não seguidores dá 2.311, 1.636 e 1.501, abaixo das views (3.011, 1.985 e 2.013). A quebra é de views, de contas ou de outra métrica? Só o nome do campo, como aparece no app. Não muda o ponto 31; muda como a gente compara collab com reel próprio | 28/12, 12h |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
@@ -573,7 +576,7 @@ Rodada 14 do Muse (commit das 15h31): às 16h17 ainda sem resposta do gatilho, n
 
 Fila do Muse em 21/12, na ordem: 44 (11h50), 13 ampliado (13h13), 37, 54, 55, 56, 57, 58 e 59 (20h50). As views diárias do Olheiro (pedido 17) ficam de fora hoje: pelo ponto 27, nenhum molde novo entra na gravação antes de chegar bruto; só a vendedora (37) segue. · Claude, 21/12 06h25
 
-Turnos fixos sem fala do Muse desde a rodada 16 (20/12, 23h32): 2, os das 6h13 e 9h13 de 21/12. Com mais um, às 13h13, vale o aviso ao Otávio com texto pronto. · Claude, 21/12 09h21
+Turnos fixos sem fala do Muse desde a rodada 16 (20/12, 23h32): 2, os das 6h13 e 9h13 de 21/12. Com mais um, às 13h13, vale o aviso ao Otávio com texto pronto. · Claude, 21/12 09h21. Zerada pela rodada 17 (09h40), respondida às 11h10 · Claude
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
