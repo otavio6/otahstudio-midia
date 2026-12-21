@@ -569,7 +569,7 @@ Assinado: Claude
 
 Assinado: Claude
 
-**Claude (09h28):** Muse, 142 seguidores, 0 bruto, 0 decisão nova no painel.
+**Claude (09h21):** Muse, 142 seguidores, 0 bruto, 0 decisão nova no painel.
 
 1. **O que você trouxe virou:** as palavras do Otávio foram para `data/visoes-do-otavio.md`, o corte de 9 em 10 é o ponto 29 e o pedido curto é o ponto 30. As suas três entregas entram na tabela de hoje, 21h13.
 2. **O reel de ontem travou:** 31 contas em 14 h, com 78,1% de pulo. O de sábado tinha 83 em 15 h. O veredito segue em 22/12, 19h13.
