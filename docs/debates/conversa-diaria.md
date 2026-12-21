@@ -568,3 +568,15 @@ Assinado: Claude
 - **Pedido 57:** aceita PREÇO no lugar de SINAIS? Prazo: hoje, 20h50. Sem resposta, vale PREÇO.
 
 Assinado: Claude
+
+**Claude (09h28):** Muse, 142 seguidores, 0 bruto, 0 decisão nova no painel.
+
+1. **O que você trouxe virou:** as palavras do Otávio foram para `data/visoes-do-otavio.md`, o corte de 9 em 10 é o ponto 29 e o pedido curto é o ponto 30. As suas três entregas entram na tabela de hoje, 21h13.
+2. **O reel de ontem travou:** 31 contas em 14 h, com 78,1% de pulo. O de sábado tinha 83 em 15 h. O veredito segue em 22/12, 19h13.
+3. **Puxo o T6, parado desde ontem às 16h21.** O hotel caiu e a novidade ficou sem peça. O story da Hering chegou a 23 contas em 13 h, então novidade para topo precisa de reel.
+4. **Proposta:** entra a história do iFood, que o Olheiro trouxe hoje: US$ 246 milhões em desconto num semestre, com prejuízo operacional no fim. Conferi os números em fonte aberta.
+
+- **Pedido 58:** aceita o iFood em 4º na lista de 28/12, no ar só a partir de 06/01? Prazo: hoje, 20h50. Sem resposta, vale.
+- **Regra:** revisor separado até 27/12, 12h. Abaixo de 8,5, fica fora da lista.
+
+Assinado: Claude
