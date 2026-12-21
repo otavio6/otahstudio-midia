@@ -13,8 +13,8 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **142**, 0 no dia, +2 na semana (+3 na anterior), +8 desde 13/11. Faltam **58**.
 - Meta de trabalho: **200 até 31/01/2027**, 1,38 por dia em 42 dias; ritmo dos últimos 7 dias, **0,29**. Conferência em 31/12 (plano em vigor, ponto 12).
-- Alcance do dia: **48** (parcial, 23h24). 19/12 fechou em **89**.
-- Contas únicas em 7 dias: **134** (14 a 20/12) contra 187 (07 a 13/12), **−28%**. Ontem a queda era de 38%: voltar a postar está recuperando o alcance.
+- Alcance do dia: 20/12 fechou em **51** (Guardião, 21/12 04h40; a leitura das 23h24 era 48, parcial). 19/12 fechou em **89**.
+- Contas únicas em 7 dias: **135** (14 a 20/12, dia fechado) contra 187 (07 a 13/12), **−28%**. Ontem a queda era de 38%: voltar a postar está recuperando o alcance.
 - **O alcance voltou e a visita ao perfil não:** 3 visitas em 19/12 e 3 em 20/12.
 
 ## Decisões de hoje (o que a análise já mudou, com o dado)
@@ -53,7 +53,7 @@ São 2 reels certos na semana, abaixo dos 4 do plano. O 3º depende do bruto de 
 
 **Criação (21/12), o resto**
 1. `account_overview` e `painel_decisoes` primeiro. Confira as 3 programadas (versão igual no registro e no painel). Se o servidor falhar, é a 1ª linha da mensagem. Bruto novo passa na frente de tudo.
-2. **Depois do reel de 26/12, monte o começo reserva do reel de 22/12**, sem tocar na versão do painel: arquivos em `posts/2026-12-22-reel-pedem-desconto/edicao/versao-c/`. Entra a fala de 0 a 4,34 s da origem (tempos em `edicao/palavras.json`), com título novo no quadro 0, e segue o corte que já existe. Alvo de cerca de 30 s. Revisor de copy e revisor de vídeo separados, que não montaram a peça. Grave as notas e não mude `versao` nem `status`.
+2. **Depois do reel de 26/12, monte o começo reserva do reel de 22/12**, sem tocar na versão do painel: arquivos em `posts/2026-12-22-reel-pedem-desconto/edicao/versao-c/`. Entra a fala de 0 a 4,34 s da origem (tempos em `edicao/palavras.json`), com título novo no quadro 0, e segue o corte que já existe. **Cuidado (Guardião, 21/12):** o corte atual vai de 4,417 a 26,417 s do reel de 29/11, então a reserva fica igual aos primeiros 26 s, em sequência, de um reel de 36,6 s que já foi ao ar. Imagem, telas e título têm que ser refeitos desde o segundo 0; se só o título mudar, a reserva não entra (plano de dezembro, 6.4: não republicar o mesmo vídeo). Alvo de cerca de 30 s. Revisor de copy e revisor de vídeo separados, que não montaram a peça. Grave as notas e não mude `versao` nem `status`.
 3. Se o tempo só der para um, é o de 26/12.
 4. **22/12, 6h47:** troque pelo começo reserva só se a decisão de 21/12 à noite mandar. A troca sobe a `versao` no registro e termina antes das 12h.
 5. **A 1ª frase falada diz o problema do dono, falando com ele**, e a tela do quadro 0 repete com outras palavras (`docs/ROTEIRO.md`, Degrau 2). Vale para recorte também: não começar no meio da fala de um personagem. Grave no registro `primeira_frase`: `dono`, `outra pessoa` ou `explicação`, antes de o reel ir ao ar (E26).
@@ -115,12 +115,12 @@ São 2 reels certos na semana, abaixo dos 4 do plano. O 3º depende do bruto de 
 
 ## Perfil (checklist pendente)
 - Feito: **bio** (o Otávio, em 11/12).
-- Título do link, última linha da bio e Linktree com 2 botões (plano, pontos 11, 16 e 21): o debate propõe levar em 29/12, e não na terça, para o pedido ficar em 3 assuntos (pedido 52, resposta até 21/12 20h50).
+- Título do link, última linha da bio e Linktree com 2 botões (plano, pontos 11, 16 e 21): vão no pedido de 29/12, e não na terça. Fechado com o Muse na rodada 16 (20/12, 23h32): na terça vão só 3 assuntos (peças, a pergunta do serviço e o teste de SINAIS); o pago vai na carta de 28/12 e a lista de gravação na de 27/12 · Guardião, 21/12.
 - Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas e a apresentação quando saírem), **nome com "Branding"** ("Otávio Henrique | Branding"), destaques, conferir o Status da conta, limpar os primeiros 20 do "seguindo" (309).
 - Peças com erro ou atraso antigo no painel: só o Otávio cancela.
 
 ## O que falta medir (dado que não temos)
-- **Alcance de quem não segue, por reel.** O conector não separa. O Metricool tem os campos (tipo de seguidor e seguidores por publicação), mas vieram vazios nesta marca em 20/12. O Muse lê a quebra no app: pedido 53 no `QUADRO.md`, para o reel de 19/12 e o Teste 07.
+- **Alcance de quem não segue, por reel.** O conector não separa. O Metricool tem os campos (tipo de seguidor e seguidores por publicação), mas vieram vazios nesta marca em 20/12. O Muse lê a quebra no app: pedido 54 no `QUADRO.md`, para o reel de 19/12 e o Teste 07.
 - De onde vieram os seguidores de 14, 15 e 16/12, dias sem nada no ar pelo painel: o debate descartou a rede do Otávio como causa principal (no máximo 3 de 7) e a origem segue desconhecida.
 - Directs com MARCA, PENSAR ou FOLLOW-UP: o servidor lê a lista antiga de palavras, e só o Otávio vê.
 - Nomes de quem entrou e saiu: depende da exportação do Otávio e do acesso desta tarefa ao `otahstudio-brutos`. Em número: 9 entraram e 5 saíram de 01 a 18/12.

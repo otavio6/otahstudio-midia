@@ -1480,5 +1480,58 @@
   "IGAC03/IGAC05/IGAC06 (alcance e views por tipo de seguidor)",
   "IGPF11 (seguidores por publicação)",
   "IGST (stories)"
- ]
+ ],
+ "releitura_guardiao": {
+  "em": "2026-12-21T04:40-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO",
+  "seguidores": 142,
+  "conta_20_12_fechado": {
+   "alcance": 51,
+   "views": 153,
+   "visitas_perfil": 3,
+   "contas_engajadas": 2,
+   "interacoes": 2,
+   "toques_link": 1
+  },
+  "conta_19_12_fechado": {
+   "alcance": 89,
+   "views": 202,
+   "visitas_perfil": 3
+  },
+  "alcance_unico_14_a_20_12": 135,
+  "alcance_unico_07_a_13_12": 187,
+  "variacao_pct": -28,
+  "views_semana": [
+   513,
+   1118
+  ],
+  "visitas_semana": [
+   27,
+   50
+  ],
+  "reel_venda_esquecida": {
+   "horas_no_ar": 34.6,
+   "alcance": 97,
+   "views": 127,
+   "taxa_pulo_pct": 77.8,
+   "tempo_medio_s": 4.093
+  },
+  "reel_quem_mais_decide": {
+   "horas_no_ar": 9.6,
+   "alcance": 27,
+   "views": 45,
+   "taxa_pulo_pct": 78.6,
+   "tempo_medio_s": 4.57
+  },
+  "story_hering": {
+   "horas_no_ar": 8.6,
+   "alcance": 17,
+   "views": 17,
+   "navegacao": 17,
+   "respostas": 0,
+   "follows": 0,
+   "visitas_perfil": 0
+  },
+  "obs": "A leitura das 23h24 estava certa para a hora dela; aqui o dia está fechado. Vereditos do E19 seguem em 48 h (21/12 18h e 22/12 19h)."
+ }
 }

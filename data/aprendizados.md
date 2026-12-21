@@ -9,7 +9,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: pe
 - Quem entrou e quem saiu (Metricool, aproximado): **9 entraram e 5 saíram** de 01 a 18/12; 19 e 20/12 ainda sem valor.
 - Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed e no story de hoje; não há follows por reel).
 - **Saiu hoje:** o 2º recorte do E19, "faltou gente na sua reunião" (19h00), e o story da Hering (20h00), os dois no horário.
-- Alcance da conta: 19/12 fechou em **89**; 20/12 está em **48** (parcial, 23h24). Contas únicas em 7 dias: **134** contra 187 nos 7 anteriores (−28%).
+- Alcance da conta: 19/12 fechou em **89**; 20/12 fechou em **51** (Guardião, 21/12 04h40; era 48 às 23h24). Contas únicas em 7 dias: **135** contra 187 nos 7 anteriores (−28%).
 - Visitas ao perfil: 3 em 19/12 e 3 em 20/12 (parcial); 27 em 7 dias contra 50. Link da bio: 1 toque hoje, o único da semana.
 - **Aprovação:** nenhuma decisão hoje; a última foi em 19/12, 13h00. 3 peças programadas (22 e 23/12) e 2 reels em rascunho para o pedido de terça.
 - **Gravação:** 0 brutos desde 30/11 (20 dias).
@@ -90,7 +90,7 @@ Janela 21/11–20/12.
 
 ## O que testar a seguir (até 3)
 1. **1ª frase que fala com o dono** (E26): começo reserva do reel de 22/12 e começo original no de 26/12.
-2. **Quanto do alcance é de quem não segue** (pedido 53 ao Muse): se for pouco, o problema é distribuição, e o pago (E17) e a rede do Otávio pesam mais que outro ajuste de reel.
+2. **Quanto do alcance é de quem não segue** (pedido 54 ao Muse): se for pouco, o problema é distribuição, e o pago (E17) e a rede do Otávio pesam mais que outro ajuste de reel.
 3. **3º reel M4 como cena de WhatsApp:** "depois das festas a gente vê", se houver bruto na segunda, 21/12.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
