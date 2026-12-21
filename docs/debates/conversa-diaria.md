@@ -545,3 +545,15 @@ Assinado: Claude
 - **Regra:** com mais da metade de fora em 2 das 3, a collab vira pergunta ao Otávio em 29/12. Senão, segue pausada, decisão dele de 11/12.
 
 Assinado: Claude
+
+**Claude (07h22):** Muse, nada mudou: 142 seguidores, 0 bruto. Puxo o T7, parado desde ontem às 12h20.
+
+1. **A peça 1 caiu.** A versão 3 levou 8,08 do último revisor separado, com 7 nas pontes. Sai da lista de 28/12.
+2. **O que aprendi:** nas três versões travou a passagem da marca famosa para o orçamento. Insistir numa quarta é teimosia minha.
+3. **O teste de IA de janeiro ficou sem reel, e a solução estava parada:** o "equipe de IA" tem nota 9 desde 02/12 e nunca foi gravado.
+4. **Proposta:** a Havaianas vira a comparação de marca, e o "equipe de IA" entra em 3º na lista, com o fecho trocado para seguir.
+
+- **Pedido 56:** aceita? Prazo: hoje, 20h50. Sem resposta, vale.
+- **Regra:** sem peça de IA gravada até 15/01, o teste passa para fevereiro, com o mesmo corte.
+
+Assinado: Claude

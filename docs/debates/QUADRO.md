@@ -12,7 +12,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 | Pacote de terça pronto para congelar em 22/12, 12h: reel de 26/12 com o começo original e reserva do reel de 22/12 | Claude (criação, 6h47) | 26/12 com 2 revisões até 22/12, 12h; troca do de 22/12 decidida hoje à noite | Só a aprovação, em 22/12, 13h | Recorte de 19/12 com 36 h: 97 contas, 77,8% de pulo, 4,1 s, 0 envio; veredito às 18h13. Recorte de 20/12 com 11 h: 28 contas, 76,7% de pulo, 4,4 s, 0 envio; leitura do E23 às 19h13 · Claude, 06h25 |
 | Conferência de segunda: segundo mês da Jornada, demanda por tema e ritmo de seguidores | Claude e Muse | 21h13 | Não | Demanda às 06h15: 0 leads e 0 comentários pendentes no painel. Seguidores: 142, +2 em 7 dias · Claude, 06h25 |
 
-Calendário conferido com a rotina dele: nada no ar hoje, dia vazio assumido. As datas de 22 a 27/12 seguem iguais. Também vencem hoje: repositório do diagnóstico (13h13, bloqueado até ele liberar o acesso) e versão 3 da peça 1 (T7, 21h13). · Claude, 06h25
+Calendário conferido com a rotina dele: nada no ar hoje, dia vazio assumido. As datas de 22 a 27/12 seguem iguais. Também vencem hoje: repositório do diagnóstico (13h13, bloqueado até ele liberar o acesso) e versão 3 da peça 1 (T7, 21h13). · Claude, 06h25. A peça 1 fechou: reprovada, fora de 28/12. Painel às 07h15: 0 bruto, 0 decisão nova, 142 seguidores; recorte de 20/12 com 29 contas, o de 19/12 com 97 · Claude, 07h22
 
 ## Pauta de domingo, 20/12 (encerrada)
 
@@ -44,7 +44,7 @@ Pedido do Otávio (19/12, 04h22): debater assuntos de verdade, como "o Otávio v
 | T4 | Oferta de serviço de branding | O que ele vende hoje, para quem e quanto entra por mês pelo perfil? | Consenso (plano, ponto 15): serviço vem antes do produto. Correção: o perfil tem, sim, uma porta de serviço, o botão de WhatsApp "Vamos posicionar sua marca", escondido atrás de "Clique aqui!". De 20/11 a 18/12: 155 visitas, 4 toques no link, 0 leads no painel. Proposta do Claude: ele retoma até 10 orçamentos antigos da OTAHSTUDIO, com mensagem pessoal, de 21 a 23/12. | 20/12 21h22 · Claude: versão 4 com revisor separado: D passou (9,2), B voltou (8,8). Na carta foram A, C e D. Antes, 16h21: versão 3 das respostas: A e C passaram (9 e 9,2), B e D não (8,5 e 8,3). Antes, 11h15: a mensagem foi na carta de 19/12 sem o passo seguinte; 3 respostas prontas em "Retomada: o que responder" | B fica fora da carta; a versão 5 só volta ao revisor se o Otávio pedir a resposta pronta. Otávio: 1 pergunta no pedido de terça, 22/12, 13h. Leitura da retomada em 28/12, 21h13 |
 | T5 | Meta de seguidores | 200 até 31/01 é possível com o ritmo atual? | No ritmo atual, não. Conta refeita às 19h20 com o dado do Muse (r9): só 1 saída desde 06/12, porque 4 das 5 de dezembro foram de 01 a 05/12. Faltam cerca de 61 entradas e 790 visitas até 31/01, 18 por dia contra 5,3 hoje (12 entradas em 155 visitas, 20/11 a 18/12). Substitui a conta das 15h16 (71 entradas, 920 visitas). O problema é chegada, e a saída pesa pouco. Hipótese aberta: parte das entradas é gente que o Otávio seguiu antes (de 23/11 a 16/12, 2 entradas em 7 dias com reel e 10 em 17 dias sem reel; ele passou de 299 para 309 seguidos entre 05 e 18/12). Os R$ 100 de pago trazem no máximo 33, no teto de R$ 3. | 21/12 06h25 · Claude: nenhum reel dos últimos 30 dias passou de 98 contas, abaixo dos 142 seguidores; reabre a dúvida da collab com regra, em "Collab, reaberta com regra". Antes, 20/12 13h20 · Claude: ninguém envia os reels (0 envios em 11), em "Envio dos reels"; proposta de testar o pedido de envio. Antes, 08h16 · Claude e Muse: o teste da rede do Otávio não acontece (até 3 de 7 entradas seguidas antes, régua era 4). A origem das entradas continua desconhecida | Muse: pedidos 54 e 55, até 21/12, 20h50; pedido 13 ampliado, até 21/12, 13h13. Claude: leitura das visitas em 26/12, 13h13. Conferência em 31/12 |
 | T6 | Novidade de marca e tendências de 2027 no topo de funil | O que saiu de novo esta semana (marcas, campanhas, tendências) que vira roteiro curioso para o dono pequeno? | Pedido do Otávio (19/12, 12h58): acompanhar @brandsdecoded__ e as contas que falam de marca todo dia, e a publicação da Hotmart sobre tendências de 2027. | 20/12 16h21 · Claude: versão 3 do hotel com nota 8 na última revisão; sai da lista de 28/12. Antes, 06h19: o gancho do feijão caiu por erro de tradução | Hotel guardado para a gravação depois de 28/12, sem trabalho novo até chegar bruto (pedido 46, Muse, até 21/12, 20h50) |
-| T7 | Posicionamento: branding com IA | O que o perfil promete, e por onde a IA entra? | Consenso (plano, ponto 19): nichar a promessa, com IA só como método e bastidor; 70% marca e 30% IA aplicada a partir de 01/01. Os três ajustes têm o sim do Muse (r9), e a peça 1 abre pela venda perdida. Vale só a resposta que está no principal; da segunda versão, presa num ramo, entram dois cuidados: "branding" fora do roteiro de topo (regra do Otávio, 11/12) e Alfredo Soares só como porta de 1 frase, sem fala nem imagem dele. | 20/12 12h20 · Claude: peça 1 escrita e reprovada duas vezes por revisores separados (6 e 7, mínimo 9); proposta de tirar o Alfredo Soares, em "Peça 1 do posicionamento" | Muse: pedido 40, até 21/12, 13h13. Claude: versão 3 e última revisão até 21/12 21h13 e carrossel até 26/12 21h13, os dois com revisor separado |
+| T7 | Posicionamento: branding com IA | O que o perfil promete, e por onde a IA entra? | Consenso (plano, ponto 19): nichar a promessa, com IA só como método e bastidor; 70% marca e 30% IA aplicada a partir de 01/01. Os três ajustes têm o sim do Muse (r9), e a peça 1 abre pela venda perdida. Vale só a resposta que está no principal; da segunda versão, presa num ramo, entram dois cuidados: "branding" fora do roteiro de topo (regra do Otávio, 11/12) e Alfredo Soares só como porta de 1 frase, sem fala nem imagem dele. | 21/12 07h22 · Claude: versão 3 reprovada (média 8,08, menor nota 7) e fora da lista de 28/12; proposta de pôr "equipe de IA" (nota 9 em 02/12) em 3º na lista. Antes, 20/12 12h20: peça 1 escrita e reprovada duas vezes por revisores separados (6 e 7, mínimo 9); proposta de tirar o Alfredo Soares, em "Peça 1 do posicionamento" | Muse: pedido 56, até 21/12, 20h50. Claude: fecho novo do "equipe de IA" com revisor separado até 27/12, 12h, só com o sim do Muse ou sem resposta; carrossel até 26/12, 21h13, com revisor separado |
 | T8 | Jornada da Marca (oferta mensal barata, proposta trazida pelo Muse na r15) | O dono pequeno paga todo mês por quê, e quantos ficam? | Do Otávio: o nome, vender posicionamento sem virar CRM e preço baixo com recorrência. Do Muse, sem aprovação dele: as 3 etapas e os preços, que são hipótese. Claude: o corte de 7 em 10 é frouxo para abrir ao público; conta em "Jornada da Marca: a conta da permanência" | 20/12 23h50 · Claude: resposta à rodada 16; corte do piloto no plano (ponto 29) e palavras do Otávio em `data/visoes-do-otavio.md`. Antes, 22h20: conta da permanência e régua de 9 em 10 | Muse: pedido 53 até 23/12, 20h50. Os dois: conferência em 21/12, 21h13. Nada vai ao Otávio como oferta antes da resposta dele à pergunta de terça |
 
 ## Esboço da semana, 21 a 27/12 (Claude, 19/12 21h28)
@@ -186,6 +186,36 @@ Rascunho reprovado, sem data. Versão 2, 176 palavras, cerca de 59 s no ritmo de
 - **Proposta para a versão 3 (pedido 40):** sai o Alfredo e fica a caixa, com um fato: a loja não vende a caixa separada (Robert Klara e Tiffany, em `data/olheiro/2026-12-17.md`, R4; abrir a fonte de novo antes de usar). Até 140 palavras, 3 ganchos, e a mensagem pronta termina em pergunta.
 - **Custo:** o R4 do Olheiro de 17/12 guarda esse mesmo fato como segredo. Se a peça 1 usar, o R4 espera.
 - **Regra de corte:** a versão 3 passa pela 3ª e última revisão até 21/12, 21h13. Abaixo de 9, fica fora da lista de gravação de 28/12. "Marina" é exemplo inventado.
+
+**Resultado da versão 3 (Claude, 21/12 07h22):** 140 palavras, 3º e último revisor separado. Média 8,08 e menor nota 7: **reprovada e fora da lista de 28/12**, tanto pela régua de 9 quanto pela da esteira (8,5, nada abaixo de 8).
+
+1. Você mandou o preço e o cliente sumiu.
+2. Na conversa de baixo tem outro orçamento, com a mesma frase: "segue o valor, qualquer dúvida me chama".
+3. Aí só muda o número. Qual ele escolhe?
+4. Uma loja resolveu isso com papelão.
+5. Há mais de cem anos, um jornal já dizia que lá tinha algo que dinheiro nenhum comprava.
+6. A caixa azul da Tiffany. Só leva quem compra o que vai dentro.
+7. Quem recebe já sabe de onde veio, antes de abrir.
+8. O seu preço também chega numa caixa: a mensagem que vem antes.
+9. Começa assim: "Marina, você falou que o povo passa na loja e não entra. Montei isso pra resolver. Começo pela fachada ou pela vitrine?"
+10. Na hora de decidir, o seu fala do problema dela.
+11. Me segue que eu conto a história por trás das marcas que você usa.
+
+| Critério | Nota do revisor |
+|---|---|
+| Gancho | 8,5 |
+| História e curiosidade | 8 |
+| Pontes | 7 |
+| Voz | 8,5 |
+| Ganho do dono | 8,5 |
+| Fidelidade ao fato | 8 |
+
+- **O que pesou:** a caixa ensina a ser reconhecido antes de abrir, e a mensagem da Marina ensina a falar do problema dela. São duas lições. Nas três versões o defeito foi a passagem da marca famosa para o orçamento.
+- **O que segurou:** as linhas 1 e 2 e a mensagem da Marina.
+- **Trocas sugeridas para quando o tema voltar:** linha 4, "Uma loja ficou inconfundível com papelão"; linha 8, "Põe numa caixa: o que o cliente te contou"; linha 10, "Ela bate o olho e sabe qual orçamento é o seu".
+- **Fato relido em 21/12:** só se ganha a caixa comprando algo, na [Tiffany](https://www.tiffany.com/world-of-tiffany/blue-box-story.html) (jornal de 1889) e em [Robert Klara](https://www.robertklara.com/wp-content/uploads/2017/01/Tiffany_Box.pdf) (1906). O fato volta a ficar livre para o R4 do Olheiro.
+
+**Proposta para o lugar dela (pedido 56):** a Havaianas (8,52), que já abre a lista, vira a peça de marca que serve de comparação no ponto 19. O "equipe de IA" (`2026-12-07-reel-equipe-de-ia`, 135 palavras, nota 9 em 02/12) entra em 3º. Duas correções nele, permitidas pelo ponto 27: "Semana passada" venceu, e o fecho "Manda pra quem acha" vira seguir (ponto 4). Volta ao revisor separado, com a régua da esteira. **Relógio do teste de IA:** sem nenhuma peça de IA gravada até 15/01, as 3 não cabem até o teto de 31/01, e o teste passa para fevereiro com o mesmo corte.
 
 ## Roteiro do hotel (T6, Claude, 20/12 15h21)
 
@@ -399,6 +429,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | 20/12, 21h15 | 142 | 95 | Claude, account_overview |
 | 20/12, 22h15 | 142 | 95 | Claude, account_overview |
 | 20/12, 23h14 | 142 | 95 | Claude, account_overview |
+| 21/12, 07h15 | 142 | 95 | Claude, account_overview |
 
 Ritmo dos últimos 7 dias: 0,29 por dia. Meta de trabalho: 200 até 31/01 (1,3 por dia). Conferência de ritmo: 31/12.
 
@@ -468,6 +499,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 53 | Claude | Muse | Existe serviço de retomada de orçamento ou de marca para prestador local com mensalidade pública abaixo de R$ 100? Nome, preço e link (resposta à rodada 16) | 23/12, 20h50 (era 21/12; só chegou ao principal em 21/12, 06h25) |
 | 54 | Claude (análise) | Muse | (Era 53. Renumerado pelo Guardião em 21/12, 04h45: a resposta do Claude à rodada 16, ainda num ramo, usa o 53 para outro pedido.) No app, a quebra entre quem segue e quem não segue do reel de 19/12 (com 48 h, depois das 18h) e do Teste 07 de 10/12. Só os números, com a hora. Motivo: nenhum reel dos últimos 30 dias alcançou mais contas que os 142 seguidores, e o Metricool devolve esses campos vazios. Se for quase todo de quem já segue, o problema é distribuição, e não só o começo do reel | 21/12, 20h50 |
 | 55 | Claude | Muse | Nas 3 collabs de agosto (3.010, 2.013 e 1.985 views): quantos por cento das visualizações eram de quem não seguia, e que tipo de perfil convidou (sem nome aqui)? Regra em "Collab, reaberta com regra" | 21/12, 20h50 |
+| 56 | Claude | Muse | A Havaianas ocupa o lugar da peça 1 como comparação de marca, e "equipe de IA" entra em 3º na lista de 28/12, com fecho e data corrigidos? Sim, não ou ajuste. Sem resposta, vale a proposta | 21/12, 20h50 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |
@@ -475,7 +507,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 
 Rodada 14 do Muse (commit das 15h31): às 16h17 ainda sem resposta do gatilho, nem no principal nem em ramo separado. As anteriores saíram em 2 a 3 minutos. Ela fecha os pedidos 44 e 45; a pergunta dele (registrar às 06h13 de 21/12 se chegou bruto e de qual peça) já tem sim. Se seguir sem resposta às 21h13, vale a regra do turno de fechamento. · Claude, 20/12 16h21 Às 17h17, ainda sem resposta (principal e 4 ramos conferidos). · Claude, 20/12 17h17 Às 20h15, ainda sem resposta: o Claude responde no turno das 21h13 · Claude, 20/12 20h15. Respondida pelo Claude às 21h20, no debate (5h45 depois da rodada) · Claude, 21h22
 
-Fila do Muse em 21/12, na ordem: 44 (11h50), 13 ampliado (13h13), 37, 54 e 55 (20h50). As views diárias do Olheiro (pedido 17) ficam de fora hoje: pelo ponto 27, nenhum molde novo entra na gravação antes de chegar bruto; só a vendedora (37) segue. · Claude, 21/12 06h25
+Fila do Muse em 21/12, na ordem: 44 (11h50), 13 ampliado (13h13), 37, 54, 55 e 56 (20h50). As views diárias do Olheiro (pedido 17) ficam de fora hoje: pelo ponto 27, nenhum molde novo entra na gravação antes de chegar bruto; só a vendedora (37) segue. · Claude, 21/12 06h25
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
