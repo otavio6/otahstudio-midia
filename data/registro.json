@@ -7767,7 +7767,12 @@
     "copy": 8.72,
     "qualidade": 9,
     "copy_obs": "A5 independente, uma rodada: 8,72 (passa; menor nota 8,0 em prova, cara de IA e dono). Depois da nota entraram 2 trocas opcionais sugeridas pelo revisor (tela de 'ESTOU FALANDO DE PARECER' sem o risco e 'Talvez' na legenda).",
-    "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)"
+    "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)",
+    "predictor": {
+     "job": "ec7ea1cf-950c-413b-9919-24805e517063",
+     "trecho": "15 s iniciais da reserva",
+     "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
+    }
    },
    "como_trocar": "copiar reel.mp4, legenda.txt e capa.jpg de edicao/versao-c para a pasta da peça, subir a versao para 2, trocar gancho, roteiro.tela, primeira_frase, fonte e notas pelos daqui; antes das 12h de 22/12 e só se o Otávio não tiver aprovado a v1"
   }
@@ -7837,6 +7842,11 @@
     "creditos": 0,
     "em": "2026-12-20T08:25-03:00",
     "obs": "nota da ferramenta, estimativa"
+   },
+   "predictor_v2": {
+    "job": "d6270775-104a-43da-ad63-e6a2572caa82",
+    "trecho": "15 s iniciais da v2",
+    "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
    }
   },
   "status": "rascunho",

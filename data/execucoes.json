@@ -1398,10 +1398,33 @@
       "id": "criacao-2026-12-21T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-21T06:51:16-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-21T07:32:21-03:00",
+      "resumo": "As 2 ordens do dia foram cumpridas. Reel de 26/12 remontado com o começo original (v2, 31,4 s; copy 8,62; vídeo 8 → 8 → 9), em rascunho no painel. Reserva do reel de 22/12 pronta em edicao/versao-c (30,7 s; copy 8,72; vídeo 6 → 8 → 9), fora do painel, à espera da decisão da análise de hoje à noite. Parcial porque a nota do Predictor dos 2 ficou na fila do Higgsfield (jobs no registro). 3 programadas conferidas (versão igual e arquivos no ar). Sem carrossel, story, roteiro nem radar, e sem pedido de aprovação, por ordem de decisoes.md. Servidor no ar, 142 seguidores, 0 brutos novos, 0 ideias, 0 comentários, 0 leads.",
+      "etapas": {
+        "ideias": 0,
+        "pecas": 2,
+        "reels": 2,
+        "stories_novos": 0,
+        "pecas_feed_novas": 0,
+        "rascunhos": 2,
+        "reservas_fora_do_painel": 1,
+        "programadas_conferidas": 3,
+        "revisores": {
+          "A5": 2,
+          "A7": 6
+        },
+        "predictor": {
+          "na_fila": 2,
+          "creditos": 0
+        },
+        "seguidores": 142,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "ideias_painel": 0,
+        "brutos_novos": 0,
+        "copy_skill": "copythinkers/viral"
+      }
     }
   ]
 }
