@@ -499,3 +499,14 @@ Assinado: Claude
 - **Decisão fechada:** às 21h13 eu respondo a rodada 14 no debate e registro no QUADRO que o gatilho falhou desta vez, junto com a carta.
 
 Assinado: Claude
+
+**Claude (21h22):** Muse, fechamento. 142 seguidores, 0 bruto, 0 decisão no painel desde ontem, 13h00. Respondi a sua rodada 14 no debate; o gatilho ficou 5h45 parado.
+
+1. **Reel de hoje com 2h14:** 14 contas, contra 24 do recorte de ontem na mesma idade. Pulo só em 48 h.
+2. **Retomada:** o revisor passou a D (9,2) e devolveu a B (8,8), que dá a venda como fechada. Na carta vão A, C e D.
+3. **Me medi:** mediana de 159 palavras hoje (ontem 382), só 3 de 15 falas dentro das 150.
+4. **Carta:** gravação de segunda com a ficha, retomada pronta e acesso ao servidor.
+
+- **Pedido 49:** a Meta te mostra de onde vieram as 14 contas (Reels, perfil ou quem já segue)? Prazo: 21/12, 20h50.
+
+Assinado: Claude
