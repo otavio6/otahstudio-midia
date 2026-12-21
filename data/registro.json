@@ -7719,6 +7719,11 @@
     "em": "2026-12-20T23:40-03:00",
     "por": "análise 20/12",
     "o_que": "começo reserva a montar em edicao/versao-c/ (fala de 0 a 4,34 s da origem, 'Tem concorrente pior do que você vendendo muito mais caro do que você'), com revisores separados. A versão do painel (1) não muda. Motivo: os 2 recortes que não abrem falando com o dono estão com 77,6% e 76,9% de pulo (parciais) e este abre explicando. A troca se decide em 21/12 à noite, pela decisão 1 de data/decisoes.md."
+   },
+   {
+    "em": "2026-12-21T07:35-03:00",
+    "por": "criacao",
+    "o_que": "começo reserva montado em edicao/versao-c (30,7 s), com imagem, telas e título refeitos desde o segundo 0. Revisores separados: copy 8,72; vídeo 6 → 8 → 9, e o último não achou que parece repost. Condição (b) da decisão 1 cumprida. Versão do painel (1) e status não mudaram."
    }
   ],
   "capa": "capa.jpg",
@@ -7746,17 +7751,36 @@
     "trial_reel": false
    }
   },
-  "primeira_frase": "explicação"
+  "primeira_frase": "explicação",
+  "reserva_c": {
+   "situacao": "pronta, fora do painel; só entra se a decisão 1 de data/decisoes.md mandar",
+   "pasta": "edicao/versao-c",
+   "video": "edicao/versao-c/reel.mp4",
+   "legenda": "edicao/versao-c/legenda.txt",
+   "capa": "edicao/versao-c/capa.jpg",
+   "duracao_s": 30.7,
+   "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (0 a 26,417 s)",
+   "tela": "TE PEDEM DESCONTO. ELE COBRA MAIS.",
+   "gancho": "Tem concorrente pior do que você vendendo muito mais caro do que você.",
+   "primeira_frase": "dono",
+   "notas": {
+    "copy": 8.72,
+    "qualidade": 9,
+    "copy_obs": "A5 independente, uma rodada: 8,72 (passa; menor nota 8,0 em prova, cara de IA e dono). Depois da nota entraram 2 trocas opcionais sugeridas pelo revisor (tela de 'ESTOU FALANDO DE PARECER' sem o risco e 'Talvez' na legenda).",
+    "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)"
+   },
+   "como_trocar": "copiar reel.mp4, legenda.txt e capa.jpg de edicao/versao-c para a pasta da peça, subir a versao para 2, trocar gancho, roteiro.tela, primeira_frase, fonte e notas pelos daqui; antes das 12h de 22/12 e só se o Otávio não tiver aprovado a v1"
+  }
  },
  {
   "id": "2026-12-26-reel-mandou-o-preco",
   "data": "2026-12-26",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
-  "titulo": "Reel: viu o preço e não respondeu (recorte)",
-  "tema": "Recorte do Teste 07 (10/12), com outro começo, outro título, telas refeitas e cartela nova: o atendente manda o preço e a pessoa some; a saída é mandar o preço e a pergunta na mesma mensagem",
-  "fonte": "posts/2026-12-01-teste-07-termina-a-conversa-com-uma-data/video.mp4 (15,458 a 19,333 s; 27,0 a 49,025 s) · https://www.instagram.com/reel/DgyEg8IIoCG/",
+  "versao": 2,
+  "titulo": "Reel: viu o preço e esfriou (recorte)",
+  "tema": "Recorte do Teste 07 (10/12), com o começo original, título, telas e cartela novos: o cliente vê o preço, fala 'qualquer coisa me chama' e some; a saída é mandar o preço e a pergunta na mesma mensagem",
+  "fonte": "posts/2026-12-01-teste-07-termina-a-conversa-com-uma-data/video.mp4 (0,25 a 3,875 s; 27,0 a 49,025 s) · https://www.instagram.com/reel/DgyEg8IIoCG/",
   "recorte_de": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
   "experimento": "E22",
   "andar": "topo",
@@ -7765,30 +7789,30 @@
   "angulo": "bolso",
   "metodo": "PAS",
   "pensamento": "Cliente só pergunta o preço e some.",
-  "gancho": "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some.",
+  "gancho": "Quando seu cliente fala 'qualquer coisa me chama', é aí que ele some.",
   "ganchos_reserva": [
-   "Mandou o preço e ele sumiu"
+   "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some (versão 1)"
   ],
   "roteiro": {
-   "tela": "VIU O PREÇO E NÃO RESPONDEU.",
+   "tela": "VIU O PREÇO E ESFRIOU.",
    "fala": [
-    "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some.",
+    "Quando seu cliente fala 'qualquer coisa me chama', é aí que ele some.",
     "(João) É muito comum que, quando você envia o valor, você envia o valor já fechando a conversa.",
     "(João) Em vez disso, você pode tentar fazer o contrário.",
     "(João) Se você presta serviço, no caso, você pode enviar o valor e já perguntar para quando a pessoa deseja realizar o procedimento ou fazer aquele agendamento.",
     "(João) Com isso, você obriga a pessoa a te responder e você consegue manter a conversa."
    ],
-   "cartela": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
+   "cartela": "Seu cliente sumiu depois do preço? Me conta nos comentários o que você mandou junto com o valor",
    "tipo": "comentário (E22)"
   },
   "assinatura": "reel",
   "copy_skill": "copythinkers/viral",
   "notas": {
    "potencia": null,
-   "copy": 8.58,
+   "copy": 8.62,
    "qualidade": 9,
-   "copy_obs": "A5 independente, um revisor por rodada: 8,30 (reprova: 'e a pessoa não some' prometia demais) → 8,58 (passa; menor nota 8,0 em prova). Depois entraram ajustes opcionais sugeridos pelos revisores de copy e de vídeo (uma mensagem só com preço e pergunta; falas inventadas de cliente fora).",
-   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 7 → 9 em todos os critérios (libera)",
+   "copy_obs": "A5 independente, uma rodada: 8,62 (passa; menor nota 8,0 em prova, pela palavra 'obriga', que é da fala gravada). Depois da nota entraram 3 trocas opcionais com o texto do próprio revisor (2º parágrafo e última linha da legenda, cartela).",
+   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 8 (0,4 s sem voz no começo) → 8 (cedilha colada na linha de baixo) → 9 em todos os critérios (libera)",
    "predictor": {
     "ferramenta": "Virality Predictor (Higgsfield)",
     "trecho": "15 s iniciais",
@@ -7825,13 +7849,13 @@
    "edicao": {
     "gancho": {
      "tipo": "dor do dono",
-     "texto_tela": "VIU O PREÇO E NÃO RESPONDEU.",
-     "primeira_frase": "Os atendentes, no caso, mandam o valor e, de repente, a pessoa some",
-     "visual": "tela dividida, conversa que fica sem resposta",
-     "duracao_s": 3.9
+     "texto_tela": "VIU O PREÇO E ESFRIOU.",
+     "primeira_frase": "Quando seu cliente fala qualquer coisa me chama, é aí que ele some",
+     "visual": "painel lima em cima do rosto, balão do cliente que responde e some",
+     "duracao_s": 3.6
     },
     "gancho_tipo": "dor do dono",
-    "duracao_s": 31.6,
+    "duracao_s": 31.4,
     "tecnicas": [
      "tela dividida",
      "conversa de WhatsApp",
@@ -7842,11 +7866,11 @@
     ],
     "som": "mesmo áudio do reel de origem, 1 emenda em silêncio, -14,1 LUFS",
     "cta": "comentário com a situação (E22)",
-    "variavel_testada": "CTA de comentário",
+    "variavel_testada": "1ª frase que fala com o dono (E26), com CTA de comentário (E22)",
     "trial_reel": false
    }
   },
-  "obs": "Rascunho no painel; entra no pedido único de terça, 22/12, 13h (E21). Para o Otávio ouvir: 0 a 0,5 s ('Os atendentes').",
+  "obs": "Rascunho no painel (v2); entra no pedido único de terça, 22/12, 13h (E21). Para o Otávio ouvir: 3,3 a 4,0 s (respiro curto entre ele e o João).",
   "revisoes": [
    {
     "em": "2026-12-20T08:25-03:00",
@@ -7857,8 +7881,14 @@
     "em": "2026-12-20T23:40-03:00",
     "por": "análise 20/12",
     "o_que": "confirmada a volta do começo original (ordem do debate, 09h25): a origem tem 55,0% de pulo e 98 de alcance. Remontagem e 2 revisões até 22/12 12h."
+   },
+   {
+    "em": "2026-12-21T07:35-03:00",
+    "por": "criacao",
+    "o_que": "v2: remontado com o começo original, como mandou o debate de 20/12. O balão 'Qualquer coisa me chama' passou para o lado do cliente, igual à fala; o painel lima cobre todo o texto antigo; título, legenda, cartela e capa novos. Revisores separados: copy 8,62; vídeo 8 → 8 → 9. A v1 não tinha aprovação do Otávio."
    }
-  ]
+  ],
+  "primeira_frase": "dono"
  },
  {
   "id": "2026-12-20-muse-furia",

@@ -1,0 +1,127 @@
+<!doctype html><meta charset=utf-8><style>
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;position:relative;font-family:Inter;overflow:hidden;background:transparent;color:#0B0B0C}
+.s{position:absolute;inset:0;display:none}.a{position:absolute}
+.c{position:absolute;left:0;width:1080px;text-align:center}
+.cap{display:inline-block;background:#D4FF3A;color:#0B0B0C;font-weight:600;font-size:56px;line-height:1.34;letter-spacing:.02em;padding:2px 24px;border-radius:8px;white-space:pre}
+.capk{background:#0B0B0C;color:#D4FF3A}
+.big{font-family:'Inter Display',Inter;font-weight:800;letter-spacing:-.025em}
+svg{position:absolute;left:0;top:0}
+</style><body>
+<div id=s1 class=s><svg id=v1 width=1080 height=1920></svg>
+ <div class="c big" id=t1 style="top:268px;font-size:168px;line-height:1.0"></div>
+ <div class=c style="top:650px"><span id=p1 class="big" style="display:inline-block;background:#0B0B0C;color:#D4FF3A;font-size:92px;line-height:1;padding:24px 40px 26px;border-radius:16px">TALVEZ SEJA ISSO.</span></div></div>
+<div id=s9 class=s><div class=a style="left:0;top:1080px;width:1080px;height:840px;background:#D4FF3A"></div><div class=c style="top:1040px"><span id=c9 class="cap capk"></span></div><div class="c big" style="top:1146px;font-size:84px;line-height:1.08;white-space:nowrap">TE PEDEM DESCONTO.<br>ELE COBRA MAIS.</div><svg id=v9 width=1080 height=1920></svg></div>
+<div id=s2 class=s style="background:#F2F2ED"><div id=h2 class="c big" style="top:280px;font-size:120px;line-height:1.03"></div><svg id=v2 width=1080 height=1920></svg><div class=c style="top:1420px"><span id=c2 class=cap></span></div></div>
+<div id=s3 class=s style="background:#0B0B0C"><svg id=v3 width=1080 height=1920></svg><div class=c style="top:1420px"><span id=c3 class=cap></span></div></div>
+<div id=s4 class=s><svg id=v4 width=1080 height=1920></svg><div id=h4 class="c big" style="top:278px;font-size:92px;line-height:1.06"></div></div>
+<div id=s5 class=s><svg id=v5 width=1080 height=1920></svg><div id=h5 class="c big" style="top:300px;font-size:112px;line-height:1.04"></div>
+ <div class=c id=w5c style="top:430px"><span id=q5 class="big" style="display:inline-block;background:#D4FF3A;font-size:170px;line-height:1;padding:14px 44px 26px;border-radius:20px">PARECER</span></div></div>
+<div id=s6 class=s style="background:#D4FF3A"><div id=h6 class="c big" style="top:296px;font-size:96px;line-height:1.03"></div><svg id=v6 width=1080 height=1920></svg><div id=f6 class="c big" style="top:1190px;font-size:140px;line-height:1.02"></div></div>
+<div id=s8 class=s><svg id=v8 width=1080 height=1920></svg><div id=h8 class="c big" style="top:780px;font-size:128px;line-height:1.04;color:#D4FF3A"></div><div class=c style="top:1086px"><span id=p8 class=big style="display:inline-block;background:#D4FF3A;font-size:164px;line-height:1;padding:22px 44px 30px;border-radius:20px">DESCONTO.</span></div></div>
+<div id=s7 class=s style="background:#0B0B0C"><div id=l7 class=c style="top:500px;font-weight:600;font-size:62px;color:#fff">Te pediram desconto?</div>
+ <div id=m7 class="c big" style="top:620px;font-size:110px;line-height:1.1;color:#D4FF3A">Me conta nos<br>comentários o que<br>a pessoa falou</div>
+ <div id=b7 class=a style="left:110px;top:1110px;width:860px;height:136px;border:4px solid #D4FF3A;border-radius:70px"><img src=avatar.jpg style="position:absolute;left:20px;top:17px;width:94px;height:94px;border-radius:50%;object-fit:cover"><div style="position:absolute;left:142px;top:37px;font-size:42px;font-weight:500;color:#fff"><span id=tx7></span><i id=cu7 style="display:inline-block;width:5px;height:46px;background:#D4FF3A;vertical-align:-9px;margin-left:5px"></i></div></div></div>
+<script>
+const $=i=>document.getElementById(i),cl=x=>Math.max(0,Math.min(1,x)),ez=x=>1-Math.pow(1-cl(x),3),E=(t,a,d=.28)=>ez((t-a)/d);
+const L='#D4FF3A',K='#0B0B0C',W='#FFFFFF',O='#F2F2ED',B='#0050FF';
+const MODE=new URLSearchParams(location.search).get('m')||'B';
+function words(t,list){return list.map(([w,a])=>w==='|'?'<br>':`<span style="display:inline-block;opacity:${t>=a?E(t,a-.04,.14):0};transform:translateY(${(1-E(t,a-.04,.2))*26}px)">${w}</span>`).join(' ').replace(/ <br> /g,'<br>')}
+function pick(t,l){let r='';for(const[x,a]of l)if(t>=a)r=x;return r}
+function cap(el,t,l){const x=pick(t,l);el.textContent=x;el.style.display=x?'inline-block':'none'}
+const T=(x,y,s,fs,f,w=700,an='middle',ex='')=>`<text x=${x} y=${y} text-anchor=${an} font-family="Inter Display,Inter" font-weight=${w} font-size=${fs} fill="${f}" ${ex}>${s}</text>`;
+let uid=0;
+// perfil 420x880
+function perfil(kind,sc,x,y,o=1,hl=false,esc=false){uid++;const v=kind=='v',bg=v?W:K,fg=v?K:W;let g='';
+ g+=`<rect x=0 y=0 width=420 height=880 rx=44 fill="${bg}" stroke="${hl?L:(v?(esc?W:K):L)}" stroke-width=${hl?12:5} />`;
+ g+=`<circle cx=78 cy=104 r=46 fill="${v?W:L}" stroke="${v?K:L}" stroke-width=5 />`+(v?`<circle cx=78 cy=90 r=15 fill="none" stroke="${K}" stroke-width=5 /><path d="M50 130 a28 24 0 0 1 56 0" fill=none stroke="${K}" stroke-width=5 />`:`<path d="M78 76 l24 42 h-48z" fill="${K}"/>`);
+ for(let i=0;i<3;i++){g+=`<rect x=${160+i*80} y=84 width=44 height=14 rx=7 fill="${fg}"/><rect x=${160+i*80} y=108 width=56 height=8 rx=4 fill="${fg}" opacity=.45 />`}
+ g+=`<rect x=32 y=176 width=${v?150:210} height=16 rx=8 fill="${fg}"/><rect x=32 y=206 width=${v?330:260} height=9 rx=4 fill="${fg}" opacity=.45 />`+(v?`<rect x=32 y=226 width=290 height=9 rx=4 fill="${fg}" opacity=.45 />`:'');
+ g+=`<rect x=32 y=254 width=170 height=50 rx=12 fill="${v?'none':L}" stroke="${v?K:L}" stroke-width=4 />`+T(117,289,'Seguir',25,K)+`<rect x=218 y=254 width=170 height=50 rx=12 fill=none stroke="${fg}" stroke-width=4 />`+T(303,289,'Mensagem',25,fg);
+ const s=132,g0=330;const cell=(i)=>[5+(i%3)*(s+7),g0+Math.floor(i/3)*(s+7)];
+ const tv=[[K,'PROMO!',W,26],[L,'50%|OFF',K,44],[W,'BOM|DIA!',B,36],[B,'ÚLTIMAS|VAGAS',W,27],[W,'OFERTA',K,30],[K,'',K,0],[L,'SÓ|HOJE',K,38],[W,'PROMO!',B,26],[B,'FELIZ|SEXTA',L,34]];
+ const tc=[[K,0],[L,1],[K,2],[L,2],[K,1],[L,0],[K,1],[L,2],[K,0]];
+ g+=`<g clip-path="url(#cp${uid})">`;
+ for(let i=0;i<9;i++){const[cx,cy]=cell(i);if(v){const[b,tx,f,fs]=tv[i];g+=`<rect x=${cx} y=${cy} width=${s} height=${s} fill="${b}" stroke="${K}" stroke-width=${b==W?3:0} />`;const ls=tx.split('|');if(tx)ls.forEach((l,k)=>{g+=T(cx+s/2,cy+s/2+fs*.36+(k-(ls.length-1)/2)*fs*1.02,l,fs,f,800,'middle',`transform="rotate(${[-8,0,0,0,7,0,0,-6,0][i]} ${cx+s/2} ${cy+s/2})"`)});else g+=`<circle cx=${cx+92} cy=${cy+40} r=14 fill="${W}"/><path d="M${cx+10} ${cy+112} l40 -52 l28 34 l16 -18 l32 36z" fill="${W}"/>`}
+  else{const[b,m]=tc[i],f=b==L?K:L;g+=`<rect x=${cx} y=${cy} width=${s} height=${s} fill="${b}" stroke="${L}" stroke-width=${b==K?2:0} />`;g+=m==0?`<path d="M${cx+66} ${cy+34} l36 62 h-72z" fill="${f}"/>`:m==1?`<circle cx=${cx+66} cy=${cy+66} r=32 fill=none stroke="${f}" stroke-width=9 />`:`<rect x=${cx+30} y=${cy+44} width=72 height=12 rx=6 fill="${f}"/><rect x=${cx+30} y=${cy+68} width=44 height=12 rx=6 fill="${f}"/>`}}
+ g+='</g>';
+ return `<clipPath id=cp${uid}><path d="M4 320 H416 V836 a40 40 0 0 1 -40 40 H44 a40 40 0 0 1 -40 -40z"/></clipPath><g opacity=${o} transform="translate(${x} ${y}) scale(${sc})">${g}</g>`}
+const tag=(x,y,s,o=1,k=true)=>{const w=s.length*25+70;return `<g opacity=${o}><rect x=${x-w/2} y=${y} width=${w} height=64 rx=12 fill="${k?K:W}" stroke="${K}" stroke-width=4 />`+T(x,y+46,s,38,k?L:K,700)+'</g>'};
+function tap(x,y,t,a){const p=cl((t-a)/.5);if(t<a-.3||t>a+.55)return'';const r=t<a?46-8*ez((t-a+.3)/.3):38+60*ez(p);return `<circle cx=${x} cy=${y} r=${r} fill="${L}" fill-opacity=${t<a?.35:.35*(1-p)} stroke="${K}" stroke-width=6 opacity=${t<a?E(t,a-.3,.15):1-p} />`}
+const N1=50,F0=106,F1=572,HOLD=12; // B
+function set(O_){uid=0;
+ const f=Math.round(O_*24);let t,mode='';
+ if(MODE=='B'){ if(f<N1){mode='open';t=O_}else if(f<N1+F1-F0)t=(f-N1+F0)/24;else if(f<N1+F1-F0+HOLD){t=(F1-1)/24+(f-(N1+F1-F0)+1)/24;mode='hold'}else{mode='end';t=(f-(N1+F1-F0+HOLD))/24}}
+ else if(MODE=='C'&&f<105){mode='gan';t=f/24}else if(MODE=='C'){if(f<643){t=f/24}else{mode='end';t=(f-643)/24}}else if(f<537){t=(F0+f)/24}else{mode='end';t=(f-537)/24}
+ const n=mode==''||mode=='hold';
+ const show={s9:mode=='gan',s1:mode=='open',s2:n&&t<7.958,s3:n&&t>=7.958&&t<13.40,s4:n&&t>=13.40&&t<17.16,s5:n&&t>=17.16&&t<20.99,s6:n&&t>=20.99&&t<24.28,s8:n&&t>=24.28,s7:mode=='end'};
+ for(const k in show)$(k).style.display=show[k]?'block':'none';
+ if(show.s1){const z=1+.02*cl(t/2);$('t1').innerHTML='TE PEDEM<br>DESCONTO.';$('t1').style.transform=`scale(${z})`;
+  const u=E(t,1.42,.35);
+  $('v1').innerHTML=`<path fill-rule=evenodd fill="${L}" d="M0 0H1080V1920H0Z M304 872 H776 a44 44 0 0 1 44 44 V1456 a44 44 0 0 1 -44 44 H304 a44 44 0 0 1 -44 -44 V916 a44 44 0 0 1 44 -44Z"/><rect x=${540-455*u} y=606 width=${910*u} height=14 rx=7 fill="${K}"/>`;
+  const p=t<.12?1:1+.07*Math.sin(Math.PI*cl((t-.12)/.5));$('p1').style.transform=`scale(${p})`}
+
+ if(show.s9){const B_=(y,w,k,tx,a)=>`<rect x=100 y=${y} width=${w} height=88 rx=16 fill="${k?K:W}" stroke="${K}" stroke-width=5 />`+`<g opacity=${a}>`+T(136,y+59,tx,42,k?L:K,700,'start')+'</g>';
+  const p=E(t,2.12,.3);// 0: trabalho, 1: preço
+  const gr=E(t,.8,.45),pr=E(t,2.7,.5);let g='';
+  if(p<=0){g+=B_(1362,880,true,'SEU TRABALHO',1)+B_(1466,880-480*gr,false,'O DELE',1)}
+  else{g+=B_(1362,880-480*p,true,'SEU PREÇO',p)+B_(1466,400+480*pr,false,'O DELE',1)}
+  $('v9').innerHTML=g;
+  cap($('c9'),t,[['TEM CONCORRENTE',0],['PIOR DO QUE VOCÊ',.8],['VENDENDO MUITO MAIS CARO',2.1],['DO QUE VOCÊ',3.72]])}
+ if(show.s2){const hA=MODE=='A'&&t<6.39;
+  $('h2').innerHTML=hA?'':words(t,MODE=='A'?[['O',0],['CLIENTE',0],['|',0],['NÃO',0],['TEM',0],['COMO',0],['|',0],['TESTAR',0],['ANTES',0]]:[['O',4.5],['CLIENTE',MODE=='C'?4.5:4.62],['|',0],['NÃO',4.94],['TEM',5.18],['COMO',5.4],['|',0],[MODE=='C'?`<span style="display:inline-block;transform:translateX(${206*(1-E(t,6.96,.2))}px)">TESTAR</span>`:'TESTAR',5.64],...(MODE=='C'?[['ANTES',7.0]]:[])]);
+  let g='';
+  if(hA){const z=1+.03*cl((t-4.4167)/1.6);g+=`<g transform="translate(540 497) scale(${z}) translate(-540 -497)"><rect x=70 y=262 width=940 height=470 rx=30 fill="${L}"/>`+T(540,430,'TE PEDEM',150,K,800,'middle','letter-spacing=-4')+T(540,570,'DESCONTO.',150,K,800,'middle','letter-spacing=-4')+`<rect x=190 y=616 width=700 height=90 rx=14 fill="${K}"/>`+T(540,680,'TALVEZ SEJA ISSO.',64,L,800,'middle','letter-spacing=-1')+'</g>'}
+  const a=MODE!='B'?1:E(t,4.5,.35),y0=780+(1-a)*60;const sh=t>=5.82&&t<6.25?Math.sin((t-5.82)*46)*14*(1-(t-5.82)/.43):0;const lk=t>=5.82;
+  g+=`<g opacity=${a}><rect x=170 y=${y0} width=740 height=580 rx=40 fill="${W}" stroke="${K}" stroke-width=6 />`;
+  g+=`<g transform="translate(540 ${y0+190})"><path d="M-130 -60 L0 -120 L130 -60 V80 L0 140 L-130 80Z" fill="${L}" stroke="${K}" stroke-width=7 stroke-linejoin=round /><path d="M-130 -60 L0 0 L130 -60 M0 0 V140" fill=none stroke="${K}" stroke-width=7 stroke-linejoin=round /><path d="M-65 -90 L65 -30 V10" fill=none stroke="${K}" stroke-width=7 stroke-linejoin=round /></g>`;
+  g+=T(540,y0+404,'SEU SERVIÇO',54,K,800,'middle',`opacity=${MODE!='B'?1:E(t,6.5,.2)}`);
+  g+=`<g transform="translate(${sh} 0)"><rect x=230 y=${y0+440} width=620 height=104 rx=52 fill="${lk?K:L}" stroke="${K}" stroke-width=5 />`+(lk?`<g transform="translate(316 ${y0+492})"><rect x=-22 y=-8 width=44 height=34 rx=7 fill="${L}"/><path d="M-13 -8 v-10 a13 13 0 0 1 26 0 v10" fill=none stroke="${L}" stroke-width=7 /></g>`:'')+T(lk?570:540,y0+509,'TESTAR ANTES',48,lk?L:K,700)+'</g></g>';
+  g+=tap(740,y0+492,t,5.78);
+  const at=E(t,7.14,.2);if(at>0)g+=`<rect x=398 y=${y0+528} width=${340*at} height=9 rx=4 fill="${L}"/>`;
+  $('v2').innerHTML=g;
+  if(hA)cap($('c2'),t,[['O CLIENTE NÃO TEM',4.4],['COMO TESTAR',5.42],['O SEU SERVIÇO',6.4]]);else cap($('c2'),t,[[MODE!='B'?'':'O SEU SERVIÇO',6.46],['',7.05]]);
+ }
+ if(show.s3){let g='';
+  if(t<9.82){const a=E(t,7.92,.3),y=(1-a)*90+400;
+   g+=`<g opacity=${a} transform="translate(270 ${y})"><rect width=540 height=900 rx=54 fill="${W}" stroke="${L}" stroke-width=7 /><rect x=40 y=64 width=460 height=84 rx=24 fill="${O}" stroke="${K}" stroke-width=4 /><circle cx=86 cy=103 r=16 fill=none stroke="${K}" stroke-width=6 /><path d="M98 115 l14 14" stroke="${K}" stroke-width=6 stroke-linecap=round />`+T(136,118,'Pesquisar',36,K,500,'start');
+   const r=(yy,s,v,d)=>{const e=E(t,d,.25);return `<g opacity=${e} transform="translate(0 ${(1-e)*20})"><circle cx=100 cy=${yy} r=44 fill="${v?W:K}" stroke="${K}" stroke-width=5 />`+(v?`<circle cx=100 cy=${yy-13} r=14 fill="none" stroke="${K}" stroke-width=5 /><path d="M74 ${yy+25} a26 22 0 0 1 52 0" fill=none stroke="${K}" stroke-width=5 />`:`<path d="M100 ${yy-25} l22 38 h-44z" fill="${L}"/>`)+T(170,yy-2,s,40,K,700,'start')+`<rect x=170 y=${yy+16} width=200 height=10 rx=5 fill="${K}" opacity=.4 /></g>`};
+   g+=r(236,'Seu perfil',true,8.55)+r(372,'Concorrente',false,8.8)+`<path d="M40 304 H500" stroke="${K}" stroke-width=3 opacity=.25 />`+[10,9,7].map((n,ri)=>[...Array(n).keys()].map(i=>{const w=41,gp=8,x0=(540-(n*w+(n-1)*gp))/2;return `<rect x=${x0+i*(w+gp)} y=${560+ri*72} width=${w} height=58 rx=9 fill="${O}" stroke="${K}" stroke-width=3 />`}).join('')).join('')+`<rect x=130 y=776 width=280 height=58 rx=9 fill="${O}" stroke="${K}" stroke-width=3 /><rect x=424 y=776 width=88 height=58 rx=9 fill="${L}" stroke="${K}" stroke-width=3 /></g>`;
+   g+=tap(270+440,y+236,t,9.52);
+  }else{
+   const b=E(t,10.92,.35),bo=E(t,11.04,.28),m=E(t,12.46,.3);const a=E(t,9.82,.28);
+   const x1=330-230*b,sc1=1-.0*b;
+   g+=perfil('v',1+.04*(1-b)*a,x1-8*(1-b),412+(1-a)*50,a*(1-.62*m),false,true);g+=`<g opacity=${1-.62*m}>`+tag(x1+210,320,'VOCÊ',a,false).replace(`stroke="${K}"`,`stroke="${W}"`)+'</g>';
+   if(b>0){g+=perfil('c',1+.05*m,560+(1-b)*80-10*m,412-22*m,bo,m>.2);g+=tag(770,320-22*m,'CONCORRENTE',bo).replace(`fill="${K}"`,`fill="${K}"`).replace(`stroke="${K}"`,`stroke="${L}"`);}
+   g+=tap(770,800,t,12.5);
+  }
+  $('v3').innerHTML=g;
+  cap($('c3'),t,[['ELE ABRE O INSTA',7.95],['ENTRA NO SEU PERFIL',9.48],['ENTRA NO CONCORRENTE',10.9],['E DECIDE POR ALI',12.3]]);}
+ if(show.s4){let g=`<rect width=1080 height=1920 fill="${O}"/><rect x=540 width=540 height=1920 fill="${K}"/><rect y=250 width=1080 height=248 fill="${L}"/>`;
+  g+=T(270,590,'VOCÊ',46,K,800)+T(810,590,'CONCORRENTE',46,L,800);
+  const S_=150,G=10,tv=[[K,'PROMO!',W,30],[L,'50%|OFF',K,50],[W,'BOM|DIA!',B,42],[B,'ÚLTIMAS|VAGAS',W,31],[W,'OFERTA',K,34],[K,'FRETE|GRÁTIS',L,30],[L,'SÓ|HOJE',K,44],[W,'PROMO!',B,30],[B,'FELIZ|SEXTA',L,40]],tc=[[K,0],[L,1],[K,2],[L,2],[K,1],[L,0],[K,1],[L,2],[K,0]],rot=[-8,0,0,0,7,0,0,-6,0];
+  for(let i=0;i<9;i++){const e=E(t,13.42+i*.09,.22),dx=(i%3)*(S_+G),dy=Math.floor(i/3)*(S_+G)+(1-e)*30;
+   const[b,tx,f,fs]=tv[i],x=35+dx,y=626+dy,ls=tx.split('|');
+   g+=`<g opacity=${e}><rect x=${x} y=${y} width=${S_} height=${S_} fill="${b}" stroke="${K}" stroke-width=4 />`+ls.map((l,k)=>T(x+S_/2,y+S_/2+fs*.36+(k-(ls.length-1)/2)*fs*1.02,l,fs,f,800,'middle',`transform="rotate(${rot[i]} ${x+S_/2} ${y+S_/2})"`)).join('')+'</g>';
+   const[b2,m]=tc[i],q=b2==L?K:L,X=575+dx;g+=`<g opacity=${e} transform="translate(${X} ${y}) scale(${S_/132})"><rect width=132 height=132 fill="${b2}" stroke="${L}" stroke-width=${b2==K?2.5:0} />`+(m==0?`<path d="M66 34 l36 62 h-72z" fill="${q}"/>`:m==1?`<circle cx=66 cy=66 r=32 fill=none stroke="${q}" stroke-width=9 />`:`<rect x=30 y=44 width=72 height=12 rx=6 fill="${q}"/><rect x=30 y=68 width=44 height=12 rx=6 fill="${q}"/>`)+'</g>'}
+  const z=E(t,16.3,.25);if(z>0)g+=`<g opacity=${z} transform="translate(0 ${(1-z)*30})">`+T(270,1330,'$',170,K,800)+T(810,1330,'$$$',210,L,800)+'</g>';
+  $('v4').innerHTML=g;
+  $('h4').innerHTML=t<14.96?words(t,[['FAZ',13.4],['A',13.5],['SEGUINTE',13.62],['|',0],['PERGUNTA',13.96]]):words(t,[['QUAL',14.96],['PARECE',15.3],['|',0],['MAIS',15.98],['CARO?',16.36]]);}
+ if(show.s5){$('v5').innerHTML=`<path fill-rule=evenodd fill="${O}" d="M0 0H1080V1920H0Z M202 742 H878 a40 40 0 0 1 40 40 V1514 a40 40 0 0 1 -40 40 H202 a40 40 0 0 1 -40 -40 V782 a40 40 0 0 1 40 -40Z"/>`;
+  const q=t>=20.08,p=t>=19.56;$('h5').style.fontSize=p?'76px':t<18.2?'86px':'112px';$('h5').style.top=p?'300px':'350px';
+  $('h5').innerHTML=t<18.2?words(t,[['E',17.17],['AQUI',17.28],['EU',17.46],['NÃO',17.56],['|',0],['ESTOU',17.62],['NEM',17.72],['FALANDO',17.84]]):!p?words(t,[['DE',18.16],['COBRAR',18.3],['|',0],['MAIS',18.84],['CARO',19.18]]):words(t,[['ESTOU',19.56],['FALANDO',19.64],['DE',19.84]]);
+  $('w5c').style.display=q?'block':'none';$('q5').style.transform=`scale(${.9+.1*E(t,20.08,.2)})`}
+ if(show.s6){$('h6').innerHTML=words(t,[['SE',20.98],['O',21.2],['DELE',21.32],['PARECER',21.48],['|',0],['MAIS',21.7],['CARO',21.98]]);
+  let g='';const a=E(t,20.96,.28),b=E(t,21.68,.3);
+  const tg=(x,y,w,h,o,k,nm,ds,fs)=>`<g opacity=${o}><path d="M${x+60} ${y} H${x+w-28} a28 28 0 0 1 28 28 V${y+h-28} a28 28 0 0 1 -28 28 H${x+60} L${x} ${y+h/2}Z" fill="${k?K:W}" stroke="${K}" stroke-width=6 stroke-linejoin=round /><circle cx=${x+66} cy=${y+h/2} r=13 fill="${k?L:K}"/>`+T(x+112,y+h/2+15,nm,44,k?L:K,700,'start')+T(x+w-48,y+h/2+fs*.36,ds,fs,k?L:K,800,'end')+'</g>';
+  g+=tg(270,566,540,170,a,false,'VOCÊ','$',110);
+  g+=tg(80+(1-b)*60,786,920,290,b,true,'CONCORRENTE','$$$',190);
+  $('v6').innerHTML=g;
+  $('f6').innerHTML=t<23.10?words(t,[['PRONTO,',22.46]]):words(t,[['VOCÊ',23.1],['JÁ',23.28],['TEM',23.42],['|',0],['A',23.52],['RESPOSTA',23.58]])}
+ if(show.s8){const ap=cl((t-26.20)/.16);$('v8').innerHTML=`<path fill-rule=evenodd fill="${K}" d="M0 0H1080V1920H0Z M384 274 H696 a40 40 0 0 1 40 40 V668 a40 40 0 0 1 -40 40 H384 a40 40 0 0 1 -40 -40 V314 a40 40 0 0 1 40 -40Z"/><rect x=330 y=260 width=420 height=460 fill="${K}" opacity=${ap} />`;
+  $('h8').innerHTML=words(t,[['TALVEZ',24.24],['SEJA',24.52],['|',0],['POR',24.76],['ISSO',25.02]]);
+  if(t>=25.26)$('h8').innerHTML=words(t,[['POR',0],['ISSO',0],['QUE',25.26],['|',0],['TE',25.38],['PEDEM',25.48]]);
+  const e=E(t,25.74,.22);$('p8').style.opacity=t>=25.74?1:0;$('p8').style.transform=`scale(${.8+.2*e})`}
+ if(show.s7){for(const[i,a]of[['l7',-.05],['m7',.12],['b7',.5]]){const e=E(t,a,.28);$(i).style.opacity=e;$(i).style.transform=`translateY(${(1-e)*24}px)`}
+  const s='A pessoa falou que…';$('tx7').textContent=s.slice(0,Math.max(0,Math.floor((t-.8)*20)));$('cu7').style.opacity=(Math.floor(t*2.6)%2)?0:1}
+}
+</script>

@@ -1,0 +1,119 @@
+{
+ "segmentos": [
+  {
+   "ini": 0.0,
+   "fim": 26.417
+  },
+  {
+   "ini": 0,
+   "fim": 4.25
+  }
+ ],
+ "palavras": [
+  {
+   "texto": "TEM CONCORRENTE",
+   "inicio": 0,
+   "fim": 0.8
+  },
+  {
+   "texto": "PIOR DO QUE VOCÊ",
+   "inicio": 0.8,
+   "fim": 2.1
+  },
+  {
+   "texto": "VENDENDO MUITO MAIS CARO",
+   "inicio": 2.1,
+   "fim": 3.72
+  },
+  {
+   "texto": "DO QUE VOCÊ",
+   "inicio": 3.72,
+   "fim": 4.375
+  },
+  {
+   "texto": "O CLIENTE NÃO TEM COMO",
+   "inicio": 4.5,
+   "fim": 5.64
+  },
+  {
+   "texto": "TESTAR ANTES",
+   "inicio": 5.64,
+   "fim": 7.95
+  },
+  {
+   "texto": "ELE ABRE O INSTA",
+   "inicio": 7.95,
+   "fim": 9.48
+  },
+  {
+   "texto": "ENTRA NO SEU PERFIL",
+   "inicio": 9.48,
+   "fim": 10.9
+  },
+  {
+   "texto": "ENTRA NO CONCORRENTE",
+   "inicio": 10.9,
+   "fim": 12.3
+  },
+  {
+   "texto": "E DECIDE POR ALI",
+   "inicio": 12.3,
+   "fim": 13.44
+  },
+  {
+   "texto": "FAZ A SEGUINTE PERGUNTA",
+   "inicio": 13.44,
+   "fim": 14.98
+  },
+  {
+   "texto": "QUAL PARECE MAIS CARO?",
+   "inicio": 14.98,
+   "fim": 17.167
+  },
+  {
+   "texto": "E AQUI EU NÃO ESTOU NEM FALANDO",
+   "inicio": 17.167,
+   "fim": 18.2
+  },
+  {
+   "texto": "DE COBRAR MAIS CARO",
+   "inicio": 18.2,
+   "fim": 19.56
+  },
+  {
+   "texto": "ESTOU FALANDO DE PARECER",
+   "inicio": 19.56,
+   "fim": 20.99
+  },
+  {
+   "texto": "SE O DELE PARECER MAIS CARO",
+   "inicio": 21.0,
+   "fim": 22.46
+  },
+  {
+   "texto": "PRONTO,",
+   "inicio": 22.46,
+   "fim": 23.1
+  },
+  {
+   "texto": "VOCÊ JÁ TEM A RESPOSTA",
+   "inicio": 23.1,
+   "fim": 24.3
+  },
+  {
+   "texto": "TALVEZ SEJA POR ISSO",
+   "inicio": 24.3,
+   "fim": 25.26
+  },
+  {
+   "texto": "QUE TE PEDEM DESCONTO.",
+   "inicio": 25.26,
+   "fim": 26.375
+  },
+  {
+   "texto": "Te pediram desconto? Me conta nos comentários o que a pessoa falou",
+   "inicio": 26.792,
+   "fim": 30.667
+  }
+ ]
+}

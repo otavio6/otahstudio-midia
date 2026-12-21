@@ -1,0 +1,42 @@
+[
+ {
+  "id": "D1",
+  "resposta": "feito",
+  "o_que": "cartão de 760x816 em x 160, y 740 sobre #F2F2ED; texto novo em cima, no tempo da fala, sem pílulas repetidas e sem o risco: 'EU NÃO ESTOU NEM FALANDO' → 'DE COBRAR MAIS CARO' → 'ESTOU FALANDO DE' + 'PARECER'"
+ },
+ {
+  "id": "D2",
+  "resposta": "feito",
+  "o_que": "tela partida claro/preto, sem rosto e sem moldura de celular; grade 3x3 entra quadro a quadro; pergunta em faixa lima de y 250 a 498; $ e $$$ em 16,3 s"
+ },
+ {
+  "id": "D3",
+  "resposta": "feito",
+  "o_que": "sobra eliminada pelo recorte; quadros 481 a 486 conferidos um a um"
+ },
+ {
+  "id": "D4",
+  "resposta": "feito",
+  "o_que": "rosto em cima (y 274 a 708), frase em y 780 e DESCONTO em y 1086"
+ },
+ {
+  "id": "D5",
+  "resposta": "feito",
+  "o_que": "120 px e 96 px"
+ },
+ {
+  "id": "D6",
+  "resposta": "feito",
+  "o_que": "80 px e 60 px"
+ },
+ {
+  "id": "D7",
+  "resposta": "feito",
+  "o_que": "#0050FF"
+ },
+ {
+  "id": "D8",
+  "resposta": "para_otavio",
+  "o_que": "ouvir 4,3 a 5,0 s; ganho anotado no 07_audio.json"
+ }
+]

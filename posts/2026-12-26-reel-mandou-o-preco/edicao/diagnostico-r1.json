@@ -1,100 +1,76 @@
 {
  "rodada": 1,
  "revisor": "agente separado",
- "peca": "posts/2026-12-26-reel-mandou-o-preco/reel.mp4",
  "notas": {
-  "1. Áudio": 9,
-  "2. Imagem": 9,
-  "3. Corte": 9,
-  "4. A edição explica o que está sendo dito": 8,
-  "5. Variedade": 9,
-  "6. Composição": 7,
-  "7. Identidade": 9,
-  "8. Nível da referência": 8,
-  "9. Propósito": 9
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 8,
+  "4_edicao_explica": 9,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
  },
- "nota_final": 7,
+ "nota_final": 8,
  "decisao": "refaz",
  "itens": [
   {
    "id": "D1",
-   "tempo": "3,875 a 6,1 s",
-   "criterio": "6. Composição",
+   "tempo": "0,0 a 0,41 s",
+   "criterio": "3. Corte",
    "tipo": "reprova",
-   "evidencia": "A placa lima (x 70 a 1010, y 496 a 661) entra inteira e as palavras surgem uma a uma com o lugar já reservado. A 2ª linha fica vazia de 3,875 a 4,6 s. Em 4,75 s 'QUANDO' ocupa x 102 a 349 (centro 225, 315 px à esquerda do eixo 540), enquanto a 1ª linha está centrada. É a única legenda em placa do vídeo que faz isso; as outras entram em bloco.",
-   "acao": "Na cena s2, mostrar as duas linhas completas e centradas já no quadro 93 (45 caracteres em 2,6 s = 17 car/s), mantendo a placa do mesmo tamanho para cobrir a legenda da origem. Se quiser marcar a palavra falada, deixar as ainda não ditas em preto a 35%, nunca invisíveis.",
-   "ganho": "6: 7 → 8"
+   "evidencia": "0,40 s sem voz no começo; a legenda entra 0,41 s antes da palavra (limite 0,2 s)",
+   "acao": "começar o trecho em 0,25 s da origem (cortar 6 quadros) e adiantar os tempos"
   },
   {
    "id": "D2",
-   "tempo": "20,417 a 20,458 s (quadros 490 e 491)",
-   "criterio": "6. Composição",
-   "tipo": "reprova",
-   "evidencia": "O cartão 'Tenho terça de manhã ou quinta à tarde.' aparece translúcido e com a 2ª linha para fora do balão preto, que ainda está crescendo. Só cabe a partir do quadro 492. É a mensagem principal do vídeo.",
-   "acao": "Separar a opacidade do cartão do crescimento do balão: o balão cresce a partir de t=43,50 (origem) e o cartão entra só em t=43,67 (20,54 s no final), quando a altura já passou de 410 px.",
-   "ganho": "6: 8 → 9 (junto com D3); 8: 8 → 9 (junto com D3 e D5)"
+   "tempo": "3,86 a 3,90 s",
+   "criterio": "3. Corte",
+   "tipo": "ouvir",
+   "evidencia": "só 0,04 s abaixo de -32 dB entre 'some' e 'É muito comum'; nenhuma palavra comida",
+   "acao": "abrir 4 quadros de som de sala com 4 quadros do bruto do João; não congelar o Otávio"
   },
   {
    "id": "D3",
-   "tempo": "26,0 a 27,375 s",
-   "criterio": "6. Composição",
-   "tipo": "reprova",
-   "evidencia": "Na frase de conclusão, a cedilha de 'PREÇO' termina em y=1089 e o 'N' de 'NA MESMA' começa em y=1092: 2 px livres, parece encostado. Entre a 2ª e a 3ª linha há cerca de 34 px.",
-   "acao": "Descer 24 px as linhas 'NA MESMA' (y 1186 → 1210) e 'MENSAGEM.' (y 1316 → 1340).",
-   "ganho": "6: 8 → 9 (junto com D2)"
+   "tempo": "21,08 a 25,87 s",
+   "criterio": "4. A edição explica",
+   "tipo": "sugestao",
+   "evidencia": "o balão mostra só os horários; a pergunta some por 4,8 s",
+   "acao": "pergunta em 44 px na 1ª linha e horários em 40 px"
   },
   {
    "id": "D4",
-   "tempo": "23,3 a 25,875 s",
-   "criterio": "4. A edição explica o que está sendo dito",
-   "tipo": "reprova",
-   "evidencia": "Os balões 'Quinta à tarde.' (cliente) e 'Combinado, te espero!' não estão em nenhuma fala da transcrição do 07_audio.json nem nas telas da origem. EDICAO.md §6e: 'Nada de fala inventada na tela [...] Exemplo de cliente que ele não disse reprova'. 'Terça de manhã ou quinta à tarde' já estava na tela do reel publicado, por isso não entra aqui.",
-   "acao": "Trocar os dois balões por elementos com as palavras ditas: em 23,28 s, depois das reticências, a pílula 'A PESSOA RESPONDEU'; em 24,5 s, a pílula 'CONVERSA ABERTA' com o cadeado aberto, par da 'CONVERSA ENCERRADA' de 9,0 s. Se a equipe quiser manter a resposta do cliente, só com o OK do Otávio para a exceção (para_otavio).",
-   "ganho": "4: 8 → 9"
+   "tempo": "0,0 a 3,87 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "vãos de 24, 24 e 19 px",
+   "acao": "subir legenda, balão e sublinhado 4 px"
   },
   {
    "id": "D5",
-   "tempo": "8,8 a 9,458 s; 18,9 a 20,4 s; 21,083 a 25,875 s",
-   "criterio": "8. Nível da referência",
-   "tipo": "reprova",
-   "evidencia": "Margem interna desigual. 'Combinado, te espero!': 38 px à esquerda e 23 px à direita. 'Tenho terça de manhã ou quinta à tarde.': cerca de 35 px e 25 px. 'CONVERSA ENCERRADA': 11 px entre cadeado e texto, 36 px à esquerda e 25 px à direita. Balão 'quer agendar?': cerca de 16 px embaixo e 36 px em cima.",
-   "acao": "Igualar em 36 px dos dois lados: balão 'Tenho terça' 12 px mais largo para a esquerda; 'Combinado' 14 px mais largo, se ficar; pílula 'CONVERSA ENCERRADA' de 540 para 564 px, com 20 px entre cadeado e texto; balão do preço com 20 px a mais embaixo (descer o cartão os mesmos 20 px).",
-   "ganho": "8: 8 → 9 (junto com D2)"
+   "tempo": "0,0 a 3,87 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "'VIU O PREÇO E ESFRIOU.' não diz quem viu; o sublinhado entra antes de 'some'",
+   "acao": "opcional: 'O CLIENTE VIU / O PREÇO E SUMIU.'; sublinhado no tempo de 'some'"
   },
   {
    "id": "D6",
-   "tempo": "26,31 a 27,375 s",
-   "criterio": "9. Propósito",
+   "tempo": "0,0 a 3,87 s",
+   "criterio": "2. Imagem",
    "tipo": "sugestao",
-   "evidencia": "A conclusão não é falada e fica completa na tela por 1,06 s; a checagem mediu 22,8 car/s (faixa de atenção).",
-   "acao": "Subir HOLD de 36 para 48 quadros (+0,5 s), com som de sala.",
-   "ganho": "não muda a nota"
+   "evidencia": "mancha cinza-azulada na barba, igual na origem",
+   "acao": "opcional: máscara no queixo; se tremer, deixar"
   },
   {
    "id": "D7",
-   "tempo": "27,375 a 30,875 s",
+   "tempo": "3,87 a 6,50 s",
    "criterio": "6. Composição",
    "tipo": "sugestao",
-   "evidencia": "'Seu cliente sumiu depois do preço?' vai de x=45 a 1035 (margem de 45 px), mais largo que a chamada principal (x 76 a 1004). Na referência aprovada a linha equivalente tem cerca de 90 px de margem.",
-   "acao": "Reduzir de 58 para 52 px (margem de cerca de 96 px).",
-   "ganho": "não muda a nota"
-  },
-  {
-   "id": "D8",
-   "tempo": "0,0 s",
-   "criterio": "1. Áudio",
-   "tipo": "ouvir",
-   "evidencia": "O vídeo abre direto na fala: de -33 dB para -8 dB em 80 ms. O 07_audio.json registra 'Os atendentes' inteiro, e o corte é o mesmo da origem. O revisor não ouve.",
-   "acao": "Ouvir o primeiro segundo e confirmar que o 'Os' soa inteiro. Se sim, nada a fazer.",
-   "ganho": "não muda a nota"
+   "evidencia": "a caixa cobre o topo do cabelo do João",
+   "acao": "só se usar o bruto do João"
   }
  ],
- "conferido_ok": [
-  "Áudio: -14,0 LUFS, pico real -1,4 dBTP; emenda de 3,875 s em pausa; emenda de 25,875 s no vale de -30 dB antes da palavra seguinte; alinhamento com a origem em 1, 10 e 20 s com diferença de até 0,3 ms",
-  "Imagem: PSNR mínimo de 43 dB contra a origem na metade da pessoa; nenhum quadro repetido nas cenas com pessoa",
-  "Nenhuma sobra da legenda da origem nem quadro solto nas 8 trocas de cena (3 quadros antes e 3 depois)",
-  "Zona segura: o 'reprova' da checagem.json é falso positivo; ele mede o fundo lima, não o texto. Todo texto está entre 250 e 1580 px",
-  "Português sem erro na tela e na legenda do post"
- ],
- "fechamento": "Resolvidos D1 a D5, a nota vai para 9. Nada depende de regravar."
+ "fechamento": "Resolvido D1, a nota vai para 9 em todos os critérios."
 }

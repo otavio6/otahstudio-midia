@@ -2,41 +2,41 @@
  {
   "id": "D1",
   "resposta": "feito",
-  "o_que": "as duas linhas entram completas e centradas no quadro 93; só um sublinhado cresce em 'ENVIA O VALOR'"
+  "o_que": "trecho começa em 0,25 s da origem; vídeo com 31,375 s; todos os tempos de texto andaram junto"
  },
  {
   "id": "D2",
-  "resposta": "feito",
-  "o_que": "o cartão entra em 20,55 s, com o balão já crescido"
+  "resposta": "para_otavio",
+  "o_que": "o reel de origem corta direto para o João no quadro 648 (27,0 s) e o bruto está no repositório privado, fora do acesso desta tarefa; sem quadro anterior dele, a pausa pediria imagem congelada. Ouvir 3,3 a 4,0 s"
  },
  {
   "id": "D3",
   "resposta": "feito",
-  "o_que": "'NA MESMA' em y 1212 e 'MENSAGEM.' em y 1342"
+  "o_que": "'Pra quando você quer agendar?' em 44 px e os horários em 40 px; resposta desceu 60 px e a pílula 52 px"
  },
  {
   "id": "D4",
   "resposta": "feito",
-  "o_que": "falas inventadas fora: a resposta virou duas linhas sem texto dentro do balão, e em 24,5 s entra o selo 'CONVERSA ABERTA'"
+  "o_que": "legenda, balão e sublinhado 4 px acima"
  },
  {
   "id": "D5",
-  "resposta": "feito",
-  "o_que": "balões com largura medida pelo texto e 36 px de cada lado; cadeado a 20 px do texto; balão 'quer agendar?' com mais 24 px embaixo"
+  "resposta": "feito em parte",
+  "o_que": "sublinhado entra em 3,05 s, no tempo de 'some'; o título ficou, porque o revisor de copy pediu para não mexer nele"
  },
  {
   "id": "D6",
-  "resposta": "feito",
-  "o_que": "conclusão segura 48 quadros"
+  "resposta": "nao_feito",
+  "o_que": "vem da gravação de origem"
  },
  {
   "id": "D7",
-  "resposta": "feito",
-  "o_que": "linha da cartela em 52 px; cartela com 3,75 s para dar leitura"
+  "resposta": "nao_feito",
+  "o_que": "depende do bruto"
  },
  {
-  "id": "D8",
-  "resposta": "para_otavio",
-  "o_que": "conferir de ouvido o 'Os' em 0,0 s; a transcrição do final lê 'Os atendentes'"
+  "id": "copy",
+  "resposta": "feito",
+  "o_que": "cartela e legenda com o texto do revisor de copy: 'o que você mandou junto com o valor'"
  }
 ]

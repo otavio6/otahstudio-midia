@@ -1,0 +1,84 @@
+{
+ "rodada": 1,
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 9,
+  "5_variedade": 9,
+  "6_composicao": 8,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 6
+ },
+ "nota_final": 6,
+ "decisao": "refaz",
+ "itens": [
+  {
+   "id": "D1",
+   "tempo": "17,167 a 21,0 s",
+   "criterio": "9. Propósito",
+   "tipo": "reprova",
+   "evidencia": "3,83 s com a imagem da origem sem mudança (escala 1,000, 3% dos pixels diferentes) e as mesmas 3 pílulas",
+   "acao": "recorte 1080x1160 a partir de y 545, em cartão de 760x816, fundo claro, texto novo em cima"
+  },
+  {
+   "id": "D2",
+   "tempo": "13,417 a 17,167 s",
+   "criterio": "9. Propósito",
+   "tipo": "reprova",
+   "evidencia": "mesma montagem da origem: 14% dos pixels mudam, caixa do rosto a 3 px da original, dois celulares e $$$",
+   "acao": "tela partida ao meio, sem o rosto, grade 3x3 de cada perfil, pergunta em faixa lima"
+  },
+  {
+   "id": "D3",
+   "tempo": "20,083 s (quadros 482 e 483)",
+   "criterio": "6. Composição",
+   "tipo": "reprova",
+   "evidencia": "a pílula 'PARECER' do vídeo antigo aparece 1 quadro antes da nova",
+   "acao": "o recorte do D1 elimina a sobra; conferir os quadros 480 a 486"
+  },
+  {
+   "id": "D4",
+   "tempo": "24,292 a 26,417 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "cor nova, montagem parecida com a da origem",
+   "acao": "rosto em cima e frase embaixo"
+  },
+  {
+   "id": "D5",
+   "tempo": "4,94; 17,40; 21,0 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "margens de 41 a 60 px",
+   "acao": "títulos de 132 para 120 px e de 104 para 96 px"
+  },
+  {
+   "id": "D6",
+   "tempo": "10,96 s e 21,71 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "elemento cortado na borda por 1 quadro na entrada",
+   "acao": "deslocamento de 200 para 80 px e de 120 para 60 px"
+  },
+  {
+   "id": "D7",
+   "tempo": "9,82 a 17,167 s",
+   "criterio": "7. Identidade",
+   "tipo": "sugestao",
+   "evidencia": "azul #1F4FFF; EDICAO.md §3 pede #0050FF no vídeo",
+   "acao": "trocar a cor"
+  },
+  {
+   "id": "D8",
+   "tempo": "4,585 a 4,685 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "ganho de até +5 dB no 'O' de 'O cliente' sem anotação",
+   "acao": "o Otávio ouve 4,3 a 5,0 s; anotar no 07_audio.json"
+  }
+ ],
+ "fechamento": "Resolvidos D1 a D3, a nota vai para 9."
+}

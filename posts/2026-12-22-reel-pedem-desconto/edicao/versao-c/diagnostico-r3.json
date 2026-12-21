@@ -1,0 +1,45 @@
+{
+ "rodada": 3,
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 9,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
+ },
+ "nota_final": 9,
+ "decisao": "libera",
+ "itens_r2": "R2-1 (diferença máxima de 0,03 s), R2-2 e R2-3 resolvidos; R2-4 para o Otávio ouvir. Não parece repost",
+ "itens": [
+  {
+   "id": "R3-1",
+   "tempo": "7,000 a 7,042 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "2 quadros com o 'A' de 'ANTES' sobre o 'R' de 'TESTAR'",
+   "acao": "'ANTES' de 7,0 para 7,12 s"
+  },
+  {
+   "id": "R3-2",
+   "tempo": "13,417 s",
+   "criterio": "4. A edição explica",
+   "tipo": "sugestao",
+   "evidencia": "6º quadrado do perfil muda de foto para 'FRETE GRÁTIS' entre as cenas",
+   "acao": "usar o mesmo nas duas"
+  },
+  {
+   "id": "R3-3",
+   "tempo": "4,5 a 4,8 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "ganho de até 5 dB no 'O' de 'O cliente'",
+   "acao": "o Otávio ouve"
+  }
+ ],
+ "fechamento": "Nenhum defeito que reprove. Libera."
+}

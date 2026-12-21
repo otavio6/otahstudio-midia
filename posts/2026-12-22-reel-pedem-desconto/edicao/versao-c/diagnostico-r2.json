@@ -1,0 +1,53 @@
+{
+ "rodada": 2,
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 8,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
+ },
+ "nota_final": 8,
+ "decisao": "refaz",
+ "itens_r1": "D1 a D7 resolvidos; D8 encaminhado ao Otávio; comparação com a origem: nenhum trecho parece repost",
+ "itens": [
+  {
+   "id": "R2-1",
+   "tempo": "17,167 a 17,50 s",
+   "criterio": "4. A edição explica",
+   "tipo": "reprova",
+   "evidencia": "'EU' e 'NÃO' entram 0,31 a 0,40 s antes da fala, enquanto ele diz 'E aqui'",
+   "acao": "'E AQUI EU NÃO' / 'ESTOU NEM FALANDO' nos tempos da fala (E 17,17; AQUI 17,28; EU 17,46; NÃO 17,56; ESTOU 17,62; NEM 17,72; FALANDO 17,84)"
+  },
+  {
+   "id": "R2-2",
+   "tempo": "5,64 a 7,0 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "'TESTAR' 1,36 s fora do eixo, esperando 'ANTES'",
+   "acao": "centralizar e deslizar em 0,2 s"
+  },
+  {
+   "id": "R2-3",
+   "tempo": "10,96 a 11,0 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "celular do concorrente translúcido por cima do outro por 2 quadros",
+   "acao": "atrasar a opacidade 3 quadros"
+  },
+  {
+   "id": "R2-4",
+   "tempo": "4,3 a 5,0 s",
+   "criterio": "1. Áudio",
+   "tipo": "ouvir",
+   "evidencia": "ganho de até 5 dB no 'O' de 'O cliente'",
+   "acao": "o Otávio ouve"
+  }
+ ],
+ "fechamento": "Resolvido o R2-1, a nota vai para 9."
+}

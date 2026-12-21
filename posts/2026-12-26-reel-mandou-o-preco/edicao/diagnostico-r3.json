@@ -1,0 +1,53 @@
+{
+ "rodada": 3,
+ "revisor": "agente separado",
+ "notas": {
+  "1_audio": 9,
+  "2_imagem": 9,
+  "3_corte": 9,
+  "4_edicao_explica": 9,
+  "5_variedade": 9,
+  "6_composicao": 9,
+  "7_identidade": 9,
+  "8_nivel_referencia": 9,
+  "9_proposito": 9
+ },
+ "nota_final": 9,
+ "decisao": "libera",
+ "itens_r2": "E1 resolvido (vão de 21 px, lê-se 'ESFRIOU'); E3 resolvido; E2 segue para o Otávio ouvir",
+ "itens": [
+  {
+   "id": "F1",
+   "tempo": "3,3 a 4,0 s",
+   "criterio": "3. Corte",
+   "tipo": "ouvir",
+   "evidencia": "cerca de 0,04 s de respiro entre 'some' e 'É muito comum'",
+   "acao": "o Otávio ouve"
+  },
+  {
+   "id": "F2",
+   "tempo": "27,6 a 31,4 s",
+   "criterio": "9. Propósito",
+   "tipo": "sugestao",
+   "evidencia": "cartela com 25 caracteres por segundo",
+   "acao": "opcional: esticar 0,75 s"
+  },
+  {
+   "id": "F3",
+   "tempo": "11,6 a 12,2 s",
+   "criterio": "6. Composição",
+   "tipo": "sugestao",
+   "evidencia": "acento de 'CONTRÁRIO' a 10 px da linha de cima",
+   "acao": "opcional: line-height 1,08"
+  },
+  {
+   "id": "F4",
+   "tempo": "0,0 a 3,6 s",
+   "criterio": "2. Imagem",
+   "tipo": "sugestao",
+   "evidencia": "mancha na barba, igual na origem",
+   "acao": "nada nesta peça"
+  }
+ ],
+ "fechamento": "Nenhum defeito novo medido que reprove. Libera."
+}

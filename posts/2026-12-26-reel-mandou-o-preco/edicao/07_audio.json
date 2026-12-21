@@ -1,6 +1,25 @@
-{"como":"vídeo final transcrito de novo (faster-whisper small, 0,5 s de silêncio antes), comparado com a transcrição da origem",
- "texto":"Os atendentes, no caso, mandam o valor e, de repente, a pessoa some. É muito comum que, quando você envia o valor, você envia o valor já fechando a conversa. Em vez disso, você pode tentar fazer o contrário. Se você presta serviço, no caso, você pode enviar o valor e já perguntar para quando a pessoa deseja realizar o procedimento ou fazer aquele agendamento. Com isso, você obriga a pessoa a te responder e você consegue manter a conversa.",
- "emendas":[{"tempo":0.0,"o_que":"começo em 15,458 s da origem","medida":"-31 dB antes de 'atendentes'; 15,458 s já era um corte do reel de origem","explicacao":"o Whisper ouve 'Os atendentes' inteiro"},
- {"tempo":3.875,"o_que":"Otávio → João","medida":"'some' acaba em 19,28 s (-36 dB); João entra em 27,02 s (-37 dB antes)","explicacao":"corte em silêncio dos dois lados"},
- {"tempo":25.9,"o_que":"fim da fala","medida":"'conversa' acaba em 48,98 s; vale de -30 dB de 49,00 a 49,04 s; corte em 49,025 s","explicacao":"a palavra seguinte ('e') começa em 49,04 s; a transcrição do trecho termina em 'conversa.' inteira"}],
- "problemas":[]}
+{
+ "como": "vídeo final transcrito de novo (faster-whisper small, 0,5 s de silêncio antes), comparado com a transcrição da origem",
+ "texto": "Quando seu cliente fala qualquer coisa me chama, é aí que ele some. É muito comum que, quando você envia o valor, você envia o valor já fechando a conversa. Em vez disso, você pode tentar fazer o contrário. Se você presta serviço, no caso, você pode enviar o valor e já perguntar para quando a pessoa deseja realizar o procedimento ou fazer aquele agendamento. Com isso, você obriga a pessoa a te responder e você consegue manter a conversa.",
+ "emendas": [
+  {
+   "tempo": 0,
+   "o_que": "começo em 0,25 s da origem",
+   "medida": "som de sala entre -36 e -40 dB até 0,38 s da origem; 'Quando' começa em 0,40 s",
+   "explicacao": "palavra inteira; voz entra 0,15 s depois do quadro 0"
+  },
+  {
+   "tempo": 3.625,
+   "o_que": "Otávio → João (3,875 s → 27,0 s da origem)",
+   "medida": "'some' acaba em 3,76 s; volume cai de -18 dB (3,76 s) para -29 dB (3,84 s) e -33 dB (3,88 s); 'agora' começa em 3,92 s e ficou fora",
+   "explicacao": "corte no vale entre duas palavras, com fade de 12 ms"
+  },
+  {
+   "tempo": 25.625,
+   "o_que": "fim da fala",
+   "medida": "'conversa' acaba em 48,98 s da origem; corte em 49,025 s",
+   "explicacao": "mesma emenda da versão anterior; transcrição termina em 'conversa' inteira"
+  }
+ ],
+ "problemas": []
+}

@@ -1,0 +1,8 @@
+{
+ "potencia": null,
+ "copy": 8.72,
+ "qualidade": 9,
+ "copy_obs": "A5 independente, uma rodada: 8,72 (passa; menor nota 8,0 em prova, cara de IA e dono). Depois da nota entraram 2 trocas opcionais sugeridas pelo revisor (tela de 'ESTOU FALANDO DE PARECER' sem o risco e 'Talvez' na legenda).",
+ "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)",
+ "situacao": "reserva; só entra se a decisão 1 de data/decisoes.md mandar"
+}

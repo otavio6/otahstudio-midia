@@ -1,7 +1,8 @@
 {
  "potencia": null,
- "copy": 8.58,
+ "copy": 8.62,
  "qualidade": 9,
- "copy_obs": "A5 independente, um revisor por rodada: 8,30 (reprova: 'e a pessoa não some' prometia demais) → 8,58 (passa; menor nota 8,0 em prova). Depois entraram ajustes opcionais sugeridos pelos revisores de copy e de vídeo (uma mensagem só com preço e pergunta; falas inventadas de cliente fora).",
- "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 7 → 9 em todos os critérios (libera)"
+ "copy_obs": "A5 independente, uma rodada: 8,62 (passa; menor nota 8,0 em prova, pela palavra 'obriga', que é da fala gravada). Depois da nota entraram 3 trocas opcionais com o texto do próprio revisor (2º parágrafo e última linha da legenda, cartela).",
+ "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 8 (0,4 s sem voz no começo) → 8 (cedilha colada na linha de baixo) → 9 em todos os critérios (libera)",
+ "versao": 2
 }

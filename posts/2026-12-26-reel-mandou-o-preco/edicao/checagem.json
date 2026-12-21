@@ -19,7 +19,7 @@
    "item": "duração",
    "nivel": "ok",
    "ok": true,
-   "valor": 31.62,
+   "valor": 31.38,
    "regra": "até 90 s"
   },
   {
@@ -40,12 +40,16 @@
    "item": "emendas",
    "nivel": "atencao",
    "ok": true,
-   "valor": "2 emendas; ruído de sala -45 dBFS; 1 com voz ainda soando no corte",
+   "valor": "2 emendas; ruído de sala -45 dBFS; 2 com voz ainda soando no corte",
    "regra": "corte com som até 12 dB acima do ruído de sala; acima disso, confirmar na transcrição que o corte cai entre duas palavras",
    "onde": [
     {
-     "tempo": 25.875,
-     "dbfs": -24.2
+     "tempo": 3.625,
+     "dbfs": -26.8
+    },
+    {
+     "tempo": 25.625,
+     "dbfs": -24.3
     }
    ]
   },
@@ -64,7 +68,7 @@
    "regra": "reprova abaixo de 0,6 s; atenção de 0,6 a 0,8 s",
    "onde": [
     {
-     "tempo": 24.14,
+     "tempo": 23.89,
      "texto": "E VOCÊ CONSEGUE",
      "s": 0.76,
      "reprova": false
@@ -75,13 +79,19 @@
    "item": "leitura",
    "nivel": "atencao",
    "ok": true,
-   "valor": "1 blocos acima de 20 car/s",
+   "valor": "2 blocos acima de 20 car/s",
    "regra": "reprova acima de 30 caracteres por segundo; atenção de 20 a 30",
    "onde": [
     {
-     "tempo": 27.88,
-     "texto": "Seu cliente sumiu depois do preço? Me conta nos comentários a última mensagem que você mandou",
-     "car_por_s": 24.8,
+     "tempo": 0,
+     "texto": "QUANDO SEU CLIENTE FALA",
+     "car_por_s": 27.7,
+     "reprova": false
+    },
+    {
+     "tempo": 27.62,
+     "texto": "Seu cliente sumiu depois do preço? Me conta nos comentários o que você mandou junto com o valor",
+     "car_por_s": 25.3,
      "reprova": false
     }
    ]
@@ -90,7 +100,7 @@
    "item": "gancho no quadro 0",
    "nivel": "ok",
    "ok": true,
-   "valor": 221274,
+   "valor": 156809,
    "regra": "texto/caixa da marca visível no quadro 0"
   },
   {
@@ -103,42 +113,42 @@
     {
      "tempo": 0.0,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 0.5,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 1.0,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 1.5,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 2.0,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 2.5,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 3.0,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 3.5,
      "topo": 0,
-     "base": 958
+     "base": 702
     },
     {
      "tempo": 9.5,
@@ -196,7 +206,7 @@
    "item": "legenda do post",
    "nivel": "ok",
    "ok": true,
-   "valor": "543 bytes",
+   "valor": "550 bytes",
    "regra": "legenda.txt existe e não está vazia"
   }
  ]

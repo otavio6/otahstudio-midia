@@ -1,0 +1,31 @@
+{
+ "como": "vídeo final transcrito de novo (faster-whisper small, 0,5 s de silêncio antes), comparado com a transcrição da origem",
+ "texto": "Tem concorrente pior do que você vendendo muito mais caro do que você. O cliente não tem como testar o seu serviço antes. Ele abre o Insta, ele entra no seu perfil, entra no concorrente e decide por ali, faz a seguinte pergunta, qual parece mais caro? E aqui eu não estou nem falando de cobrar mais caro, estou falando de parecer. Se o dele parecer mais caro, pronto, você já tem a resposta. E talvez seja por isso que te pedem desconto.",
+ "emendas": [
+  {
+   "tempo": 0,
+   "o_que": "começo no quadro 0 da origem",
+   "medida": "'Tem' começa em 0,2 s, depois de -28 a -39 dB",
+   "explicacao": "palavra inteira"
+  },
+  {
+   "tempo": 26.417,
+   "o_que": "fim da fala; entra som de sala",
+   "medida": "'desconto' acaba em 26,26 s",
+   "explicacao": "mesma emenda da versão do painel"
+  },
+  {
+   "tempo": 4.585,
+   "o_que": "ganho de até +5 dB por 100 ms no 'O' de 'O cliente', dito baixo na gravação",
+   "medida": "volume sobe e desce em curva, sem degrau nem estalo",
+   "explicacao": "igual à versão do painel"
+  }
+ ],
+ "problemas": [
+  {
+   "tempo": 25.5,
+   "o_que": "Whisper leu 'perem' no lugar de 'pedem'",
+   "explicacao": "longe de emenda; a transcrição da origem (servidor) lê 'pedem'; áudio contínuo, sem corte"
+  }
+ ]
+}
