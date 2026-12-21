@@ -1386,10 +1386,30 @@
       "id": "analise-2026-12-20T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-20T23:22:41-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-20T23:29:01-03:00",
+      "resumo": "Reel das 19h (25 contas em 4,4 h) e story das 20h saíram no horário; 142 seguidores (0 no dia, +2 na semana, faltam 58). Os 2 recortes estão com 77% de pulo (parcial; o 1º já tem 96 de alcance), e o reel não está trazendo visita ao perfil (5,8 por dia com ou sem reel). A análise mandou montar um começo reserva para o reel de 22/12, com a troca a decidir em 21/12 à noite, e abriu o E26 (1ª frase que fala com o dono). 3 peças aprovadas programadas, 0 brutos, 0 leads, 0 comentários. add_repo indisponível (usado o clone da sessão); otahstudio-brutos fora do acesso, lista de seguidores não comparada; campos do Metricool de alcance por tipo de seguidor vieram vazios.",
+      "etapas": {
+        "posts_medidos": 26,
+        "seguidores": 142,
+        "ganho_dia": 0,
+        "ganho_semana": 2,
+        "publicados_conferidos": 2,
+        "falhas_publicacao": 0,
+        "programadas": 3,
+        "rascunhos_no_painel": 2,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "sugestoes_resposta": 0,
+        "pecas_remarcadas": 0,
+        "experimentos_atualizados": 10,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_venceram_ou_cairam": 0,
+        "regras_novas": 1,
+        "fonte_conector": "Instagram OTAHSTUDIO + Metricool"
+      }
     }
   ]
 }

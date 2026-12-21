@@ -7352,7 +7352,8 @@
     "o_que": "2026-12-18 18:00 → 2026-12-19 18:00: sem aprovação até 18/12 18h. 19/12 é o próximo horário livre de reel. Arquivo, legenda e versão iguais (1)."
    }
   ],
-  "data_anterior": "2026-12-18 18:00"
+  "data_anterior": "2026-12-18 18:00",
+  "primeira_frase": "outra pessoa"
  },
  {
   "id": "2026-12-roteiro-depois-das-festas",
@@ -7618,7 +7619,8 @@
     "por": "criacao",
     "o_que": "montado a partir do video.mp4 publicado (bruto sem acesso nesta tarefa). decisoes.md pedia abrir na pergunta pronta; a 1ª versão fez isso e o revisor de copy reprovou (7,89: a resposta vinha antes do problema). A versão que passou abre na fala do cliente, e a pergunta vem aos 12 s. O título segue como posição, não assunto."
    }
-  ]
+  ],
+  "primeira_frase": "outra pessoa"
  },
  {
   "id": "2026-12-22-reel-pedem-desconto",
@@ -7712,6 +7714,11 @@
     "em": "2026-12-20T08:25-03:00",
     "por": "criacao",
     "o_que": "montado. Teste de começo do E23 no Predictor: A 29 × B 26 de gancho; ficou o A, que é a ordem da copy aprovada (8,69), então não voltou ao revisor de copy. Saiu do plano: a frase 'faz a seguinte pergunta' ficou, porque a fala é contínua."
+   },
+   {
+    "em": "2026-12-20T23:40-03:00",
+    "por": "análise 20/12",
+    "o_que": "começo reserva a montar em edicao/versao-c/ (fala de 0 a 4,34 s da origem, 'Tem concorrente pior do que você vendendo muito mais caro do que você'), com revisores separados. A versão do painel (1) não muda. Motivo: os 2 recortes que não abrem falando com o dono estão com 77,6% e 76,9% de pulo (parciais) e este abre explicando. A troca se decide em 21/12 à noite, pela decisão 1 de data/decisoes.md."
    }
   ],
   "capa": "capa.jpg",
@@ -7738,7 +7745,8 @@
     "variavel_testada": "CTA de comentário",
     "trial_reel": false
    }
-  }
+  },
+  "primeira_frase": "explicação"
  },
  {
   "id": "2026-12-26-reel-mandou-o-preco",
@@ -7844,6 +7852,11 @@
     "em": "2026-12-20T08:25-03:00",
     "por": "criacao",
     "o_que": "montado a partir do vídeo publicado. O começo original perdeu no teste do Predictor (27 × 29 de gancho), então saiu (decisão 2 de 19/12). A diferença é de 2 pontos: indício fraco. A fala termina em 'manter a conversa' porque o revisor de copy reprovou a promessa 'a pessoa não some'."
+   },
+   {
+    "em": "2026-12-20T23:40-03:00",
+    "por": "análise 20/12",
+    "o_que": "confirmada a volta do começo original (ordem do debate, 09h25): a origem tem 55,0% de pulo e 98 de alcance. Remontagem e 2 revisões até 22/12 12h."
    }
   ]
  },

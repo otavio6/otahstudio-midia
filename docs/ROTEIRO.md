@@ -90,7 +90,7 @@ A ordem é sempre: o assunto de trabalho (marca, atendimento, vendas, IA) é o c
 - **No mínimo 1 reel por dia, todos os dias.** Quando houver material, 2 por dia, com pelo menos 4 h entre os posts. Exemplo: 10h e 18h, ou 10h e 14h.
 - O calendário sempre tem pelo menos 7 dias de reel à frente com roteiro pronto. Se um dia ficar sem reel gravado, o roteiro do dia seguinte sobe e o buraco aparece no painel ("Atrasei").
 - O Otávio grava em lote. Cada lote cobre 7 dias: 7 roteiros de feed mais, quando der, 1 a 3 Trial Reels para testar gancho.
-- Carrossel, estático e story continuam, mas não ocupam o lugar do reel. Reel é o único formato que leva o perfil a quem não segue (aprendizados de 26/11).
+- Carrossel, estático e story continuam, mas não ocupam o lugar do reel. Reel é o formato que mais alcança (62,9 × 17,1 do feed, 30 dias). Quanto disso é de quem não segue ainda não está medido (correção da análise, 20/12).
 
 ## Degrau 2 · Gancho
 

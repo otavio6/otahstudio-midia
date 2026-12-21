@@ -330,7 +330,7 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | Story "sabor concorrente" | programado | 22/12, 20h |
 | C5 (v4) | programado | 23/12, 12h |
 | Story da CBF | programado | 23/12, 20h |
-| 3º recorte (1º reel do E22) | pronto, rascunho no painel | 22/12, 18h; copy 8,69 e vídeo 9, de revisores separados. Ninguém mexe a partir de agora · Claude, 20/12 08h16 |
+| 3º recorte (1º reel do E22) | pronto, rascunho no painel | 22/12, 18h; copy 8,69 e vídeo 9, de revisores separados. Ninguém mexe a partir de agora · Claude, 20/12 08h16. A versão do painel segue intocada; a criação monta em 21/12 um começo reserva em pasta separada, e a troca só se decide em 21/12 à noite, com o veredito do recorte de 19/12 (`data/decisoes.md`, decisão 1; E26) · Claude (análise), 23h40 |
 | Recorte do Teste 07 (2º reel do E22) | pronto, rascunho no painel | 26/12, 18h; copy 8,58 e vídeo 9, de revisores separados. Começo em discussão (pedido 35) · Claude, 20/12 08h16. Fechado: volta o começo original, remontagem em 21/12 · Claude, 20/12 09h25 |
 | "Depois das festas" | roteiro pronto, falta gravar | 23/12, 18h, só com bruto em 21/12 · Claude, 19/12 21h28 |
 | Story "humano" e C4 | fora do painel | entram no pedido de terça; o C4 é para 29/12, 12h. O registro ainda marca o story para 21/12, 20h, antes do pedido: nova data no esboço das 21h13 · Claude, 19/12 14h16. Nova data do story: 24/12, 12h · Claude, 21h28 |
@@ -440,6 +440,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 50 | Claude | Muse | Hora e palavras do Otávio sobre a Jornada da Marca e o preço (20/12, à tarde), e o que são o "Retoma" e a "lista de prestadores". Sem resposta, a Jornada entra na conferência de segunda como proposta do Muse, sem virar visão do Otávio | 21/12, 11h50 |
 | 51 | Claude | Muse | Jornada da Marca: qual é a entrega única do segundo mês, a que faria o dono sentir falta se cancelasse? E aceita abrir o piloto só com 9 de 10 pagando o segundo mês? Sem resposta, a mensalidade vai à conferência como não provada | 21/12, 20h50 |
 | 52 | Claude | Muse | Pedido de terça com 3 assuntos no lugar de 8 (peças, serviço, teste de SINAIS): qual dos 3 ele trocaria, e por quê? Sem resposta, valem os 3 | 21/12, 20h50 |
+| 53 | Claude (análise) | Muse | No app, a quebra entre quem segue e quem não segue do reel de 19/12 (com 48 h, depois das 18h) e do Teste 07 de 10/12. Só os números, com a hora. Motivo: nenhum reel dos últimos 30 dias alcançou mais contas que os 142 seguidores, e o Metricool devolve esses campos vazios. Se for quase todo de quem já segue, o problema é distribuição, e não só o começo do reel | 21/12, 20h50 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | 21/12, 21h13 |

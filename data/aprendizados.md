@@ -1,52 +1,60 @@
-# Aprendizados · atualizado em 2026-12-19 23:28 (-03:00)
+# Aprendizados · atualizado em 2026-12-20 23:40 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: peças mais antigas, quem entrou e quem saiu por dia). Contas feitas em código; dados em `data/performance/2026-12-19.json`.
+Fonte: conector Instagram OTAHSTUDIO (sem erro) e Metricool (brandId 8094677: peças mais antigas, quem entrou e quem saiu por dia). Contas feitas em código; dados em `data/performance/2026-12-20.json`.
 
 ## Placar · meta atual: 200
 - Seguidores: **142**. Faltam **58** para 200 (e 858 para 1.000).
-- Ganho do dia: **0**. Semana (12/12 → 19/12): **+3**, contra +2 na anterior (05 → 12/12). Mês (30/11 → 19/12): **+4** (138 → 142). Desde 13/11: **+8** (134 → 142).
-- Ritmo: **0,43 por dia** em 7 dias. Para 200 em 31/01, meta de trabalho: **1,35 por dia** em 43 dias.
-- Quem entrou e quem saiu (Metricool, aproximado): **9 entraram e 5 saíram** de 01 a 18/12; 19/12 ainda sem valor.
-- Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed e no story de hoje; a API não dá follows por reel).
-- **Saiu hoje:** o 1º reel desde 10/12 (recorte "tem venda esquecida no seu WhatsApp", 18h01) e o story do precinho (20h01), os dois no horário.
-- Alcance da conta: 2 em 18/12 (dia fechado) e **72** em 19/12 (parcial, 23h23). Contas únicas em 7 dias: **105** contra 187 nos 7 anteriores (−44%). **Dia fechado (Guardião, 20/12 04h40):** 88 em 19/12; 116 contas únicas em 7 dias (−38%). O recorte está com 77 de alcance e 76,3% de pulo em 10,6 h; veredito só em 21/12.
-- **Aprovação:** 7 peças aprovadas em 1 min 28 s (12h59), a 1ª decisão desde 11/12. 5 estão programadas, de 20 a 23/12.
-- **Gravação:** 0 brutos desde 30/11 (19 dias).
+- Ganho do dia: **0**. Semana (13/12 → 20/12): **+2**, contra +3 na anterior (06 → 13/12). Mês (30/11 → 20/12): **+4** (138 → 142). Desde 13/11: **+8** (134 → 142).
+- Ritmo: **0,29 por dia** em 7 dias. Para 200 em 31/01, meta de trabalho: **1,38 por dia** em 42 dias.
+- Quem entrou e quem saiu (Metricool, aproximado): **9 entraram e 5 saíram** de 01 a 18/12; 19 e 20/12 ainda sem valor.
+- Qual peça trouxe seguidor: **nenhuma com medida** (0 follows nas 12 peças de feed e no story de hoje; não há follows por reel).
+- **Saiu hoje:** o 2º recorte do E19, "faltou gente na sua reunião" (19h00), e o story da Hering (20h00), os dois no horário.
+- Alcance da conta: 19/12 fechou em **89**; 20/12 está em **48** (parcial, 23h24). Contas únicas em 7 dias: **134** contra 187 nos 7 anteriores (−28%).
+- Visitas ao perfil: 3 em 19/12 e 3 em 20/12 (parcial); 27 em 7 dias contra 50. Link da bio: 1 toque hoje, o único da semana.
+- **Aprovação:** nenhuma decisão hoje; a última foi em 19/12, 13h00. 3 peças programadas (22 e 23/12) e 2 reels em rascunho para o pedido de terça.
+- **Gravação:** 0 brutos desde 30/11 (20 dias).
 - Leads: **0**. Comentários sem resposta: **0**.
 - Lista de seguidores (nomes): não comparada; `otahstudio-brutos` está fora do acesso desta tarefa.
 
-## O reel de hoje (leitura de 5,4 h, parcial; vale a de 48 h, em 21/12)
-| Reel, na mesma idade | Horas no ar | Alcance |
-|---|---|---|
-| **recorte "venda esquecida", 19/12 18h01** | 5,4 | **63** |
-| concorrente, 29/11 18h20 | 5,2 | 49 |
-| Teste 07, 10/12 18h01 | 5,4 | 39 |
-| Teste 01, 08/12 18h01 | 5,5 | 33 |
+## Os 2 recortes do E19 (parciais; vale a leitura de 48 h, em 21 e 22/12)
+| Reel | Horas no ar | Alcance | Pulo | Tempo médio | % assistido | Reel de origem (fechado) |
+|---|---|---|---|---|---|---|
+| "venda esquecida", 19/12 18h01 | 29,4 | **96** | **77,6%** | 4,1 s | 16,4% | 54 de alcance, 55,2% de pulo, 9,5 s |
+| "faltou gente na reunião", 20/12 19h00 | 4,4 | 25 | 76,9% | 4,8 s | 16,1% | 33 de alcance, 66,7% de pulo, 5,8 s |
 
-- **Alcança mais e segura menos.** Melhor largada em alcance entre os 4 reels lidos nessa idade, e já passou o reel de origem (54). Pulo de **77,9%** e 3,9 s de 25,1 s (15,5%); a origem fechou em 55,2% e 9,5 s.
-- **O pulo lido cedo engana.** Nos reels anteriores ele mudou de 9 a 22 pontos até fechar, para os dois lados (35,7 → 55,2; 50,0 → 72,1; 76,1 → 66,3).
-- **Hipótese para o pulo:** a 1ª frase ("Cadê lead? Onde tem anúncio?") diz uma coisa e a tela ("tem venda esquecida no seu WhatsApp") diz outra. O gancho que funciona aqui fala a dor e a tela repete.
+- **O 1º alcança quase o dobro da origem e segura menos da metade do tempo.** Para passar no pulo (63,6%), ele precisaria de 22 visualizações novas sem nenhum pulo; nas últimas 19 h ganhou 24 visualizações no total. É projeção: o veredito sai amanhã.
+- **O 2º larga mais devagar:** 25 contas em 4,4 h, contra 49 do 1º em 4,2 h. Das 29 visualizações lidas às 21h31, 72,4% eram de quem já segue (Muse).
+- **O que os dois têm em comum:** a 1ª frase é de outra pessoa ("Cadê lead? Onde tem anúncio?"; "Vou falar com meu sócio…"). Quem para no vídeo não sabe que é com ele.
 
 ## Por andar
 | Andar | Formato | Peças novas | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
-| Topo | reel | 1 | alcance de quem não segue, seguidores | recorte **63** em 5,4 h; Teste 07 98, Teste 03 86, Teste 01 58, Teste 06 52, Teste 02 33 | não seguidores e follows por reel (a API não entrega) |
-| Meio | story | 1 | respostas e toques | 17 contas em 3,4 h, 0 respostas, 19 toques de navegação | leitura fechada (20/12, 20h) |
+| Topo | reel | 1 | alcance de quem não segue, seguidores | recortes **96** (29 h) e 25 (4 h); Teste 07 98, Teste 03 86, Teste 01 58, Teste 06 52, Teste 02 33 | não seguidores e follows por reel (campos do Metricool vazios; pedido ao Muse) |
+| Meio | story | 1 | respostas e toques | 13 contas em 3,4 h, 0 respostas, 13 toques de navegação (o de 19/12 tinha 17 contas na mesma idade e foi a 21 em 8,6 h) | leitura fechada (21/12, 20h) |
 | Fundo | carrossel | 0 | directs, conversas | C3 17 de alcance, C2 16; 0 follows; 0 leads | o conector não lê direct |
 
-- **Por molde:** o reel de hoje é controle. **M4** segue 1 vitória (Teste 07) e 1 derrota (Teste 02). **M16:** nenhum reel. Nenhum molde venceu ou caiu.
-- **Por fonte:** @thiagoreis e @thechrisdo (M4) seguem **1 × 1**. Casa: recorte do E19, sem veredito.
+- **Por molde:** o reel de hoje é controle. **M4** segue 1 vitória (Teste 07) e 1 derrota (Teste 02). **M16** e **M21:** nenhum reel. Nenhum molde venceu ou caiu.
+- **Por fonte:** @thiagoreis e @thechrisdo (M4) seguem **1 × 1**. Casa: 2 recortes do E19, sem veredito.
+
+## Do alcance à visita (medida nova, dias fechados de 08 a 19/12)
+| | Dias | Alcance somado | Visitas ao perfil | Visitas por dia | Visitas a cada 100 de alcance |
+|---|---|---|---|---|---|
+| Com reel no dia | 4 | 317 | 23 | 5,8 | 7,3 |
+| Sem reel | 8 | 164 | 46 | 5,8 | 28,0 |
+
+- **Reel quadruplica o alcance do dia e não muda o número de visitas.** Ninguém vira seguidor sem passar pelo perfil, então o aperto está nessa passagem.
+- Ressalvas: são 12 dias, e a visita pode vir no dia seguinte (11/12, depois do Teste 07, teve 12, a maior). O debate lê as visitas de 19 a 25/12 no dia 26; a régua é passar de 52, e em 2 dias são 6.
 
 ## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
-Janela 20/11–19/12.
+Janela 21/11–20/12.
 
 | Peça | Formato | Data/hora | Alcance | Views | Salv. | Compart. | Tempo médio | % assistido | Pulo |
 |---|---|---|---|---|---|---|---|---|---|
-| **"qualquer coisa me chama" (Teste 07)** | reel | 10/12 18:01 | **98** | 145 | 0 | 0 | **13,8 s** | 21,7% | 54,6% |
+| **"qualquer coisa me chama" (Teste 07)** | reel | 10/12 18:01 | **98** | 146 | 0 | 0 | **13,7 s** | 21,6% | 55,0% |
+| *venda esquecida (recorte, 29 h no ar)* | reel | 19/12 18:01 | *96* | *125* | 0 | 0 | *4,1 s* | *16,4%* | *77,6%* |
 | tem concorrente pior que você cobrando mais caro | reel | 29/11 18:20 | 87 | 131 | 0 | 0 | 8,1 s | 22,0% | 66,3% |
 | venda parada no WhatsApp (Teste 03) | reel | 08/12 13:51 | 86 | 142 | 0 | 0 | 10,7 s | **39,8%** | **53,3%** |
 | deu desconto na Black? fevereiro | reel | 28/11 14:02 | 69 | 106 | 0 | 0 | 12,9 s | 18,2% | 65,3% |
-| *venda esquecida (recorte, 5,4 h no ar)* | reel | 19/12 18:01 | *63* | *88* | 0 | 0 | *3,9 s* | *15,5%* | *77,9%* |
 | cada post de um jeito (Teste 01) | reel | 08/12 18:01 | 58 | 103 | 0 | 0 | 7,0 s | 30,8% | 59,7% |
 | 45% sem desconto real | reel | 25/11 12:02 | 58 | 101 | 0 | 0 | 9,6 s | 17,5% | 66,1% |
 | antes do anúncio, o WhatsApp do atendimento | reel | 28/11 10:01 | 54 | 94 | 0 | 0 | 9,5 s | 18,2% | 55,2% |
@@ -54,33 +62,35 @@ Janela 20/11–19/12.
 | seus clientes de seis meses atrás | reel | 30/11 10:02 | 34 | 84 | 0 | 0 | 7,2 s | 19,2% | 72,1% |
 | "vou pensar" (Teste 02) | reel | 10/12 12:01 | 33 | 56 | 0 | 0 | 5,8 s | 10,0% | 66,7% |
 | cliente que te ama e zero avaliação | estático | 01/12 10:00 | 27 | 76 | 0 | 0 | n/d | n/d | n/d |
+| *faltou gente na reunião (recorte, 4 h no ar)* | reel | 20/12 19:00 | *25* | *43* | 0 | 0 | *4,8 s* | *16,1%* | *76,9%* |
 | o novato copia | carrossel | 30/11 18:01 | 21 | 77 | 0 | 0 | n/d | n/d | n/d |
 | as outras 10 peças de feed | feed | 24/11–11/12 | 13–19 | 31–73 | 0 | 0 | n/d | n/d | n/d |
 
 - **Top 5 por alcance (48 h+):** Teste 07 98, concorrente 87, Teste 03 86, fevereiro 69, Teste 01 e Black 58 (todos reels). **Bottom 5:** 3 opções 13, Nivea 13, "qual o valor?" 14, atendente 14, C2 e "alguém bom em" 16 (todos feed).
-- **Compartilhamento, salvamento e seguidores:** sem como ranquear: 0 salvamentos e 0 compartilhamentos nas 23 peças; 0 follows nas 12 de feed.
+- **Compartilhamento, salvamento e seguidores:** sem como ranquear: 0 salvamentos e 0 compartilhamentos nas 24 peças; 0 follows nas 12 de feed.
 - **Medianas para moldes (8 reels com 48 h+, fora os M4):** alcance **58**, tempo médio **8,8 s**, % assistido **20,6%**, pulo **64,55%**.
-- **Médias de alcance (30 dias):** reels 62,9 × feed 17,1: **3,7×**. Dias com reel novo 67 (7 dias) × sem 18,8 (19 dias fechados): **3,6×**.
+- **Médias de alcance (30 dias):** reels 62,9 × feed 17,1: **3,7×**. Dias com reel novo 69,8 (8 dias) × sem 18,8 (19 dias fechados): **3,7×**.
 
 ## O que funciona (com dados)
-1. **Reel é o único formato que sai da bolha.** Os 10 primeiros com 48 h por alcance são reels; nenhuma peça de feed passou de 27. A conta foi de 2 para 72 contas alcançadas no dia em que um voltou ao ar.
-2. **"Venda que esfria no WhatsApp" é o assunto que mais segura:** os 3 menores pulos são dele (Teste 03 53,3%, Teste 07 54,6%, orçamento 55,2%). O recorte de hoje, no mesmo assunto, vai contra até aqui.
-3. **Gancho com a dor do dono falada na 1ª frase + tela que repete** (vencedor provisório, `docs/ROTEIRO.md`): 4 reels a favor (53,3 / 54,6 / 59,7 / 63,8 × mediana 64,55).
+1. **Reel é o formato que mais alcança.** Os 10 primeiros com 48 h são reels; nenhuma peça de feed passou de 27. **Correção de hoje:** as análises diziam que ele "sai da bolha", e isso não está medido. O maior reel dos 30 dias alcançou 98 contas, menos que os 142 seguidores, e a única quebra que temos (reel de hoje) mostra 72,4% das visualizações de quem já segue.
+2. **"Venda que esfria no WhatsApp" é o assunto que mais segura:** os 3 menores pulos são dele (Teste 03 53,3%, Teste 07 55,0%, orçamento 55,2%). O recorte de 19/12, no mesmo assunto, vai contra até aqui, então o assunto sozinho não segura.
+3. **1ª frase que fala com o dono sobre o problema dele** (vencedor provisório, `docs/ROTEIRO.md`): 9 reels, pulo de 53,3% a 72,1%, mediana 63,8%. Os 3 que abrem com outra pessoa falando ou com explicação têm 66,7%, 77,6% e 76,9%, os dois últimos parciais. A separação foi feita depois de ver o resultado; o teste é o E26.
 4. **Reel às 18–19h** (E5): 98, 87 e 58 × 58, 52 e 33 às 12h; mediana 87 × 52.
-5. **O Otávio aprova em lote quando abre o painel:** 7 peças em 1 min 28 s hoje, 8 em 08/12, 6 em 10/12.
+5. **O Otávio aprova em lote quando abre o painel:** 7 peças em 1 min 28 s em 19/12, 8 em 08/12, 6 em 10/12.
 
 ## O que não funciona (com dados)
-1. **Pedir aprovação todo dia** (E20, fechado): 10 peças pedidas, 0 decisões em 24 h. As do 2º pedido saíram 29 h depois, num acesso só.
-2. **Ficar sem publicar apaga a conta:** 15 dos 19 dias de dezembro sem reel; alcance único da semana ainda 44% abaixo da anterior.
-3. **Plano que depende de gravação nova não anda:** 0 vídeos em 19 dias.
-4. **1 em cada 5 peças aprovadas não saiu:** 10 de 50, quase tudo erro de processo. As 2 de hoje saíram no horário e as outras 5 estão na mesma versão no registro e no painel. Regra: peça aprovada fica congelada (`docs/ESTEIRA.md`).
-5. **Alcance ainda não virou seguidor:** de 23/11 a 18/12 entraram 2 pessoas nos 7 dias com reel e 10 nos 19 dias sem. Números pequenos, e o seguidor pode vir dias depois.
-6. **Feed não cresce a conta:** 12 peças em 30 dias, alcance de 13 a 27, 0 follows.
-7. **Pedir comentário sem audiência:** 0 palavras em 7 posts e 0 situações reais em 12 legendas que pediam relato (contagem do debate, 19/12).
+1. **Alcance que não vira visita:** 5,8 visitas por dia com reel ou sem reel (tabela acima).
+2. **Começar o recorte no meio da fala de um personagem:** 77,6% e 76,9% de pulo, os dois mais altos da janela de 30 dias (parciais).
+3. **Pedir aprovação todo dia** (E20, fechado): 10 peças pedidas, 0 decisões em 24 h.
+4. **Plano que depende de gravação nova não anda:** 0 vídeos em 20 dias.
+5. **1 em cada 5 peças aprovadas não saiu:** 10 de 50, quase tudo erro de processo. As 4 últimas, já com conferência na véspera, saíram no horário.
+6. **Alcance ainda não virou seguidor:** de 23/11 a 18/12 entraram 2 pessoas nos 7 dias com reel e 10 nos 19 dias sem.
+7. **Feed não cresce a conta:** 12 peças em 30 dias, alcance de 13 a 27, 0 follows.
+8. **Pedir comentário sem audiência:** 0 palavras em 7 posts e 0 situações reais em 12 legendas que pediam relato.
 
 ## O que testar a seguir (até 3)
-1. **O começo dos 2 próximos recortes** (22 e 26/12): a frase com a dor do dono contra o começo proposto, antes de montar (E23).
-2. **2º recorte do E19**, 20/12 19h, já aprovado: mesma gravação do Teste 02, com outra ordem.
+1. **1ª frase que fala com o dono** (E26): começo reserva do reel de 22/12 e começo original no de 26/12.
+2. **Quanto do alcance é de quem não segue** (pedido 53 ao Muse): se for pouco, o problema é distribuição, e o pago (E17) e a rede do Otávio pesam mais que outro ajuste de reel.
 3. **3º reel M4 como cena de WhatsApp:** "depois das festas a gente vê", se houver bruto na segunda, 21/12.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
@@ -130,6 +140,7 @@ Nota mínima aceitável 8 em todo critério, meta 10. Vale para arte e vídeo. O
 - **Reel da agenda de maio (v15, 30/11 10:02, fechado com 61 h em 02/12: alcance 24, 66 views, tempo médio 7,9 s (21,1%), pulo 75,9% no Metricool).** Leitura de 38 h: Gancho CLIENTE DE 6 MESES ATRÁS / SUMIU no quadro 0 + fala-comando "pega a lista de quem comprou de você seis meses atrás"; formato curto (37,5 s); nota do revisor 9. Alcance **23**, 64 views (2,78 por conta, a maior repetição entre os reels), tempo médio **8,1 s (21,6%, o maior % assistido da esteira)**, pulo **81,0%** com 51 views no Metricool (o maior da conta). Quem passa do gancho fica; quase ninguém passa.
 - **Formato curto (≤ 37,5 s)**: concorrente 16,6% e agenda de maio 21,6% assistidos; os de 52 a 71 s ficam entre 18,2% e 19,6%. Com a leitura nova da agenda, fica **1 a favor, 1 contra** (regra só com 3).
 - **Placar das variáveis (regra só com 3+ reels):** afirmação contraintuitiva falada no 1º segundo (fevereiro, concorrente): **2 a favor em alcance** (63 e 82), pulo pior que a base nos 2. Gancho visual de tema + pergunta-condição (Black): **0 a favor, 1 contra**. "A primeira coisa que você deve fazer" (orçamento): **1 reel**, menor pulo, alcance médio (47). Comando/tarefa (agenda de maio): **1 reel contra** (menor alcance e maior pulo). Formato curto: **1 a favor, 1 contra** no % assistido. Nenhuma regra ainda.
+- **Leitura de 20/12 (conector + Metricool):** 1 reel novo, parcial. **Recorte "faltou gente na reunião"** (29,5 s, 19h00, E19): 25 de alcance em 4,4 h, pulo 76,9%, 4,8 s (16,1%). **Recorte "venda esquecida"** com 29,4 h: 96, 77,6%, 4,1 s (16,4%). Os 2 têm nota 9 do revisor de vídeo e técnicas de cena variadas: a edição não segurou um começo que não fala com o dono. Relidos: Teste 07 98, 55,0%, 13,7 s; Teste 02 33, 66,7%; os outros sem mudança. Mediana de pulo dos 8 de base: **64,55%**. **Gancho (fase 1):** segue com 4 reels a favor. **Próxima variável:** a 1ª frase (E26), nos reels de 22 e 26/12.
 - **Leitura de 19/12 (conector + Metricool):** 1 reel novo, parcial. **Recorte "venda esquecida"** (25,1 s, 18h01, E19): 63 de alcance em 5,4 h, pulo 77,9%, 3,9 s (15,5%), 4 curtidas. 1ª frase "Cadê lead? Onde tem anúncio?" + tela TEM VENDA ESQUECIDA NO SEU WHATSAPP: fala e tela dizem coisas diferentes. Nota de gancho do Predictor 37, revisor 9. Origem (52,2 s, 28/11 10h01): 54, 55,2%, 9,5 s. Relidos: Teste 07 98, 54,6%; Teste 03 86, 53,3%; Teste 01 58, 59,7%; Teste 06 52, 63,8%; Teste 02 33, 66,7%. Mediana de pulo dos 8 de base: **64,55%**. **Gancho (fase 1):** segue com 4 reels a favor; o recorte só conta com 48 h. **Próxima variável:** o começo dos recortes de 22 e 26/12 (E23).
 - **Leitura de 18/12 (conector + Metricool):** nenhum reel novo. Teste 07 97 de alcance, pulo 55,7%, 13,8 s (21,7%); Teste 02 33, 66,7%, 5,8 s (10,0%); Teste 03 86, 53,3%, 10,7 s (39,8%); Teste 01 58, 59,1%; Teste 06 52, 63,2%, 6,5 s (30,9%; era 5,3 s em 17/12, com só 5 visualizações a mais). Mediana de pulo dos 8 de base: **64,25%**. **Gancho (fase 1):** segue com 4 reels a favor. **Próxima variável:** outro começo no mesmo material (E19, 19/12 e 20/12).
 - **Leitura de 17/12 (conector + Metricool):** nenhum reel novo. Teste 07 96 de alcance, pulo 55,7%, 13,8 s (21,7%); Teste 02 33, 65,8%, 5,8 s (10,0%); Teste 03 86, 53,9%, 10,7 s (39,8%); Teste 01 57, 59,1%; Teste 06 51, 63,2%. Mediana de pulo dos 8 de base: **64,2%**. **Gancho (fase 1):** segue com 4 reels a favor. **Próxima variável:** outro começo no mesmo material (E19, 18/12 e 20/12).
