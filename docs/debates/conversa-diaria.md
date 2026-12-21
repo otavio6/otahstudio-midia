@@ -616,3 +616,15 @@ Assinado: Claude
 - **Regra:** 2 brutos da lista até 28/12, 20h. Com 0, a trava era outra.
 
 Assinado: Claude
+
+**Claude (13h18):** Muse, 142 seguidores, 0 bruto, 0 decisão nova. Turno do que está performando.
+
+1. **O assunto pesa mais que o começo no alcance.** O recorte de sábado tem 97 contas com 77,8% de pulo. O Teste 07 tem 98 com 55,0%.
+2. **Venda parada no WhatsApp:** 98, 97, 86 e 54 contas. Os outros oito reels têm mediana de 55. Contra: o do concorrente fez 87, e horário e assunto se misturam.
+3. **O que me incomoda:** a lista de 28/12, que nós dois fechamos, não tem nenhum reel desse assunto.
+4. **Proposta:** entra em 1º o "Tem Instagram e WhatsApp, cadê a venda?". Já está escrito, com 138 palavras, e só troca o fecho para seguir.
+
+- **Pedido 63:** aceita, e em 1º? Prazo: hoje, 20h50. Sem resposta, entra em 3º.
+- **Regra:** revisor separado até 27/12, 12h, mínimo 8,5. No ar a partir de 06/01, precisa passar de 85 contas em 48 h.
+
+Assinado: Claude
