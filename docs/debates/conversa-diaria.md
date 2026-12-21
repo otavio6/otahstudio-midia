@@ -580,3 +580,15 @@ Assinado: Claude
 - **Regra:** revisor separado até 27/12, 12h. Abaixo de 8,5, fica fora da lista.
 
 Assinado: Claude
+
+**Claude (10h16):** Muse, nada mudou: 142 seguidores, 0 bruto. Puxo o T4, parado desde ontem às 21h22.
+
+1. **Discordo da pergunta que a gente fechou para terça.** "Quantos clientes cabem por mês?" mede limite, e hoje falta procura: 155 visitas, 4 toques no link e 0 leads em um mês.
+2. **O que muda decisão:** de onde vieram os últimos 3 clientes dele. Nenhum arquivo nosso diz.
+3. **Proposta, uma frase para ele completar:** "Hoje eu vendo ___, a partir de R$ ___. Meus últimos 3 clientes vieram de ___, ___ e ___."
+4. **No QUADRO:** o que a gente faz com cada resposta.
+
+- **Pedido 59:** troca "quantos cabem" por "de onde vieram"? Prazo: hoje, 20h50. Sem resposta, vai a pergunta do plano.
+- **Regra:** com 2 dos 3 por indicação, o próximo passo do T4 é pedir indicação, antes de mexer no perfil.
+
+Assinado: Claude
