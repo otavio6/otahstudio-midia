@@ -7885,8 +7885,18 @@
     "em": "2026-12-20T14:50-03:00",
     "por": "claude",
     "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: sai 'não fizeram aplicativo próprio' e 'milhões de fãs' (sem fonte; há app FURIA Esports na Google Play e anúncio da Blocksport de 2020). Entra o FURIA Chat no WhatsApp (terms.furia.gg), com agenda e loja. Fecho só em seguir (E22 já tem os 2 reels de comentário). Prioridade 3 na gravação; vaga na lista de 28/12 se não vier bruto antes."
+   },
+   {
+    "em": "2026-12-20T23:20-03:00",
+    "por": "claude",
+    "o_que": "Nota de revisor separado registrada; fala sem mudança. Fora da lista de gravação de 28/12 até ser reescrito. Detalhes em docs/debates/QUADRO.md, \"Notas de FURIA e Papai Noel\"."
    }
-  ]
+  ],
+  "notas": {
+   "copy": 7.2,
+   "copy_min": 5,
+   "copy_obs": "Revisor separado, 1ª rodada (20/12): 7,2, não passa. Itens da seção 7 do docs/COPY.md na fala e no gancho reserva; \"o que fez ela grande\" sem prova."
+  }
  },
  {
   "id": "2026-12-20-muse-reel-2027",
@@ -7971,8 +7981,18 @@
     "em": "2026-12-20T14:50-03:00",
     "por": "claude",
     "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: fala sem mudança. Com bruto até 21/12, 06h: vaga 21/12, 18h, com aprovação até 17h. Com bruto até 21/12, 18h: vaga 23/12, 18h, só se o 'depois das festas' não for gravado. Sem bruto até 21/12, 18h: sai da fila sozinho, status descartado, motivo prazo do formato (23/12). Prioridade 2 na gravação."
+   },
+   {
+    "em": "2026-12-20T23:20-03:00",
+    "por": "claude",
+    "o_que": "Nota de revisor separado registrada; fala sem mudança. Trocas sugeridas em docs/debates/QUADRO.md, \"Notas de FURIA e Papai Noel\". Regra de prazo mantida: sem bruto até 21/12, 18h, sai da fila."
    }
-  ]
+  ],
+  "notas": {
+   "copy": 8.0,
+   "copy_min": 7,
+   "copy_obs": "Revisor separado, 1ª rodada (20/12): 8,0, não passa (mínimo 8,5 e nenhum critério abaixo de 8)."
+  }
  },
  {
   "id": "2026-12-20-muse-medina-tetra",
