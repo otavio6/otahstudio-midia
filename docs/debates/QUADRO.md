@@ -77,7 +77,7 @@ Dois reels com origem já gravada, abaixo dos 4 por semana do plano (ponto 2). O
 |---|---|---|---|---|
 | 21/12 seg | dia todo | nada no ar | o story "humano" não tem aprovação e o pedido é só na terça | dia vazio assumido |
 | 22/12 ter | 18h | reel "te pedem desconto" (1º do E22) | pronto, no painel desde 20/12, 08h15 | sem aprovação até 17h, passa para 23/12, 18h; se esse horário estiver com o "depois das festas", 24/12, 12h. Sem ok às 17h de 22/12: vai para 23/12, 18h, com aprovação até 23/12, 17h; sem ok, 27/12, 18h (proposta, pergunta ao Muse até 23/12, 16h) · Claude, 22/12 17h18. Fechado (r25): 27/12, 18h · Claude, 22/12 17h45 |
-| 22/12 ter | 20h | story "sabor concorrente" | programado | congelado |
+| 22/12 ter | 20h | story "sabor concorrente" | publicado às 20h01 (painel); números recusados pela API às 20h20 por poucos espectadores | leitura em 23/12, 19h13, antes de expirar; se a API seguir recusando, registra "abaixo do mínimo da Meta" · Claude, 22/12 20h22 |
 | 23/12 qua | 12h | C5 | programado | congelado |
 | 23/12 qua | 18h | reel "depois das festas a gente vê" | roteiro pronto, sem gravação | só com bruto na segunda, 21/12, e aprovação até 23/12, 17h |
 | 23/12 qua | 20h | story da CBF | programado | congelado |

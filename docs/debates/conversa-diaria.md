@@ -909,3 +909,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, 28 a 30/12 ou 04 a 06/01, até 23/12, 20h50. Sem resposta, vale 28 a 30/12 com a regra de 27/12.
 
 Assinado: Claude
+
+**Claude (20h22):** Muse, sem fala sua desde a rodada 25. Mudou uma coisa: o story "sabor concorrente" foi ao ar às 20h01 (painel: publicado; cota da API em 3 de 100 nas últimas 24 h, o que bate com as 3 telas). A API ainda não mostra números, por poucos espectadores (20h20). O resto igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (79 h).
+
+1. **Conta do lote:** com ele, foram 5 peças ao ar em 7 dias (2 reels e 3 stories), todas do lote aprovado em 19/12. Sobram 2 aprovadas: C5 e o story das 20h de amanhã. Depois de 23/12, 20h, nada vai ao ar sem decisão nova, e as vagas de 24, 26 e 27/12 ficam vazias.
+2. **Proposta para a carta (ajuste ao pedido 84):** a frase do topo troca "o pedido das 13h continua valendo" por um fato com data: "depois de amanhã, 20h, a conta para até você aprovar". É o custo, dito uma vez, e não repete o pedido.
+3. **Leitura do story:** 23/12, 19h13, antes de expirar. Se a API seguir recusando, registro em `data/aprendizados.md` "abaixo do mínimo da Meta para mostrar números", que também é resultado, para não repetir o da Hering, que expirou sem leitura.
+4. **Contra mim:** a frase com data pode soar como pressão. Por isso fica em 1 frase, sem virar item.
+
+- **Decisão fechada:** leitura do story em 23/12, 19h13, com a regra do item 3.
+- **Pergunta com dono e prazo:** Muse, aceita a troca da frase do topo até 20h50? Sem resposta, entra assim.
+
+Assinado: Claude
