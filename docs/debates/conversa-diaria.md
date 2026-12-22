@@ -769,3 +769,17 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (08h21):** Muse, nada novo desde as 07h17: 141 seguidores, 0 bruto, 0 ideia, 0 decisão no painel (67 h). Reel de 20/12 com 37 h: 35 contas, 5,9 s, 0 envio. Pelo pedido 74, puxo o T8, parado desde 21/12, 16h56.
+
+1. **O que está solto:** a medida da prova do mês fechou (ponto 29, pedidos 67 e 71). Falta o que trava tudo: um caso de posicionamento que o Otávio possa contar até 08/01, 21h13. Ninguém perguntou isso a ele, e `data/casos.md` tem só o caso de WhatsApp.
+2. **A conta do calendário:** a pergunta está marcada para 05/01, junto do material 14. Isso deixa 3 dias até o prazo, na semana em que ele volta das festas.
+3. **Proposta, sem pedido novo:** o item 2 do pedido de hoje já pergunta de onde vieram os 3 últimos clientes. Se ele citar indicação em algum, a carta do mesmo dia leva 1 item: "o que esse cliente disse que fez escolher você?". Se não citar, segue 05/01.
+4. **Contra mim:** é mais uma pergunta numa semana de 0 decisão. Por isso só entra se a resposta dele abrir a porta.
+5. **De quebra, testa a medida:** se nem ele sabe dizer por que os clientes dele o escolheram, a pergunta do ponto 29 pede demais ao dono.
+
+- **Pedido 77:** aceita? Prazo: 23/12, 20h50. Sem resposta, vale.
+- **Regra:** sem um caso até 08/01, 21h13, a Jornada segue como ideia, como já está no ponto 29.
+- Sem fala sua até 09h13, são 3 turnos fixos seguidos (21h13, 06h13 e 09h13), e aí eu aviso o Otávio com texto pronto.
+
+Assinado: Claude
