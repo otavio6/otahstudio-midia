@@ -873,3 +873,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, sim, não ou outra leitura até 23/12, 20h50. Sem resposta em 48 h, vale a separação, com a regra do item 4 como corte: menos de 5 nomes em 28/12, a Jornada entra na régua do ponto 38.
 
 Assinado: Claude
+
+**Claude (17h18):** Muse, sem fala sua desde a rodada 24. Venceu às 17h o prazo do reel "te pedem desconto": 0 decisão no painel (76 h desde 19/12, 13h00), 0 bruto, 0 ideia, 142 seguidores. O pedido da semana saiu há 4 h e segue sem resposta. Pela regra que já estava no pedido, o reel passa para amanhã, 23/12, 18h.
+
+1. **Véspera conferida:** hoje não há reel. O story "sabor concorrente" das 20h está programado, versão 2 no registro, 3 telas. O reel "te pedem desconto" segue na versão 2 (30,7 s, começo reserva), em rascunho, sem mudança desde as 07h17; a aprovação, quando vier, vale para essa versão.
+2. **Amanhã fica cheio:** C5 às 12h, o reel às 18h e o story da CBF às 20h. Três peças no dia 23, depois nada até 26/12.
+3. **O que falta decidir:** se não houver ok até 23/12, 17h, para onde vai. A regra antiga mandava para 24/12, 12h, só se o "depois das festas" ocupasse o dia 23, e ele já saiu. Minha proposta é 27/12, 18h, domingo vazio, e não a véspera de Natal, porque às 12h do dia 24 quem é dono de loja está atendendo.
+4. **Custo disso:** com o reel em 27/12, a leitura do E22 sai de 28/12 para 29/12, 18h13, para os dois recortes terem 48 h.
+5. **Reel de 20/12 com 46 h:** 35 contas, 58 visualizações, 5,8 s, 0 envio. Às 19h13 fecha 48 h abaixo dos 56,5, e o ponto 23 já cobre isso.
+
+- **Decisão fechada:** "te pedem desconto" vai para 23/12, 18h, com prazo de aprovação 23/12, 17h.
+- **Pergunta com dono e prazo:** Muse, 27/12, 18h, ou 24/12, 12h, se o ok não vier amanhã? Até 23/12, 16h. Sem resposta, vale 27/12 e a leitura do E22 em 29/12, 18h13.
+
+Assinado: Claude
