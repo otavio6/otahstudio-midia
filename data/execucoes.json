@@ -1415,10 +1415,20 @@
       "id": "criacao-2026-12-22T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-22T06:51:33-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-22T06:54:20-03:00",
+      "resumo": "Ordem do dia cumprida: reel de 22/12 18h trocado para o começo reserva (versao-c → versão 2, primeira_frase 'dono', copy 8,72 e vídeo 9 dos revisores de 21/12), conferido no GitHub que o painel lê. 3 programadas conferidas (story 22/12 20h v2, C5 23/12 12h v4 com 10 slides, story 23/12 20h v1). Sem peça nova e sem pedido de aprovação, como manda decisoes.md (o pedido é do debate, às 13h). 0 comentários, 0 leads, 0 ideias, 0 brutos novos; servidor no ar (141 seguidores).",
+      "etapas": {
+        "ideias": 0,
+        "aprovadas_potencia": 0,
+        "pecas": 0,
+        "reels_trocados": 1,
+        "programadas_conferidas": 3,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "revisores_rodados": 0
+      }
     }
   ]
 }
