@@ -14,7 +14,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **141**, **−1 no dia** (sem nada novo no ar), +1 na semana (+1 na anterior), +7 desde 13/11. Faltam **59**.
 - Meta de trabalho: **200 até 31/01/2027**, 1,44 por dia em 41 dias; ritmo dos últimos 7 dias, **0,14**, dez vezes menos. Conferência em 31/12 (plano em vigor, ponto 12).
-- Alcance do dia: 19/12 **89**, 20/12 **51** (fechados), 21/12 **16** (aberto, dia sem post).
+- Alcance do dia: 19/12 **89**, 20/12 **51** (fechados), 21/12 **17** (fechado; Guardião, 22/12 04h45: era 16 com o dia aberto).
 - Contas únicas em 7 dias: **138** (15 a 21/12) contra 188 (08 a 14/12), **−27%**.
 - **Visitas ao perfil caíram à metade:** 24 em 7 dias contra 51, e 3 por dia em 19, 20 e 21/12, com alcance de 89, 51 e 16.
 
@@ -76,7 +76,7 @@ São 2 reels prontos na semana (22 e 26/12), abaixo dos 4 do plano. Os outros de
 **Guardião (22/12, 04h37)**
 - Reler 20 e 21/12 (21/12 lido às 23h30: 16 de alcance, 3 visitas) e o 2º recorte.
 - Conferir se a troca da criação (6h47) deixou o painel e o registro na versão 2 antes das 12h.
-- Seguidores: conferir se a saída de 21/12 (142 → 141) se mantém.
+- Seguidores: conferir se a saída de 21/12 (142 → 141) se mantém. **Feito (22/12 04h45):** 141 se mantém; 21/12 fechou com 17 de alcance e 3 visitas; 2º recorte com 33,6 h: 35 de alcance, 56 views, pulo 72,2%, 5,9 s (`data/auditoria/2026-12-22.md`).
 
 **Análise (22/12)**
 - **Veredito do 2º recorte e fechamento do E19** (alcance acima de 56,5 e pulo abaixo de 63,6% em 48 h).

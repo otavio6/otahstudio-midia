@@ -1468,5 +1468,37 @@
    "horas": 28.6,
    "projecao": "precisaria de +23 contas em ~19 h para passar no alcance; ganhou 3 nas últimas 14,6 h"
   }
+ },
+ "releitura_guardiao_2026_12_22": {
+  "lido_em": "2026-12-22T04:45-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO",
+  "conta_21_12_fechado": {
+   "alcance": 17,
+   "visitas_perfil": 3
+  },
+  "contas_unicas_15_a_21_12": 138,
+  "visitas_15_a_21_12": 24,
+  "seguidores": 141,
+  "reels": {
+   "2026-12-20-reel-quem-mais-decide": {
+    "horas_no_ar": 33.6,
+    "alcance": 35,
+    "views": 56,
+    "taxa_pulo_pct": 72.2,
+    "tempo_medio_s": 5.948,
+    "compart": 0,
+    "salvos": 0
+   },
+   "2026-12-17-reel-venda-esquecida": {
+    "alcance": 99,
+    "views": 129,
+    "compart": 0
+   },
+   "2026-12-01-teste-07-termina-a-conversa-com-uma-data": {
+    "alcance": 99,
+    "views": 147,
+    "interacoes": 14
+   }
+  }
  }
 }
