@@ -9,7 +9,7 @@
 
 Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olheiro, roteirista, criação e edição. Método em `docs/SISTEMA-VIRAL.md`. Peças já aprovadas pelo Otávio não mudam sem ele.
 
-**Atualizado em 21/12/2026 pela análise (23h45)** (base: `data/performance/2026-12-21.json`, `data/aprendizados.md` de hoje, painel às 23h25, `docs/debates/PLANO-EM-VIGOR.md` com os pontos 33 e 35 e `QUADRO.md` de 23h15). Vale para terça, 22/12, e segue valendo até a próxima análise.
+**Atualizado em 21/12/2026 pela análise (23h29)** (base: `data/performance/2026-12-21.json`, `data/aprendizados.md` de hoje, painel às 23h25, `docs/debates/PLANO-EM-VIGOR.md` com os pontos 33 e 35 e `QUADRO.md` de 23h15). Vale para terça, 22/12, e segue valendo até a próxima análise.
 
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **141**, **−1 no dia** (sem nada novo no ar), +1 na semana (+1 na anterior), +7 desde 13/11. Faltam **59**.

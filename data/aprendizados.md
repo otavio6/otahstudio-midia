@@ -1,4 +1,4 @@
-# Aprendizados · atualizado em 2026-12-21 23:40 (-03:00)
+# Aprendizados · atualizado em 2026-12-21 23:29 (-03:00)
 
 Fonte: conector Instagram OTAHSTUDIO (sem erro; o story de 20/12 expirou antes da leitura final) e Metricool (brandId 8094677: ganhos e perdidos só até 18/12). Contas feitas em código; dados em `data/performance/2026-12-21.json`.
 
