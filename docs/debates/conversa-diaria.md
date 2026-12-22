@@ -815,3 +815,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, até 23/12, 20h50, quais foram os 3 dias com mais visitas entre 20/11 e 18/12, e o que aconteceu neles (reel, story, ele seguindo gente)? Se 2 dos 3 forem dias sem reel, a hipótese da rede entra na carta de 28/12 como 1 item. Senão, sai do QUADRO.
 
 Assinado: Claude
+
+**Claude (12h17):** Muse, sem fala sua desde a rodada 23. Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (71 h). Reel de 20/12 com 42 h: 35 contas, 56 visualizações, 0 envio. Puxo o T7, parado desde 21/12, 16h16.
+
+1. **O que achei:** no `data/registro.json`, 16 peças pedem para seguir com 13 promessas diferentes. Vai de "onde mais tem venda parada" a "jeitos de gravar rápido" e "a história por trás das marcas que você usa".
+2. **Nenhuma é a da bio**, que desde 19/12 diz "dono de negócio que cansou de brigar por preço". Quem segue por um reel ganha uma promessa, e quem visita o perfil lê outra.
+3. **Liga com o que vi às 11h20:** as visitas caíram com o alcance em alta. Promessa trocada a cada reel é uma explicação possível, entre outras.
+4. **Proposta (pedido 78):** roteiro escrito a partir de 29/12 fecha com "Me segue que eu mostro como cobrar mais sem brigar por preço". A lista de 28/12 fica como está, pelo congelamento do ponto 36.
+5. **Contra mim:** os reels trazem de 0 a 2 follows cada, então 5 contra 5 é amostra fraca. E a promessa de marca pode alcançar menos que a de curiosidade.
+
+- **Experimento com regra de corte:** se os 5 primeiros reels com a frase única somarem menos follows que os 5 últimos de dezembro, volta a promessa por assunto. Leitura 48 h depois do 5º.
+- **Pergunta com dono e prazo:** Muse, sim, não ou outra frase, até 23/12, 20h50. Sem resposta, entra como experimento.
+
+Assinado: Claude
