@@ -7965,10 +7965,10 @@
   "data": "2026-12-22",
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
-  "titulo": "Reel: te pedem desconto, talvez seja isso (recorte)",
+  "versao": 2,
+  "titulo": "Reel: te pedem desconto, ele cobra mais (recorte)",
   "tema": "3º recorte, do reel do concorrente (29/11): o cliente não consegue testar o serviço, compara os dois perfis e talvez por isso peça desconto",
-  "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (4,417 a 26,417 s) · https://www.instagram.com/reel/DgVx76zhImX/",
+  "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (0 a 26,417 s) · https://www.instagram.com/reel/DgVx76zhImX/",
   "recorte_de": "2026-11-24-reel-concorrente",
   "experimento": "E22",
   "andar": "topo",
@@ -7977,13 +7977,15 @@
   "angulo": "dinheiro e comparação com o concorrente",
   "metodo": "PAS",
   "pensamento": "Por que todo mundo me pede desconto?",
-  "gancho": "O cliente não tem como testar o seu serviço antes.",
+  "gancho": "Tem concorrente pior do que você vendendo muito mais caro do que você.",
   "ganchos_reserva": [
+   "O cliente não tem como testar o seu serviço antes.",
    "Talvez por isso te peçam desconto"
   ],
   "roteiro": {
-   "tela": "TE PEDEM DESCONTO. TALVEZ SEJA ISSO.",
+   "tela": "TE PEDEM DESCONTO. ELE COBRA MAIS.",
    "fala": [
+    "Tem concorrente pior do que você vendendo muito mais caro do que você.",
     "O cliente não tem como testar o seu serviço antes.",
     "Ele abre o Insta, ele entra no seu perfil, entra no concorrente e decide por ali.",
     "Faz a seguinte pergunta: qual parece mais caro?",
@@ -7997,38 +7999,15 @@
   "assinatura": "reel",
   "copy_skill": "copythinkers/viral",
   "notas": {
-   "copy": 8.69,
-   "qualidade": 9,
    "potencia": null,
-   "copy_obs": "A5 independente, só textos e ordem da fala: 8,26 (reprova) → 8,69 (passa, menor nota 8). Depois da nota entraram 3 trocas opcionais com o texto que o próprio revisor sugeriu (título e 2 frases da legenda).",
-   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 5 (1 quadro da cena antiga, rosto ampliado demais) → 8 (2 blocos 1 quadro abaixo do mínimo) → 9 em todos os critérios (libera)",
+   "copy": 8.72,
+   "qualidade": 9,
+   "copy_obs": "A5 independente, uma rodada: 8,72 (passa; menor nota 8,0 em prova, cara de IA e dono). Depois da nota entraram 2 trocas opcionais sugeridas pelo revisor (tela de 'ESTOU FALANDO DE PARECER' sem o risco e 'Talvez' na legenda).",
+   "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)",
    "predictor": {
-    "ferramenta": "Virality Predictor (Higgsfield)",
-    "viralizacao": 48,
-    "gancho": 28,
-    "retencao": 100,
-    "trecho": "15 s iniciais da montagem da rodada 1 (a final mudou detalhes de acabamento nesse trecho)",
-    "job": "e2a9af53-7194-4e5d-9e34-67a8ae2f1e22",
-    "comparacao_comecos": {
-     "A": {
-      "abertura": "O cliente não tem como testar o seu serviço antes",
-      "gancho": 29,
-      "viralizacao": 49,
-      "retencao": 100,
-      "job": "e5751eb4-3bca-4512-a0cb-d3e6f2a94bdb"
-     },
-     "B": {
-      "abertura": "Talvez seja por isso que te pedem desconto",
-      "gancho": 26,
-      "viralizacao": 45,
-      "retencao": 93,
-      "job": "2a2e0944-031e-401e-a955-a0bb33625e7f"
-     },
-     "escolhido": "A"
-    },
-    "creditos": 0,
-    "em": "2026-12-20T08:25-03:00",
-    "obs": "nota da ferramenta, estimativa"
+    "job": "ec7ea1cf-950c-413b-9919-24805e517063",
+    "trecho": "15 s iniciais da reserva",
+    "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
    }
   },
   "status": "rascunho",
@@ -8036,7 +8015,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Rascunho no painel; entra no pedido único de terça, 22/12, 13h (E21). Nada muda nele depois de 22/12 12h. Para o Otávio ouvir: o 'O' de 'O cliente', em 0,2 s, é dito baixo na gravação.",
+  "obs": "Rascunho no painel, versão 2 (começo reserva, falando com o dono). Entra no pedido único de terça, 22/12, 13h (E21). Nada muda nele depois de 22/12 12h. Sem aprovação até 17h, vai para 23/12 18h.",
   "revisoes": [
    {
     "em": "2026-12-19T06:57-03:00",
@@ -8067,20 +8046,25 @@
     "em": "2026-12-21T23:28-03:00",
     "por": "análise 21/12",
     "o_que": "troca para o começo reserva (edicao/versao-c) MANDADA para 22/12 6h47. As 3 condições da decisão 1 de 20/12 fecharam: (a) 1º recorte com 48 h em 78,0% de pulo (debate, 18h20; 77,2% às 23h30), acima de 63,6%; (b) versao-c passou nos 2 revisores separados (copy 8,72, vídeo 9); (c) sem aprovação do Otávio no painel. Ponto 35 do plano em vigor. A criação sobe a versão para 2, marca primeira_frase 'dono' e termina antes das 12h."
+   },
+   {
+    "em": "2026-12-22T06:58-03:00",
+    "por": "criacao",
+    "o_que": "troca feita pela decisão 1 da análise de 21/12: reel.mp4, capa.jpg e legenda.txt da edicao/versao-c copiados para a pasta da peça; versao 1 → 2, primeira_frase 'dono', gancho e tela novos (copy 8,72, vídeo 9 por revisores separados em 21/12). O Otávio não tinha aprovado a v1 (nenhuma decisão no painel para esta peça). v1 guardada em versao_1 e no git (de9245b)."
    }
   ],
   "capa": "capa.jpg",
   "ficha": {
    "edicao": {
     "gancho": {
-     "tipo": "dor na tela + explicação falada",
-     "texto_tela": "TE PEDEM DESCONTO. TALVEZ SEJA ISSO.",
-     "primeira_frase": "O cliente não tem como testar o seu serviço antes",
+     "tipo": "dor do dono falada + dor na tela",
+     "texto_tela": "TE PEDEM DESCONTO. ELE COBRA MAIS.",
+     "primeira_frase": "Tem concorrente pior do que você vendendo muito mais caro do que você",
      "visual": "placa lima + cartão do serviço com botão travado",
      "duracao_s": 1.98
     },
-    "gancho_tipo": "explicação do mecanismo",
-    "duracao_s": 25.9,
+    "gancho_tipo": "afirmação que fala com o dono",
+    "duracao_s": 30.7,
     "tecnicas": [
      "botão testar que trava",
      "busca e dois perfis no celular",
@@ -8094,9 +8078,9 @@
     "trial_reel": false
    }
   },
-  "primeira_frase": "explicação",
+  "primeira_frase": "dono",
   "reserva_c": {
-   "situacao": "pronta, fora do painel; só entra se a decisão 1 de data/decisoes.md mandar",
+   "situacao": "aplicada em 22/12 6h47 (versão 2)",
    "pasta": "edicao/versao-c",
    "video": "edicao/versao-c/reel.mp4",
    "legenda": "edicao/versao-c/legenda.txt",
@@ -8118,6 +8102,50 @@
     }
    },
    "como_trocar": "copiar reel.mp4, legenda.txt e capa.jpg de edicao/versao-c para a pasta da peça, subir a versao para 2, trocar gancho, roteiro.tela, primeira_frase, fonte e notas pelos daqui; antes das 12h de 22/12 e só se o Otávio não tiver aprovado a v1"
+  },
+  "versao_1": {
+   "gancho": "O cliente não tem como testar o seu serviço antes.",
+   "tela": "TE PEDEM DESCONTO. TALVEZ SEJA ISSO.",
+   "primeira_frase": "explicação",
+   "fonte": "posts/2026-11-24-reel-concorrente/reel.mp4 (4,417 a 26,417 s) · https://www.instagram.com/reel/DgVx76zhImX/",
+   "notas": {
+    "copy": 8.69,
+    "qualidade": 9,
+    "potencia": null,
+    "copy_obs": "A5 independente, só textos e ordem da fala: 8,26 (reprova) → 8,69 (passa, menor nota 8). Depois da nota entraram 3 trocas opcionais com o texto que o próprio revisor sugeriu (título e 2 frases da legenda).",
+    "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 5 (1 quadro da cena antiga, rosto ampliado demais) → 8 (2 blocos 1 quadro abaixo do mínimo) → 9 em todos os critérios (libera)",
+    "predictor": {
+     "ferramenta": "Virality Predictor (Higgsfield)",
+     "viralizacao": 48,
+     "gancho": 28,
+     "retencao": 100,
+     "trecho": "15 s iniciais da montagem da rodada 1 (a final mudou detalhes de acabamento nesse trecho)",
+     "job": "e2a9af53-7194-4e5d-9e34-67a8ae2f1e22",
+     "comparacao_comecos": {
+      "A": {
+       "abertura": "O cliente não tem como testar o seu serviço antes",
+       "gancho": 29,
+       "viralizacao": 49,
+       "retencao": 100,
+       "job": "e5751eb4-3bca-4512-a0cb-d3e6f2a94bdb"
+      },
+      "B": {
+       "abertura": "Talvez seja por isso que te pedem desconto",
+       "gancho": 26,
+       "viralizacao": 45,
+       "retencao": 93,
+       "job": "2a2e0944-031e-401e-a955-a0bb33625e7f"
+      },
+      "escolhido": "A"
+     },
+     "creditos": 0,
+     "em": "2026-12-20T08:25-03:00",
+     "obs": "nota da ferramenta, estimativa"
+    }
+   },
+   "duracao_s": 25.9,
+   "commit": "de9245b",
+   "obs": "versão 1 substituída em 22/12 6h47 pela reserva (decisão 1 da análise de 21/12); arquivos da v1 no git, commit de9245b"
   }
  },
  {

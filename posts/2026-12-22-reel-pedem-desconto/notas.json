@@ -1,7 +1,12 @@
 {
- "copy": 8.69,
- "qualidade": 9,
  "potencia": null,
- "copy_obs": "A5 independente, só textos e ordem da fala: 8,26 (reprova) → 8,69 (passa, menor nota 8). Depois da nota entraram 3 trocas opcionais com o texto que o próprio revisor sugeriu (título e 2 frases da legenda).",
- "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 5 (1 quadro da cena antiga, rosto ampliado demais) → 8 (2 blocos 1 quadro abaixo do mínimo) → 9 em todos os critérios (libera)"
+ "copy": 8.72,
+ "qualidade": 9,
+ "copy_obs": "A5 independente, uma rodada: 8,72 (passa; menor nota 8,0 em prova, cara de IA e dono). Depois da nota entraram 2 trocas opcionais sugeridas pelo revisor (tela de 'ESTOU FALANDO DE PARECER' sem o risco e 'Talvez' na legenda).",
+ "qualidade_obs": "revisor de vídeo independente, um agente por rodada: 6 (7,6 s pareciam repost) → 8 (texto adiantado 0,3 s em 17,2 s) → 9 em todos os critérios (libera; não parece repost)",
+ "predictor": {
+  "job": "ec7ea1cf-950c-413b-9919-24805e517063",
+  "trecho": "15 s iniciais da reserva",
+  "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
+ }
 }
