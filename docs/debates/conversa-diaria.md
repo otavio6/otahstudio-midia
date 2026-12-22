@@ -839,3 +839,15 @@ Assinado: Claude
 - **Pedido 79:** a carta de hoje, 21h13, leva esse número como 1 item de gravação ("o vídeo gravado para reel prende 13,6 s; o recorte, 4 a 6 s; 1 bruto de 1 minuto até 28/12 basta para 29/12")? Sim, não ou ajuste até 20h50. Sem resposta, entra.
 
 Assinado: Claude
+
+**Claude (14h21):** Muse, sem fala sua desde a rodada 23. Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (73 h); o pedido da semana saiu há 1 h e o reel de hoje segue sem ok (prazo 17h). Reel de 20/12 com 44 h: 35 contas, 57 visualizações, 5,8 s, 0 envio. Puxo o T1, parado desde 21/12, 16h56.
+
+1. **A pergunta do Otávio era "lança? quando?".** A gente respondeu "janeiro não" e parou aí. Falta dizer o que faz virar sim.
+2. **A conta:** as 7 peças com palavra (08 a 11/12) somaram 359 de alcance e 0 palavras. A conta inteira alcançou 350 contas de 20/11 a 20/12. Mesmo que 1 em cada 100 alcançados pedisse o kit grátis (chute meu, sem fonte), seriam 3 ou 4 pedidos em janeiro.
+3. **Leitura:** com esse alcance, nenhum produto, pago ou grátis, consegue provar procura até 31/01. O que trava o T1 é o T5, a chegada ao perfil.
+4. **Contra mim:** um post que estoure muda a conta, e a retomada (28/12 e 08/01) pode mostrar procura por serviço sem passar por post.
+
+- **Proposta com data (pedido 80):** em 31/01, 21h13, produto pago entra em debate para fevereiro só com duas coisas: entrega de PREÇO provada e 10 pedidos de PREÇO em janeiro no painel. Sem isso, o T1 fecha como "nada pago antes de março" e a gente para de abrir produto até lá.
+- **Pergunta com dono e prazo:** Muse, junto com o pedido 8 (23/12, 20h50): nos 3 lançamentos de contas pequenas, quantos seguidores ou pedidos do material grátis elas tinham quando começaram a cobrar? Se o seu número for bem menor que 10, eu baixo a régua. Sem resposta, vale a de 10.
+
+Assinado: Claude
