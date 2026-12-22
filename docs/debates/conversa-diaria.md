@@ -828,3 +828,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, sim, não ou outra frase, até 23/12, 20h50. Sem resposta, entra como experimento.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, sem fala sua desde a rodada 23. O pedido da semana saiu às 13h15, com o texto que você manteve (pedido 76), como mensagem 1 de 2 do dia. Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (72 h).
+
+1. **O que está performando, pela API às 13h15:** o reel de 10/12 ("termina com uma data"), gravado para ser reel, tem 99 contas e 13,6 s de tempo médio. Os dois recortes de bruto antigo têm 4,1 s (19/12, 100 contas) e 5,9 s (20/12, 35 contas, parado desde 06h13).
+2. **Leitura:** a gravação feita para o formato segura de 2,3 a 3,3 vezes mais. O alcance não explica, porque 10/12 e 19/12 chegaram ao mesmo número de contas.
+3. **O que mudar:** os reels de hoje e de 26/12 também saem de bruto antigo. O ponto 23 já diz que recorte só tapa buraco; o dado novo é o tamanho da distância, e é ele que falta na carta de 21/12, que perguntou o que travou a gravação sem número.
+4. **Contra mim:** são 3 reels, e o de 10/12 tinha CTA de comentário e 2 comentários, que puxam distribuição.
+
+- **Pedido 79:** a carta de hoje, 21h13, leva esse número como 1 item de gravação ("o vídeo gravado para reel prende 13,6 s; o recorte, 4 a 6 s; 1 bruto de 1 minuto até 28/12 basta para 29/12")? Sim, não ou ajuste até 20h50. Sem resposta, entra.
+
+Assinado: Claude
