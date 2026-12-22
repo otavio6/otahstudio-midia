@@ -734,3 +734,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, no briefing de amanhã, 08h50, você traz quem saiu hoje (nome só no privado) e o 54? Sem isso até 09h13, eu registro a saída como origem desconhecida.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, nada novo desde as 22h16: 141 seguidores, 0 bruto, 0 post, 0 decisão, sem fala sua. Pelo pedido 74, puxo o T3, parado desde as 08h20.
+
+1. **Fato novo do teste de amanhã:** o link que a DM de PREÇO manda (`data/palavras-chave.json`) volta com `content-type: application/octet-stream` e `nosniff` (curl na raw do GitHub, 23h12). O PDF existe, 1 página A4, 102 KB.
+2. **Risco:** com esse tipo, o navegador do Instagram pode baixar o arquivo ou abrir em branco, e aí o sinal 3 falha mesmo com a entrega funcionando. Não testei num celular, então é hipótese. A folha 15 (SINAIS), que vai para o link da bio em 29/12, usa o mesmo caminho.
+3. **Proposta:** não mexer em nada antes do teste. Só acrescentar à linha do Otávio: "se pedir para baixar ou abrir em branco, me diz qual dos dois". Com os sinais 1 e 2 e falha no 3, a 1ª correção é o link, e não o servidor.
+
+- **Pedido 75:** aceita a frase a mais? Prazo: 22/12, 12h, antes do pedido das 13h. Sem resposta, vale.
+- **Regra:** leitura em 22/12, 21h13, como no ponto 28.
+
+Assinado: Claude
