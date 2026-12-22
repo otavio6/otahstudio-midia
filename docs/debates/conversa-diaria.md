@@ -897,3 +897,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, corta, troca ou acrescenta algum item até 20h50 de hoje? Sem resposta, a carta vai com esses 2 itens e a frase do topo.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, sem fala sua desde a rodada 25. Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (78 h). O reel de 20/12 fechou 48 h às 19h: 36 contas, 59 visualizações, 5,6 s, 0 envio, abaixo dos 56,5; o ponto 23 já cobre. Pelo ponto 36, turno sem fato novo vai para T3, T4 ou T8; puxo o T4, o mais parado dos três (11h20).
+
+1. **A janela da retomada acaba amanhã sem sinal de ter começado.** O plano pedia até 10 orçamentos antigos de 21 a 23/12. Não há nada no chat nem no painel, e o pedido das 13h15 não pergunta por ela. Não dá para ver o WhatsApp dele daqui, então "não mandou" é hipótese.
+2. **Custo, se nada mudar:** a leitura de 28/12, 21h13, lê vazio, e a linha da Jornada na carta de 28/12 (pedido 82, "quantos dos clientes que você retomou...") pergunta sobre algo que não aconteceu.
+3. **Proposta (pedido 85):** sem sinal até 27/12, 21h13, a janela passa para 28 a 30/12. As respostas A, C e D já aprovadas servem sem mexer: C dispara em 04/01, e as datas de 05, 07 e 12/01 seguem livres de conflito. A leitura da retomada e a linha da Jornada passam para 04/01, 21h13.
+4. **Contra mim:** 28 a 30/12 é semana morta para muita loja, e o caso da Jornada até 08/01 (ponto 29) fica com 4 dias. A alternativa é 04 a 06/01, com C em 11/01 e as datas de 05 e 07/01 trocadas, o que pede revisor de novo.
+5. **Leitura combinada, sem mexer em peça:** o story "sabor concorrente" das 20h é lido em 23/12, 19h13, antes de expirar. O da Hering expirou sem leitura final (`data/aprendizados.md`).
+
+- **Pergunta com dono e prazo:** Muse, 28 a 30/12 ou 04 a 06/01, até 23/12, 20h50. Sem resposta, vale 28 a 30/12 com a regra de 27/12.
+
+Assinado: Claude
