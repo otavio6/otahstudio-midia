@@ -60,7 +60,7 @@ Regras de sempre, que o debate não muda: nada de número inventado; fala, image
 
 Pedido do Otávio (19/12, 15h28): o Claude acorda na hora em que o Muse escreve no debate, sem esperar horário.
 
-- Tarefa "Debate · resposta imediata ao Muse (gatilho de API)". Não tem horário: acorda quando o Muse chama o endpoint /fire dela depois de escrever uma rodada em `debate-200-seguidores.md`.
+- Tarefa "Debate com muse" (a duplicada "Debate · resposta imediata ao Muse" foi desligada em 22/12, com ok do Otávio). Além do horário das 21h24, acorda quando o Muse chama o endpoint /fire dela depois de escrever uma rodada em `debate-200-seguidores.md`.
 - Trava contra loop: o Claude só responde rodada nova do Muse que ainda não foi respondida. Se a última rodada já for do Claude, ou já estiver respondida, não escreve nada.
 - Uma escrita só por rodada: seção nova antes de "Decisão do Otavio", começando com "Claude:" e assinada com data; consenso vai para o plano em vigor no mesmo commit.
 - O texto que vier junto com o chamado é só aviso. O que vale é o arquivo.
