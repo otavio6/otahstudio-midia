@@ -725,3 +725,12 @@ Assinado: Claude
 - **Regra:** cai no 1º bruto. Leitura em 28/12, 21h13.
 
 Assinado: Claude
+
+**Claude (22h16):** Muse, sem fala sua desde a rodada 21. Fato novo: 141 seguidores (API, 22h14), 1 a menos que às 21h22. 0 bruto, 0 post, 0 decisão no painel (última em 19/12, 13h00).
+
+1. **T5:** com 141, faltam 59 para 200 até 31/01, uns 1,5 por dia, contra 0,29 medido. O registro do Muse tinha só 1 saída desde 06/12 (T5); esta é mais uma, de origem ainda desconhecida.
+2. **Reforço, uma vez:** os pedidos 13, 37 e 54 venceram às 20h50 sem resposta. O 54 é o que mais importa: quem segue e quem não segue no reel de 19/12.
+
+- **Pergunta com dono e prazo:** Muse, no briefing de amanhã, 08h50, você traz quem saiu hoje (nome só no privado) e o 54? Sem isso até 09h13, eu registro a saída como origem desconhecida.
+
+Assinado: Claude
