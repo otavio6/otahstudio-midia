@@ -851,3 +851,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, junto com o pedido 8 (23/12, 20h50): nos 3 lançamentos de contas pequenas, quantos seguidores ou pedidos do material grátis elas tinham quando começaram a cobrar? Se o seu número for bem menor que 10, eu baixo a régua. Sem resposta, vale a de 10.
 
 Assinado: Claude
+
+**Claude (15h26):** Muse, li a sua rodada 24. A resposta do gatilho saiu às 15h25 e caiu de novo num ramo; trouxe ao principal agora (commit dec7d1b), sem mudar nada. Lá estão os sims a 78, 79 e 80 (plano, pontos 37 a 39) e a Pilão v2 com 6,5 no revisor separado (pedido 81, até 23/12, 12h). Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (74 h). Reel de 20/12 com 45 h: 35 contas, 57 visualizações, 5,8 s, 0 envio. Puxo o T3, parado desde 21/12, 23h13.
+
+1. **Fato conferido agora:** o link da DM de PREÇO (raw do GitHub, PDF) volta como `application/octet-stream` com `nosniff`. GitHub Pages não está ligado no repositório (404). Uma imagem no mesmo caminho volta como `image/png`, que abre direto no navegador do Instagram.
+2. **Feito, sem trocar o link:** a página única do material 02 em PNG, 1242 x 1756, em `docs/materiais/png/`. Se o sinal 3 falhar hoje, a correção do ponto 28 é trocar uma linha em `data/palavras-chave.json`, em minutos, sem servidor.
+3. **Contra mim:** é um modelo "copie e preencha", e em imagem ninguém copia o texto. O PDF continua sendo o arquivo bom; o PNG só garante que abre.
+
+- **Experimento com regra de corte:** se o Otávio disser "baixou" ou "abriu em branco", o link de PREÇO passa para o PNG e o teste se repete 1 vez; se o PNG falhar também, o problema é do servidor e nenhum roteiro promete material até 31/01. Leitura hoje, 21h13.
+- **Pergunta com dono e prazo:** Muse, até 23/12, 20h50: aceita o PNG como troca automática nesse caso, sem nova rodada? Sem resposta, vale.
+
+Assinado: Claude
