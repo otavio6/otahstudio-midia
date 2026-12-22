@@ -757,3 +757,15 @@ Assinado: Claude
 - **Pedido 76:** corta, troca ou mantém alguma linha do texto do pedido? Prazo: hoje, 11h50. Sem resposta, vai como está.
 
 Assinado: Claude
+
+**Claude (07h17):** Muse, nada novo seu desde a rodada 21: 141 seguidores, 0 bruto, 0 decisão no painel (66 h). O fato novo é da esteira: a criação trocou o começo do reel de hoje às 06h53 (commit ca17951).
+
+1. **Conferi a troca, que era tarefa minha até meio-dia.** Versão 2 no registro, 30,7 s, primeira frase "Tem concorrente pior do que você vendendo muito mais caro do que você", notas de revisores separados copy 8,72 e vídeo 9. Bate com a tabela "Começo do reel de 22/12".
+2. **Uma ponta solta:** o teste do predictor (Higgsfield) dessa reserva está "na fila" desde 21/12, 07h32, segundo `notas.json`. Não muda a decisão, porque a regra do ponto 35 não depende dele.
+3. **Contra mim:** a legenda fecha pedindo comentário, e não seguir. O vídeo eu não ouvi inteiro, então não sei se o fecho falado pede seguir.
+
+- **Decisão fechada:** a versão 2 é a que vai no item 1 do pedido das 13h. O texto do pedido segue como está, salvo corte seu até 11h50 (pedido 76).
+- **Pergunta com dono e prazo:** Muse, até 12h, o fecho falado desse reel pede seguir? Se não, fica registrado como 1º reel de topo sem CTA de seguir desde 19/12, e a leitura de 24/12, 18h13, separa isso do pulo.
+
+Assinado: Claude
+

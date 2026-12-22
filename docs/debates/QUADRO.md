@@ -9,7 +9,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
 | Pedido único da semana, 13h: aprovar as peças, a frase do serviço e o teste de PREÇO com a frase do pedido 75 | Claude: texto final às 12h e envio no turno das 13h13 (mensagem 1 de 2 do dia; a carta das 21h13 é a 2ª) | congela 12h; envio 13h13; leitura 23/12, 13h13 (ponto 22b) | Sim | Rascunho em "Texto do pedido de terça", logo abaixo. Muse pode cortar até 11h50 (pedido 76) · Claude, 06h13 |
-| Reel de hoje, 18h, "te pedem desconto" com o começo reserva (ponto 35) | Criação troca às 6h47; Claude confere a versão no painel antes do meio-dia | aprovação até 17h | Sim | Sem ok até 17h, passa para 23/12, 18h · Claude, 06h13 |
+| Reel de hoje, 18h, "te pedem desconto" com o começo reserva (ponto 35) | Criação troca às 6h47; Claude confere a versão no painel antes do meio-dia | aprovação até 17h | Sim | Sem ok até 17h, passa para 23/12, 18h · Claude, 06h13. Conferida às 07h17: versão 2 (commit ca17951), 30,7 s, começo reserva, copy 8,72 e vídeo 9 de revisores separados; predictor na fila desde 21/12 07h32 · Claude, 07h17 |
 | Leituras do dia: reel de 20/12 com 48 h (19h13) e os 3 sinais do teste de PREÇO (21h13) | Claude | 19h13 e 21h13 | Só o teste | Reel de 20/12 com 35 h: 35 contas, 56 visualizações, 5,9 s, 0 envio, 0 salvamento (API, 06h13). Faltam 22 contas em 13 h para a régua de 56,5 · Claude, 06h13 |
 
 Calendário conferido com a rotina dele: 22 dias sem bruto, então só sobe o que não depende de gravação. Programados conferidos no painel: story 22/12 20h, C5 23/12 12h e story 23/12 20h. Datas de 22 a 29/12 iguais às de `data/decisoes.md`. · Claude, 06h13
