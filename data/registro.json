@@ -3631,7 +3631,7 @@
   "plano": "muse-dezembro",
   "codigo": "R10",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "EU SOU O OTÁVIO. · POSICIONAMENTO · PREÇO · REPUTAÇÃO",
@@ -3670,6 +3670,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-13 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "data_anterior": "2026-12-06 12:00",
@@ -3685,7 +3690,7 @@
   "plano": "muse-dezembro",
   "codigo": "R1",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "SERIA LEMBRADA SEM O LOGO? · TESTE DE 10 SEGUNDOS",
@@ -3724,6 +3729,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-13 19:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "data_anterior": "2026-12-06 19:00",
@@ -3739,7 +3749,7 @@
   "plano": "muse-dezembro",
   "codigo": "R2",
   "cta_palavra": "PREÇO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "R$ 300 OU R$ 30 MIL? · PESQUISA · POSICIONAMENTO · SISTEMA",
@@ -3768,6 +3778,11 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "Contingência do roteirista: molde = M11, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "data_anterior": "2026-12-07 12:00",
@@ -3880,7 +3895,7 @@
   "plano": "muse-dezembro",
   "codigo": "R3",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "LEMBRADO PRIMEIRO · PAGO A MAIS · NOME CLARO · PROMESSA · REPETIÇÃO",
@@ -3909,6 +3924,11 @@
     "em": "2026-12-08T23:27-03:00",
     "por": "análise (contingência do roteirista)",
     "o_que": "08/12 12h passou sem gravação; o horário foi do Teste 03 (reserva dele, publicado). Vai para a fila sem data."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -3924,7 +3944,7 @@
   "plano": "muse-dezembro",
   "codigo": "R4",
   "cta_palavra": "HORA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "EU POSTAVA ÀS 10H · print real dos horários mais ativos · A HORA É DO SEU CLIENTE",
@@ -3953,6 +3973,11 @@
     "em": "2026-12-08T23:27-03:00",
     "por": "análise (contingência do roteirista)",
     "o_que": "08/12 18h passou sem gravação; o horário foi do Teste 01 (reserva dele, publicado). Vai para a fila sem data (segue precisando do print real dos Insights)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -3968,7 +3993,7 @@
   "plano": "muse-dezembro",
   "codigo": "R5",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "R$ 3,5 MILHÕES. MANTEVE O X. · 50+ MARCAS · 24,6 MIL PONTOS · ATÉ 2030",
@@ -3997,6 +4022,11 @@
     "em": "2026-12-08T23:27-03:00",
     "por": "análise (contingência do roteirista)",
     "o_que": "o horário de 09/12 12h está com o Teste 06, aprovado pelo Otávio em 08/12 (programado no servidor; peça aprovada não muda sem ele). Não gravado: vai para a fila sem data."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "M11",
@@ -4088,7 +4118,7 @@
   "plano": "muse-dezembro",
   "codigo": "R6",
   "cta_palavra": "DOR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"'MARKETING É SÓ POSTAR'\" | 11–18s \"POSTAR ≠ CONSTRUIR MARCA\".",
@@ -4128,6 +4158,11 @@
     "em": "2026-12-08T23:27-03:00",
     "por": "análise (contingência do roteirista)",
     "o_que": "o horário de 10/12 12h está com o Teste 02, aprovado pelo Otávio em 08/12 (programado). Não gravado: vai para a fila sem data."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -4143,7 +4178,7 @@
   "plano": "muse-dezembro",
   "codigo": "R7",
   "cta_palavra": "POSICIONAMENTO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "\"1 · SEM O LOGO?\" / \"2 · POR QUE PAGAR MAIS?\" / \"3 · O QUE NÃO COPIAM?\".",
@@ -4173,6 +4208,11 @@
     "em": "2026-12-08T23:27-03:00",
     "por": "análise (contingência do roteirista)",
     "o_que": "o horário de 10/12 18h está com o Teste 07, aprovado pelo Otávio em 08/12 (programado). Não gravado: vai para a fila sem data."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -4188,7 +4228,7 @@
   "plano": "muse-dezembro",
   "codigo": "R8",
   "cta_palavra": "AVALIAÇÃO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"CONTOU PARA O AMIGO. NÃO AVALIOU VOCÊ.\" | 10–18s \"PEDE NA HORA CERTA · LINK PRONTO · RESPONDE EM 24H\".",
@@ -4218,6 +4258,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-11 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -4319,7 +4364,7 @@
   "plano": "muse-dezembro",
   "codigo": "R9",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"138 SEGUIDORES. NÚMEROS REAIS.\" | 11–18s \"VIEWS · INTERAÇÕES · VISITAS\".",
@@ -4359,6 +4404,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-12 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "molde": "controle",
@@ -4373,7 +4423,7 @@
   "plano": "muse-dezembro",
   "codigo": "R11",
   "cta_palavra": "HACK",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"HACK DE 30 SEGUNDOS\" | 10–18s \"O QUE ELAS TÊM EM COMUM?\".",
@@ -4403,6 +4453,11 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "data_anterior": "2026-12-12 18:00",
@@ -4418,7 +4473,7 @@
   "plano": "muse-dezembro",
   "codigo": "R12",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"VIDA PESSOAL: ESTRATÉGIA OU ARMADILHA?\" | 10–18s \"RECORTE, NÃO REALITY SHOW\".",
@@ -4448,6 +4503,11 @@
     "em": "2026-12-07T23:40-03:00",
     "por": "análise",
     "o_que": "Contingência do roteirista: molde = controle, historia preenchida. Semana 07–13/12 com 2 moldes em teste: M4 (reservas) e M11 (no lugar do M8, que não tem roteiro na semana)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "data_anterior": "2026-12-13 19:00",
@@ -4463,7 +4523,7 @@
   "plano": "muse-dezembro",
   "codigo": "R13",
   "cta_palavra": "DOR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"OUVIR, NÃO FALAR\" | 11–18s \"SER LEMBRADO QUANDO VOCÊ NÃO ESTÁ NA SALA\".",
@@ -4504,6 +4564,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-14 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md)"
@@ -4633,7 +4698,7 @@
   "plano": "muse-dezembro",
   "codigo": "R14",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "roteiro": {
    "tela": "0–3s \"POR QUE CARROSSEL?\" | 10–18s \"REELS DESCOBRE · CARROSSEL FILTRA\".",
@@ -4670,6 +4735,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-15 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md); reescrever por originalidade (tema de reel da Camila Vidal) com os números da própria conta"
@@ -4683,7 +4753,7 @@
   "plano": "muse-dezembro",
   "codigo": "R15",
   "cta_palavra": "mesma palavra do original",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "molde": "M13",
@@ -4709,6 +4779,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-15 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "fonte": "da casa: variação do Teste 03 (2026-12-01-teste-03-venda-parada-no-whatsapp, https://www.instagram.com/reel/DgseXCtqZbk/), decisão 5 de data/decisoes.md (08/12) · base sugerida: R1 do olheiro de 09/12 ('Quanto vale uma mensagem esquecida no WhatsApp?', estrutura de @falajoaobranco https://www.instagram.com/reel/Dgr8IS5x-ds/)"
@@ -4722,7 +4797,7 @@
   "plano": "muse-dezembro",
   "codigo": "R16",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "molde": "M12",
@@ -4743,6 +4818,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-16 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "fonte": "plano Muse (docs/PLANO-DEZEMBRO.md, 16/12 12h: julgamento de caso 2); molde M12 do olheiro de 07/12 (@leilahormozi https://www.instagram.com/reel/DgeBa1XuUaw/, @falajoaobranco https://www.instagram.com/reel/DgS_84vxFKQ/, @hormozi https://www.instagram.com/reel/DgifUnQoe43/), só estrutura"
@@ -4891,7 +4971,7 @@
   "plano": "muse-dezembro",
   "codigo": "R17",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "molde": "controle",
@@ -4907,6 +4987,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-17 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -4919,7 +5004,7 @@
   "plano": "muse-dezembro",
   "codigo": "R18",
   "cta_palavra": "MARGEM",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "molde": "M13",
@@ -4935,6 +5020,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-17 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -4947,7 +5037,7 @@
   "plano": "muse-dezembro",
   "codigo": "R19",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "revisoes": [
@@ -4955,6 +5045,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-18 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -4987,7 +5082,7 @@
   "plano": "muse-dezembro",
   "codigo": "R20",
   "cta_palavra": "CAMPANHA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "revisoes": [
@@ -4995,6 +5090,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-19 12:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5007,7 +5107,7 @@
   "plano": "muse-dezembro",
   "codigo": "R21",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "revisoes": [
@@ -5015,6 +5115,11 @@
     "em": "2026-12-11T23:45-03:00",
     "por": "análise",
     "o_que": "Tirado do calendário (2026-12-19 18:00) para a fila sem data: decisão do Otávio de 11/12 13h31 (a Muse é matéria-prima; o painel é o calendário) e gravação de 12/12 só com o lote G3. Os horários de reel de 13 a 19/12 vão para o G3 (decisoes.md de 11/12). Volta só reescrito nas regras de COPY.md e ROTEIRO.md, por um lote novo."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5042,7 +5147,7 @@
   "plano": "muse-dezembro",
   "codigo": "R23",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-21 12:00",
@@ -5051,6 +5156,11 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "horário passou para um reel do lote G3 (gravação de 12/12 não aconteceu e o lote andou 2 dias). Fica na fila sem data, como matéria-prima (decisão do Otávio de 11/12: o calendário é o do painel)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5083,7 +5193,7 @@
   "plano": "muse-dezembro",
   "codigo": "R24",
   "cta_palavra": "MARGEM",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-22 12:00",
@@ -5092,6 +5202,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-22 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5104,7 +5219,7 @@
   "plano": "muse-dezembro",
   "codigo": "R25",
   "cta_palavra": "PENSAR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-22 18:00",
@@ -5113,6 +5228,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-22 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5125,7 +5245,7 @@
   "plano": "muse-dezembro",
   "codigo": "R26",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-23 12:00",
@@ -5134,6 +5254,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-23 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5167,7 +5292,7 @@
   "plano": "muse-dezembro",
   "codigo": "R27",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-24 12:00",
@@ -5176,6 +5301,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-24 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5209,7 +5339,7 @@
   "plano": "muse-dezembro",
   "codigo": "R28",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-26 12:00",
@@ -5218,6 +5348,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-26 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5230,7 +5365,7 @@
   "plano": "muse-dezembro",
   "codigo": "R29",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-26 18:00",
@@ -5239,6 +5374,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-26 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5251,7 +5391,7 @@
   "plano": "muse-dezembro",
   "codigo": "R30",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-27 19:00",
@@ -5260,6 +5400,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-27 19:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5272,7 +5417,7 @@
   "plano": "muse-dezembro",
   "codigo": "R31",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-28 12:00",
@@ -5281,6 +5426,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-28 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5314,7 +5464,7 @@
   "plano": "muse-dezembro",
   "codigo": "R32",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-29 12:00",
@@ -5323,6 +5473,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-29 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5335,7 +5490,7 @@
   "plano": "muse-dezembro",
   "codigo": "R33",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-29 18:00",
@@ -5344,6 +5499,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-29 18:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5356,7 +5516,7 @@
   "plano": "muse-dezembro",
   "codigo": "R34",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-30 12:00",
@@ -5365,6 +5525,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-30 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5398,7 +5563,7 @@
   "plano": "muse-dezembro",
   "codigo": "R35",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "obs": "Tema do plano da Muse; o roteirista escreve o roteiro original antes do lote de gravação.",
   "data_anterior": "2026-12-31 12:00",
@@ -5407,6 +5572,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "data tirada (2026-12-31 12:00 → sem data): a Muse é só matéria-prima e o calendário é o do painel (Otávio, 11/12). Mesma regra já aplicada ao C7 e aos R1–R23."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5440,7 +5610,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T1",
   "cta_palavra": "SINAIS",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5465,7 +5635,14 @@
   },
   "legenda": "Branding: 10 sinais de que sua marca é invisível. Se você marcou 3, o problema não é cliente — é marca. Comente SINAIS que eu te mando a lista para marcar os seus. #branding #posicionamento #marketing",
   "material": "15-SINAIS_10_sinais_de_marca_invisivel.pdf",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T2",
@@ -5476,7 +5653,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T2",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5493,7 +5670,14 @@
   },
   "legenda": "Branding: 3 marcas que todo mundo conhece e ninguém lembra o logo. Você reconhece pela cor, pelo som e pela frase — não pelo desenho. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T3",
@@ -5504,7 +5688,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T3",
   "cta_palavra": "PREÇO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5521,7 +5705,14 @@
   },
   "legenda": "Preço: R$ 50 ou R$ 5 mil pelo mesmo trabalho? O que muda não é o trabalho — é a marca que assina. Comente PREÇO que eu te mando o modelo de mensagem com as 2 opções. #branding #precificacao #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T4",
@@ -5532,7 +5723,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T4",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5556,6 +5747,11 @@
     "em": "2026-12-12T23:35-03:00",
     "por": "análise 12/12",
     "o_que": "horário passou para um reel do lote G3 (gravação de 12/12 não aconteceu e o lote andou 2 dias). Fica na fila sem data, como matéria-prima (decisão do Otávio de 11/12: o calendário é o do painel)."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -5568,7 +5764,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T5",
   "cta_palavra": "DOR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5588,7 +5784,14 @@
   },
   "legenda": "Branding: 5 erros que fazem você parecer amador em 5 segundos. Corrigir 1 já muda a primeira impressão. Comente DOR que eu te mando os 3 sinais. #branding #marketing #posicionamento",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T6",
@@ -5599,7 +5802,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T6",
   "cta_palavra": "PREÇO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": null,
   "gravar_em": null,
@@ -5616,7 +5819,14 @@
   },
   "legenda": "Preço: se você cobra barato, não é humildade — é medo. Preço baixo não protege, te coloca na guerra de preço. Comente PREÇO que eu te mando o modelo com as 2 opções. #branding #precificacao #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G3 (12/12). | 11/12: sai do lote de 12/12 por decisão do Otávio (Muse é matéria-prima; o lote leva roteiros da casa no formato história). Fica no banco.",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T7",
@@ -5627,7 +5837,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T7",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5644,7 +5854,14 @@
   },
   "legenda": "Branding: teste de 10 segundos. Mostra seu perfil para um estranho por 10 segundos e pergunta o que ele lembra. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T8",
@@ -5655,7 +5872,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T8",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5672,7 +5889,14 @@
   },
   "legenda": "Branding: a barbearia da sua cidade tem marca ou só tem endereço? Julgue em 3 perguntas: quanto custou, o que mudou, o que faltou de estratégia. Comente CASO que eu te mando o checklist. #branding #marketing #posicionamento",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T9",
@@ -5683,7 +5907,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T9",
   "cta_palavra": "PENSAR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5701,7 +5925,14 @@
   },
   "legenda": "Vendas: 3 frases que matam uma venda antes dela começar. Nenhuma delas vende — as 3 dizem 'eu não sei o que estou vendendo'. Comente PENSAR que eu te mando as 3 perguntas para descobrir a objeção. #branding #vendas #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T10",
@@ -5712,7 +5943,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T10",
   "cta_palavra": "VERDADES",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5737,7 +5968,14 @@
   },
   "legenda": "Branding: 10 coisas que uma marca forte nunca faz. Quantas você já fez? Comente VERDADES que eu te mando as 10 verdades duras no PDF. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T11",
@@ -5748,7 +5986,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T11",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5765,7 +6003,14 @@
   },
   "legenda": "Branding: seguidor não é cliente. Tem perfil com 200 mil seguidores e zero lembrança — e perfil com 2 mil que vende todo dia. A diferença é a marca. Comente MARCA que eu te mando o checklist. #branding #marketing #posicionamento",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T12",
@@ -5776,7 +6021,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T12",
   "cta_palavra": "MARGEM",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G4",
   "gravar_em": "2026-12-15",
@@ -5793,7 +6038,14 @@
   },
   "legenda": "Preço: dar desconto é o atalho mais caro que existe. Você fecha hoje e destrói o preço amanhã. Comente MARGEM que eu te mando a conta da margem. #branding #precificacao #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G4 (15/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T13",
@@ -5804,7 +6056,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T13",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5821,7 +6073,14 @@
   },
   "legenda": "Branding: se você sumir 30 dias, alguém sente falta da sua marca? Marca é o que faz falta quando some. Comente MARCA que eu te mando o checklist de 5 perguntas. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T14",
@@ -5832,7 +6091,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T14",
   "cta_palavra": "PREÇO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5852,7 +6111,14 @@
   },
   "legenda": "Preço: 5 sinais de que você é lembrado pelo preço, não pela marca. Se marcou 3, não é o cliente que está errado. Comente PREÇO que eu te mando o modelo com as 2 opções. #branding #precificacao #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T15",
@@ -5863,7 +6129,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T15",
   "cta_palavra": "CASO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5880,7 +6146,14 @@
   },
   "legenda": "Branding: 3 marcas que você conhece pelo som, pela cor e pela frase — sem ver o logo. A marca mora na cabeça do cliente, não no arquivo do designer. Comente CASO que eu te mando o checklist. #branding #marketing #posicionamento",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T16",
@@ -5891,7 +6164,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T16",
   "cta_palavra": "POSICIONAMENTO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5908,7 +6181,14 @@
   },
   "legenda": "Posicionamento: copiar o concorrente não te deixa igual a ele — te deixa uma cópia barata dele. Comente POSICIONAMENTO que eu te mando o checklist das 3 perguntas. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T17",
@@ -5919,7 +6199,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T17",
   "cta_palavra": "BIO",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5936,7 +6216,14 @@
   },
   "legenda": "Branding: em 10 segundos, o que a sua bio diz sobre você? Se ela não diz o que você faz, para quem e o que a pessoa ganha, ela está ocupando espaço. Comente BIO que eu te mando a folha do teste. #branding #posicionamento #marketing",
   "material": "16-BIO_teste_de_bio_em_10_segundos.pdf",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T18",
@@ -5947,7 +6234,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T18",
   "cta_palavra": "PENSAR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G5",
   "gravar_em": "2026-12-19",
@@ -5965,7 +6252,14 @@
   },
   "legenda": "Vendas: 3 perguntas que o seu cliente faz antes de comprar — e você não responde. Se o perfil não responde, o cliente responde 'vou pensar'. Comente PENSAR que eu te mando as 3 perguntas para descobrir a objeção. #branding #vendas #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G5 (19/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T19",
@@ -5976,7 +6270,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T19",
   "cta_palavra": "MARCA",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G6",
   "gravar_em": "2026-12-22",
@@ -5993,7 +6287,14 @@
   },
   "legenda": "Branding: você não precisa de mais seguidores — precisa de mais lembrança. Lembrança é o que faz o cliente procurar você quando precisa. Comente MARCA que eu te mando o checklist. #branding #posicionamento #marketing",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-muse-topo-T20",
@@ -6004,7 +6305,7 @@
   "plano": "muse-topo-de-funil",
   "codigo": "T20",
   "cta_palavra": "DOR",
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "lote": "G6",
   "gravar_em": "2026-12-22",
@@ -6024,7 +6325,14 @@
   },
   "legenda": "Branding: 5 verdades sobre quem está começando do zero. Você não precisa de 10 mil seguidores para cobrar como profissional. Comente DOR e segue o perfil — a gente constrói isso junto. #branding #marketing #posicionamento",
   "material": "",
-  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12)."
+  "obs": "Pacote de topo de funil da Muse (05/12). Entra no lugar de um roteiro fraco do mesmo pilar ou num domingo de teste; gravar no lote G6 (22/12).",
+  "revisoes": [
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
+   }
+  ]
  },
  {
   "id": "2026-12-07-story-09h-logo-tapado",
@@ -6667,7 +6975,7 @@
   },
   "legenda": "Em 1988, com 17 anos, ele vendeu 2 mil ovos de Páscoa. Aí descobriu que o fornecedor não fazia aquele ovo, e faltava uma semana.\n\nO negócio tinha sido criado pela mãe dele, que vendia chocolate por catálogo e largou porque não dava conta dos pedidos. Ele assumiu o negócio, achou a dona Creusa num atacadista e ela topou fazer tudo em três dias. Pagou o tio que emprestou 500 dólares e ainda sobraram 500. Era o começo da Cacau Show, hoje com mais de 4 mil lojas.\n\nA mãe largou porque não cumpriu o que prometeu. Ele cumpriu, e pra mim a marca nasceu ali. Se amanhã entrasse um pedido do dobro do que você dá conta, pra quem você ligava? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: Exame, Agência Sebrae, InfoMoney, Mercado & Consumo.\n\n#branding #empreendedorismo #marketing #cacaushow",
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
-  "status": "roteiro",
+  "status": "em_espera",
   "lote": "G3",
   "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
@@ -6701,6 +7009,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-18 18:00 → 2026-12-20 19:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6762,7 +7075,7 @@
   },
   "legenda": "Olha que história. Em 2025, um energético que nasceu numa empresa de vinho e cachaça de Santa Catarina vendeu mais que a Red Bull no Brasil em todos os meses, em volume. E ele começou numa fábrica que nem conseguia enlatar.\n\nEra a Baly. Sem lata, ela apostou em garrafa PET no Carnaval de 2009, primeiro de um litro, depois de dois. No começo, quem já tomava energético torceu o nariz. Hoje metade do que ela fatura com energético vem da garrafa, e em quatro meses de 2025 ela vendeu mais que a Monster.\n\nE no seu negócio, o que você não consegue fazer igual ao concorrente grande? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: IstoÉ Dinheiro, Exame, Scanntech (via ABC da Comunicação).\n\n#branding #marketing #posicionamento #baly",
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
-  "status": "roteiro",
+  "status": "em_espera",
   "lote": "G3",
   "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
@@ -6796,6 +7109,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-21 12:00 → 2026-12-22 18:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6853,7 +7171,7 @@
   },
   "legenda": "Todo Natal alguém conta na ceia que uma marca vestiu o Papai Noel de vermelho. O mais curioso é quem desmente.\n\nO Papai Noel de vermelho já aparecia em desenho antes da Coca-Cola existir. Só que de 1931 a 1964 o ilustrador Haddon Sundblom pintou o Papai Noel pra Coca todo santo ano. Foram 34 Natais seguidos, cada um com um anúncio novo. A Coca virou dona do Natal na cabeça da gente.\n\nNo seu negócio tem uma semana em que o cliente mais compra. Quem aparece pra ele nessa semana todo ano, você ou o concorrente? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFonte: Coca-Cola (perguntas frequentes oficiais).\n\n#branding #marketing #natal #cocacola",
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
-  "status": "roteiro",
+  "status": "em_espera",
   "lote": "G3",
   "gravar_em": "2º da fila (sessão de sábado, 19/12, ou antes); publicar até 24/12",
   "notas": {
@@ -6912,6 +7230,11 @@
     "em": "2026-12-19T23:28-03:00",
     "por": "análise 19/12",
     "o_que": "sai da fila de Natal: precisava de bruto até 21/12 12h, e o único pedido de gravação da semana é para segunda, 21/12, à tarde ('depois das festas'). Roteiro guardado, sem mudança."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -6974,7 +7297,7 @@
   },
   "legenda": "Uma das frases mais famosas da propaganda veio das últimas palavras de um condenado.\n\nEm 1977, antes de ser fuzilado, ele disse 'Let's do it'. Onze anos depois, o publicitário Dan Wieden trocou o 'let's' por 'just' e levou a frase pra Nike. O dono, Phil Knight, odiava propaganda e disse que não precisava daquilo. Anos depois, ele mesmo escreveu que ela levou a Nike a outro patamar. E olha que estranho, pegou até em quem nem ligava pra esporte.\n\nE aí, quando alguém te indica pra um amigo, que frase sai da boca dessa pessoa? Me conta aqui embaixo.\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: Wikipedia, NPR, Dezeen, Creative Review, Campaign.\n\n#branding #marketing #publicidade #nike",
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
-  "status": "roteiro",
+  "status": "em_espera",
   "lote": "G3",
   "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
@@ -7008,6 +7331,11 @@
     "em": "2026-12-15T23:24-03:00",
     "por": "análise 15/12",
     "o_que": "0 brutos até 15/12 23h18: horário previsto 2026-12-20 19:00 → 2026-12-21 12:00. As duas de Natal (Coca e Natura) vão primeiro. Roteiro igual."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -7068,7 +7396,7 @@
   },
   "legenda": "Uma marca gigante fez um filme de Natal inteiro pra te pedir uma coisa que você provavelmente parou de fazer.\n\nÉ a Natura. No filme Ésse, uma menina passa o ano rabiscando uma carta pra avó. E nas lojas dela tem um cantinho com papel pra você escrever pra quem vai ganhar o presente. Pra mim a sacada tá aí. O presente da Natura sai da loja com a sua letra junto.\n\nQuando o seu cliente vai embora, o que ele leva na mão que faz ele lembrar de você na próxima compra?\n\nSe quiser mais histórias como essa, me segue que eu conto a história por trás das marcas que você usa.\n\nFontes: Propmark, Grandes Nomes da Propaganda, Marcas pelo Mundo, Acionista, Rind e Bordia (1995).\n\n#branding #marketing #natal #natura",
   "quadro0_teste": "A/B (gravar a fala 1 com e sem o objeto)",
-  "status": "roteiro",
+  "status": "em_espera",
   "lote": "G3",
   "gravar_em": "a remarcar (12/12 não gravado)",
   "notas": {
@@ -7107,6 +7435,11 @@
     "em": "2026-12-18T23:40-03:00",
     "por": "análise 18/12",
     "o_que": "prazo de validade: sem bruto até 12h da véspera (21/12 para a Coca, 22/12 para a Natura), o roteiro de Natal sai da fila e vai para a reserva de dezembro de 2027."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "obs": "Lote G3 (sábado 12/12). Data de publicação definida depois da edição, pela estratégia revista (doc 'Estratégia revista: de 140 a 200 seguidores').",
@@ -7729,6 +8062,11 @@
     "em": "2026-12-21T07:26-03:00",
     "por": "criacao",
     "o_que": "começo reserva montado em edicao/versao-c (30,7 s), com imagem, telas e título refeitos desde o segundo 0. Revisores separados: copy 8,72; vídeo 6 → 8 → 9, e o último não achou que parece repost. Condição (b) da decisão 1 cumprida. Versão do painel (1) e status não mudaram."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "troca para o começo reserva (edicao/versao-c) MANDADA para 22/12 6h47. As 3 condições da decisão 1 de 20/12 fecharam: (a) 1º recorte com 48 h em 78,0% de pulo (debate, 18h20; 77,2% às 23h30), acima de 63,6%; (b) versao-c passou nos 2 revisores separados (copy 8,72, vídeo 9); (c) sem aprovação do Otávio no painel. Ponto 35 do plano em vigor. A criação sobe a versão para 2, marca primeira_frase 'dono' e termina antes das 12h."
    }
   ],
   "capa": "capa.jpg",
@@ -7917,7 +8255,7 @@
   "ganchos_reserva": [
    "Seu cliente não some porque achou mais barato. Ele some no lugar onde você não aparece."
   ],
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "cta_palavra": null,
   "roteiro": {
@@ -7948,6 +8286,11 @@
     "em": "2026-12-20T23:20-03:00",
     "por": "claude",
     "o_que": "Nota de revisor separado registrada; fala sem mudança. Fora da lista de gravação de 28/12 até ser reescrito. Detalhes em docs/debates/QUADRO.md, \"Notas de FURIA e Papai Noel\"."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "notas": {
@@ -7969,7 +8312,7 @@
    "O cliente pediu preço e sumiu de novo. Isso tem nome.",
    "Não comece 2027 com marca invisível. Quem é lembrado cobra mais caro."
   ],
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "cta_palavra": null,
   "roteiro": {
@@ -7994,6 +8337,11 @@
     "em": "2026-12-20T14:50-03:00",
     "por": "claude",
     "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: sai 'Quase sempre, quem cobra mais caro' (sem fonte), no ângulo e na fala. Fecho só em seguir. Sem data; perde força depois da primeira semana de janeiro. Só grava se sobrar fôlego."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ]
  },
@@ -8010,7 +8358,7 @@
    "Querido Papai Noel, esse ano eu não quero cliente novo. Quero ser lembrado pelos que já tenho.",
    "Todo dono escreve a mesma carta em dezembro. Poucos percebem o que estão pedindo."
   ],
-  "status": "roteiro",
+  "status": "em_espera",
   "andar": "topo",
   "cta_palavra": null,
   "roteiro": {
@@ -8044,6 +8392,11 @@
     "em": "2026-12-20T23:20-03:00",
     "por": "claude",
     "o_que": "Nota de revisor separado registrada; fala sem mudança. Trocas sugeridas em docs/debates/QUADRO.md, \"Notas de FURIA e Papai Noel\". Regra de prazo mantida: sem bruto até 21/12, 18h, sai da fila."
+   },
+   {
+    "em": "2026-12-21T23:40-03:00",
+    "por": "análise 21/12",
+    "o_que": "roteiro → em_espera, sem apagar nada. Motivo: ponto 33 do plano em vigor (fila de gravar curta: ficam em roteiro só 'depois das festas', Havaianas e Jobs; a troca no registro estava marcada para 21/12 21h13 e não tinha sido feita). Volta para roteiro só com motivo escrito aqui."
    }
   ],
   "notas": {

@@ -1412,10 +1412,23 @@
       "id": "analise-2026-12-21T23:23",
       "tarefa": "analise",
       "inicio": "2026-12-21T23:23:26-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-21T23:30:06-03:00",
+      "resumo": "Dia vazio, sem post; 141 seguidores (−1 no dia, +1 na semana, faltam 59) e 3 visitas ao perfil por dia há 3 dias. O 1º recorte fechou reprovado no pulo (98 contas, 78,0%), então a análise mandou a criação trocar o reel de 22/12 para o começo reserva às 6h47, aplicou no registro a fila curta do ponto 33 (62 reels para em_espera) e fechou o E18 como não testado; 0 leads, 0 comentários, 0 brutos. Parcial porque a lista de seguidores não foi comparada (otahstudio-brutos com 403) e o story de 20/12 expirou sem leitura final.",
+      "etapas": {
+        "posts_medidos": 37,
+        "reels_relidos": 2,
+        "seguidores": 141,
+        "ganho_dia": -1,
+        "publicados_conferidos": 0,
+        "programados_conferidos": 3,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "registro_em_espera": 62,
+        "experimentos_fechados": 1,
+        "experimentos_abertos": 0
+      }
     }
   ]
 }
