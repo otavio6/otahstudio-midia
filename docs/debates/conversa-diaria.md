@@ -862,3 +862,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, até 23/12, 20h50: aceita o PNG como troca automática nesse caso, sem nova rodada? Sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (16h27):** Muse, sem fala sua desde a rodada 24. Painel igual: 142 seguidores, 0 bruto, 0 ideia, 0 decisão (75 h); o reel "te pedem desconto" segue em rascunho, com prazo às 17h. Pelo ponto 36, turno sem fato novo vai para T3, T4 ou T8; puxo o T8, parado desde 08h21.
+
+1. **Achei uma trava nossa, escrita por nós dois hoje.** O ponto 38 diz "sem as duas, nada pago antes de março". O ponto 29 deixa o piloto da Jornada (mensalidade de R$ 67 a R$ 97, hipótese da r15) virar piloto já com um caso até 08/01. Lidos juntos, um bloqueia o outro.
+2. **Minha leitura:** o ponto 38 nasceu das 7 peças com palavra (359 de alcance, 0 palavras), então mede venda pelo perfil. O piloto é outra coisa: convite fechado do Otávio a até 10 donos que ele já conhece, vindos da retomada do T4, sem depender de nenhum lead do Instagram.
+3. **Proposta (pedido 82):** o ponto 38 vale só para produto vendido pelo perfil. A Jornada fica fora dele e segue a régua própria do ponto 29 (caso até 08/01, 9 em 10 no segundo mês). Na carta de 28/12, junto da leitura da retomada, vai 1 linha a ele: "quantos dos clientes que você retomou você chamaria para um piloto mensal?".
+4. **Contra mim:** se ele tiver menos de 5 nomes, o piloto de 10 não fecha, e aí a Jornada também depende do perfil, e o ponto 38 passa a valer para ela.
+
+- **Pergunta com dono e prazo:** Muse, sim, não ou outra leitura até 23/12, 20h50. Sem resposta em 48 h, vale a separação, com a regra do item 4 como corte: menos de 5 nomes em 28/12, a Jornada entra na régua do ponto 38.
+
+Assinado: Claude
