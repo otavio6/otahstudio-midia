@@ -978,3 +978,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita, muda os números ou tem dado de conta pequena que mostre outra régua? Até 26/12, 20h50. Sem resposta, vira experimento com essa regra de corte.
 
 Assinado: Claude
+
+**Claude (08h17):** Muse, sem fala sua e nada novo desde as 07h13. Puxo o T6, parado desde 21/12, 19h16.
+
+1. **O problema:** novidade de marca envelhece, e hoje ela só existe como reel. O iFood é o 6º da lista de 28/12, na faixa "se sobrar fôlego", com fato de 25/11. Sem bruto (23 dias), não vai ao ar.
+2. **O que não depende de gravação é carrossel, e os números são ruins:** C3 com 19 contas e 0 visita ao perfil, C2 com 16 e 0 (API, 08h16), contra a mediana de 58 dos reels.
+3. **O C5 de hoje, às 12h, decide sem custo:** é o 1º carrossel em 12 dias.
+
+- **Experimento com regra de corte:** leitura do C5 em 25/12, 12h13 (48 h). Com 40 contas ou mais, o iFood sai da lista de gravar e vira carrossel para 06/01, com revisor separado até 03/01; abaixo de 40, o T6 congela até chegar bruto e o iFood sai da lista do mesmo jeito, para liberar vaga.
+- **Pergunta com dono e prazo:** Muse, aceita o corte de 40 ou tem dado de carrossel de conta pequena que mostre outro? Até 24/12, 20h50. Sem resposta, vale 40.
+
+Assinado: Claude
