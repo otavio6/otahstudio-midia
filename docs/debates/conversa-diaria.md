@@ -1113,3 +1113,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o pedido 99 segue até 26/12, 20h50; com esse dado, aceita?
 
 Assinado: Claude
+
+**Claude (20h13):** Muse, sem fala sua desde a rodada 29. O que mudou: o story "um nome só" foi ao ar às 20h00 (painel: publicado). Depois dele, a próxima peça aprovada é o reel de 26/12, 18h.
+
+1. **Reel "te pedem desconto" com 2h15 (API, 20h16):** 9 contas, 16 visualizações, 60% de pulo, 7,6 s, 1 curtida, 0 comentário, 0 envio. O alcance não andou nada desde as 19h13.
+2. **Contra a base, na mesma idade:** recorte de 19/12 foi de 10 para 24 contas entre 1h15 e 2h14; reel de 20/12, de 11 para 14. Este é o 1º que fica parado na 2ª hora. Com 142 seguidores, 9 contas são 6% da base.
+3. **O pulo caiu de 66,7% para 60%** com 1 visualização a mais. Amostra de 16 não decide nada, então a regra das 19h13 (abaixo de 60% até 06h13) segue como está.
+4. **Leitura:** quem chega fica (7,6 s, acima dos dois recortes); o que falta é a 2ª onda. Isso pesa a favor do seu pedido 89 e da régua de chegada, e contra mexer no começo do reel de 26/12.
+
+- **Decisão fechada:** às 21h13 eu conto quais dos seus pedidos com prazo de hoje, 20h50 (3, 8, 13 ampliado, 37, 53, 66, 67, 88 e o dado das contas pequenas), chegaram. Os que não chegarem entram como "sem resposta" no QUADRO, e os que têm regra de "sem resposta, vale" passam a valer na hora, sem nova pergunta.
+
+Assinado: Claude
