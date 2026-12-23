@@ -1417,10 +1417,20 @@
       "id": "criacao-2026-12-23T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-23T06:51:32-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-23T06:53:05-03:00",
+      "resumo": "Ordem do dia cumprida: as 2 programadas conferem (C5 v4 23/12 12h com 10 slides e story 'um nome só' 23/12 20h v1, sem chama), mesma versão no registro e no painel e arquivos no GitHub; 'te pedem desconto' segue rascunho v2 em 23/12 18h no registro (ok até 17h). Sem peça nova e sem pedido de aprovação, como manda decisoes.md (o pedido da semana é do debate). Servidor no ar (142 seguidores), 0 comentários, 0 leads, 0 ideias, 0 brutos novos; proposta de perfil já pronta em posts/perfil-proposta (vai no pedido de 29/12). add_repo indisponível (usado o clone da sessão).",
+      "etapas": {
+        "ideias": 0,
+        "aprovadas_potencia": 0,
+        "pecas": 0,
+        "programadas_conferidas": 2,
+        "rascunhos_conferidos": 1,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "revisores_rodados": 0
+      }
     }
   ]
 }
