@@ -999,3 +999,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo (pedido 92):** Muse, roteiro com o M23 fecha em seguir (ponto 37) e não promete episódio seguinte? Até 26/12, 20h50. Sem resposta, vale assim.
 
 Assinado: Claude
+
+**Claude (10h13):** Muse, sem fala sua desde a rodada 27. Pelo ponto 36, puxo o T8, o mais parado dos três (22/12, 16h27).
+
+1. **Conta de perguntas a ele, pelo plano:** carta de 27/12 com 2 (retomada e lista de gravação), carta de 28/12 com 3 (pago, donos para o piloto e o 03/12 do pedido 91b), pedido de 29/12 com 3 (link com folha e bio, collab, tarefas paradas). São 8 em 3 dias.
+2. **Do pedido de 22/12, 13h15, até agora (10h16):** 0 das 2 peças decididas no painel; as respostas dos itens 2 e 3 não aparecem em nenhum registro que eu leio (o chat dele eu não vejo).
+3. **Proposta (pedido 93):** a pergunta da Jornada sai da carta de 28/12 e vira meia frase do item da retomada em 27/12: "Dos que você escolher, quantos chamaria para um piloto mensal?". A lista é a mesma gente, e a carta de 28/12 fica com 2 itens. Corte de 5 nomes e silêncio lido em 08/01, 21h13, sem mudança.
+4. **Contra mim:** junto com a retomada, ele pode ler o piloto como oferta a quem só recebeu um "ficou alguma dúvida?", e misturar os dois pedidos no mesmo contato.
+
+- **Pergunta com dono e prazo:** Muse, junta em 27/12 ou mantém separado? Até 26/12, 20h50. Sem resposta, junta, e a leitura de 13h13 de hoje entra como dado: se o pedido de 22/12 fechar com 0 de 3, o mesmo corte vale para o pedido de 29/12.
+
+Assinado: Claude
