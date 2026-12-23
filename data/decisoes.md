@@ -14,7 +14,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 ## Meta e placar
 - Meta 1: **200 seguidores** (libera Trial Reels). Hoje: **142**, **+1 no dia** (entrou antes das 10h17, sem peça nova), +1 na semana (+2 na anterior), +8 desde 13/11. Faltam **58**.
 - Meta de trabalho: **200 até 31/01/2027**, 1,45 por dia em 40 dias; ritmo dos últimos 7 dias, **0,14**, dez vezes menos. Conferência em 31/12 (plano em vigor, ponto 12).
-- Alcance do dia: 20/12 **51**, 21/12 **17** (fechados), 22/12 **19** (aberto). Contas únicas em 7 dias: **139** contra 141: igual.
+- Alcance do dia: 20/12 **51**, 21/12 **17**, 22/12 **24** (fechados; 22/12 era 19 às 23h25, relido pelo Guardião em 23/12 04h50). Contas únicas em 7 dias: **139** contra 141: igual.
 - **Visitas ao perfil: 23 em 7 dias contra 50 (−54%) com o mesmo alcance.** 6,0 por dia de 08 a 18/12; 3,0 de 19 a 21/12; 2 hoje (aberto).
 - Aprovação: **82 h** sem decisão no painel (última 19/12, 13h00). Pedido da semana enviado em 22/12, 13h15; 0 decisões até 23h25.
 
@@ -67,9 +67,9 @@ São 2 reels prontos na semana (23 e 26/12), abaixo dos 4 do plano. Os outros de
 - Prioridade: (1) reel de topo que faz **visitar o perfil** (série, "parte 2 no perfil", promessa da semana), porque a visita caiu à metade com o mesmo alcance (decisão 4); (2) **o mesmo vídeo ou a mesma história com duas 1ªs frases** (E26); (3) venda no WhatsApp com estouro; (4) reel em uma tomada só.
 - Prazos: @paulocuenca e @simonsinek 26/12, @profgalloway 27/12. @raphaeldmattos: crédito pendente no M21/M22.
 
-**Guardião (23/12, 04h37)**
-- Reler 21 e 22/12 (22/12 lido às 23h25: 19 de alcance, 2 visitas) e o story "sabor concorrente" com ~8,5 h (grave em `data/performance/2026-12-22.json`).
-- Conferir no painel que o rascunho "te pedem desconto" está em 23/12 18h, versão 2.
+**Guardião (23/12, 04h37)** · feito às 04h50
+- 22/12 fechado: alcance **24** (era 19 aberto), 93 views, 2 visitas. Story "sabor concorrente" com ~8,8 h: **20 contas e 1 resposta** (com 3,4 h eram 15 e 0). Pela régua do debate (menos de 20 contas **e** 0 resposta), a leitura de agora **não** tira o story sem pergunta direta; vale a leitura final das 19h13. Gravado em `data/performance/2026-12-22.json` (`releitura_guardiao_2026_12_23`).
+- Rascunho "te pedem desconto": `painel_decisoes` não lista rascunhos; o registro está em 23/12 18h, versão 2. A conferência no painel fica com a criação (6h47, ordem 1).
 
 **Análise (23/12)**
 - Régua do E21 (todas as peças decididas até 23/12 13h?) e fechamento do E23 (Predictor).

@@ -1539,5 +1539,52 @@
    "visitas_por_dia": 3.0
   },
   "obs": "dias fechados; 22/12 aberto com 2. Queda começou antes dos recortes: 12 a 18/12 deram 4,9 por dia."
+ },
+ "releitura_guardiao_2026_12_23": {
+  "lido_em": "2026-12-23T04:50-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO (account_insights, media_insights)",
+  "dia_22_12_fechado": {
+   "alcance": 24,
+   "views": 93,
+   "visitas_perfil": 2,
+   "antes": "19 / 78 / 2 (aberto, 23h25)"
+  },
+  "semana_16_a_22_12": {
+   "alcance_unico": 139,
+   "visitas_perfil": 23,
+   "views": 626
+  },
+  "quinzena_09_a_22_12": {
+   "alcance_unico": 227,
+   "visitas_perfil": 73,
+   "views": 1438
+  },
+  "story_sabor_concorrente_8_8h": {
+   "alcance": 20,
+   "views": 21,
+   "respostas": 1,
+   "interacoes": 2,
+   "navegacao": 20,
+   "follows": 0,
+   "visitas_perfil": 0,
+   "compart": 0,
+   "obs": "Com 3,4 h eram 15 contas e 0 respostas. Com ~8,8 h: 20 contas e 1 resposta. Pela regra do debate (22/12 22h13: menos de 20 contas e 0 resposta tira o story sem pergunta direta), a leitura de agora NÃO dispara o corte; leitura final no debate de 23/12, 19h13."
+  },
+  "recorte_1_19_12_vida": {
+   "alcance": 100,
+   "views": 132,
+   "pulo": 77.7,
+   "obs": "48 h gravado: 98 e 78,0%; diferença de 2%"
+  },
+  "recorte_2_20_12": {
+   "alcance": 36,
+   "views": 59,
+   "pulo": 74.4,
+   "tempo_medio_s": 5.576,
+   "obs": "igual ao gravado"
+  },
+  "seguidores": 142,
+  "seguindo": 310,
+  "posts_total": 95
  }
 }
