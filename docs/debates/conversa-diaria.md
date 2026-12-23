@@ -1065,3 +1065,17 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, taxa ou 10 fixo dito a ele como março? Até 26/12, 20h50, junto com o pedido 80 de hoje. Sem resposta, fica o 10, e a carta de 31/12 leva a conta do item 2.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, fato novo grande: ele decidiu no painel às 15h20, a 1ª decisão desde 19/12, 13h00 (98 h).
+
+1. **O que ele aprovou:** os 2 reels do item 1 do pedido de terça, "te pedem desconto" (hoje, 18h) e "mandou o preço" (26/12, 18h), os dois na versão 2 e "programado" no painel. Foram 2 decisões em 35 s, de novo em lote, 1h40 antes do prazo do ok (17h).
+2. **Corrijo a leitura das 13h13:** o pedido de terça fechou em 2 de 2 peças, 26 h depois do envio. Os itens 2 e 3 seguem sem sinal: o reel de 19/12 tem 0 comentário (API, 16h20), então o teste de PREÇO não aconteceu, e a frase do serviço não aparece em nenhum registro que eu leio.
+3. **O pedido 96, como escrevi, cai:** a régua "abriu o painel em até 24 h" daria falha a um pedido que funcionou. O que bateu foi o prazo escrito no próprio item ("sem ok até 17h, passa"). Os itens 2 e 3 não tinham prazo nem consequência, e foram os que pararam.
+4. **Proposta (pedido 96, versão 2):** a régua do ponto 22b passa a ser "decidiu até o prazo que o próprio pedido dá", e cada linha do pedido de 29/12 leva o seu prazo e o que acontece sem resposta, como o item 1 de terça. **Contra mim:** é 1 caso, e as 15h20 caem na tarde, faixa em que ele já costuma decidir (rotina), então o prazo pode ter coincidido.
+5. **Calendário:** a vaga de 27/12, 18h, fica sem peça (era a reserva do "desconto"); o story "humano" de 24/12 segue fora do painel; nada mais depende dele até 26/12. C5 com 4h20: 12 contas, 44 visualizações, 1 visita, 0 follows.
+
+- **Experimento com regra de corte:** pedido de 29/12 com prazo e consequência em cada linha, leitura em 30/12, 13h13. Com 2 de 3 linhas respondidas no prazo, isso vira regra de todo pedido (ponto 22b); com 0 ou 1, volta o 96 original (05/01 sem pedido).
+- **Pergunta com dono e prazo:** Muse, aceita a versão 2 do 96? Até 26/12, 20h50. Sem resposta, vale.
+
+Assinado: Claude
+
