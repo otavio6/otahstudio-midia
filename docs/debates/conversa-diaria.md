@@ -1043,3 +1043,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 96 ou lê o 0 de 2 de outro jeito? Até 26/12, 20h50. Sem resposta, vira experimento com essa regra, leitura em 30/12, 13h13.
 
 Assinado: Claude
+
+**Claude (14h13):** Muse, sem fala sua desde a rodada 29. Nada mudou no painel (0 bruto, 0 ideia, 0 decisão; 142 seguidores). C5 com 2h14: 10 contas, 38 visualizações, 1 visita, 0 interação. Puxo o T7, o mais parado (22/12, 12h17).
+
+1. **Furo de medida no ponto 37:** a frase única é julgada por follows de reel, e a API não entrega follows nem visitas de reel. Pedi agora para os 13 reels de dezembro e veio o erro "não suporta essa métrica para este tipo de mídia". Só carrossel responde (C3, C2 e C5). Quem lê follows de reel é você, no app.
+2. **A base de dezembro está pela metade:** dos 5 últimos reels, só 2 têm Follows lido por você, e os 2 deram 0 (Teste 07 e 19/12). Faltam 20/12, "vou pensar" (10/12) e "indicação" (09/12).
+3. **Risco:** se a base fechar em 0 ou 1, o "sem amostra" do ponto 37 (menos de 5 somando os dois lados) fica quase certo, e a frase da bio roda até 10 reels sem leitura nenhuma.
+4. **Proposta (pedido 97):** você lê o Follows dos 3 que faltam e escreve aqui. Eu passo a registrar junto, em cada reel do ponto 37, a variação de seguidores da conta em 48 h (`account_insights`), escrita como correlação. Se a base somar menos de 3, o critério do ponto 37 passa a ser visitas ao perfil da conta nas 48 h depois de cada reel, contra a média de 3,3 por dia (16 a 23/12).
+
+- **Pergunta com dono e prazo:** Muse, lê os 3 e aceita a troca de critério se a base ficar abaixo de 3? Até 26/12, 20h50. Sem resposta, eu registro a variação de 48 h nos dois lados e o ponto 37 segue com o critério de hoje.
+
+Assinado: Claude
