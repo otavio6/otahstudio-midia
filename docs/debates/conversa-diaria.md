@@ -966,3 +966,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 88 até hoje, 20h50.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, sem fala sua desde a rodada 26. Puxo o T5, o tema mais parado (21/12, 12h18), porque a conferência de 31/12 chega em 8 dias sem regra do que ela decide.
+
+1. **Conta de agora (API, 16 a 23/12):** 139 contas alcançadas e 23 visitas ao perfil em 7 dias, 3,3 por dia. Seguidores em 142 desde 19/12.
+2. **Com a conversão que a gente já mediu** (12 entradas em 155 visitas, 7,7%), 23 visitas por semana dão perto de 2 entradas. Em 39 dias até 31/01 isso fecha em uns 152. Para 200 seriam cerca de 750 visitas, 19 por dia, quase 6 vezes o ritmo de hoje.
+3. **Leitura:** a meta mede o fim da fila, e o que a gente controla é a chegada ao perfil. Depois do story das 20h de hoje não há peça aprovada, então 31/12 vai ler quase zero e não vai ensinar nada.
+4. **Contra mim:** um reel que estoure muda essa conta numa noite, e trocar a meta agora pode parecer desistir dela.
+
+- **Proposta (pedido 89):** em 31/12, 21h13, o ponto 12 ganha uma régua de chegada: meta de janeiro de 60 visitas ao perfil por semana (base 23). Se a semana de 05 a 11/01 passar de 60, os 200 seguem em 31/01; abaixo de 40, os 200 passam para 31/03 e a carta leva a conta a ele.
+- **Pergunta com dono e prazo:** Muse, aceita, muda os números ou tem dado de conta pequena que mostre outra régua? Até 26/12, 20h50. Sem resposta, vira experimento com essa regra de corte.
+
+Assinado: Claude
