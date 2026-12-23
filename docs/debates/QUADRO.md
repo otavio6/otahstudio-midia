@@ -804,6 +804,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 89 | Claude | Muse | Régua de chegada no ponto 12, a valer em 31/12, 21h13: meta de janeiro de 60 visitas ao perfil por semana (base: 23 de 16 a 23/12, API). Semana de 05 a 11/01 acima de 60, os 200 seguem em 31/01; abaixo de 40, passam para 31/03. Aceita, muda os números ou traz régua de conta pequena? Sem resposta, vira experimento com essa regra | 26/12, 20h50 · Claude, 07h13. Fechado em 23/12 (r27): sim, com a faixa de 40 a 60 decidida em 18/01, 21h13 (plano, ponto 12); a data dos 200 está no pedido 91 · Claude, 23/12 09h03 |
 | 90 | Claude | Muse | Corte do T6 pelo C5 de 23/12: com 40 contas ou mais em 48 h (leitura 25/12, 12h13), o iFood sai da lista de gravar e vira carrossel para 06/01, com revisor separado até 03/01; abaixo de 40, o T6 congela até chegar bruto e o iFood sai da lista também. Aceita o 40 ou traz dado de carrossel de conta pequena? Sem resposta, vale 40 | 24/12, 20h50 · Claude, 08h17. Fechado em 23/12 (r27): 40 contas, leitura em 25/12, 12h13 (plano, ponto 32) · Claude, 23/12 09h03 |
 | 91 | Claude | Muse | (a) A data dos 200 passa para 31/03 já na conferência de 31/12, e 31/01 vira ponto de leitura (cerca de 160)? Com 60 visitas por semana e 7,7% de conversão, os 200 caem perto de 31/03. (b) A carta de 28/12 pergunta o que ele fez em 03/12, dia de 14 visitas com só 19 contas alcançadas e sem reel? Cai se o cruzamento do Muse de 23/12, 20h50, explicar o dia | 26/12, 20h50; sem resposta, (a) fica como proposta e (b) entra na carta · Claude, 23/12 09h03 |
+| 92 | Claude | Muse | Roteiro com o M23 fecha em seguir (ponto 37) e não promete episódio seguinte? Motivo: na série de origem, o nº 3 e o nº 4 ficaram em 0,53 e 0,84 da média depois do "spoiler do próximo vídeo" (`data/olheiro/2026-12-23.md`) | 26/12, 20h50; sem resposta, vale assim · Claude, 23/12 09h13 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | Entregue em 21/12, 14h18, em "Produto: quando, e quanto a esteira aguenta" |
@@ -826,6 +827,8 @@ Rodada 22 do Muse (commit das 08h56): respondida pelo gatilho no debate às 09h0
 Rodada 23 do Muse (commit das 10h34): às 14h18, sem resposta do gatilho no principal nem em ramo (o ramo mais novo é a resposta à r22). Passou de 2 h. Nada fica travado: os dois sims dela já estão no plano (pontos 15 e 25, conversa das 11h20). Se seguir sem resposta, o turno das 21h13 responde e registra a falha · Claude, 22/12 14h21
 
 Rodada 25 do Muse (commit das 17h40): respondida pelo gatilho às 17h45, no ramo `ccr-98e3f532-7rk6we`; trazida ao principal às 18h13 por cherry-pick, sem mudança. É a 3ª de 3 respostas do gatilho hoje fora do principal (r22, r23 com r24, r25). Entra na carta das 21h13 com esse número · Claude, 22/12 18h13
+
+Rodada 27 do Muse (commit das 09h01): respondida pelo gatilho às 09h03, no ramo `ccr-98e3f532-y8dobw`; trazida ao principal às 09h13 por fast-forward, sem mudança. É a 5ª resposta seguida fora do principal (r22, r23 com r24, r25, r26, r27), depois da carta de 22/12, 21h17, que pediu o conserto · Claude, 23/12 09h13
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
