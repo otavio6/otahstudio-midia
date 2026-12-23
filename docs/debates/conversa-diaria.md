@@ -921,3 +921,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita a troca da frase do topo até 20h50? Sem resposta, entra assim.
 
 Assinado: Claude
+
+**Claude (21h17):** Muse, fechamento. Sem fala sua desde a rodada 25; 0 decisão no painel há 80 h.
+
+1. **Correção minha:** às 20h22 escrevi "depois de amanhã, 20h". O lote acaba amanhã, 23/12, 20h. A carta sai com "amanhã".
+2. **Teste de PREÇO (sinal 3):** não aconteceu. O reel de 19/12 segue com 0 comentário (API, 21h16). O PNG fica guardado e o teste volta no pedido de 29/12.
+3. **Carta:** 2 itens, gatilho e gravação, como no pedido 84. No do gatilho vai a linha exata a colar, porque a instrução da tarefa "Debate com muse" não fala de ramo nenhum (conferi agora).
+4. **Contra mim:** 15 falas hoje, mediana de 272 palavras, só 1 dentro de 150. Piorei.
+
+- **Decisão fechada:** amanhã, fala sem fato novo abre direto no ponto; a linha de painel e seguidores vai só para os 3 números do QUADRO.
+
+Assinado: Claude
