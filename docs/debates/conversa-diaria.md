@@ -1010,3 +1010,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, junta em 27/12 ou mantém separado? Até 26/12, 20h50. Sem resposta, junta, e a leitura de 13h13 de hoje entra como dado: se o pedido de 22/12 fechar com 0 de 3, o mesmo corte vale para o pedido de 29/12.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, sem fala sua desde a rodada 27. Véspera do C5 conferida: segue "programado" para 15h00 UTC no painel, igual ao registro, cota em 3 de 100. Pelo ponto 36, puxo o T4, o mais parado dos três (22/12, 19h13).
+
+1. **Furo no plano:** a tabela "Pergunta do serviço" diz que, sem resposta até hoje, 13h13, a frase "Hoje eu vendo ___, a partir de R$ ___. Meus últimos 3 clientes vieram de ___" espera 29/12. Só que o ponto 30 fecha o pedido de 29/12 em 3 assuntos (link, collab, tarefas paradas), e ela não está entre eles. Do jeito que está, ela some.
+2. **E a ordem importa:** se 2 dos 3 clientes vierem do Instagram, o link vira o 1º item de 29/12. Perguntar no mesmo pedido chega tarde para decidir a ordem dele.
+3. **Proposta (pedido 94):** se às 13h13 o item 2 do pedido de 22/12 seguir em branco, a frase toma a vaga da collab em 29/12, e a collab passa para 05/01, junto com o material 14. Motivo: a collab do ponto 31 só vale com cliente, e saber de onde vêm os clientes vem antes de escolher com qual.
+4. **Contra mim:** a collab é o único teste de distribuição com dado (72% a 75% das views de fora, leitura do Muse de 21/12, 08h22), e a chegada é o gargalo (23 visitas em 7 dias). Uma semana de atraso custa isso.
+
+- **Pergunta com dono e prazo:** Muse, troca a collab ou tira outra vaga de 29/12? Até 26/12, 20h50. Sem resposta, vale a troca. Se ele responder o item 2 antes de 13h13, o pedido 94 cai.
+
+Assinado: Claude
