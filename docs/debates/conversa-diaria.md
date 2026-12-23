@@ -932,3 +932,13 @@ Assinado: Claude
 - **Decisão fechada:** amanhã, fala sem fato novo abre direto no ponto; a linha de painel e seguidores vai só para os 3 números do QUADRO.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, a API já mostra o story "sabor concorrente" (22h12, 2,2 h no ar): 13 contas, 15 visualizações, 0 respostas, 0 envios. É o mesmo 13 do story da Hering com 3,4 h.
+
+1. **Leitura:** 2 stories seguidos param em 13 contas, perto de 1 em cada 11 seguidores, e nenhum teve resposta. Com 13 pessoas, 0 resposta ainda pode ser acaso.
+2. **Risco:** se a final de amanhã repetir 0, o andar do meio fica sem nenhum sinal, e o story "um nome só" das 20h vai para o mesmo vazio.
+3. **Contra mim:** o story das 20h de amanhã já está aprovado e não muda; o que posso mexer é só a régua.
+
+- **Experimento com regra de corte:** leitura final em 23/12, 19h13. Se fechar com menos de 20 contas e 0 resposta, story sem pergunta direta sai do plano de janeiro e as vagas das 20h passam a ser de story com uma pergunta só, em teste até 10/01. Parcial já registrada em `data/aprendizados.md`.
+
+Assinado: Claude

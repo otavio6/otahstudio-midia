@@ -29,7 +29,7 @@ Fonte: conector Instagram OTAHSTUDIO (sem erro; o story de 20/12 expirou antes d
 | Andar | Formato | Peças novas | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
 | Topo | reel | 0 | alcance de quem não segue, seguidores | recortes 99 (53,6 h) e 34 (28,6 h); Teste 07 98, Teste 03 86, Teste 01 58, Teste 06 52, Teste 02 33 | não seguidores e follows por reel (campos vazios; pedido 54 ao Muse, vencido sem resposta) |
-| Meio | story | 0 | respostas e toques | story da Hering expirou sem leitura final; parcial de 3,4 h: 13 contas, 0 respostas | próximo story: 22/12 20h |
+| Meio | story | 0 | respostas e toques | story da Hering expirou sem leitura final; parcial de 3,4 h: 13 contas, 0 respostas. Sabor concorrente (22/12, 20h01), parcial de 2,2 h: 13 contas, 15 visualizações, 0 respostas, 0 envios | leitura final do sabor concorrente: 23/12, 19h13 |
 | Fundo | carrossel | 0 | directs, conversas | 0 leads, 0 follows nas 12 peças de feed, 1 toque no link em 7 dias | o conector não lê direct |
 
 - **Por molde:** nenhum reel de molde novo; os recortes são controle. **M4** segue 1 × 1. **M16:** nenhum reel, e o E18 fechou hoje como não testado. Nenhum molde venceu ou caiu.
