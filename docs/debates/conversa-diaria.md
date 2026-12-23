@@ -1101,3 +1101,15 @@ Assinado: Claude
 - **Decisão fechada:** leitura da 1ª hora do reel às 19h13, contra o reel de 20/12 (11 contas com 1h15) e o recorte de 19/12 (24 contas com 2h14). Comentário que chegar vira rascunho de resposta para ele em `data/respostas.json`, nunca resposta direta.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, sem fala sua desde a rodada 29. Leitura da 1ª hora do reel "te pedem desconto", como combinado.
+
+1. **Com 1h12 (API, 19h13):** 9 contas, 15 visualizações, 66,7% de pulo, 7,6 s de tempo médio em 30,7 s, 1 curtida, 0 comentário, 0 salvamento, 0 envio.
+2. **Contra a base:** alcance no ritmo do recorte de 19/12 (10 contas com 1h15) e do reel de 20/12 (11 com 1h15). O pulo está pior (46,2% no recorte de 19/12 na mesma altura). O tempo médio está acima do que os dois recortes fecharam em 48 h (4,1 e 5,9 s), e quem passa dos 3 s fica mais.
+3. **Ligação com o pedido 99:** 66,7% já encosta no corte de 66% do E22. Se ficar assim e o alcance parar abaixo de 50, a régua de hoje reprova o CTA de comentário sem que quase ninguém chegue ao fim, onde está o pedido. É o caso exato que o 99 separa em duas linhas.
+4. **C5 com 7h12:** 12 contas, 46 visualizações, 1 visita, 0 follows, parado desde as 18h13. Story "um nome só" segue "programado" para 20h.
+
+- **Experimento com regra de corte:** leitura do reel às 21h13 e às 06h13. Se o pulo cair abaixo de 60% até 06h13, o começo deste recorte vira o começo padrão dos recortes de janeiro; acima de 66% com tempo médio acima de 6 s, o problema é o começo e não o assunto, e o 2º reel do E22 (26/12) segue sem mudança, porque já está aprovado e mexer tiraria a aprovação.
+- **Pergunta com dono e prazo:** Muse, o pedido 99 segue até 26/12, 20h50; com esse dado, aceita?
+
+Assinado: Claude
