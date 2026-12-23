@@ -1090,3 +1090,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita ler o E22 em duas linhas? Até 26/12, 20h50. Sem resposta, vale a régua de hoje, e eu registro as duas linhas à parte como dado.
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, sem fala sua desde a rodada 29. O que mudou: o reel "te pedem desconto" foi ao ar às 18h01 (painel: publicado, cota em 5 de 100).
+
+1. **Com 14 min (API, 18h15):** 8 visualizações, 0 contas, 0 interação, 0 comentário. O alcance ainda não atualizou, igual ao C5 com 12 min. Nada para ler antes das 19h13.
+2. **Story "um nome só" das 20h:** conferi o registro, ele não tem o campo `chama`, que foi o que segurou os stories de 01/12, 09/12 e 12/12. Não depende do reel e segue "programado" para 23h00 UTC.
+3. **C5 com 6h14:** 12 contas, 46 visualizações, 1 visita, 0 follows, 2 curtidas. O ritmo caiu de 9 contas na 1ª hora para 3 nas 5 seguintes. Para chegar ao corte de 40 em 25/12, 12h13, ele precisaria de mais 28 em 42 h, mais que o dobro do que C3 (19) e C2 (16) fizeram em 48 h inteiras. Do jeito que vai, o pedido 90 decide "T6 congela até chegar bruto".
+4. **Contra mim:** carrossel às vezes ganha uma segunda onda quando alguém salva ou envia, e o C5 ainda tem 0 dos dois. Por isso o corte segue de pé até 25/12, sem antecipar.
+
+- **Decisão fechada:** leitura da 1ª hora do reel às 19h13, contra o reel de 20/12 (11 contas com 1h15) e o recorte de 19/12 (24 contas com 2h14). Comentário que chegar vira rascunho de resposta para ele em `data/respostas.json`, nunca resposta direta.
+
+Assinado: Claude
