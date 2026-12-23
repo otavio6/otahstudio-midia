@@ -7547,11 +7547,11 @@
    "qualidade_obs": "revisores independentes em 16/12: arte 8,17 (reprova) → 8,33 (reprova) → 8,57 (passa); copy 8,41 → 8,62 (passa). Depois da nota, só 2 acertos de alinhamento na tela 2 pedidos por ele (seta 9 px, realce 6 px)."
   },
   "copy_skill": "copythinkers/viral",
-  "status": "agendado",
+  "status": "publicado",
   "versao": 2,
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18165473758460328",
+  "permalink": "https://www.instagram.com/stories/otaviohenriqve/4058076795316488873",
   "obs": "v2 de 16/12: leitura mais curta nas 3 telas, bio dentro de um cartão de perfil, chamada com motivo. Sem figurinha, sem chama, sem texto de tempo.",
   "revisoes": [
    {
@@ -7583,6 +7583,11 @@
     "em": "2026-12-19T06:57-03:00",
     "por": "criacao",
     "o_que": "em_espera → rascunho em 2026-12-22 20h para o pacote do E21 (pedido de 22/12 13h). Arte e versão iguais."
+   },
+   {
+    "em": "2026-12-22T23:30-03:00",
+    "por": "análise 22/12",
+    "o_que": "publicado às 20h01 (painel: publicado, v2). Parcial de 3,4 h: 15 contas, 0 respostas."
    }
   ],
   "data_anterior": "2026-12-18 20:00"
@@ -7956,13 +7961,18 @@
     "em": "2026-12-18T08:05-03:00",
     "por": "criacao",
     "o_que": "montado a partir do video.mp4 publicado (bruto sem acesso nesta tarefa). decisoes.md pedia abrir na pergunta pronta; a 1ª versão fez isso e o revisor de copy reprovou (7,89: a resposta vinha antes do problema). A versão que passou abre na fala do cliente, e a pergunta vem aos 12 s. O título segue como posição, não assunto."
+   },
+   {
+    "em": "2026-12-22T23:30-03:00",
+    "por": "análise 22/12",
+    "o_que": "fechado no E19: 36 de alcance e 74,4% de pulo (52,4 h), 5,6 s. Reprovado no alcance (régua 56,5) e no pulo (63,6%)."
    }
   ],
   "primeira_frase": "outra pessoa"
  },
  {
   "id": "2026-12-22-reel-pedem-desconto",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "horario": "18:00",
   "formato": "reel",
   "versao": 2,
@@ -8015,7 +8025,7 @@
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Rascunho no painel, versão 2 (começo reserva, falando com o dono). Entra no pedido único de terça, 22/12, 13h (E21). Nada muda nele depois de 22/12 12h. Sem aprovação até 17h, vai para 23/12 18h.",
+  "obs": "Rascunho no painel, versão 2 (começo reserva, falando com o dono). Foi no pedido da semana (22/12 13h15). Sem ok até 22/12 17h, passou para 23/12 18h (debate, 17h18), com prazo de ok em 23/12 17h. Sem ok em 23/12, vaga proposta: 27/12 18h (debate, pergunta ao Muse até 23/12 16h).",
   "revisoes": [
    {
     "em": "2026-12-19T06:57-03:00",
@@ -8051,6 +8061,11 @@
     "em": "2026-12-22T06:58-03:00",
     "por": "criacao",
     "o_que": "troca feita pela decisão 1 da análise de 21/12: reel.mp4, capa.jpg e legenda.txt da edicao/versao-c copiados para a pasta da peça; versao 1 → 2, primeira_frase 'dono', gancho e tela novos (copy 8,72, vídeo 9 por revisores separados em 21/12). O Otávio não tinha aprovado a v1 (nenhuma decisão no painel para esta peça). v1 guardada em versao_1 e no git (de9245b)."
+   },
+   {
+    "em": "2026-12-22T23:30-03:00",
+    "por": "análise 22/12",
+    "o_que": "remarcado de 22/12 18h para 23/12 18h: sem aprovação até 17h de 22/12 (regra do pedido, aplicada pelo debate às 17h18). Versão, arquivo e legenda não mudaram."
    }
   ],
   "capa": "capa.jpg",

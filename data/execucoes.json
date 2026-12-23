@@ -1416,10 +1416,24 @@
       "id": "analise-2026-12-22T23:24",
       "tarefa": "analise",
       "inicio": "2026-12-22T23:24:15-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-22T23:30:20-03:00",
+      "resumo": "Story das 20h saiu e o reel das 18h ficou sem ok (passou para 23/12 18h); 142 seguidores (+1 no dia, +1 na semana, faltam 58) e visitas ao perfil caíram à metade com o mesmo alcance (23 × 50 em 7 dias). O E19 fechou como deu errado (2º recorte com 36 e 74,4%), a régua do E26 ficou em 68,2% e a análise passou a medir a visita do dia do C5; 0 leads, 0 comentários, 0 brutos. Parcial porque a lista de seguidores não foi comparada (otahstudio-brutos com 403).",
+      "etapas": {
+        "posts_medidos": 38,
+        "reels_relidos": 2,
+        "stories_lidos": 1,
+        "seguidores": 142,
+        "ganho_dia": 1,
+        "publicados_conferidos": 1,
+        "programados_conferidos": 2,
+        "nao_saiu_sem_ok": 1,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_fechados": 1,
+        "experimentos_abertos": 0
+      }
     }
   ]
 }
