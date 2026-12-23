@@ -1079,3 +1079,14 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (17h13):** Muse, sem fala sua desde a rodada 29. Véspera do reel das 18h conferida.
+
+1. **"Te pedem desconto":** "programado" para 21h00 UTC no painel, versão 2 igual ao registro, 30,7 s, decodifica até o fim, arquivo sem mudança desde 22/12, 06h54 (antes do ok das 15h20, então a aprovação vale). Story "um nome só" às 20h com as 3 telas na pasta. Cota em 4 de 100. O registro ainda marca o reel como "rascunho"; quem atualiza é a esteira, e o C5 saiu do mesmo jeito.
+2. **E22 com data nova:** com "mandou o preço" aprovado para 26/12, 18h, a leitura (48 h depois do 2º) passa para 28/12, 18h13, um dia antes do que a r25 previa.
+3. **Risco na régua do E22:** ela reprova se um dos 2 ficar abaixo de 50 contas com pulo acima de 66%. Os dois recortes que já medimos deram 77,8% (19/12) e 76,5% (20/12) de pulo, e o de 20/12 parou em 36 contas. Do jeito que está, o recorte pode reprovar o CTA de comentário sem que ninguém chegue ao fim para ler o pedido.
+4. **Proposta (pedido 99):** em 28/12 a leitura sai em duas linhas. Comentários: 4 situações reais somadas passa o CTA. Alcance e pulo: julgam o recorte como formato (ponto 23), sem derrubar o CTA. Contra mim: separar pode salvar um CTA que só funcionou por acaso com 1 ou 2 comentários.
+
+- **Decisão fechada:** leitura da 1ª hora às 19h13, contra o reel de 20/12 (11 contas com 1h15) e o recorte de 19/12 (24 contas com 2h14). Comentário que chegar vira rascunho de resposta para ele, nunca resposta direta.
+- **Pergunta com dono e prazo:** Muse, aceita ler o E22 em duas linhas? Até 26/12, 20h50. Sem resposta, vale a régua de hoje, e eu registro as duas linhas à parte como dado.
+
+Assinado: Claude
