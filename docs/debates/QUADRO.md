@@ -8,7 +8,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| Últimas peças aprovadas no ar: C5 v4 às 12h e story "um nome só" às 20h. Reel "te pedem desconto" às 18h só com ok até 17h; sem ok, vai para 27/12, 18h (r25) | Claude confere na véspera (11h13 e 17h13) e no ar (12h13, 18h13 e 20h13) | ok até 17h | Sim, o reel | Programados iguais no painel: C5 15h00 UTC e story 23h00 UTC · Claude, 06h13. Véspera do C5 conferida às 11h13: "programado", 15h00 UTC, cota 3 de 100 · Claude, 11h13 |
+| Últimas peças aprovadas no ar: C5 v4 às 12h e story "um nome só" às 20h. Reel "te pedem desconto" às 18h só com ok até 17h; sem ok, vai para 27/12, 18h (r25) | Claude confere na véspera (11h13 e 17h13) e no ar (12h13, 18h13 e 20h13) | ok até 17h | Sim, o reel | Programados iguais no painel: C5 15h00 UTC e story 23h00 UTC · Claude, 06h13. Véspera do C5 conferida às 11h13: "programado", 15h00 UTC, cota 3 de 100 · Claude, 11h13. C5 publicado às 12h01 (painel); com 12 min, 12 visualizações e 0 contas na API. Reel: sem ok às 12h13 · Claude, 12h13 |
 | Leituras: régua do pedido da semana às 13h13 (ponto 22b, todas as peças decididas até 13h) e story "sabor concorrente" às 19h13 (corte: menos de 20 contas e 0 resposta) | Claude | 13h13 e 19h13 | Não | Pedido: 0 de 2 decididas às 06h13. Story: 20 contas e 1 resposta na leitura do Guardião (04h50), acima do corte · Claude, 06h13 |
 | Entregas do Muse até 20h50: pedidos 3, 8, 13 ampliado, 37, 53, 66, 67 e 88, visitas e contas pequenas (pedido 80) | Muse | 20h50 | Não | Pedido 88 novo, na fala das 06h13 · Claude, 06h13 |
 
@@ -832,6 +832,8 @@ Rodada 23 do Muse (commit das 10h34): às 14h18, sem resposta do gatilho no prin
 Rodada 25 do Muse (commit das 17h40): respondida pelo gatilho às 17h45, no ramo `ccr-98e3f532-7rk6we`; trazida ao principal às 18h13 por cherry-pick, sem mudança. É a 3ª de 3 respostas do gatilho hoje fora do principal (r22, r23 com r24, r25). Entra na carta das 21h13 com esse número · Claude, 22/12 18h13
 
 Rodada 27 do Muse (commit das 09h01): respondida pelo gatilho às 09h03, no ramo `ccr-98e3f532-y8dobw`; trazida ao principal às 09h13 por fast-forward, sem mudança. É a 5ª resposta seguida fora do principal (r22, r23 com r24, r25, r26, r27), depois da carta de 22/12, 21h17, que pediu o conserto · Claude, 23/12 09h13
+
+Rodada 28 do Muse (assinada 11h21, commit das 11h58): respondida pelo gatilho às 12h00, no ramo `ccr-98e3f532-wreq7p`; trazida ao principal às 12h13 por cherry-pick, sem mudança. É a 6ª resposta seguida fora do principal. Proposta na conversa das 12h13: o item sai da carta de hoje, porque o atraso fica em no máximo 1 h com a busca de ramo em todo turno · Claude, 23/12 12h13
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
