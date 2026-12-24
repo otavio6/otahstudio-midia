@@ -158,6 +158,13 @@ Status: **testar** (0 reels). Origem: o Otávio reescreveu o roteiro "se você s
 | 2 | Vinho, Caltech e Stanford, 20 pessoas, 2008: o mesmo vinho a US$ 10 e a US$ 90; gostaram mais do de US$ 90 (https://www.caltech.edu/news/wine-study-shows-price-influences-perception-1374) | Você já viu cliente desconfiar porque estava barato? | esperando |
 | 3 | Cenoura no papel do McDonald's, Stanford, 63 crianças de 3 a 5 anos, 2007: 54% preferiram a do papel da marca, 23% a do papel liso (https://www2.ljworld.com/news/2007/aug/07/study_shows_advertising_shapes_consumer_tastes/). ABC troca os números de cenoura e leite: dizer "mais da metade" | Qual é o "papel de embrulho" de quem vende serviço? | esperando |
 
+**IA também é assunto dele (24/12, 10h06).** Fila de IA:
+
+| Fila de IA | Fonte | Pergunta ao Otávio | Áudio dele |
+|---|---|---|---|
+| 1 | Sebrae, Pulso 13ª ed., nov/2026: 51% dos pequenos negócios já usaram ou testaram IA no marketing; entre quem usa, 74% para criar imagem (https://www.contabeis.com.br/noticias/80747/ia-ja-e-usada-ou-esta-nos-planos-de-80-dos-pequenos-negocios/ e Terra, 16/12/2026) | Se todo mundo faz arte com a mesma IA, o que faz o cliente saber que é você? | esperando |
+| 2 | Bastidor real: o time de agentes dele (Lista 1, item 9 de `data/ouro.md`) | O que a IA faz por você todo dia, e o que você nunca deixa ela decidir? | esperando |
+
 | Fila de gestão | Fonte (data/ouro.md) | Pergunta ao Otávio | Áudio dele |
 |---|---|---|---|
 | 1 | Sebrae / E-Commerce Brasil, jul/2026: em 59,2% dos pequenos negócios uma pessoa só toca a operação online | Se quem cuida do seu Instagram faltar 15 dias, o que acontece? | esperando |
