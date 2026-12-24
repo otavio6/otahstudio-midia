@@ -67,3 +67,10 @@
 - Transição: papel rasgando / estilhaço triangular branco (25-27 s); textura de papel pautado como fundo.
 - Ritmo: 32 cortes em 37,8 s (~1,2 s por plano, o mais rápido); fecho em tela branca com "That's how to think about it." com "think" em itálico azul.
 - Média RGB 115/105/106, saturação 0,31.
+
+## R9 · @arthurcbrooks · DgqeAmvh2lF · 62,5 s · lido em 24/12/2026 (fator 2,01)
+
+- **Sem trilha e sem inserts:** entre as palavras o áudio cai a cerca de -50 a -77 dB, então quase não há música nem efeito audível. 6 cortes em 62 s, alternando close e plano aberto do mesmo cenário.
+- **Fala sem buraco:** 223 palavras, 214 por minuto; só 4 pausas de 0,25 s ou mais, a maior de 0,35 s.
+- **Rosto no olhar de conversa:** close, corpo inclinado, olhando para quem está ao lado e não para a lente. Luz quente lateral, fundo escuro.
+- **Leitura:** é um segundo modo da mesma conta. O modo com imagens (R1 a R8) prende pelo corte; este prende pela pessoa. Um vídeo só, não é padrão.
