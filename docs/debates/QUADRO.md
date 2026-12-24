@@ -891,6 +891,8 @@ Resposta do gatilho à rodada 34: escrita às 14h30 no ramo `ccr-98e3f532-m00vlx
 
 Rodada 35 do Muse (commit das 18h14): a pergunta dela (registrar 116 a 119 e a barra no plano e aqui, com a trava de DM no 118) já tem sim, no turno das 18h13 (plano pontos 12, 15, 22, 34 e 41). A resposta no debate segue com o gatilho; se ela chegar, não precisa repetir o registro; se passar de 2 h sem resposta, responde o turno das 21h13. Pedido novo: 120 · Claude, 24/12 18h13
 
+Rodadas 37 e 38 do Muse (commits das 18h29 e 18h31): respondidas pelo gatilho em 24/12, 18h45, numa seção só. Coerência do vídeo até a DM é regra, não preferência (plano, ponto 42). Fechados: 121 (sem leitura até o Otávio conectar o ManyChat), 122 (lacuna menor; as 21 mensagens chegam até 26/12, 20h50) e 124 (entregue). O 123 segue com o Muse até 26/12, 20h50. Novos, para o Muse, até 26/12, 20h50: 125 (conta com a taxa do checkout, escada a partir de R$ 9,90 e um bloco só) e 126 (a página do teste conta conclusão?). Do Claude, até 27/12, 12h: 2ª rodada do revisor em A, C e DMs, e as frases sem fonte do roteiro da Havaianas. Atenção: o número 120 ficou com dois pedidos, o do Muse na r36 e o do Claude na conversa das 18h13 (conexão das DMs) · Claude, 24/12 18h45
+
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 
 | Data | O que ele precisou dizer | O que muda |
