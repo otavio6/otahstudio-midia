@@ -1,0 +1,65 @@
+# Funil da Ficha da Marca
+
+Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação: montado, espera o sim dele para ir ao ar. O endereço de entrega do produto pago nunca entra neste repositório, que é público.
+
+## Caminho
+
+Reel ou story → link do perfil → teste grátis (www.otahstudio.com.br/teste) → checkout → e-mail automático com a ficha.
+
+A oferta só aparece na página do teste quando o link do checkout estiver colado nela.
+
+## Mensagem de boas-vindas
+
+Hoje: à mão, só para quem acabou de seguir, uma vez por pessoa. Quem manda é o Otávio. Se o ManyChat liberar "Cumprimente os novos seguidores" na conta, é este mesmo texto.
+
+> Oi! Que bom te ver por aqui. Como você acabou de chegar, separei um presente.
+>
+> Sabe quando você manda o preço e vem o famoso "achei caro"? Esse teste te mostra se a sua frase dá motivo pra pessoa pagar mais ou se o concorrente podia dizer igual:
+>
+> www.otahstudio.com.br/teste
+>
+> É grátis. Me conta o que deu?
+
+## Palavra FICHA
+
+Está em `data/palavras-chave.json` desligada (`"ativo": false`). Só liga depois da página no ar, da entrega por palavra provada (ponto 28 do plano) e do ok do Otávio.
+
+## Roteiro 1 · A IA escreveu igual pro concorrente (IA e marca)
+
+Texto de tela: "a IA escreveu igual pro seu concorrente"
+
+> Metade dos pequenos negócios do Brasil já usou inteligência artificial no marketing. Pesquisa do Sebrae.
+>
+> Agora me responde: o que você pediu pra ela? "Faz uma legenda pro meu negócio."
+>
+> O seu concorrente pediu a mesma coisa. E ela entregou pros dois: qualidade, atendimento e um foguetinho no final.
+>
+> A IA não conhece a sua empresa. O que você não conta, ela completa com o que serve pra todo mundo.
+>
+> Então conta três coisas antes de pedir. Quem é o cliente que você mais gosta de atender. O que você faz que o concorrente não faz. E um número seu que dá pra conferir.
+>
+> Pede a legenda de novo e põe do lado da antiga.
+>
+> E se quiser saber se a sua frase tá igual à do concorrente, tem um teste grátis no link do meu perfil.
+
+Fonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição, divulgada em 09/11/2026 (51% já usaram IA em marketing e comunicação).
+
+## Roteiro 2 · Caro comparado com o quê? (marca e preço)
+
+Texto de tela: "ele falou que tá caro"
+
+> O cliente falou "achei caro". O que você responde?
+>
+> Tem gente que já solta o desconto antes dele terminar a frase.
+>
+> Da próxima vez, responde com uma pergunta: "caro comparado com o quê?". E fica quieto.
+>
+> Ele vai te falar uma de três coisas. Que viu outro orçamento. Que não cabe agora. Ou que não entendeu o que tá levando.
+>
+> Viu outro? Pede pra ele conferir se inclui tudo que o seu inclui. Não cabe? Mostra a sua opção menor. Não entendeu? Explica o que já entra no preço.
+>
+> Desconto só mexe em um desses três.
+>
+> E tem uma pergunta que vem antes: por que ele pagaria mais em você? Fiz um teste grátis pra isso, tá no link do meu perfil.
+
+Os dois roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.

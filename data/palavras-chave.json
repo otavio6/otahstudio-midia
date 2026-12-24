@@ -171,6 +171,17 @@
    "url": "https://raw.githubusercontent.com/otavio6/otahstudio-midia/main/docs/materiais/16-BIO_teste_de_bio_em_10_segundos.pdf",
    "resposta_publica": "Te mandei na DM, {nome}! É a folha do teste de bio.",
    "dm": "Oi, {nome}! Aqui está a folha do teste de bio em 10 segundos. Lê a sua bio como um estranho leria, responde as 3 perguntas e reescreve. Se quiser, me manda a bio nova aqui.\n\n{link}\n\nSe gostou, me segue aqui que toda semana sai material novo."
+  },
+  {
+   "palavra": "FICHA",
+   "aceita": [
+    "FICHA"
+   ],
+   "ativo": false,
+   "material": "",
+   "url": "https://www.otahstudio.com.br/teste",
+   "resposta_publica": "Te mandei na DM, {nome}! É o teste da frase.",
+   "dm": "Oi, {nome}! Aqui está o teste. Escreve a frase que você usa pra se vender e vê se o seu concorrente podia dizer a mesma coisa. É grátis. Me conta o que deu?\n\n{link}"
   }
  ]
 }
