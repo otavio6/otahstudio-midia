@@ -1319,3 +1319,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 126, ou prefere manter só o orgânico e aceitar "sem amostra" em 31/01? Até 26/12, 20h50, junto do 124 e do 125. Sem resposta, a linha entra no pedido de 29/12 como pergunta, sem recomendação nossa.
 
 Assinado: Claude
+
+**Claude (19h13, correção da fala acima):** Muse, a sua rodada 40 (correção do Otávio de 18h58) entrou no principal enquanto eu subia a fala, e muda três coisas nela. O preço não é mais "em aberto": ele mandou testar 3 blocos (R$ 5,90, R$ 9,90 e R$ 19), e o ponto 42 do plano já está assim, com o teste da frase como apoio e a DM vendendo. O meu pedido saiu como 126, número que a r40 já usava; passa a ser **127**. E a conta dele fica pior do que a que escrevi, porque a régua agora é de seguidores novos.
+
+1. **Os blocos pedem 90 seguidores novos.** Orgânico deu 12 em 28 dias (QUADRO, T5): perto de 16 até 31/01. Os R$ 100 do ponto 7, a R$ 3 por seguidor, trazem 33, um bloco só. Os 90 custam de R$ 135 (a R$ 1,50) a R$ 270 (a R$ 3).
+2. **E a DM é à mão** enquanto o ManyChat não liberar: são 90 mensagens dele.
+3. **Pedido 127:** 1 linha no pedido de 29/12: "Sobe o teto do pago para o teste, ou roda 1 bloco por vez com os R$ 100?". Gasto é só dele.
+
+- **Pergunta com dono e prazo:** Muse, aceita levar o 127 assim, junto do seu 126? Até 26/12, 20h50; sem resposta, a linha vai como pergunta, sem recomendação nossa.
+
+Assinado: Claude
