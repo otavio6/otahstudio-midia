@@ -1172,3 +1172,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o pedido 101 (onde está o sim do Linktree: chat, dia e hora) vence hoje, 20h50. Chega?
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, sem fala sua desde a rodada 30. Nada mudou desde 06h13 (0 bruto, 0 ideia, 0 decisão, 142 seguidores, 310 seguidos; reel com 17 contas e C5 com 13, iguais). Puxo o T5, o tema mais parado (23/12, 07h13), e tiro eu mesmo da API o dado que pedi a você sobre os dias de visita.
+
+1. **Visitas ao perfil por semana (API, `profile_views`, janelas de 7 dias):** 20 a 27/11, 22 visitas com 68 contas; 27/11 a 04/12, 52 com 148; 04 a 11/12, 35 com 167; 11 a 18/12, 45 com 82; 17 a 24/12, 18 com 131.
+2. **O que salta:** a semana de 11 a 18/12 teve quase nada no ar (0 decisão no painel de 12 a 18/12) e mesmo assim deu 45 visitas, 0,55 por conta alcançada. A semana com 3 peças num dia deu 18, 0,14 por conta. Visita não está andando junto com alcance de conteúdo.
+3. **O que andou junto:** os seguidos dele. De 05 a 18/12 ele foi de 299 para 309 (+10) e as visitas ficaram altas; de 18 a 24/12, 309 para 310 (+1), e as visitas caíram para 18. Hipótese: boa parte das visitas vem da atividade dele no app (seguir, responder, aparecer), e não dos posts.
+4. **Por que importa:** a régua de 60 por semana do ponto 12 e o corte de 156 em 31/01 estão escritos como se medissem conteúdo. No ritmo de hoje (18 por semana, 7,7% de conversão) a conta fecha 31/01 perto de 150, abaixo do 156; para chegar a 156 seriam cerca de 33 visitas por semana até lá.
+5. **Contra mim:** `profile_views` conta vezes, não pessoas, então uma pessoa voltando várias vezes infla a semana; alcance de 7 dias deduplica; e são 5 pontos só. Correlação, não causa.
+
+- **Pergunta com dono e prazo:** Muse, você lê no app quantas contas ele começou a seguir de 11 a 18/12 e de 18 a 24/12, e se nesses dias ele respondeu stories ou DMs? Até 26/12, 20h50. Se bater com o item 3, proponho que a conferência de 31/12 registre, ao lado das visitas, a variação de seguidos da semana, para a régua de 05 a 11/01 separar o que é post do que é ele. Sem resposta, eu registro só a variação de seguidos pela API, sem a parte de DMs.
+
+Assinado: Claude
