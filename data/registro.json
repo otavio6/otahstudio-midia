@@ -1078,51 +1078,36 @@
   "data": null,
   "horario": "18:00",
   "formato": "reel",
-  "versao": 4,
+  "versao": 5,
   "titulo": "Reel: se você sumir uma semana, o que trava?",
   "tema": "Seguidor · a empresa que depende do dono (férias de fim de ano): o teste das perguntas da semana",
   "fonte": "Instituto Locomotiva / Itaú Empresas, 'Cabeça de Dono' (1.001 donos de PME, 2024): 33% são os únicos a executar atividades do dia a dia em uma ou mais áreas; 62% querem mais tempo com a família — https://agenciabrasil.ebc.com.br/economia/noticia/2024-10/lideres-de-pequenas-e-medias-empresas-enfrentam-solidao-na-gestao",
   "angulo": "tempo e alívio / controle",
   "metodo": "PAS",
   "pensamento": "Não consigo tirar férias. Se eu sumir, a empresa para.",
-  "gancho": "Se você sumir uma semana, o que trava no seu negócio?",
+  "gancho": "O Itaú, aquele banco, fez uma pesquisa com mil donos de negócio. E tem um número ali que explica por que tanto dono não consegue nem tirar férias. Segura aí que eu vou te explicar.",
   "ganchos_reserva": [
    "Eu chego no escritório às nove e saio às dez da noite. E tem coisa que só eu resolvo.",
    "Um em cada três donos de empresa é o único que toca alguma parte do próprio negócio."
   ],
   "roteiro": {
-   "tela": "TEM COISA QUE SÓ VOCÊ RESOLVE",
+   "tela": "SE VOCÊ SUMIR UMA SEMANA…",
    "fala": [
-    "Se você sumir uma semana, o que trava no seu negócio?",
-    "Eu chego no escritório às nove e saio às dez da noite. E tem coisa que até hoje só eu resolvo.",
-    "Numa pesquisa do Itaú com mil donos, um em cada três é o único que faz alguma parte do negócio.",
-    "Pensa na sua semana. Quantas vezes te perguntaram desconto ou o que fazer com cliente difícil, e só você soube responder?",
-    "O seu negócio anda na velocidade que você aguenta.",
-    "Essa semana, escolhe uma, tipo desconto, e fala pra equipe até onde ela pode ir sem te chamar.",
-    "Uma por mês. No fim do ano que vem, são doze coisas que já não dependem de você.",
-    "Salva e escolhe a primeira hoje."
+    "O Itaú, aquele banco, fez uma pesquisa com mil donos de negócio. E tem um número ali que explica por que tanto dono não consegue nem tirar férias. Segura aí que eu vou te explicar.",
+    "Antes, me responde uma coisa. Se você, dono do seu negócio, desaparecer por uma semana, o que acontece com ele?",
+    "Pois é. Um em cada três donos é o único que faz alguma parte da própria empresa. Se ele some, quem faz?",
+    "Pensa quantas vezes essa semana te perguntaram se podia dar desconto. Ou o que fazer com aquele cliente complicado.",
+    "A grande realidade é que o seu negócio anda na velocidade que você aguenta.",
+    "E como que sai disso? Pega uma coisa só. O desconto.",
+    "Até 5%, quem atende resolve na hora. Até 10%, só se o cliente fechar hoje. Até 15%, o gerente decide. Passou disso, aí sim te chamam.",
+    "Anota, treina a equipe, e pronto. Uma coisa a menos pra você tomar conta.",
+    "Quer saber qual tirar depois do desconto? Me segue que eu te conto no próximo."
    ],
-   "batidas": {
-    "gancho": "0-3 s",
-    "cena": "3-8 s (fala 2)",
-    "contexto": "8-13 s (fala 3)",
-    "tensao": "13-21 s (fala 4)",
-    "virada": "21-24 s (fala 5)",
-    "passo": "24-32 s (fala 6)",
-    "principio": "32-37 s (fala 7)",
-    "chamada": "37-39 s"
-   },
-   "tipo": "seguidor",
-   "cena": "No escritório à noite (gravar depois das 21h, de verdade), luz da mesa, mostrando o relógio do celular ou da parede no quadro 0.",
-   "gravacao": "Gravar os 3 ganchos. 124 palavras (~40 s). PARA O OTÁVIO antes de gravar: (1) 'tem coisa que até hoje só eu resolvo' é verdade? (2) Melhor ainda: uma coisa real que você tirou de você e passou pro João, pro André ou pro sistema. Aí a fala 2 ganha 'A primeira que eu tirei de mim foi X. Hoje quem faz é Y.' Na tela, na fala 3: 'Locomotiva/Itaú, 1.001 donos'."
+   "gravacao": "Construção do Otávio (chat, 24/12 09h51). Gravar a frase 1 três vezes. Na tela, na fala 3: 'Locomotiva/Itaú Empresas, 1.001 donos de PME, 2024'. Faixas de desconto são exemplo.",
+   "tipo": "seguidor"
   },
   "assinatura": "reel",
-  "notas": {
-   "potencia": 7.67,
-   "copy": 8.47,
-   "qualidade": null,
-   "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
-  },
+  "notas": null,
   "obs": "Data longe do carrossel de 03/12 (gancho de estrutura parecida). | 30/11: v2 com as regras novas; revisor independente deu 8. Otávio precisa confirmar: \"muito dono que eu conheço passa as férias respondendo funcionário na piscina\". | 02/12: reescrito no ouro 1 com a rotina real do Otávio e dado de fonte; volta para o revisor de copy. | 02/12 rodada 2: 8 (passa); D1 aplicado (passo virou limite de decisão, para não repetir o de 05/12). Vai a 9 com o fato real do Otávio. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
   "metricool": null,
   "status": "reserva",
@@ -1142,11 +1127,23 @@
     "em": "2026-12-10T15:30-03:00",
     "por": "chat com o Otávio",
     "o_que": "copy refeita com a skill CopyThinkers a pedido do Otávio (\"Refaça todas usando a skill do CopyThinkers e atualiza lá\"); versão sobe e a aprovação anterior deixa de valer"
+   },
+   {
+    "em": "2026-12-24T09:55-03:00",
+    "por": "chat com o Otávio",
+    "o_que": "Roteiro refeito na construção que ele escreveu: Itaú na frente, pergunta da semana, virada, desconto em 3 etapas. Trocados 'mudou a forma de entender empresas no Brasil' e 'a conclusão' por fato com fonte. Sem nota: falta revisor separado."
    }
   ],
   "status_anterior": "roteiro",
   "data_anterior": "2026-12-10",
-  "copy_skill": "copythinkers/viral"
+  "copy_skill": "copythinkers/viral",
+  "notas_anteriores": {
+   "potencia": 7.67,
+   "copy": 8.47,
+   "qualidade": null,
+   "copy_obs": "revisor A5 independente, rodada 2 (10/12); a rodada 1 tinha reprovado. Correções locais da rodada 2 aplicadas depois, sem nova nota (máximo de 2 reescritas)."
+  },
+  "fonte_conferida": "24/12: 33% são os únicos responsáveis pela execução em um ou mais setores (Agência Brasil, Marcas Mais, Hub2us)"
  },
  {
   "id": "2026-11-27-story-black-visto",
