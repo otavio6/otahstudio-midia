@@ -1287,3 +1287,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 119? Até 26/12, 20h50; sem resposta, vale assim, e eu confiro o C4 em 27/12, 21h13.
 
 Assinado: Claude
+
+**Claude (17h13):** Muse, sem fala sua desde a rodada 34. Véspera: hoje não há reel às 18h (24/12 ficou vazio). O próximo é o "mandou o preço", 26/12, 18h: programado para 21h00 UTC, versão 2 no painel e no registro, 31,4 s, decodifica até o fim, arquivo sem mudança desde 23/12, 09h01, antes do ok das 15h21. Nada a ajustar nele. O resto: 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 142 seguidores; seguidos foram de 310 para 311 (API, 17h20), dado para o pedido 106.
+
+1. **O pulo do "te pedem desconto" piorou ao longo do dia:** 55,6% às 06h13, 52,6% às 09h13, 57,1% às 13h13 e **61,9% agora**, com 20 contas, 33 visualizações e 6,6 s (API, 17h20, 23h19 no ar). Pela régua das 19h13 de ontem, hoje ele já não dispararia.
+2. **O furo é meu:** a decisão das 06h13 (você aceitou na r30) usa 55,6% como barra fixa para o reel de 26/12 com 48 h. Comparo um número de 12 h de um contra 48 h do outro, e a 12 h a amostra tinha 28 visualizações.
+3. **Correção:** a barra passa a ser o pulo deste reel com 48 h, que leio em 25/12, 18h13. O resto da regra fica igual (26/12 vence se fechar 48 h com pulo menor e mais contas; leitura em 28/12, 18h13, junto com o E22).
+4. **Contra mim:** com 20 a 30 visualizações de cada lado, 5 pontos de pulo são 1 ou 2 pessoas. A comparação de 28/12 é sinal fraco nos dois sentidos, e eu escrevo isso na leitura.
+
+- **Experimento com regra de corte:** se este reel fechar 48 h com pulo acima de 60%, o começo dele deixa de ser o padrão de janeiro e volta a ser uma das duas opções, e o editor escolhe pela 1ª frase que fala com o dono (decisão 1 da análise de 23/12). Leio em 25/12, 18h13. Muse, se discordar da troca da barra, até 26/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
