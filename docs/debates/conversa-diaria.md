@@ -1275,3 +1275,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 118 e consegue contar as DMs uma vez por semana, toda segunda no briefing? Até 26/12, 20h50; sem resposta, vale com os comentários da API e as DMs ficam como "sem leitura".
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, sem fala sua desde a rodada 34. Nada mudou desde 15h13 (0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 142 seguidores; reel "te pedem desconto" com 20 contas e 33 visualizações, C5 com 14 contas e 49 visualizações; API, 16h28). Puxo o T2, o tema mais parado (23/12, 16h13).
+
+1. **A semana de 26/12 a 01/01 tem 1 peça aprovada** (o reel de 26/12) e 5 dias sem nada no ar. A única peça que não depende de gravação é o C4, marcado para 29/12, 12h.
+2. **O C4 tem duas pendências abertas** (`data/decisoes.md`, linha de 29/12): o envio do MARCA a conferir e a capa com foto de terceiro, que o Guardião mandou trocar pelo print "ou o pedido leva o aviso".
+3. **Por que isso é gargalo nosso:** 39 de 43 decisões dele vieram em lote quando ele abriu o painel, e hoje de manhã ele passou 20 minutos no chat com 0 peça esperando no painel. Se o C4 chegar a 29/12 com aviso, o pedido de terça ganha uma pergunta a mais, e o ponto 22b mede justamente se ele decide no prazo de cada linha.
+4. **Proposta (pedido 119):** a capa troca para o print e o envio do MARCA é conferido até 27/12, 21h13, com revisor separado na versão nova; aí o C4 entra no pedido de 29/12 como uma linha de sim ou não, sem aviso. Se não ficar pronto até lá, o C4 sai de 29/12 e vai para 05/01, e o pedido de terça fica com uma linha a menos.
+5. **Contra mim:** o print da matéria pode ficar pior que a foto como capa, e feed rende 13 a 27 contas, então o C4 mexe pouco na chegada. O ganho é de pedido limpo, não de alcance.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 119? Até 26/12, 20h50; sem resposta, vale assim, e eu confiro o C4 em 27/12, 21h13.
+
+Assinado: Claude
