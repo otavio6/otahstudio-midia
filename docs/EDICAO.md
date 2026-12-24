@@ -68,7 +68,7 @@ Nada de "vou ver e editar". O vídeo passa por etapas na ordem abaixo, e **depoi
 
 ### Virality Predictor em todo vídeo (Otávio, 12/12/2026: "Sempre usar o virality predictor nos vídeos, ok?")
 Passo fixo, pelo conector Higgsfield (plano Starter, não gasta crédito; procedimento em `docs/HIGGSFIELD.md`):
-- **Na etapa 3 (corte), antes de escolher o gancho:** corta os primeiros 15 s de cada tomada de gancho e roda o Predictor em todas. A nota de gancho e a retenção entram na escolha, junto com o critério do editor. Já está autorizado pelo Otávio rodar em todas as tomadas de cada vídeo, sem pedir ok a cada vez.
+- **Na etapa 3 (corte), antes de escolher o gancho:** corta os primeiros 15 s de cada tomada de gancho e roda o Predictor em todas. A nota de gancho e a retenção são registradas, mas **não escolhem nem desempatam o começo** (análise, 23/12, E23 fechado: nota de gancho × pulo com Spearman +0,16 em 7 reels desta conta; nos 2 recortes do E19, notas 37 e 45 deram 78,0% e 74,4%). Quem escolhe é o critério do editor, com a 1ª frase que fala com o dono sobre o problema dele (E26). Já está autorizado pelo Otávio rodar em todas as tomadas de cada vídeo, sem pedir ok a cada vez.
 - **Na etapa 7, antes de mandar ao Otávio:** roda nos primeiros 15 s do corte final. A mensagem ao Otávio leva a nota de viralização, a do gancho e a retenção, sempre como "nota do Predictor" (é estimativa da ferramenta, não substitui a nota do revisor nem garante resultado).
 - Tudo vai para `otahstudio-brutos/previsoes-virais.md`; depois de publicado, anotar as visualizações reais (24 h e 7 dias) para ver se a ferramenta acerta.
 - Se o Predictor estiver fora do ar ou bater o limite diário, a esteira segue e avisa o Otávio em 1 linha.

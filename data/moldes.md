@@ -2,6 +2,8 @@
 
 Método em `docs/OLHEIRO.md` (ciclo assistir → desmontar → engenharia reversa → testar → validar). Um molde é só estrutura: nunca leva fala, imagem ou música de ninguém.
 
+**Análise 23/12:** 1 reel novo, o 3º recorte ('te pedem desconto', controle, 1º do E22 e do E26): **nenhum molde venceu ou caiu.** Parcial com 5,6 h: 17 de alcance, pulo 55,6%, 7,3 s (23,9%); só conta com 48 h (25/12, 18h13). Relidos: recorte 19/12 100 e 77,9%; recorte 20/12 36 e 72,5%. Medianas (10 reels com 48 h+, fora os M4): alcance **58**, tempo médio 7,63 s, 19,0% assistido, pulo **65,7%** (sem mudança). Em teste: M4 (1 × 1) e M16 (0 reels), os dois esperando bruto. M23 é o 1º molde dos roteiros escritos a partir de 29/12 (plano, ponto 40). E23 fechado: a nota do Predictor não escolhe começo de molde nenhum.
+
 **Olheiro 23/12:** entra o **M23** (a frase automática trocada), com 3 de 4 estouros × 0 de 3 controles em 2 contas, e o par mais controlado do acervo: 3 episódios da mesma série de @thiago.varejo. O **M20** perde força (os 2 controles da série também têm a cena de atendimento desde 0 s: 0,53 e 0,84). O **M19** ganha o 1º par de outra conta, com um sinal contra. Releitura do M4: Teste 07 99 de alcance, pulo 55,0%, 13,8 s; Teste 02 33, 67,5%, 5,7 s; placar igual (1 × 1). Nenhum molde venceu ou caiu. `data/olheiro/2026-12-23.md`
 
 **Olheiro 22/12:** nenhum molde novo. O **M22** ganha o 3º controle, o 1º fora da comida: @raphaeldmattos Dg8tRXQxpPJ (2.119, 0,38), loja de sapato já cheia, ninguém da casa fala. Ficam 2 estouros × 3 controles. Os 2 estouros novos com vídeo (@leticiavaz) andaram por status, sem fala, e não viram molde. `data/olheiro/2026-12-22.md`
