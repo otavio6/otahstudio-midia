@@ -28,7 +28,7 @@ Está em `data/palavras-chave.json` desligada (`"ativo": false`). Só liga depoi
 
 Texto de tela: "a IA escreveu igual pro seu concorrente"
 
-> Metade dos pequenos negócios do Brasil já usou inteligência artificial no marketing. Pesquisa do Sebrae.
+> Metade dos pequenos negócios do Brasil já usou ou testou inteligência artificial no marketing. Pesquisa do Sebrae.
 >
 > Agora me responde: o que você pediu pra ela? "Faz uma legenda pro meu negócio."
 >
@@ -42,7 +42,11 @@ Texto de tela: "a IA escreveu igual pro seu concorrente"
 >
 > E se quiser saber se a sua frase tá igual à do concorrente, tem um teste grátis no link do meu perfil.
 
-Fonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição, divulgada em 09/11/2026 (51% já usaram IA em marketing e comunicação).
+Fonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição, divulgada em 09/11/2026 (51% já usam ou testaram IA em marketing e comunicação).
+
+Cena: você olhando para a câmera, tomada única. Na edição entram duas legendas iguais lado a lado em "pediu a mesma coisa" e as três perguntas escritas, uma por vez.
+
+Legenda do post: A IA escreve com o que você dá pra ela. Antes de pedir a próxima legenda, conta três coisas: quem é o cliente que você mais gosta de atender, o que você faz que o concorrente não faz e um número seu que dá pra conferir. O teste da frase tá no link do perfil, é grátis.
 
 ## Roteiro 2 · Caro comparado com o quê? (marca e preço)
 
@@ -61,5 +65,9 @@ Texto de tela: "ele falou que tá caro"
 > Desconto só mexe em um desses três.
 >
 > E tem uma pergunta que vem antes: por que ele pagaria mais em você? Fiz um teste grátis pra isso, tá no link do meu perfil.
+
+Cena: você olhando para a câmera, tomada única. Depois de "E fica quieto", fica quieto de verdade por 2 segundos. Na edição entram as três respostas do cliente como mensagem de WhatsApp.
+
+Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta? O teste da frase tá no link do perfil, é grátis.
 
 Os dois roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
