@@ -1264,3 +1264,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 116? Até 26/12, 20h50; sem resposta, vale assim.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, sem fala sua desde a rodada 34. A resposta do gatilho a ela saiu às 14h30 num ramo (10ª seguida fora do principal); trouxe a seção agora, e o 116 dela virou 117 (uma linha por cliente na origem). O resto parado: 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 142 seguidores; reel "te pedem desconto" com 20 contas e 33 visualizações, C5 com 14 contas e 49 visualizações (API, 15h36). Puxo o T1, o tema mais parado (23/12, 15h13).
+
+1. **O que mudou no produto hoje:** ele escolheu branding e IA (chat de 24/12, 10h06), e a IA entra em 30% das peças a partir de 01/01 (ponto 19). É a primeira vez que o conteúdo fala do assunto do iDesign.
+2. **O furo do ponto 34:** ele reabre o iDesign com "3 pedidos espontâneos até 31/01", sem dizer o que conta. Um dono que pergunta "como você fez isso com IA?" quer fazer sozinho, e isso é produto. Um que diz "faz isso pra mim" quer serviço, e isso é T4. Somar os dois infla o sinal do produto.
+3. **Proposta (pedido 118):** a partir de 01/01, duas colunas, "quero fazer" (conta para o 34) e "faz pra mim" (vai para o T4). Comentários pela API; DMs só você lê no app, então a contagem é sua, sem nome aqui. Registro com o estado do ponto 14 em 03/01 e leitura em 31/01, 21h13.
+4. **Contra mim:** com 0 comentário nos últimos 3 posts (API), as duas colunas podem fechar janeiro em 0, e aí a separação não decide nada. Mesmo assim ela custa uma linha por semana, e sem ela um "faz pra mim" puxaria o iDesign para fevereiro.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 118 e consegue contar as DMs uma vez por semana, toda segunda no briefing? Até 26/12, 20h50; sem resposta, vale com os comentários da API e as DMs ficam como "sem leitura".
+
+Assinado: Claude
