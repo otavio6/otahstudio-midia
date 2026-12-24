@@ -133,3 +133,25 @@ Escritos no jeito do Otávio, sobre temas dele. Passam pela seção 7 do `docs/C
 **M7 · Vida do dono no quadro 0** (só com fato real da semana do Otávio; se não houver, não grave)
 - "Quase perdi um cliente essa semana por causa de uma mensagem que eu esqueci de responder." Daí sai: atendimento também é marca.
 - "Trabalhar com a minha própria marca é mais difícil do que com a dos clientes, e ponto final." Daí sai: casa de ferreiro, espeto de pau. Contrapeso no fecho.
+
+## M25 · Pesquisa que vira pergunta (da casa, construção do Otávio, 24/12)
+
+Status: **testar** (0 reels). Origem: o Otávio reescreveu o roteiro "se você sumir uma semana" no chat, em 24/12, 09h51. O julgamento de que ficou mais forte é opinião do Claude: ainda não tem nota de revisor nem número no ar.
+
+1. **Nome conhecido + quantidade:** "O Itaú, aquele banco, fez uma pesquisa com mil donos." Promete um achado e segura: "Segura aí que eu vou te explicar."
+2. **Pergunta que põe a pessoa no lugar:** "Se você desaparecer por uma semana, o que acontece?"
+3. **O número**, em conta de gente ("um em cada três"), depois da pergunta.
+4. **Cena que ela viveu nesta semana.**
+5. **Uma frase de opinião do Otávio**, que dá para repetir.
+6. **Uma dica só, em 3 etapas com limite**, usável no mesmo dia.
+7. Chamada de seguir.
+
+- **O recheio vem dele:** as partes 4, 5 e 6 saem de um áudio ou texto do Otávio respondendo à pergunta. A esteira traz a fonte, a pergunta e o corte.
+- **Fato:** só pesquisa com fonte aberta. A pergunta é do Otávio e nunca é atribuída à pesquisa.
+- **Risco:** a hipótese do E26 é que a 1ª frase fale com o dono sobre o problema dele, e aqui ela fala do Itaú. Comparar com um reel controle.
+
+| Fila | Fonte (data/ouro.md) | Pergunta ao Otávio | Áudio dele |
+|---|---|---|---|
+| 1 | Sebrae / E-Commerce Brasil, jul/2026: em 59,2% dos pequenos negócios uma pessoa só toca a operação online | Se quem cuida do seu Instagram faltar 15 dias, o que acontece? | esperando |
+| 2 | Opinion Box, 04/05/2026: 62% já desistiram de comprar depois de experiência ruim (amostra não informada; abrir a fonte antes de gravar) | Quanto tempo um cliente espera no seu WhatsApp antes de ir pro concorrente? | esperando |
+| 3 | Serasa Experian, jun-jul/2026, 1.437 PMEs: 34,3% dos que vão contratar têm dificuldade em achar gente qualificada | Você não acha gente boa, ou não ensina quem chega? | esperando |
