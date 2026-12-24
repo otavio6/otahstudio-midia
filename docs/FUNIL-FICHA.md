@@ -5,7 +5,7 @@ Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na cont
 ## Ordem da entrega: marca primeiro (rodada 39 do Muse)
 
 1. **Sua marca:** a frase, o sinal que faz lembrar sem o logo e a bio.
-2. **Sua IA:** a ficha para colar, os 8 pedidos e o corretor.
+2. **Sua IA:** a ficha para colar, os 9 pedidos e o corretor.
 3. **Sua conversa:** 7 mensagens de WhatsApp preenchidas com a frase e o fato. As 21 do Muse entram aqui.
 
 Nome: Ficha da Marca. Promessa: "O seu motivo, no papel." Pergunta que atravessa tudo: "por que eu pagaria mais em você?"
@@ -40,7 +40,7 @@ Texto de tela: "qual dessas é mais cara?"
 >
 > Você já escolheu. E nem pegou na mão.
 >
-> As duas seguram a mesma sopa. O que mudou foi o que uma delas te mostrou antes de você perguntar.
+> As duas são peças de museu. O que mudou foi o que uma delas te mostrou antes de você perguntar.
 >
 > O seu cliente faz isso com você. Ele abre o seu perfil, olha rápido e já põe um preço na cabeça.
 >
