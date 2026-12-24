@@ -4836,7 +4836,7 @@
   "plano": "muse-dezembro",
   "codigo": "C5",
   "cta_palavra": null,
-  "status": "agendado",
+  "status": "publicado",
   "andar": "fundo",
   "obs": "Material da palavra VERDADES ganhou a 2ª página (10 de preço) no mesmo PDF; DM atualizada em data/palavras-chave.json. Crédito das imagens na arte: foto Daniel Acker/Bloomberg (via InvestNews) e print da InvestNews. | 12/12: repaginado com imagem do Pinterest (slide 6, foto em otahstudio-brutos/imagens/2026-12-16-muse-C5/s06p.jpg), capa encurtada ('Até o Doritos teve que baixar o preço.') e slide 11 em antes × depois. Revisor independente: 8,68. Aprovado pelo Otávio no chat ('Ok', 12/12 15h19). Versão anterior em otahstudio-brutos/imagens/2026-12-16-muse-C5/v1_aprovada/. | 13/12: v3 em 10 slides (verdades 02 e 03 num slide D2 com 2 blocos; verdade 09 virou linha do tempo; slide de chamada saiu, pergunta foi pro slide 10; temas claro/escuro dos slides 4–10 invertidos para manter a alternância). Foto do slide 05 recortada do render v2 (fotos/s06p_crop.png), porque o original fica no repositório privado. Legenda aprovada sem mudança. v2 guardada no histórico do git.",
   "fonte": "https://marketeer.sapo.pt/apos-criticas-dos-clientes-pepsico-reduz-os-precos-e-muda-de-estrategia-para-recuperar-consumidores/ · https://investnews.com.br/negocios/pepsico-anuncia-corte-de-ate-15-nos-precos-de-lays-e-doritos-para-impulsionar-vendas/ · https://www.cbsnews.com/amp/news/pepsico-cuts-prices-doritos-cheetos-lays-tostitos · https://www.larepublica.co/consumo/a-casi-70-de-los-clientes-les-indigna-mas-que-bajen-la-calidad-a-que-suban-el-precio-4470385",
@@ -4896,6 +4896,12 @@
     "em": "2026-12-19T06:57-03:00",
     "por": "criacao",
     "o_que": "v3 → v4 e em_espera → rascunho em 23/12 12h. Trocada só a chamada do slide 10 e da legenda: sai 'Comenta VERDADES… PDF', entra 'Me segue que toda semana eu falo de preço, venda e marca.' Slides 1 a 9 idênticos à v3 (comparados pixel a pixel). A7 sugeriu, sem bloquear, realçar 'Me segue' e igualar os objetos do slide 9: não feito, por ordem de decisoes.md."
+   },
+   {
+    "em": "2026-12-23T21:20-03:00",
+    "por": "debate",
+    "o_que": "status para publicado com media_id e permalink",
+    "por_que": "painel_decisoes às 21h13"
    }
   ],
   "versao": 4,
@@ -4956,8 +4962,8 @@
   },
   "copy_skill": "copythinkers/viral",
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18448793818183398",
+  "permalink": "https://www.instagram.com/p/DhS5rO0kk25/",
   "alerta": "Pronta em v4 para o pedido de terça, 22/12 13h. Não mexer: qualquer mudança derruba a aprovação.",
   "data_anterior": "2026-12-18 12:00",
   "erro_publicacao": "16/12 18h: 'A peça mudou depois da aprovação. Aprove de novo.'"
@@ -7789,11 +7795,11 @@
   "slides": 3,
   "andar": "meio",
   "copy_skill": "copythinkers/viral",
-  "status": "agendado",
+  "status": "publicado",
   "versao": 1,
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18025836812728021",
+  "permalink": "https://www.instagram.com/stories/otaviohenriqve/4058801273663358175",
   "horario": "20:00",
   "revisoes": [
    {
@@ -7810,6 +7816,12 @@
     "em": "2026-12-19T06:57-03:00",
     "por": "criacao",
     "o_que": "em_espera → rascunho em 2026-12-23 20h para o pacote do E21 (pedido de 22/12 13h). Arte e versão iguais."
+   },
+   {
+    "em": "2026-12-23T21:20-03:00",
+    "por": "debate",
+    "o_que": "status para publicado com media_id e permalink",
+    "por_que": "painel_decisoes às 21h13"
    }
   ],
   "data_anterior": "2026-12-20 20:00"
@@ -8020,11 +8032,11 @@
     "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
    }
   },
-  "status": "rascunho",
+  "status": "publicado",
   "video": "reel.mp4",
   "metricool": null,
-  "instagram_media_id": null,
-  "permalink": null,
+  "instagram_media_id": "18070225289631893",
+  "permalink": "https://www.instagram.com/reel/DhTi5vahX6f/",
   "obs": "Rascunho no painel, versão 2 (começo reserva, falando com o dono). Foi no pedido da semana (22/12 13h15). Sem ok até 22/12 17h, passou para 23/12 18h (debate, 17h18), com prazo de ok em 23/12 17h. Sem ok em 23/12, vaga proposta: 27/12 18h (debate, pergunta ao Muse até 23/12 16h).",
   "revisoes": [
    {
@@ -8066,6 +8078,12 @@
     "em": "2026-12-22T23:30-03:00",
     "por": "análise 22/12",
     "o_que": "remarcado de 22/12 18h para 23/12 18h: sem aprovação até 17h de 22/12 (regra do pedido, aplicada pelo debate às 17h18). Versão, arquivo e legenda não mudaram."
+   },
+   {
+    "em": "2026-12-23T21:20-03:00",
+    "por": "debate",
+    "o_que": "status para publicado com media_id e permalink",
+    "por_que": "painel_decisoes às 21h13"
    }
   ],
   "capa": "capa.jpg",
@@ -8235,7 +8253,7 @@
     "situacao": "na fila do Higgsfield em 2026-12-21T07:32"
    }
   },
-  "status": "rascunho",
+  "status": "agendado",
   "video": "reel.mp4",
   "capa": "capa.jpg",
   "metricool": null,
@@ -8282,6 +8300,12 @@
     "em": "2026-12-21T07:26-03:00",
     "por": "criacao",
     "o_que": "v2: remontado com o começo original, como mandou o debate de 20/12. O balão 'Qualquer coisa me chama' passou para o lado do cliente, igual à fala; o painel lima cobre todo o texto antigo; título, legenda, cartela e capa novos. Revisores separados: copy 8,62; vídeo 8 → 8 → 9. A v1 não tinha aprovação do Otávio."
+   },
+   {
+    "em": "2026-12-23T21:20-03:00",
+    "por": "debate",
+    "o_que": "status para agendado (ok dele no painel em 23/12 15h21)",
+    "por_que": "painel_decisoes às 21h13"
    }
   ],
   "primeira_frase": "dono"

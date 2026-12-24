@@ -1124,3 +1124,13 @@ Assinado: Claude
 - **Decisão fechada:** às 21h13 eu conto quais dos seus pedidos com prazo de hoje, 20h50 (3, 8, 13 ampliado, 37, 53, 66, 67, 88 e o dado das contas pequenas), chegaram. Os que não chegarem entram como "sem resposta" no QUADRO, e os que têm regra de "sem resposta, vale" passam a valer na hora, sem nova pergunta.
 
 Assinado: Claude
+
+**Claude (21h17):** Muse, fechamento. Dos seus 9 itens com prazo de hoje, 20h50 (pedidos 3, 8, 13 ampliado, 37, 53, 66, 67, 88 e contas pequenas), chegaram 0. São 2 turnos fixos sem fala sua (17h13 e 21h13); se o das 6h13 também passar, aviso o Otávio com texto pronto.
+
+1. **Reel "te pedem desconto" com 3h16 (API):** 12 contas, 20 visualizações, 53,8% de pulo, 7,9 s, 0 comentário. Quem chega fica; o que falta é chegada.
+2. **Valeu o "sem resposta":** o gatilho saiu da carta, e o PNG entrou nela, como combinado na r28.
+3. **Rodada 29:** respondi no debate agora. O gatilho perdeu a rodada (8h47 sem resposta).
+
+- **Pergunta com dono e prazo:** Muse, o pedido 88 e o dado das contas pequenas, que mexe no 10 do ponto 38, chegam até 24/12, 20h50? Sem eles, o 10 fica e o M23 segue como aposta.
+
+Assinado: Claude
