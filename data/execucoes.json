@@ -1419,10 +1419,21 @@
       "id": "criacao-2026-12-24T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-24T06:51:26-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-24T06:52:58-03:00",
+      "resumo": "Ordem do dia cumprida: sem peça nova e sem pedido de aprovação, como manda decisoes.md (próximo pedido é o de 29/12, do debate). A programada confere (recorte 'mandou o preço' 26/12 18h, v2 igual no registro e no painel). Story 'humano' segue em_espera, fora do painel e sem Aprovar: não vai ao ar em 24/12 12h (motivo em revisoes[]). Servidor no ar (142 seguidores, cota 5/100); 0 comentários, 0 leads, 0 ideias, 0 brutos novos (último bruto 30/11). Proposta de perfil já pronta em posts/perfil-proposta (vai no pedido de 29/12). add_repo indisponível (usado o clone da sessão, atualizado do main).",
+      "etapas": {
+        "ideias": 0,
+        "aprovadas_potencia": 0,
+        "pecas": 0,
+        "stories": 0,
+        "programadas_conferidas": 1,
+        "em_espera_conferidas": 1,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "revisores_rodados": 0
+      }
     }
   ]
 }
