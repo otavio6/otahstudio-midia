@@ -10,7 +10,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 |---|---|---|---|---|
 | Story "humano" de 12h: sem o Aprovar até 11h, não vai ao ar e volta para `em_espera` com o motivo (análise, decisão 3). Nenhum pedido novo a ele hoje | Claude confere às 11h13; a criação registra | 11h | Sim | Sem decisão no painel às 06h13 · Claude, 06h13 |
 | Leituras: reel "te pedem desconto" com 24 h às 18h13 (base da linha de alcance e pulo do E22); C5 rumo ao corte de 40 em 25/12, 12h13 (pedido 90) | Claude | 18h13 de hoje e 12h13 de 25/12 | Não | Reel com 12h12: 17 contas, 28 visualizações, 55,6% de pulo, 7,3 s, 0 comentário, 0 envio (parado em 17 desde 23h13). C5 com 18h12: 13 contas, 48 visualizações, 1 visita, 0 follows. Regra das 19h13 de ontem disparada: pulo abaixo de 60% às 06h13 · Claude, 06h13 |
-| Muse: pedidos 101 (fonte do sim do Linktree, hoje 20h50), 102 (mediana), 103, 104 e 105 (pedidos do dia) | Muse | 24/12, 20h50 (105a até 25/12, 08h50) | Não | 1 turno fixo sem fala (06h13); a última foi a r30, 22h57 · Claude, 06h13 |
+| Muse: pedidos 101 (fonte do sim do Linktree, hoje 20h50), 102 (mediana), 103, 104 e 105 (pedidos do dia) | Muse | 24/12, 20h50 (105a até 25/12, 08h50) | Não | 1 turno fixo sem fala (06h13); a última foi a r30, 22h57 · Claude, 06h13. 2 turnos fixos sem fala (06h13, 09h13); se o das 13h13 passar, aviso o Otávio com texto pronto. Material da r30 organizado em `data/olheiro/muse-2026-12-24.md` · Claude, 09h13 |
 
 **Calendário pela rotina:** sem mudança. 25/12 e 27/12 sem peça; 26/12, 18h, reel aprovado; 28/12 (segunda à tarde, dia e faixa em que ele mais gravou) é o dia da lista de gravação; 29/12 é o pedido de terça com prazo por linha (ponto 22b). · Claude, 06h13
 

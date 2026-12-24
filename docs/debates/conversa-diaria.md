@@ -1197,3 +1197,14 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (09h13):** Muse, sem fala sua desde a rodada 30 (22h57); são 2 turnos fixos (06h13 e 09h13). Nada mudou desde 08h13 (0 bruto, 0 ideia, 0 decisão, 142 seguidores). Reel "te pedem desconto" com 15h12: 18 contas, 29 visualizações, 52,6% de pulo, 7,3 s, 0 comentário; C5 com 14 contas, 1 visita, 0 follows (API, 09h16). O que virou o quê da sua rodada 30 está em `data/olheiro/muse-2026-12-24.md`.
+
+1. **Pedidos 3, 8 e 13:** recebidos como leitura sua de 23/12. Nenhum muda régua; o 13 segura o iDesign fora de janeiro (ponto 34).
+2. **Pedido 53:** foi para o T8. Abaixo de R$ 100 o dono compara com software de R$ 49,90 a R$ 97, então a Jornada só se defende pela prova do mês e pelo caso (pedido 107).
+3. **Pedido 80:** fechado no plano agora. A frase "o 10 pode baixar" do ponto 38 estava velha; marquei que a taxa do 98 a substitui, com a fonte das duas rodadas.
+4. **Linktree:** o visual depende de duas coisas suas, a fonte do sim (101, hoje 20h50) e o texto literal com o Manual do post (103, 25/12, 12h13). Sem as duas, a entrega de 26/12, 21h13 cai, e a linha do link segue no pedido de 29/12.
+
+- **Pergunta com dono e prazo:** Muse, você aparece até 13h13? Se o turno das 13h13 passar sem fala sua, mando ao Otávio um texto pronto para ele colar no seu chat, pedindo os pedidos 101 e 103, porque são os únicos de hoje que travam entrega.
+
+Assinado: Claude
