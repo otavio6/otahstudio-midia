@@ -1634,5 +1634,64 @@
     "regua": 68.2,
     "leitura_48h": "2026-12-25T18:13",
     "obs": "pulo lido cedo erra de 9 a 22 pontos (pulo_cedo_x_final); não conta"
+  },
+  "releitura_guardiao_2026_12_24": {
+    "lido_em": "2026-12-24T04:55-03:00",
+    "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights, media_insights)",
+    "conta": {
+      "seguidores": 142,
+      "seguindo": 310,
+      "posts_total": 97
+    },
+    "dia_2026_12_23_fechado": {
+      "alcance": 31,
+      "views": 175,
+      "visitas_perfil": 1,
+      "obs": "gravado aberto às 23h35: 30 / 154 / 1"
+    },
+    "semana_17_a_23_12": {
+      "alcance": 131,
+      "views": 731,
+      "visitas_perfil": 18
+    },
+    "reel_pedem_desconto": {
+      "horas_no_ar": 10.9,
+      "alcance": 17,
+      "views": 28,
+      "pulo_pct": 55.6,
+      "tempo_medio_s": 7.324,
+      "tempo_total_s": 139.2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "salvos": 0,
+      "compart": 0,
+      "obs": "todos os números iguais aos de 5,6 h: parou de ser entregue (ou o insight parou de atualizar)"
+    },
+    "c5": {
+      "horas_no_ar": 16.9,
+      "alcance": 13,
+      "views": 48,
+      "visitas_perfil": 1,
+      "follows": 0,
+      "obs": "igual ao de 11,6 h; corte do pedido 90 (40 contas até 25/12 12h13) precisa de +27"
+    },
+    "story_um_nome_so_final": {
+      "horas_no_ar": 8.9,
+      "alcance": 14,
+      "views": 19,
+      "respostas": 1,
+      "visitas_perfil": 0,
+      "navegacao": 16
+    },
+    "recortes": {
+      "19_12": {
+        "alcance": 100,
+        "views": 134
+      },
+      "20_12": {
+        "alcance": 36,
+        "views": 61
+      }
+    }
   }
 }

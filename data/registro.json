@@ -4636,6 +4636,12 @@
     "em": "2026-12-19T04:55-03:00",
     "por": "guardiao",
     "o_que": "2026-12-24 12:00 → 2026-12-29 12:00. Motivo: plano em vigor, ponto 1 (1 carrossel por semana; o de 21 a 27/12 é o C5) e ponto 4 (a palavra MARCA também está fora da lista que o servidor lê). Antes de ir ao painel, trocar a chamada ou conferir o envio. Versão igual (4)."
+   },
+   {
+    "em": "2026-12-24T04:58-03:00",
+    "por": "guardiao",
+    "o_que": "aviso de direito de imagem na capa (foto de terceiro com crédito, sem print da matéria)",
+    "por_que": "docs/FOTO.md e regra de sempre do SISTEMA-VIRAL.md: nada de imagem de terceiros; caso de marca entra como print com fonte"
    }
   ],
   "versao": 4,
@@ -4686,7 +4692,7 @@
   "data_anterior": "2026-12-21 18:00",
   "status_anterior": "agendado",
   "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'",
-  "alerta": "Não depende mais do C5: a capa agora é o sofá de Friends. Fontes do Mosseri abertas e conferidas em 17/12 (Uppbeat, 03/11/2026; Social Media Today, 22/01/2025). Antes de sair: o servidor ainda lê a lista antiga de palavras e não manda o PDF do MARCA sozinho; e o PDF tem 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento').",
+  "alerta": "Não depende mais do C5: a capa agora é o sofá de Friends. Fontes do Mosseri abertas e conferidas em 17/12 (Uppbeat, 03/11/2026; Social Media Today, 22/01/2025). Antes de sair: o servidor ainda lê a lista antiga de palavras e não manda o PDF do MARCA sozinho; e o PDF tem 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento'). Guardião, 24/12: a capa é a foto do evento com crédito ('Foto: The Friends Experience, via AdoroCinema'), e não o print da matéria com a fonte na tela que o docs/FOTO.md pede (fonte 1); crédito não é licença. Antes do pedido de 29/12: trocar pelo print da página da matéria ou deixar o Otávio decidir com esse aviso escrito no pedido.",
   "imagem": "sofá de Friends, exposição The Friends Experience, via https://www.adorocinema.com/noticias/filmes/noticia-1000148182/"
  },
  {

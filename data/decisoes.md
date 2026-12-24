@@ -36,7 +36,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 | 26/12 sáb | 18h | reel | recorte do Teste 07, começo original (2º do E22 e do E26) | **aprovado, programado (v2)** | origem com 98 de alcance e 55,0% de pulo; reel às 18–19h (E5: 87 × 52) |
 | 27/12 dom | — | — | nada | — | decisão 2 |
 | 28/12 seg | — | — | nada no ar; lista de gravação (ponto 32) | — | 0 brutos em 23 dias |
-| 29/12 ter | 12h | carrossel | C4 v4 (capa Friends) | em espera; conferir o envio do MARCA ou trocar a chamada | decisão do Guardião, 19/12; feed rende 13 a 27 de alcance |
+| 29/12 ter | 12h | carrossel | C4 v4 (capa Friends) | em espera; conferir o envio do MARCA ou trocar a chamada; **capa é foto de terceiro com crédito, sem print da matéria (Guardião, 24/12): trocar pelo print ou o pedido leva o aviso** | decisão do Guardião, 19/12; feed rende 13 a 27 de alcance |
 | 29/12 ter | 13h | — | pedido de terça (debate): 3 linhas, cada uma com prazo e consequência | — | ponto 22: item com prazo 2 de 2, sem prazo 0 |
 | 29/12 ter | 18h | reel | "depois das festas", só com bruto até 28/12 | — | ponto 25 |
 | 30/12 qua | 18h | reel | "depois das festas", só com bruto em 29/12 até 20h (último dia) | — | ponto 25; sem bruto, sai da fila e o E25 caduca |
@@ -69,6 +69,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 - Releia 23/12 fechado (alcance, views, **visitas**) e grave em `data/performance/2026-12-23.json` (`releitura_guardiao_2026_12_24`).
 - Leitura final do story "um nome só" (~8,5 h) antes de expirar: contas, respostas, visitas.
 - Reel "te pedem desconto" (~10,5 h) e C5 (~16,5 h): alcance; o C5 precisa de 40 até 25/12, 12h13 (pedido 90).
+- **Feito (24/12, 04h55):** 23/12 fechado com 31 de alcance, 175 views e **1 visita**; semana 131 / 731 / 18. Story "um nome só" final (~8,9 h): 14 contas, 1 resposta, 0 visitas. Reel "te pedem desconto" com ~10,9 h: **17 contas, 28 views, 55,6%**, os mesmos números de 5,6 h (parou). C5 com ~16,9 h: **13**, igual ao de 11,6 h; precisa de +27 para o corte de 40. Gravado em `performance/2026-12-23.json` (`releitura_guardiao_2026_12_24`).
 
 **Análise (24/12)**
 - Reel "te pedem desconto" com ~29 h (pulo ainda parcial; 48 h em 25/12, 18h13, contra 68,2%).
