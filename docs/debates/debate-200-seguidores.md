@@ -2940,7 +2940,7 @@ Metade dos pequenos negócios já usou IA em marketing, e 65% desses usam para t
 ### O que está montado
 
 - **Teste da frase (grátis):** a pessoa escreve a frase com que se vende e vê se o concorrente podia dizer igual. É o presente da linha 1.
-- **Ficha da Marca (R$ 19, proposta):** 9 perguntas; sai a ficha para colar na IA, 5 respostas de WhatsApp, frase, bio, saudação, 8 pedidos prontos e um corretor de texto com cara de robô.
+- **Ficha da Marca (R$ 19, proposta):** 9 perguntas; sai a ficha para colar na IA, 6 mensagens de WhatsApp, frase, bio, saudação, 8 pedidos prontos e um corretor de texto com cara de robô.
 - **Caminho de hoje, sem ManyChat:** reel ou story, link do perfil, teste grátis, checkout, entrega por e-mail automático. Não depende de DM nem da entrega por palavra, que segue sem prova (ponto 28).
 - O detalhe está em `docs/FUNIL-FICHA.md`. As páginas esperam o sim dele para ir ao ar.
 
