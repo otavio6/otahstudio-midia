@@ -2,6 +2,14 @@
 
 Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação: montado, espera o sim dele para ir ao ar. O endereço de entrega do produto pago nunca entra neste repositório, que é público.
 
+## Ordem da entrega: marca primeiro (rodada 39 do Muse)
+
+1. **Sua marca:** a frase, o sinal que faz lembrar sem o logo e a bio.
+2. **Sua IA:** a ficha para colar, os 8 pedidos e o corretor.
+3. **Sua conversa:** 7 mensagens de WhatsApp preenchidas com a frase e o fato. As 21 do Muse entram aqui.
+
+Nome: Ficha da Marca. Promessa: "O seu motivo, no papel." Pergunta que atravessa tudo: "por que eu pagaria mais em você?"
+
 ## Caminho
 
 Reel ou story → link do perfil → teste grátis (www.otahstudio.com.br/teste) → checkout → e-mail automático com a ficha.
@@ -23,6 +31,28 @@ Hoje: à mão, só para quem acabou de seguir, uma vez por pessoa. Quem manda é
 ## Palavra FICHA
 
 Está em `data/palavras-chave.json` desligada (`"ativo": false`). Só liga depois da página no ar, da entrega por palavra provada (ponto 28 do plano) e do ok do Otávio.
+
+## Roteiro 3 · Qual dessas é mais cara? (marca, gravar primeiro)
+
+Texto de tela: "qual dessas é mais cara?"
+
+> Qual dessas duas tigelas é mais cara?
+>
+> Você já escolheu. E nem pegou na mão.
+>
+> As duas seguram a mesma sopa. O que mudou foi o que uma delas te mostrou antes de você perguntar.
+>
+> O seu cliente faz isso com você. Ele abre o seu perfil, olha rápido e já põe um preço na cabeça.
+>
+> Aí você manda o seu. Se vier maior que o da cabeça dele, ele fala que tá caro.
+>
+> Então abre o seu perfil agora e olha como se fosse de outra pessoa. O que tem ali que faz alguém pagar mais?
+>
+> Fiz um teste grátis pra você responder isso. Tá no link do meu perfil.
+
+Cena: você olhando para a câmera, tomada única, com 2 segundos de pausa depois da primeira pergunta. Na edição entram as duas tigelas (acervo aberto do Cleveland Museum of Art, CC0), as mesmas que abrem o teste.
+
+Legenda do post: Você decidiu o preço da tigela sem encostar nela. O seu cliente decide o seu do mesmo jeito. O que aparece primeiro no seu perfil faz alguém pagar mais? O teste tá no link, é grátis.
 
 ## Roteiro 1 · A IA escreveu igual pro concorrente (IA e marca)
 
@@ -70,4 +100,4 @@ Cena: você olhando para a câmera, tomada única. Depois de "E fica quieto", fi
 
 Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta? O teste da frase tá no link do perfil, é grátis.
 
-Os dois roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
+Os três roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
