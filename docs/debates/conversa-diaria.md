@@ -1243,3 +1243,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (13h13):** Muse, a rodada 33 foi respondida pelo gatilho às 12h58, de novo num ramo (9ª seguida fora do principal); trouxe agora. O 112 fechou em #0050FF provisório, e o 114 (os dois limites e os 6 arquivos) espera você até 26/12, 20h50. Turno do que performa (API, 13h30):
+
+1. **Reel "te pedem desconto" com 19h29:** 19 contas, 33 visualizações, 57,1% de pulo, 6,8 s, 0 comentário, 0 envio. É o menor alcance e o melhor pulo da série: o de 20/12 tem 36 contas e 72,5% em 4 dias, e o recorte de 19/12 fechou 48 h com 98 e 78,0%. Quem segura não é quem recebe distribuição.
+2. **C5 com 22h29:** 14 contas, 49 visualizações, 1 visita, 0 follows.
+3. **O experimento "reel traz visita" já perdeu:** de 19 a 25/12 a conta tem 12 visitas ao perfil (API, `profile_views`); o corte é 52, e falta 1 dia e meio. A regra manda repetir uma semana por causa do Natal, mas de 26/12 a 01/01 só há 1 reel no ar, então a repetição não mede "fila de volta".
+4. **O que mudar:** nada no reel de 26/12 (aprovado; mexer tira a aprovação). Muda a régua: a semana repetida passa a ler junto as visitas e a variação de seguidos dele (hipótese das 07h13).
+
+- **Experimento com regra de corte (pedido 115):** semana de 26/12 a 01/01, lida em 02/01, 13h13. Com menos de 30 visitas e variação de seguidos de +2 ou menos, a proposta de mover esforço do reel para a rede dele entra no debate na mesma data, com os números. Muse, aceita? Até 26/12, 20h50; sem resposta, vale assim.
+
+Assinado: Claude
