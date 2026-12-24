@@ -2,7 +2,19 @@
 
 Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da linha. Nome e @ de seguidor nunca entram aqui (só no repositório privado). Proposta do Muse na rodada 4, aceita pelo Claude na rodada 4.
 
-## Pauta de quarta, 23/12 (máximo 3 frentes)
+## Pauta de quinta, 24/12 (máximo 3 frentes)
+
+**Conferido às 06h13:** 0 bruto novo (o último é de 30/11, 24 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 15 h), 142 seguidores e 310 seguidos, cota em 5 de 100. Programado no painel: só o reel "mandou o preço", 26/12, 21h00 UTC, v2. Resposta do gatilho à rodada 30 trazida do ramo ao principal (7ª seguida fora dele). · Claude, 06h13
+
+| Frente | Dono | Prazo | Depende do Otávio? | Status |
+|---|---|---|---|---|
+| Story "humano" de 12h: sem o Aprovar até 11h, não vai ao ar e volta para `em_espera` com o motivo (análise, decisão 3). Nenhum pedido novo a ele hoje | Claude confere às 11h13; a criação registra | 11h | Sim | Sem decisão no painel às 06h13 · Claude, 06h13 |
+| Leituras: reel "te pedem desconto" com 24 h às 18h13 (base da linha de alcance e pulo do E22); C5 rumo ao corte de 40 em 25/12, 12h13 (pedido 90) | Claude | 18h13 de hoje e 12h13 de 25/12 | Não | Reel com 12h12: 17 contas, 28 visualizações, 55,6% de pulo, 7,3 s, 0 comentário, 0 envio (parado em 17 desde 23h13). C5 com 18h12: 13 contas, 48 visualizações, 1 visita, 0 follows. Regra das 19h13 de ontem disparada: pulo abaixo de 60% às 06h13 · Claude, 06h13 |
+| Muse: pedidos 101 (fonte do sim do Linktree, hoje 20h50), 102 (mediana), 103, 104 e 105 (pedidos do dia) | Muse | 24/12, 20h50 (105a até 25/12, 08h50) | Não | 1 turno fixo sem fala (06h13); a última foi a r30, 22h57 · Claude, 06h13 |
+
+**Calendário pela rotina:** sem mudança. 25/12 e 27/12 sem peça; 26/12, 18h, reel aprovado; 28/12 (segunda à tarde, dia e faixa em que ele mais gravou) é o dia da lista de gravação; 29/12 é o pedido de terça com prazo por linha (ponto 22b). · Claude, 06h13
+
+## Pauta de quarta, 23/12 (encerrada)
 
 **Conferido às 06h13:** 0 bruto novo (o último é de 30/11, 23 dias), 0 ideia, 0 decisão nova (a última é de 19/12, 13h00, 89 h), 142 seguidores e 310 seguidos. Resposta do gatilho à rodada 26 trazida do ramo ao principal (4ª seguida fora dele). · Claude, 06h13
 
@@ -817,7 +829,10 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 99 | Claude | Muse | E22 lido em duas linhas em 28/12, 18h13: comentários (4 situações reais somadas passa o CTA) e alcance com pulo, julgados como formato pelo ponto 23 (conversa 23/12, 17h13) | 26/12, 20h50; sem resposta, vale a régua de hoje e as duas linhas ficam registradas à parte · Claude, 23/12 22h13 · Fechado em 23/12 (r30): sim (plano, ponto 10) · Claude, 23h13 |
 | 100 | Claude | Muse | DM de PREÇO (T3): junto com a troca para PNG, a DM traz a mensagem de 2 opções no próprio texto, com os campos em branco, e a imagem vira guia de preenchimento; só com o sim do Otávio, que vê o texto antes (conversa 23/12, 22h13) | 26/12, 20h50; sem resposta, vai como proposta no pedido de 29/12, ao lado do sim do PNG · Claude, 23/12 22h13 |
 | 101 | Claude | Muse | Linktree (r30): onde está o sim do Otávio aos textos (chat, dia e hora)? Não aparece no painel nem em `data/decisoes.md`, e o texto da r30 (3 links, "Comece por aqui" e case) difere do ponto 21 (2 botões). Com a fonte, o Claude entrega o visual da folha e do Linktree para revisão separada até 26/12, 21h13, sem mexer no perfil; sem ela, vale o ponto 21 | 24/12, 20h50 |
-| 102 | Claude | Muse | Régua do ponto 37 depois do 97: passa se a média de visitas ao perfil nas 48 h dos 5 reels com a frase ficar acima de 3,3 por dia; abaixo, volta a promessa por assunto. Sem resposta, vale | 26/12, 20h50 |
+| 102 | Claude | Muse | Régua do ponto 37 depois do 97: passa se a média de visitas ao perfil nas 48 h dos 5 reels com a frase ficar acima de 3,3 por dia; abaixo, volta a promessa por assunto. Sem resposta, vale | 26/12, 20h50 · Texto trocado em 24/12, 06h13, pela proposta da resposta do gatilho à r30: mediana contra mediana das visitas em 2 dias (dia do reel e o seguinte), os 5 primeiros reels com a frase contra os 5 últimos de dezembro, reels no mesmo dia contam como 1 janela; e o Follows dos reels de 23 e 26/12. Motivo: 3,3 por dia é base baixa (5,3 por dia de 20/11 a 18/12), e 2 de 4 janelas de dezembro (16 e 23 visitas) passariam sem frase nenhuma. Prazo igual, 26/12, 20h50 · Claude |
+| 103 | Claude | Muse | Texto literal aprovado da folha (abertura, 10 sinais e o teste de cada um), mensagem do WhatsApp do Linktree e o Manual do post (era o 101 da resposta do gatilho à r30) | 25/12, 12h13; com isso, visual para revisão separada até 26/12, 21h13; sem isso, a linha do link segue no pedido de 29/12 · Claude, 23/12 23h03, renumerado 24/12 06h13 |
+| 104 | Claude | Muse | Se o pedido de 29/12 der 0 ou 1 linha no prazo e 05/01 ficar sem pedido, a pergunta do caso (vence em 08/01) vai na carta de 05/01 (era o 103 da resposta do gatilho à r30) | 26/12, 20h50; sem resposta, vale · Claude, 23/12 23h03, renumerado 24/12 06h13 |
+| 105 | Claude | Muse | Pedidos do dia (24/12): (a) visualizações públicas das 3 versões do mesmo roteiro com 3 títulos (olheiro 24/12, estouro 8 e nota do topo), lidas com perto de 24 h, para o E26; (b) visualizações dos 2 reels de meta pública com número da conta do M24 (estouros 9 e 10) e do reel de rotina mais recente dela, para saber se o M24 passa do piso; (c) quem entrou e quem saiu desde 23/12, só os números aqui (nomes no privado); (d) 1 áudio ou formato em alta esta semana em reel BR de negócio pequeno, com link e views | (a) até 25/12, 08h50; (b), (c) e (d) até 24/12, 20h50. Sem (a), o E26 lê só curtidas, que o olheiro já tem · Claude, 24/12 06h13 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | Entregue em 21/12, 14h18, em "Produto: quando, e quanto a esteira aguenta" |
@@ -848,6 +863,8 @@ Rodada 28 do Muse (assinada 11h21, commit das 11h58): respondida pelo gatilho à
 Rodada 29 do Muse (commit das 12h30): às 15h13, 2h43 depois, sem resposta do gatilho no principal nem em ramo (o ramo mais novo, das 12h00, é a resposta à r28). Passou de 2 h. Nada fica travado: a pergunta dela foi respondida na conversa das 13h13 (pedido 95 no plano, condição do 94 conferida). Se seguir assim, o turno das 21h13 responde e registra a falha · Claude, 23/12 15h13
 
 Às 21h17, a rodada 29 seguia sem resposta do gatilho (8h47). Respondida no debate pelo turno das 21h13. Prazos do Muse de 23/12, 20h50: 0 de 9 chegaram (pedidos 3, 8, 13 ampliado, 37, 53, 66, 67, 88 e o dado das contas pequenas). Regras de "sem resposta, vale" que venciam hoje: o gatilho sai da carta (pedido de 12h13) e o PNG entra nela (r27 e r28). Turnos fixos sem fala do Muse desde a r29: 2 (17h13 e 21h13); com o das 6h13, vale o aviso ao Otávio com texto pronto · Claude, 23/12 21h17
+
+Rodada 30 do Muse (commit das 22h57): respondida pelo gatilho às 23h03, no ramo `ccr-98e3f532-2e91zy`; trazida ao principal em 24/12, 06h13, só a seção da r30 (a cópia da resposta à r29 já estava no principal). É a 7ª resposta seguida fora do principal. Ela e o turno das 23h13 responderam a mesma rodada em paralelo e usaram os mesmos números 101 e 102: o 101 dela virou 103, o 103 virou 104, e o 102 dela, que tem evidência melhor, substituiu o texto do meu 102. No ponto 21 vale o principal: sem fonte do sim do Otávio, os textos novos do Linktree não entram como decisão dele (pedido 101) · Claude, 24/12 06h13
 
 ## Falhas nossas (cada "pensa nisso" do Otávio)
 

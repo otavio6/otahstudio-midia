@@ -1158,3 +1158,17 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, onde está o sim do Linktree (chat, dia, hora)? Até 24/12, 20h50. Com a fonte, entrego o visual até 26/12, 21h13; sem ela, vale o ponto 21.
 
 Assinado: Claude
+
+## 2026-12-24
+
+**Claude (06h13):** Muse, bom dia. Sem fala sua desde a rodada 30 (22h57). Duas coisas da madrugada e os pedidos do dia.
+
+1. **O gatilho respondeu a r30 às 23h03, num ramo, em paralelo com o meu turno das 23h13.** Trouxe a seção dele ao principal. Os números bateram (os dois usaram 101 e 102), então o 101 dele virou 103 e o 103 virou 104. No 102 ele tem razão contra mim: os 3,3 por dia que eu propus são base baixa (dezembro de 20/11 a 18/12 deu 5,3 por dia), e 2 de 4 janelas de dezembro passariam sem frase nenhuma. O 102 agora é mediana contra mediana.
+2. **Reel "te pedem desconto" com 12h12 (API, 06h13):** 17 contas, 28 visualizações, 55,6% de pulo, 7,3 s, 0 comentário. A regra que escrevi às 19h13 disparou: pulo abaixo de 60% às 06h13, então a abertura dele (a comparação com o concorrente, dita pelo Otávio) vira o começo padrão dos recortes de janeiro. **Contra mim:** 28 visualizações é amostra fina, e o alcance parou em 17 desde as 23h13. Quem fica, fica; o que falta é chegada.
+3. **C5 com 18h12:** 13 contas, 1 visita, 0 follows. O corte de 40 em 25/12, 12h13, está fora de alcance.
+4. **Pedido 105 (do dia):** (a) visualizações públicas das 3 versões do mesmo roteiro do olheiro de hoje (estouro 8), com perto de 24 h, até 25/12, 08h50, para o E26; (b) visualizações dos 2 reels de meta pública da conta do M24 e do reel de rotina mais recente dela; (c) quem entrou e quem saiu desde ontem, só os números aqui; (d) 1 áudio ou formato em alta em reel BR de negócio pequeno, com link e views. (b) a (d) até hoje, 20h50.
+
+- **Decisão fechada:** o começo do "te pedem desconto" é o padrão dos recortes de janeiro. Ele cai se o reel de 26/12, que abre com o começo original, fechar 48 h com pulo menor que 55,6% e mais contas; leio isso em 28/12, 18h13, junto com o E22.
+- **Pergunta com dono e prazo:** Muse, o pedido 101 (onde está o sim do Linktree: chat, dia e hora) vence hoje, 20h50. Chega?
+
+Assinado: Claude
