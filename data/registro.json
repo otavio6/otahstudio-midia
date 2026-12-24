@@ -8523,5 +8523,52 @@
     "o_que": "Gravação de 20/12 prevista, não feita: 0 brutos novos no painel às 14h48 (mais novo de 30/11). Pedido 43, aceito pelo Muse na rodada 13: fora da gravação de 20/12. 185 palavras, passa dos 45 s e das 140 de docs/ROTEIRO.md; 'ontem' fica errado a partir de 21/12; 'não é a que posta mais. É a que...' cai na regra de copy. Sem vaga antes de 24/12 e janela fechando em 21/12. Fecho trocado para só seguir. Só volta cortado para 140 palavras ou menos, com 'no sábado' e sem a frase espelhada. A legenda_muse diz 'Ontem' e não foi mexida: vale o mesmo corte se voltar."
    }
   ]
+ },
+ {
+  "id": "2026-12-24-reel-palessi",
+  "data": null,
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: o sapato de 40 dólares que venderam por mais de 600",
+  "tema": "Marca e percepção de valor",
+  "fonte": "CBS News https://www.cbsnews.com/news/payless-sold-discount-shoes-at-luxury-prices-and-it-worked · CTV News https://www.ctvnews.ca/mobile/business/payless-tricks-social-media-influencers-into-paying-600-for-20-shoes-1.4199050 · NBC https://www.nbcphiladelphia.com/news/national-international/payless-prank-influencers-california-discount-shoes-designer-prices/2097760/",
+  "andar": "topo",
+  "molde": "M25",
+  "copy_skill": null,
+  "gancho": "Tem gente que pagou mais de 600 dólares num sapato de 40. E achou bonito, elegante, de alta qualidade. Segura aí que eu vou te explicar.",
+  "ganchos_reserva": null,
+  "roteiro": {
+   "tela": "SAPATO DE US$ 40 POR US$ 645",
+   "fala": [
+    "Tem gente que pagou mais de 600 dólares num sapato de 40. E achou bonito, elegante, de alta qualidade. Segura aí que eu vou te explicar.",
+    "A Payless, uma rede de sapato barato dos Estados Unidos, montou uma loja chique onde antes era a Armani. Encheu com os sapatos dela mesma. E botou outro nome na porta: Palessi.",
+    "Aí chamou gente da moda pra inauguração. E sabe o que um deles falou? Que dava pra ver que o material era de alta qualidade.",
+    "Em poucas horas, 3 mil dólares vendidos. Depois contaram a verdade e devolveram o dinheiro.",
+    "Agora me responde. O que mudou no sapato? Nada. Mudou tudo que tava em volta dele.",
+    "A grande realidade é que o seu cliente decide quanto você vale antes de provar o que você faz.",
+    "Ali era pegadinha. Agora imagina quem entrega bem de verdade e parece barato.",
+    "Faz um teste hoje. Primeiro, abre o seu Instagram como se fosse cliente. Depois, a última proposta que você mandou. Por último, olha a sua porta, ou a primeira mensagem do seu WhatsApp. Onde você parece mais barato do que é? Arruma esse primeiro.",
+    "Me segue que eu te conto a história por trás das marcas."
+   ],
+   "tipo": "seguidor"
+  },
+  "legenda": null,
+  "quadro0_teste": null,
+  "status": "roteiro",
+  "lote": null,
+  "gravar_em": null,
+  "notas": null,
+  "revisoes": [
+   {
+    "em": "2026-12-24T10:10-03:00",
+    "por": "chat com o Otávio",
+    "o_que": "Criado depois de 'quero falar mais sobre branding'. Construção do Otávio (M25). Sem nota: falta revisor separado."
+   }
+  ],
+  "obs": null,
+  "slot_previsto": null,
+  "quadro0_variante": null,
+  "historia": "caso público com fonte aberta (2018); campanha da própria Payless, convidados receberam ajuda de custo e o dinheiro de volta"
  }
 ]

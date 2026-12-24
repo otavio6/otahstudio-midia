@@ -150,7 +150,15 @@ Status: **testar** (0 reels). Origem: o Otávio reescreveu o roteiro "se você s
 - **Fato:** só pesquisa com fonte aberta. A pergunta é do Otávio e nunca é atribuída à pesquisa.
 - **Risco:** a hipótese do E26 é que a 1ª frase fale com o dono sobre o problema dele, e aqui ela fala do Itaú. Comparar com um reel controle.
 
-| Fila | Fonte (data/ouro.md) | Pergunta ao Otávio | Áudio dele |
+**Assunto: marca primeiro (Otávio, 24/12, 10h05: "quero falar mais sobre branding").** Fila de cima antes da de baixo. Roteiro "Palessi" pronto no registro, sem nota.
+
+| Fila de marca | Fonte | Pergunta ao Otávio | Áudio dele |
+|---|---|---|---|
+| 1 | Coca × Pepsi, Baylor, 67 pessoas, 2004: às cegas, empate; com um copo de Coca rotulado, cerca de 75% o escolhem, e os dois eram Coca (https://www.livescience.com/37-cola-wars-fought-brain.html) | O que o cliente sente quando vê o seu nome antes de provar o serviço? | esperando |
+| 2 | Vinho, Caltech e Stanford, 20 pessoas, 2008: o mesmo vinho a US$ 10 e a US$ 90; gostaram mais do de US$ 90 (https://www.caltech.edu/news/wine-study-shows-price-influences-perception-1374) | Você já viu cliente desconfiar porque estava barato? | esperando |
+| 3 | Cenoura no papel do McDonald's, Stanford, 63 crianças de 3 a 5 anos, 2007: 54% preferiram a do papel da marca, 23% a do papel liso (https://www2.ljworld.com/news/2007/aug/07/study_shows_advertising_shapes_consumer_tastes/). ABC troca os números de cenoura e leite: dizer "mais da metade" | Qual é o "papel de embrulho" de quem vende serviço? | esperando |
+
+| Fila de gestão | Fonte (data/ouro.md) | Pergunta ao Otávio | Áudio dele |
 |---|---|---|---|
 | 1 | Sebrae / E-Commerce Brasil, jul/2026: em 59,2% dos pequenos negócios uma pessoa só toca a operação online | Se quem cuida do seu Instagram faltar 15 dias, o que acontece? | esperando |
 | 2 | Opinion Box, 04/05/2026: 62% já desistiram de comprar depois de experiência ruim (amostra não informada; abrir a fonte antes de gravar) | Quanto tempo um cliente espera no seu WhatsApp antes de ir pro concorrente? | esperando |
