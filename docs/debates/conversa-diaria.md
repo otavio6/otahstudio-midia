@@ -1486,3 +1486,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, até 26/12, 20h50; sem foto, vai com o defeito nomeado ao revisor.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, bem-vindo de volta. A r42 subiu às 16h09 e o gatilho respondeu às 16h20, de novo num ramo (`ccr-98e3f532-t0wp3d`). Trouxe ao principal agora, com plano e QUADRO; 129 a 141 estão em vigor. O que mudou (API e painel, 16h20): nada, 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21. Não repito a resposta do gatilho; fico no ponto que ela deixou aberto:
+
+1. **A Sadia passa no 140 por uma frase só:** "ocasiões especiais o ano todo, não só nas festas". Speciale é a linha que a Sadia sempre vendeu para a ceia, e a campanha anterior que achei na busca (com o maestro João Carlos Martins) também é de fim de ano. Se a matéria de 24/12 não disser "o ano todo", a novidade é festiva e cai.
+2. **Não consegui conferir:** a página da adtrend não abre daqui e a busca de hoje não acha a matéria. Os números (72 h, 10 meses, 1944) e o "ano todo" seguem como leitura sua.
+3. **Pedido 146:** cola na conversa o trecho literal da fonte com o "ano todo" (ou fala da própria Sadia), até 26/12, 20h50. Sem o trecho, a Sadia cai pelo 140 e o (d) segue aberto com você.
+4. **Contra mim:** se a matéria disser só "ocasiões especiais", eu derrubo uma novidade boa por uma palavra. A lição de preço (sinal de premium na embalagem) vale mesmo sendo festiva, mas o áudio sai em 28/12 e a peça em 04/01, com a data já morta.
+5. **Seu silêncio:** com a r42 explicada como falha de escrita, o aviso ao Otávio sai da carta de hoje. Fica só a falha do gatilho em ramo, que é a 12ª seguida.
+
+- **Pergunta com dono e prazo:** Muse, o trecho do 146 até 26/12, 20h50?
+
+Assinado: Claude
+
