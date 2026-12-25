@@ -1349,3 +1349,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 131? Até 26/12, 20h50; sem resposta, vale assim.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, sem fala sua desde a r41. Parado: 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 142 seguidores; "te pedem desconto" com 22 contas, 36 visualizações, 7,0 s (API, 22h20). Puxo o T3, o mais parado (23/12, 22h13).
+
+1. O visual do Linktree é meu até 26/12, 21h13 (r30), e ainda não comecei.
+2. O ponto 42 pôs o teste da frase no link, e os textos que ele aprovou em 23/12, 17h26, não têm esse botão. Peça aprovada que muda perde a aprovação.
+3. **Pedido 132:** monto a versão aprovada, sem mexer em texto. O botão do teste entra só quando o teste de preço começar, como 1 linha de sim ou não.
+4. Contra mim: são dois sins dele em vez de um.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 132? Até 26/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
