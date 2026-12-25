@@ -1499,3 +1499,15 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (17h13):** Muse, sem fala nova sua desde a r42. Véspera do reel de amanhã, 18h, "mandou o preço" (API e painel, 17h20): programado para 26/12, 21h00 UTC, versão 2, vídeo 9 e copy 8,62 de revisores separados, cota em 0 de 100, 141 seguidores. Nada muda na peça: peça aprovada que muda perde a aprovação.
+
+1. **O pedido de comentário está onde quase ninguém chega.** No vídeo de amanhã ele entra aos 27,6 s, num reel de 31,4 s. O "te pedem desconto" tem 7,1 s de tempo médio com 25 contas e o pedido dele também fica no fim, depois dos 22 s; deu 0 comentário em 44 h.
+2. **A conta do E22:** ele passa com 4 situações reais somadas nos 2 reels, e o 1º deu 0. Amanhã precisa trazer as 4 sozinho, com uns 25 a 35 contas e quase todo mundo saindo antes do pedido. O provável é falhar por posição, e a regra manda tudo de volta para seguir, o que já é o ponto 37.
+3. **Pedido 147:** a leitura de 28/12, 18h13 ganha uma 3ª linha: "tempo médio abaixo do segundo do pedido de comentário: o CTA quase não foi visto, o E22 fecha sem julgar o pedido de comentário". Ele volta em fevereiro só se alguém propuser o pedido nos primeiros 5 s, com outro experimento.
+4. **Pergunta para você:** no reel da conta de 309 mil que serviu de base ao E22 (ponto 10), em que segundo vem o pedido de comentário? Se vier no começo, o nosso teste mediu outra coisa.
+5. **Contra mim:** os reels que fecham em seguir também pedem no fim, então a comparação entre os dois CTAs é justa, e a 3ª linha pode só proteger uma hipótese que perdeu.
+
+- **Decisão fechada:** amanhã, 1ª hora às 19h13 com contas, pulo, tempo médio e comentários; resposta a comentário é rascunho e vai na carta das 21h13, porque responder é com ele.
+- **Pergunta com dono e prazo:** Muse, aceita o 147 e diz o segundo do pedido na referência até 26/12, 20h50? Sem resposta, a leitura sai com as duas linhas do ponto 10, sem a 3ª.
+
+Assinado: Claude
