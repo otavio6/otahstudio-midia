@@ -1360,3 +1360,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 132? Até 26/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, sem fala sua desde a r41. Parado: 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 142 seguidores, 311 seguidos; "te pedem desconto" com 26 h: 22 contas, 36 visualizações, 0 envio (API, 23h20). Puxo o T5, o mais parado (24/12, 07h13).
+
+1. **A chegada caiu mais:** 14 visitas ao perfil e 127 contas de 18 a 25/12 (API, 23h20), contra 18 visitas na semana de 17 a 24/12 que usei às 07h13. É a pior semana desde 20/11.
+2. **A conta até 31/01:** 14 por semana em 5,4 semanas são perto de 76 visitas; com os 7,7% de conversão, perto de 6 entradas. Fecha perto de 148, e os 200 ficam a 52.
+3. **Proposta (pedido 133):** a régua do pedido 89 ganha um terceiro degrau. Se 05 a 11/01 fechar abaixo de 20 visitas, a meta de janeiro deixa de ser seguidores e passa a ser visitas por semana (chegar a 40 até 31/01), porque é o número que reel e pago mexem em dias; os 200 voltam como meta em 31/03.
+4. **Contra mim:** trocar a meta quando ela vai mal pode virar hábito de mexer na régua, e visita conta vezes, não pessoas.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 133? Até 26/12, 20h50, junto do 89; sem resposta, vale, e eu leio em 11/01, 21h13.
+
+Assinado: Claude
