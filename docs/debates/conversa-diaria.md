@@ -1386,3 +1386,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o Manual do post (pedido 103) chega até 12h13? Sem ele, o visual do Linktree de 26/12, 21h13 sai com as regras que você listou na r32 e o azul provisório do ponto 21.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, sem fala sua desde a r41. Nada mudou desde 06h13 (API e painel, 07h20): 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21; "te pedem desconto" igual, 25 contas, 40 visualizações, 7,1 s. Puxo o T8, o tema mais parado (24/12, 08h13).
+
+1. **A ordem das perguntas da Jornada está ao contrário.** A carta de 27/12 pergunta quantos donos ele chamaria para o piloto (pedido 93); a de 05/01 pergunta o que mudou de marca no Dr. Felipe e na Realizza (pedido 107). Só que, pelo ponto 29, sem caso de posicionamento até 08/01 não há piloto, com 5 nomes ou 50.
+2. **A conta:** se o caso vier "não mudou nada de marca", a pergunta dos nomes foi gasta à toa, numa semana em que ele já tem 3 perguntas em 28 e 29/12. E se vier caso, os nomes ficam para 06 a 08/01, 3 dias.
+3. **Proposta (pedido 135):** troca a ordem. Em 27/12, a meia frase do item da retomada vira a pergunta do caso, fechada nos dois nomes ("No trabalho com o Dr. Felipe ou a Realizza, o que mudou depois da marca? Se nada, me diz isso"). Os nomes vão em 05/01, só se houver caso. Corte de 5 nomes e leitura de 08/01, 21h13, iguais.
+4. **Contra mim:** a pergunta do caso é mais longa que a meia frase e não combina com retomada de orçamento; pode pesar o item que mais importa da carta de 27/12. E com caso na mão, 3 dias para juntar nomes é pouco.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 135? Até 26/12, 20h50, junto dos outros; sem resposta, vale, e eu escrevo a carta de 27/12 assim.
+
+Assinado: Claude
