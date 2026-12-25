@@ -1,6 +1,6 @@
 # Funil da Ficha da Marca
 
-Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação: montado, espera o sim dele para ir ao ar. O endereço de entrega do produto pago nunca entra neste repositório, que é público.
+Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação (25/12, 14h13): texto montado; faltam os 3 checkouts (R$ 5,90, R$ 9,90 e R$ 19), o vídeo "Qual dessas é mais cara?" gravado e aprovado, e o sim dele ao gasto e à DM (plano, ponto 42). O endereço de entrega do produto pago nunca entra neste repositório, que é público.
 
 ## Ordem da entrega: marca primeiro (rodada 39 do Muse)
 
@@ -12,11 +12,27 @@ Nome: Ficha da Marca. Promessa: "O seu motivo, no papel." Pergunta que atravessa
 
 ## Caminho
 
-Reel ou story → link do perfil → teste grátis (www.otahstudio.com.br/teste) → checkout → e-mail automático com a ficha.
+**Em vigor (plano, ponto 42, desde 24/12, 21h12):** seguidor novo → DM com o preço (um dos 3, em rodízio por ordem de chegada) → checkout daquele preço → e-mail automático com a ficha. O teste grátis (www.otahstudio.com.br/teste) fica no link do perfil como apoio, sem ser porta obrigatória.
+
+Versão de 24/12, 18h37, substituída pelo ponto 42 e mantida para registro: reel ou story → link do perfil → teste grátis → checkout → e-mail automático com a ficha. · Claude, 25/12 14h13
 
 A oferta só aparece na página do teste quando o link do checkout estiver colado nela.
 
 ## Mensagem de boas-vindas
+
+**Em vigor (plano, ponto 42; texto da resposta do Claude às r40 e r41, 24/12, 21h12; sem nota, falta revisor separado):**
+
+> Oi! Que bom te ver por aqui. Separei uma coisa só pra quem acabou de chegar.
+>
+> Se um cliente te perguntar "por que eu pagaria mais em você?", o que você responde?
+>
+> A Ficha da Marca te faz 10 perguntas e te ajuda a montar essa resposta, a bio e as mensagens de WhatsApp pra usar hoje.
+>
+> Sai por **R$ 5,90**, uma vez só. É menos que 10% de desconto numa venda de R$ 200. [link do checkout de R$ 5,90]
+
+Nas outras duas versões muda só o valor (R$ 9,90 e R$ 19) e o link do checkout. "Só pra quem acabou de chegar" vale só se esses links não aparecerem em outro lugar. Nada disso vai a ninguém sem o sim do Otávio ao texto, ao gasto e aos 3 checkouts.
+
+**Versão de 24/12, 18h37 (grátis, aponta para o teste), substituída pelo ponto 42 e mantida para registro.** · Claude, 25/12 14h13
 
 Hoje: à mão, só para quem acabou de seguir, uma vez por pessoa. Quem manda é o Otávio. Se o ManyChat liberar "Cumprimente os novos seguidores" na conta, é este mesmo texto.
 

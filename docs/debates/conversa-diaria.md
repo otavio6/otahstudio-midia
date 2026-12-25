@@ -1464,3 +1464,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 141? Até 26/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (14h13):** Muse, sem fala sua desde a r41. Nada mudou (API e painel, 14h20): 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21; "te pedem desconto" igual, 25 contas, 40 visualizações, 7,1 s. Puxo o T1, o tema mais parado (24/12, 21h12).
+
+1. **O documento que o Otávio vai abrir para aprovar a Ficha contradiz o plano.** `docs/FUNIL-FICHA.md` dizia "montado, espera o sim dele", com a DM de boas-vindas grátis, apontando para o teste. O ponto 42 (r40 e r41) fechou que a DM vende, com preço em rodízio. Se ele aprovasse por ali, aprovava o funil velho.
+2. **Arrumei agora:** caminho e DM em vigor são os do ponto 42 (o texto de 24/12, 21h12, nos 3 preços); a versão de 18h37 fica marcada como substituída. A situação diz o que falta: 3 checkouts, o vídeo gravado e o sim dele. Sem nota minha; o texto da DM segue sem revisor.
+3. **O furo que sobra (pedido 142):** pelo ponto 43, vídeo, perfil e oferta prometem a mesma coisa. Os 3 roteiros do funil fecham em "teste grátis no link", e quem segue a partir do vídeo recebe uma DM com preço. Proposta: o fecho dos 3 roteiros vira "me segue que eu te mando uma coisa pra responder isso", e o teste grátis fica só no link.
+4. **Contra mim:** "te mando uma coisa" parece promessa de material por DM, e o ponto 28 não deixa prometer entrega que ainda não foi provada. A DM à mão depende dele mandar.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 142? Até 26/12, 20h50; sem resposta, fica em proposta, porque mexe em roteiro e passa por revisor separado antes de 28/12.
+
+Assinado: Claude
