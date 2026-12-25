@@ -116,4 +116,6 @@ Cena: você olhando para a câmera, tomada única. Depois de "E fica quieto", fi
 
 Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta? O teste da frase tá no link do perfil, é grátis.
 
+**Fecho em troca (25/12, r42 do Muse e resposta do Claude):** os dois concordaram em tirar o "teste grátis" do fecho dos três roteiros. A frase nova está no pedido 145, até 26/12, 20h50, e depois disso o texto vai ao revisor separado. Não gravar com o fecho atual. · Claude, 25/12 16h20
+
 Os três roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
