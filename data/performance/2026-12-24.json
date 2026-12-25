@@ -1,0 +1,1672 @@
+{
+  "analisado_em": "2026-12-24T23:32-03:00",
+  "fonte": "Conector Instagram OTAHSTUDIO (sem erro; account_insights por dia de 22 a 24/12 e semanas 11–17 e 18–24/12; media_insights do reel 'te pedem desconto', do C5 e dos 2 recortes do E19; painel_decisoes, list_recent_media, painel_leads, painel_comentarios, painel_brutos). Metricool (brandId 8094677, reserva): IGEV01/43/44/06 de 17 a 23/12; 23/12 sem ganhos e perdidos; 24/12 ainda não aparece. Posts com mais de 7 dias copiados da leitura de 23/12.",
+  "conta": {
+    "seguidores": 142,
+    "seguindo": 311,
+    "posts_total": 97,
+    "hoje": {
+      "alcance": 14,
+      "views": 36,
+      "visitas_perfil": 1,
+      "contas_engajadas": 1,
+      "interacoes": 1,
+      "toques_link": 0,
+      "aberto": true,
+      "obs": "Dia aberto (leitura das 23h30). Nenhuma peça no ar hoje: o story 'humano' ficou sem Aprovar e não saiu (criação, 06h52). É o menor alcance de dia desde 18/12 (2)."
+    },
+    "ganho_dia": 0,
+    "ganho_dia_obs": "23/12 = 142 → 24/12 = 142 (API, 23h30). Seguindo 310 → 311.",
+    "ganho_semana": 0,
+    "ganho_desde_13_11": 8,
+    "ritmo_7d_por_dia": 0.0,
+    "ritmo_desde_13_11_por_dia": 0.2,
+    "faltam_200": 58,
+    "faltam_1000": 858,
+    "por_dia_ate_31_01": 1.53,
+    "seguidores_por_dia": {
+      "2026-11-13": 134,
+      "2026-11-14": 134,
+      "2026-11-15": 134,
+      "2026-11-16": 134,
+      "2026-11-17": 135,
+      "2026-11-18": 135,
+      "2026-11-19": 135,
+      "2026-11-20": 135,
+      "2026-11-21": 135,
+      "2026-11-22": 135,
+      "2026-11-23": 136,
+      "2026-11-24": 136,
+      "2026-11-25": 136,
+      "2026-11-26": 137,
+      "2026-11-27": 137,
+      "2026-11-28": 138,
+      "2026-11-29": 138,
+      "2026-11-30": 138,
+      "2026-12-01": 137,
+      "2026-12-02": 136,
+      "2026-12-03": 137,
+      "2026-12-04": 138,
+      "2026-12-05": 137,
+      "2026-12-06": 137,
+      "2026-12-07": 139,
+      "2026-12-08": 139,
+      "2026-12-09": 139,
+      "2026-12-10": 140,
+      "2026-12-11": 140,
+      "2026-12-12": 139,
+      "2026-12-13": 140,
+      "2026-12-14": 140,
+      "2026-12-15": 141,
+      "2026-12-16": 142,
+      "2026-12-17": 142,
+      "2026-12-18": 142,
+      "2026-12-19": 142,
+      "2026-12-20": 142,
+      "2026-12-21": 141,
+      "2026-12-22": 142,
+      "2026-12-23": 142,
+      "2026-12-24": 142
+    },
+    "ganhos_perdidos_por_dia": {
+      "2026-11-17": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-11-18": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-19": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-20": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-21": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-22": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-23": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-11-24": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-25": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-26": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-11-27": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-28": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-11-29": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-11-30": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-01": {
+        "ganhos": 0,
+        "perdidos": 1
+      },
+      "2026-12-02": {
+        "ganhos": 0,
+        "perdidos": 1
+      },
+      "2026-12-03": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-04": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-05": {
+        "ganhos": 0,
+        "perdidos": 2
+      },
+      "2026-12-06": {
+        "ganhos": 2,
+        "perdidos": 0
+      },
+      "2026-12-07": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-08": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-09": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-10": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-11": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-12": {
+        "ganhos": 0,
+        "perdidos": 1
+      },
+      "2026-12-13": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-14": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-15": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-16": {
+        "ganhos": 1,
+        "perdidos": 0
+      },
+      "2026-12-17": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-18": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-19": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-20": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-21": {
+        "ganhos": 0,
+        "perdidos": 0
+      },
+      "2026-12-22": {
+        "ganhos": 0,
+        "perdidos": 0,
+        "obs": "Metricool; a API mostra +1 (141 → 142)"
+      },
+      "2026-12-23": {
+        "ganhos": null,
+        "perdidos": null,
+        "obs": "Metricool sem valor em 23/12 (24/12 23h30); a API mostra 142 → 142"
+      }
+    },
+    "ganhos_perdidos_resumo": {
+      "01_a_18_12": {
+        "dias": 18,
+        "ganhos": 9,
+        "perdidos": 5
+      },
+      "dias_com_reel_23_11_a_18_12": {
+        "dias": 7,
+        "ganhos": 2,
+        "perdidos": 0
+      },
+      "dias_sem_reel_23_11_a_18_12": {
+        "dias": 19,
+        "ganhos": 10,
+        "perdidos": 5
+      },
+      "obs": "Metricool IGEV43/IGEV44, relido em 22/12 23h25: 19 a 21/12 com 0 e 0, mas a API mostra 142 → 141 em 21/12; o Metricool ainda dá 142 em 21/12 (atraso). 22/12 sem valor. Aproximado.",
+      "01_a_21_12": {
+        "dias": 21,
+        "ganhos": 9,
+        "perdidos": 5,
+        "obs": "Metricool; a saída de 21/12 vista na API ainda não aparece"
+      }
+    },
+    "ganho_semana_anterior": 2,
+    "por_dia_ate_31_01_obs": "38 dias (24/12 a 31/01)",
+    "releidos": {
+      "2026-12-22": {
+        "alcance": 24,
+        "views": 93,
+        "visitas_perfil": 2
+      },
+      "2026-12-23": {
+        "alcance": 31,
+        "views": 175,
+        "visitas_perfil": 1,
+        "obs": "fechado; igual à releitura do Guardião (04h55)"
+      }
+    },
+    "ganho_mes": 6,
+    "por_dia_ate_31_03": 0.6,
+    "por_dia_ate_31_03_obs": "97 dias; 31/03 é a data de trabalho desde a conferência de 31/12 (plano em vigor, ponto 12)",
+    "ganho_semana_obs": "17/12 = 142 → 24/12 = 142; semana anterior 10/12 = 140 → 17/12 = 142"
+  },
+  "posts": [
+    {
+      "id": "18025836812728021",
+      "tipo": "story",
+      "registro_id": "2026-12-20-story-20h-um-nome-so",
+      "tema": "story 20h: quantos nomes o seu negócio usa? (CBF)",
+      "data": "2026-12-23T20:00",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4058801273663358175",
+      "horas_no_ar": 8.9,
+      "alcance": 14,
+      "views": 19,
+      "respostas": 1,
+      "interacoes": 3,
+      "navegacao": 16,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "compart": 0,
+      "andar": "meio",
+      "obs": "Final (Guardião, 24/12 04h55, ~8,9 h).",
+      "fonte_leitura": "Guardião 24/12 04h55"
+    },
+    {
+      "id": "18070225289631893",
+      "tipo": "reel",
+      "registro_id": "2026-12-22-reel-pedem-desconto",
+      "tema": "Reel: te pedem desconto, ele cobra mais (3º recorte; 1º do E22 e do E26)",
+      "data": "2026-12-23T18:01",
+      "permalink": "https://www.instagram.com/reel/DhTi5vahX6f/",
+      "horas_no_ar": 29.5,
+      "alcance": 22,
+      "views": 36,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 6.974,
+      "tempo_total_s": 167.4,
+      "duracao_s": 30.7,
+      "pct_assistido": 22.7,
+      "taxa_pulo_pct": 56.5,
+      "andar": "topo",
+      "molde": "controle",
+      "experimento": "E22, E26",
+      "primeira_frase": "dono",
+      "recorte_de": "2026-11-24-reel-concorrente",
+      "obs": "Parcial (29.5 h). 17 com 5,6 h e 10,9 h, 22 agora: quase parou. Pulo 55,6% (5,6 h) → 61,9% (23 h, debate) → 56,5% (29.5 h). 48 h em 25/12, 18h13.",
+      "fonte_leitura": "conector 24/12 23h30"
+    },
+    {
+      "id": "18448793818183398",
+      "tipo": "carrossel",
+      "registro_id": "2026-12-16-muse-C5",
+      "tema": "C5 · 10 verdades duras sobre preço (Doritos)",
+      "data": "2026-12-23T12:01",
+      "permalink": "https://www.instagram.com/p/DhS5rO0kk25/",
+      "horas_no_ar": 35.5,
+      "alcance": 14,
+      "views": 53,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "follows": 0,
+      "visitas_perfil": 1,
+      "andar": "fundo",
+      "obs": "35.5 h: 14 contas. Corte de 40 em 25/12, 12h13 (pedido 90) fica fora de alcance: precisaria de +26 em 13 h, e ganhou 1 nas últimas 19 h.",
+      "fonte_leitura": "conector 24/12 23h30"
+    },
+    {
+      "id": "18165473758460328",
+      "tipo": "story",
+      "registro_id": "2026-12-17-story-09h-sabor-concorrente",
+      "tema": "story 20h: \"Sua bio tá com sabor concorrente?\"",
+      "data": "2026-12-22T20:01",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4058076795316488873",
+      "horas_no_ar": "expirado",
+      "alcance": 22,
+      "views": 17,
+      "respostas": 1,
+      "interacoes": 1,
+      "navegacao": 16,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "compart": 0,
+      "andar": "meio",
+      "obs": "Leitura final do debate (23/12 13h13, ~17 h): 22 contas e 1 resposta: acima do corte (menos de 20 e 0 resposta).",
+      "fonte_leitura": "conector 22/12 23h25"
+    },
+    {
+      "id": "18106468838557398",
+      "tipo": "story",
+      "registro_id": "2026-12-15-story-09h-hering-amigo-secreto",
+      "tema": "story 20h: Hering, amigo secreto",
+      "data": "2026-12-20T20:00",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4056626825900486371",
+      "horas_no_ar": 3.4,
+      "alcance": 13,
+      "views": 14,
+      "respostas": 0,
+      "interacoes": 0,
+      "navegacao": 13,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "compart": 0,
+      "andar": "meio",
+      "obs": "Leitura final não feita: a API não devolve story expirado (21/12 23h30). Fica a parcial de 3,4 h.",
+      "fonte_leitura": "conector 20/12 23h24"
+    },
+    {
+      "id": "18105128831084267",
+      "tipo": "reel",
+      "registro_id": "2026-12-20-reel-quem-mais-decide",
+      "tema": "Reel: faltou gente na sua reunião (2º recorte do E19)",
+      "data": "2026-12-20T19:00",
+      "permalink": "https://www.instagram.com/reel/DhL7Q0RBOw3/",
+      "horas_no_ar": 100.5,
+      "alcance": 36,
+      "views": 61,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 3,
+      "curtidas": 3,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 6.068,
+      "tempo_total_s": 223.1,
+      "duracao_s": 29.5,
+      "pct_assistido": 18.9,
+      "taxa_pulo_pct": 72.5,
+      "andar": "topo",
+      "molde": "controle",
+      "experimento": "E19",
+      "recorte_de": "2026-12-01-teste-02-vou-pensar",
+      "obs": "Fechado (48 h às 19h00: 36 contas, 59 views, 5,6 s, pelo debate; 52,4 h às 23h25: 36 e 74,4%). Reprovado no alcance (36 < 56,5) e no pulo (74,4% > 63,6%). Relido 23/12 (76,6 h): 36, 61 views, 72,5%, 6,1 s.",
+      "fonte_leitura": "conector 24/12 23h30"
+    },
+    {
+      "id": "18120973268623030",
+      "tipo": "story",
+      "registro_id": "2026-12-14-story-09h-precinho-natal",
+      "tema": "story 20h: \"Me faz um precinho? É Natal.\"",
+      "data": "2026-12-19T20:01",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4055902376644123911",
+      "horas_no_ar": 8.6,
+      "alcance": 21,
+      "views": 26,
+      "respostas": 0,
+      "interacoes": 1,
+      "navegacao": 23,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "compart": 0,
+      "andar": "meio",
+      "obs": "Última medição: Guardião, 20/12 ~04h40 (8,6 h no ar). Expirou às 20h01 de 20/12 e a API não devolve mais (erro 100/33); o alcance final pode ser maior.",
+      "fonte_leitura": "conector 20/12 04h40 (Guardião)"
+    },
+    {
+      "id": "18119801375143954",
+      "tipo": "reel",
+      "registro_id": "2026-12-17-reel-venda-esquecida",
+      "tema": "Reel: tem venda esquecida no seu WhatsApp (1º recorte do E19)",
+      "data": "2026-12-19T18:01",
+      "permalink": "https://www.instagram.com/reel/DhJPqtKCGb6/",
+      "horas_no_ar": 125.5,
+      "alcance": 101,
+      "views": 135,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 4,
+      "curtidas": 4,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 4.018,
+      "tempo_total_s": 422.0,
+      "duracao_s": 25.1,
+      "pct_assistido": 16.2,
+      "taxa_pulo_pct": 78.1,
+      "andar": "topo",
+      "molde": "controle",
+      "experimento": "E19",
+      "recorte_de": "2026-11-28-reel-orcamento-parado",
+      "obs": "Fechado em 48 h com 98 e 78,0% (reprovado no pulo). Releitura 77,4 h.",
+      "fonte_leitura": "conector 24/12 23h30",
+      "delta_desde_19_12": 36
+    },
+    {
+      "id": "17876560629642990",
+      "tipo": "story",
+      "registro_id": "2026-12-13-story-natal-carta",
+      "tema": "story 10h: mensagem de Natal pra lista inteira? (Natura voltou pra carta)",
+      "data": "2026-12-13T10:01",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4051251864514894774",
+      "horas_no_ar": 181.4,
+      "alcance": null,
+      "views": null,
+      "respostas": null,
+      "andar": "meio",
+      "obs": "Saiu às 10h01. Métricas perdidas: o servidor ficou sem conexão nas 24 h em que o story estava no ar; em 15/12 a API já não devolve o story (erro 100/33) e o Metricool não tem stories."
+    },
+    {
+      "id": "17960289759273506",
+      "tipo": "carrossel",
+      "registro_id": "2026-12-11-muse-C3",
+      "tema": "C3 · mesmo serviço, mesmo R$ 2.500 (PREÇO)",
+      "data": "2026-12-11T18:01",
+      "permalink": "https://www.instagram.com/p/Dg0pXecmGwz/",
+      "horas_no_ar": 221.4,
+      "alcance": 17,
+      "views": 73,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 3,
+      "curtidas": 2,
+      "comentarios": 0,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "andar": "meio",
+      "palavra": "PREÇO",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "17923228575468230",
+      "tipo": "story",
+      "registro_id": "2026-12-11-story-09h-autoridade",
+      "tema": "story 09h: o cliente que não fechou saiu sabendo o quê?",
+      "data": "2026-12-11T09:01",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4049771937542719499",
+      "horas_no_ar": 230.4,
+      "alcance": 30,
+      "views": 39,
+      "respostas": 0,
+      "interacoes": 3,
+      "navegacao": 35,
+      "follows": 0,
+      "visitas_perfil": 0,
+      "compart": 0,
+      "andar": "meio",
+      "obs": "Saiu pela API às 09h01, sem figurinha (E11 não mede). 30 de alcance, 0 respostas, 0 visitas ao perfil."
+    },
+    {
+      "id": "18080236754474562",
+      "tipo": "reel",
+      "registro_id": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
+      "tema": "Teste 07: termina a conversa com uma data (PENSAR)",
+      "data": "2026-12-10T18:01",
+      "permalink": "https://www.instagram.com/reel/DgyEg8IIoCG/",
+      "horas_no_ar": 245.4,
+      "alcance": 98,
+      "views": 146,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 14,
+      "curtidas": 11,
+      "comentarios": 2,
+      "seguidores": null,
+      "tempo_medio_s": 13.713,
+      "duracao_s": 63.6,
+      "taxa_pulo_pct": 55.0,
+      "andar": "topo",
+      "molde": "M4",
+      "fonte": "@thiagoreis DgSmwfBJRg3 e @thechrisdo (M4)",
+      "palavra": "PENSAR",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "pct_assistido": 21.6,
+      "fonte_leitura": "conector 20/12 23h24",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "17969157669214876",
+      "tipo": "reel",
+      "registro_id": "2026-12-01-teste-02-vou-pensar",
+      "tema": "Teste 02: 'vou pensar' (PENSAR)",
+      "data": "2026-12-10T12:01",
+      "permalink": "https://www.instagram.com/reel/DgxbVtqh1C1/",
+      "horas_no_ar": 251.4,
+      "alcance": 33,
+      "views": 56,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 3,
+      "curtidas": 3,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 5.799,
+      "duracao_s": 57.8,
+      "taxa_pulo_pct": 66.7,
+      "andar": "topo",
+      "molde": "M4",
+      "fonte": "@thiagoreis DgSmwfBJRg3 e @thechrisdo (M4)",
+      "palavra": "PENSAR",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "pct_assistido": 10.0,
+      "fonte_leitura": "conector 20/12 23h24",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18177770323459241",
+      "tipo": "carrossel",
+      "registro_id": "2026-12-09-muse-C2",
+      "tema": "C2: vi mais barato na internet (PREÇO)",
+      "data": "2026-12-09T18:01",
+      "permalink": "https://www.instagram.com/p/DgvfxaiGOtr/",
+      "horas_no_ar": 269.4,
+      "alcance": 16,
+      "views": 50,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 1,
+      "curtidas": 1,
+      "comentarios": 0,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "andar": "meio",
+      "palavra": "PREÇO",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18140985442637750",
+      "tipo": "reel",
+      "registro_id": "2026-12-01-teste-06-vive-de-indicacao",
+      "tema": "Reel: vive de indicação, depende da memória do cliente (MARCA)",
+      "data": "2026-12-09T12:01",
+      "permalink": "https://www.instagram.com/reel/Dgu2fVfzmP1/",
+      "horas_no_ar": 275.4,
+      "alcance": 52,
+      "views": 83,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 6,
+      "curtidas": 6,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 6.465,
+      "duracao_s": 20.9,
+      "pct_assistido": 30.9,
+      "taxa_pulo_pct": 63.8,
+      "andar": "topo",
+      "molde": "controle",
+      "fonte": "da casa",
+      "palavra": "MARCA",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18156614773534738",
+      "tipo": "story",
+      "registro_id": "2026-12-05-story-recesso",
+      "tema": "Story: o cliente que chama no recesso",
+      "data": "2026-12-08T20:00",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4047929566308340607",
+      "horas_no_ar": 291.4,
+      "alcance": 20,
+      "views": 29,
+      "respostas": 0,
+      "navegacao": 24,
+      "compart": 0,
+      "interacoes": 1,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "enquete": false,
+      "andar": "meio",
+      "obs": "sem figurinha (não conta para o E11)"
+    },
+    {
+      "id": "18075197759502055",
+      "tipo": "reel",
+      "registro_id": "2026-12-01-teste-01-cada-post-de-um-jeito",
+      "tema": "Reel: cada post de um jeito, ninguém te reconhece (MARCA)",
+      "data": "2026-12-08T18:01",
+      "permalink": "https://www.instagram.com/reel/Dgs63tzhvD1/",
+      "horas_no_ar": 293.4,
+      "alcance": 58,
+      "views": 103,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 11,
+      "curtidas": 8,
+      "comentarios": 2,
+      "seguidores": null,
+      "tempo_medio_s": 6.998,
+      "duracao_s": 22.7,
+      "pct_assistido": 30.8,
+      "taxa_pulo_pct": 59.7,
+      "andar": "topo",
+      "molde": "controle",
+      "fonte": "da casa",
+      "palavra": "MARCA",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18006556377001872",
+      "tipo": "reel",
+      "registro_id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
+      "tema": "Reel: quem pediu preço e não fechou ainda está no seu WhatsApp (FOLLOW-UP)",
+      "data": "2026-12-08T13:51",
+      "permalink": "https://www.instagram.com/reel/DgseXCtqZbk/",
+      "horas_no_ar": 297.6,
+      "alcance": 86,
+      "views": 142,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 14,
+      "curtidas": 14,
+      "comentarios": 0,
+      "seguidores": null,
+      "tempo_medio_s": 10.737,
+      "duracao_s": 27.0,
+      "pct_assistido": 39.8,
+      "taxa_pulo_pct": 53.3,
+      "andar": "topo",
+      "molde": "controle",
+      "fonte": "da casa",
+      "palavra": "FOLLOW-UP",
+      "comentarios_com_palavra": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18159697885532461",
+      "tipo": "carrossel",
+      "registro_id": "2026-12-03-atendente-sair",
+      "tema": "Carrossel: se a sua atendente sair amanhã",
+      "data": "2026-12-03T10:01",
+      "permalink": "https://www.instagram.com/p/DgfMGA9FINq/",
+      "horas_no_ar": 421.4,
+      "alcance": 14,
+      "views": 51,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "seguidores": 0,
+      "visitas_perfil": 2,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18119366690037971",
+      "tipo": "carrossel",
+      "registro_id": "2026-12-02-orcamento-tres-opcoes",
+      "tema": "Carrossel: mandou um preço só? (orçamento em 3 opções)",
+      "data": "2026-12-02T10:01",
+      "permalink": "https://www.instagram.com/p/DgcnQpuDY9C/",
+      "alcance": 13,
+      "views": 45,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 0,
+      "curtidas": 0,
+      "comentarios": 0,
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "horas_no_ar": 445.4,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18137195089739012",
+      "tipo": "estatico",
+      "registro_id": "2026-12-01-avaliacao-paciente",
+      "tema": "Estático: cliente que te ama e zero avaliação na internet",
+      "data": "2026-12-01T10:00",
+      "permalink": "https://www.instagram.com/p/DgaCXmyHe04/",
+      "horas_no_ar": 469.4,
+      "alcance": 27,
+      "views": 76,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 5,
+      "curtidas": 5,
+      "comentarios": 0,
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "17942424507408286",
+      "tipo": "story",
+      "registro_id": "2026-11-30-story-ela-comprou-em-maio",
+      "tema": "Story: ela comprou em maio (chamada pro reel da agenda de maio)",
+      "data": "2026-11-30T19:10",
+      "horas_no_ar": 484.3,
+      "alcance": 12,
+      "views": 15,
+      "compart": 0,
+      "interacoes": 1,
+      "respostas": 0,
+      "navegacao": 13,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4042106247398832363",
+      "obs": "expirado; última medição"
+    },
+    {
+      "id": "18384920779214827",
+      "tipo": "carrossel",
+      "registro_id": "2026-11-30-novato-copia",
+      "tema": "Carrossel: o novato copia o colega do lado",
+      "data": "2026-11-30T18:01",
+      "permalink": "https://www.instagram.com/p/DgYUpX3mPwh/",
+      "horas_no_ar": 485.4,
+      "alcance": 21,
+      "views": 77,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 1,
+      "curtidas": 1,
+      "comentarios": 0,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18168249682491362",
+      "tipo": "reel",
+      "registro_id": "2026-11-30-reel-agenda-maio",
+      "tema": "Reel: seus clientes de seis meses atrás",
+      "data": "2026-11-30T10:02",
+      "permalink": "https://www.instagram.com/reel/DgXdtCCCglK/",
+      "duracao_s": 37.5,
+      "horas_no_ar": 493.4,
+      "alcance": 34,
+      "views": 84,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "tempo_medio_s": 7.201,
+      "tempo_total_s": 264.6,
+      "taxa_pulo_pct": 72.1,
+      "seguidores": null,
+      "pct_assistido": 19.2,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18114580649340058",
+      "tipo": "reel",
+      "registro_id": "2026-11-24-reel-concorrente",
+      "tema": "Reel: tem concorrente pior que você cobrando mais caro",
+      "data": "2026-11-29T18:20",
+      "horas_no_ar": 509.1,
+      "alcance": 87,
+      "views": 131,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 8,
+      "curtidas": 7,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/reel/DgVx76zhImX/",
+      "seguidores": null,
+      "tempo_medio_s": 8.05,
+      "tempo_total_s": 711.4,
+      "duracao_s": 36.6,
+      "pct_assistido": 22.0,
+      "taxa_pulo_pct": 66.3,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18206267863331956",
+      "tipo": "story",
+      "registro_id": "2026-11-29-story-uma-coisa-so",
+      "tema": "Story: uma coisa só (chamada pro estático \"alguém bom em\")",
+      "data": "2026-11-29T18:18",
+      "horas_no_ar": 509.1,
+      "alcance": 10,
+      "views": 16,
+      "compart": 0,
+      "interacoes": 0,
+      "respostas": 0,
+      "navegacao": 13,
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4041355031454689966",
+      "obs": "expirado; última medição"
+    },
+    {
+      "id": "17934967293165376",
+      "tipo": "estatico",
+      "registro_id": "2026-11-29-alguem-bom-em",
+      "tema": "Estático: conhece alguém bom em ___?",
+      "data": "2026-11-29T10:00",
+      "horas_no_ar": 517.4,
+      "alcance": 16,
+      "views": 31,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 1,
+      "curtidas": 1,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgU4yqDjDZ9/",
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18135955174765910",
+      "tipo": "story",
+      "registro_id": "2026-11-28-story-pergunta-direct",
+      "tema": "Story: a pergunta do direct já é um post (chamada pra Nivea)",
+      "data": "2026-11-28T23:27",
+      "horas_no_ar": 528.0,
+      "alcance": 15,
+      "views": 18,
+      "compart": 0,
+      "interacoes": 0,
+      "respostas": 0,
+      "navegacao": 18,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4040785765986363993",
+      "obs": "expirado; última medição"
+    },
+    {
+      "id": "17979891099156672",
+      "tipo": "estatico",
+      "registro_id": "2026-11-28-nivea-cliente-escreveu",
+      "tema": "Estático: o seu cliente já escreveu o seu próximo post (Nivea)",
+      "data": "2026-11-28T18:00",
+      "horas_no_ar": 533.4,
+      "alcance": 13,
+      "views": 46,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgTK9kXmA2_/",
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18121075514002804",
+      "tipo": "reel",
+      "registro_id": "2026-11-27-reel-fevereiro",
+      "tema": "Reel: deu desconto na Black? fevereiro vai ser pior",
+      "data": "2026-11-28T14:02",
+      "horas_no_ar": 537.4,
+      "alcance": 69,
+      "views": 106,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 10,
+      "curtidas": 8,
+      "comentarios": 2,
+      "permalink": "https://www.instagram.com/reel/DgSvkCVBLbB/",
+      "seguidores": null,
+      "tempo_medio_s": 12.864,
+      "tempo_total_s": 959.3,
+      "duracao_s": 70.8,
+      "pct_assistido": 18.2,
+      "taxa_pulo_pct": 65.3,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18120661837835241",
+      "tipo": "reel",
+      "registro_id": "2026-11-28-reel-orcamento-parado",
+      "tema": "Reel: antes do anúncio, o WhatsApp do atendimento",
+      "data": "2026-11-28T10:01",
+      "horas_no_ar": 541.4,
+      "alcance": 54,
+      "views": 94,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 11,
+      "curtidas": 8,
+      "comentarios": 2,
+      "permalink": "https://www.instagram.com/reel/DgSUFMRBz8f/",
+      "seguidores": null,
+      "tempo_medio_s": 9.507,
+      "tempo_total_s": 526.2,
+      "duracao_s": 52.2,
+      "pct_assistido": 18.2,
+      "taxa_pulo_pct": 55.2,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18157675150529642",
+      "tipo": "story",
+      "registro_id": "2026-11-27-story-black-visto",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4039896893857762123",
+      "tema": "Story: às 14:31 ela estava online (chamada pro carrossel \"qual o valor?\")",
+      "alcance": 9,
+      "views": 15,
+      "compart": 0,
+      "interacoes": 2,
+      "respostas": 0,
+      "navegacao": 14,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "data": "2026-11-27T18:01",
+      "obs": "expirado; última medição",
+      "horas_no_ar": 557.4
+    },
+    {
+      "id": "18213501922318174",
+      "tipo": "carrossel",
+      "registro_id": "2026-11-27-qual-o-valor",
+      "tema": "Carrossel: \"qual o valor?\" e sumiu",
+      "data": "2026-11-27T10:00",
+      "horas_no_ar": 565.4,
+      "alcance": 14,
+      "views": 56,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgPvQkXEjhO/",
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "17880050499576526",
+      "tipo": "story",
+      "registro_id": "2026-11-26-story-achou-caro",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4039202057521999575",
+      "tema": "Story: achou caro? (chamada pro post do preço)",
+      "alcance": 10,
+      "views": 12,
+      "compart": 0,
+      "interacoes": 1,
+      "respostas": 0,
+      "navegacao": 11,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "data": "2026-11-26T19:00",
+      "horas_no_ar": 580.4,
+      "obs": "expirado; última medição"
+    },
+    {
+      "id": "17956839690318152",
+      "tipo": "estatico",
+      "registro_id": "2026-11-26-preco-explicacao",
+      "tema": "Estático: o teste do \"achei caro\"",
+      "data": "2026-11-26T11:00",
+      "horas_no_ar": 588.4,
+      "alcance": 18,
+      "views": 38,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 2,
+      "curtidas": 2,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgNRPs4jpCI/",
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18018006728979164",
+      "tipo": "story",
+      "registro_id": "2026-11-25-story-orcamento-sumiu",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4038462565881410440",
+      "tema": "Story: mandou o orçamento e a pessoa sumiu?",
+      "alcance": 18,
+      "views": 22,
+      "compart": 0,
+      "interacoes": 1,
+      "respostas": 0,
+      "navegacao": 19,
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "data": "2026-11-25T18:31",
+      "obs": "expirado; última medição",
+      "horas_no_ar": 604.9
+    },
+    {
+      "id": "18122142773085790",
+      "tipo": "carrossel",
+      "registro_id": "2026-11-25-whatsapp-agendar",
+      "tema": "Carrossel: WhatsApp, 3 mensagens para deixar agendadas",
+      "data": "2026-11-25T18:01",
+      "horas_no_ar": 605.4,
+      "alcance": 19,
+      "views": 63,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 4,
+      "curtidas": 3,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgLcpiRoWoH/",
+      "seguidores": 0,
+      "visitas_perfil": 1,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18080077055769238",
+      "tipo": "reel",
+      "registro_id": "2026-11-23-reel-black-friday",
+      "tema": "Reel da Black v5: 45% sem desconto real",
+      "data": "2026-11-25T12:02",
+      "horas_no_ar": 611.4,
+      "alcance": 58,
+      "views": 101,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 9,
+      "curtidas": 8,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/reel/DgKzZfLs75M/",
+      "seguidores": null,
+      "tempo_medio_s": 9.62,
+      "tempo_total_s": 607.7,
+      "duracao_s": 55.1,
+      "pct_assistido": 17.5,
+      "taxa_pulo_pct": 66.1,
+      "obs": "Leitura de 20/12 23h25.",
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    },
+    {
+      "id": "18122933729004523",
+      "tipo": "story",
+      "registro_id": "2026-11-24-story-carrossel-black",
+      "permalink": "https://www.instagram.com/stories/otaviohenriqve/4037707311703687911",
+      "tema": "Story chamada do carrossel da Black (teste antes de mexer no preço)",
+      "alcance": 20,
+      "views": 27,
+      "compart": 0,
+      "interacoes": 1,
+      "respostas": 0,
+      "navegacao": 24,
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "data": "2026-11-24T17:30",
+      "obs": "expirado; última medição",
+      "horas_no_ar": 629.9
+    },
+    {
+      "id": "18137911051759109",
+      "tipo": "carrossel",
+      "registro_id": "2026-11-24-black-friday-clinica",
+      "tema": "Carrossel: Black Friday em clínica (checklist slide 6)",
+      "data": "2026-11-24T11:00",
+      "horas_no_ar": 636.4,
+      "alcance": 17,
+      "views": 54,
+      "salvos": 0,
+      "compart": 0,
+      "interacoes": 3,
+      "curtidas": 3,
+      "comentarios": 0,
+      "permalink": "https://www.instagram.com/p/DgIHvG6m7u9/",
+      "seguidores": 0,
+      "visitas_perfil": 0,
+      "obs": "Leitura de 20/12 23h25.",
+      "follows": 0,
+      "fonte_leitura": "Metricool 20/12 23h25",
+      "delta_desde_19_12": 0
+    }
+  ],
+  "janela_obs": "30 dias = 25/11 a 24/12. Hoje: nenhuma peça no ar (story 'humano' sem ok). Programado: recorte 'mandou o preço' 26/12 18h (v2).",
+  "media_alcance_feed_30d": 17.1,
+  "mediana_alcance_feed_30d": 16.5,
+  "media_alcance_reels_48h": 63.8,
+  "mediana_alcance_reels_48h": 58.0,
+  "medianas_reels_para_moldes": {
+    "alcance": 58.0,
+    "tempo_medio_s": 7.63,
+    "pct_assistido": 19.0,
+    "taxa_pulo_pct": 65.7,
+    "n_reels": 10,
+    "obs": "reels com 48 h+, fora os 2 M4; entram os 2 recortes do E19 (controle) fechados"
+  },
+  "dias_com_reel_vs_sem": {
+    "com": {
+      "dias": [
+        "2026-11-25",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-23"
+      ],
+      "alcance": [
+        47,
+        73,
+        75,
+        46,
+        96,
+        63,
+        69,
+        89,
+        51,
+        31
+      ],
+      "media": 64
+    },
+    "sem": {
+      "dias": [
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-05",
+        "2026-12-06",
+        "2026-12-07",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
+      ],
+      "alcance": [
+        33,
+        35,
+        27,
+        21,
+        26,
+        13,
+        19,
+        6,
+        3,
+        7,
+        4,
+        57,
+        10,
+        28,
+        9,
+        2,
+        33,
+        23,
+        2,
+        17,
+        24
+      ],
+      "media": 19,
+      "obs": "21/12 fechado em 17 (sem reel) entra em 'sem'. 22/12 (sem reel; 19 até 23h25) fica fora: dia aberto."
+    },
+    "razao": 3.4,
+    "obs": "23/12 fechado em 31 (C5 + reel + story) entra em 'com': o menor dia com reel da série. 24/12 (sem peça; 14 às 23h30) fica fora: aberto."
+  },
+  "alcance_7d": {
+    "unico_18_a_24_12": 127,
+    "unico_11_a_17_12": 82,
+    "variacao_pct": 55,
+    "views": [
+      732,
+      564
+    ],
+    "visitas_perfil": [
+      14,
+      45
+    ],
+    "visitas_variacao_pct": -69,
+    "toques_link": [
+      0,
+      0
+    ],
+    "por_dia": {
+      "2026-12-18": 2,
+      "2026-12-19": 89,
+      "2026-12-20": 51,
+      "2026-12-21": 17,
+      "2026-12-22": 24,
+      "2026-12-23": 31,
+      "2026-12-24": 14
+    },
+    "visitas_por_dia": {
+      "2026-12-18": 1,
+      "2026-12-19": 3,
+      "2026-12-20": 3,
+      "2026-12-21": 3,
+      "2026-12-22": 2,
+      "2026-12-23": 1,
+      "2026-12-24": 1
+    },
+    "obs": "conector; pares = [18 a 24/12, 11 a 17/12]; 24/12 aberto. Janela trocada em relação a ontem (17–23 × 10–16: 131 × 123 e 18 × 51), por isso a variação do alcance muda. Visitas: 14 na semana, abaixo dos 20 do pedido 133 (que vale para 05–11/01)."
+  },
+  "por_andar": {
+    "topo_reel": {
+      "pecas_novas": 0,
+      "relidos": {
+        "2026-12-22-reel-pedem-desconto": 22,
+        "2026-12-17-reel-venda-esquecida": 101,
+        "2026-12-20-reel-quem-mais-decide": 36
+      },
+      "alcance_quem_nao_segue": null,
+      "seguidores": null,
+      "obs": "Sem reel novo. O conector não separa quem segue nem dá follows de reel. Seguidores do dia: 0."
+    },
+    "meio_story": {
+      "pecas_novas": 0,
+      "obs": "Nenhum story hoje (o 'humano' ficou sem ok). 'Um nome só' fechou com 14 contas, 1 resposta e 0 visitas (Guardião, 04h55)."
+    },
+    "fundo_feed": {
+      "pecas_novas": 0,
+      "c5": {
+        "alcance": 14,
+        "views": 53,
+        "visitas_perfil": 1,
+        "follows": 0,
+        "salvos": 0,
+        "compart": 0,
+        "interacoes": 2,
+        "horas": 35.5
+      },
+      "leads": 0,
+      "toques_link_7d": 0,
+      "obs": "Sem feed novo. Directs: o conector não lê."
+    }
+  },
+  "por_molde": {
+    "M4": {
+      "reels": [
+        "Teste 02",
+        "Teste 07"
+      ],
+      "placar": "1 vitória (Teste 07), 1 derrota (Teste 02): em teste",
+      "teste07": {
+        "alcance": 98,
+        "pulo": 55.0,
+        "tempo_medio_s": 13.7
+      },
+      "teste02": {
+        "alcance": 33,
+        "pulo": 66.7,
+        "tempo_medio_s": 5.8
+      }
+    },
+    "M16": {
+      "reels": [],
+      "obs": "0 brutos"
+    },
+    "M18": {
+      "reels": [],
+      "obs": "novo (olheiro 16/12), fim da fila"
+    },
+    "M19": {
+      "reels": [],
+      "obs": "novo (olheiro 17/12), na fila"
+    },
+    "M21": {
+      "reels": [],
+      "obs": "novo (olheiro 20/12), na fila"
+    },
+    "obs": "Nenhum reel novo hoje. Nenhum molde venceu ou caiu. Entrou o M25 (construção do Otávio, 24/12): 0 reels, roteiro 'Palessi' no registro sem nota de revisor. M23 segue como 1º molde dos roteiros a partir de 29/12.",
+    "M23": {
+      "reels": [],
+      "obs": "olheiro 23/12 (@thiago.varejo); 1º molde a partir de 29/12, depende de bruto"
+    },
+    "M25": {
+      "reels": [],
+      "obs": "Otávio, chat de 24/12 09h51; roteiro 'Palessi' (2026-12-24-reel-palessi) em roteiro, sem data, sem nota de revisor separado, sem áudio dele"
+    }
+  },
+  "por_fonte": {
+    "@thiagoreis DgSmwfBJRg3 e @thechrisdo (M4)": "1 × 1, sem mudança",
+    "casa (recortes)": "3 recortes no ar: 101 (origem 54), 36 (origem 33) e 22 em 29,5 h (origem 87). Razão recorte/origem 1,87, 1,09 e 0,25. 4º recorte (Teste 07, origem 98) em 26/12.",
+    "@thiago.varejo (M23)": "sem reel",
+    "casa (M25, Otávio)": "sem reel"
+  },
+  "publicados_hoje": [],
+  "servidor": {
+    "no_ar_em": "2026-12-24T23:30-03:00",
+    "obs": "todas as leituras responderam; varredura de leads 23h20 sem erro; cota 0 de 100 em 24 h"
+  },
+  "programados_no_servidor": [
+    {
+      "id": "2026-12-26-reel-mandou-o-preco",
+      "quando": "2026-12-26T18:00",
+      "versao": 2,
+      "aprovado_em": "2026-12-23T15:21-03:00"
+    }
+  ],
+  "ultima_decisao_no_painel": "2026-12-23T15:21:04-03:00",
+  "brutos_novos_desde_30_11": 0,
+  "reels_proximos_7_dias": {
+    "25/12": "nada (Natal)",
+    "26/12": "recorte do Teste 07 (v2), aprovado e programado 18h",
+    "27/12": "sem reel",
+    "28/12": "sem reel (lista de gravação)",
+    "29/12": "'depois das festas', só com bruto até 28/12",
+    "30/12": "'depois das festas', só com bruto até 29/12 20h (último dia)",
+    "31/12": "sem reel"
+  },
+  "leads": 0,
+  "comentarios_pendentes": 0,
+  "comentarios_12h": 0,
+  "palavras_servidor": {
+    "lidas_pelo_painel_leads": [
+      "BLACK",
+      "CLIENTE",
+      "QUERO",
+      "PREÇO",
+      "VALOR",
+      "ORÇAMENTO",
+      "DIAGNÓSTICO",
+      "VAGA",
+      "EDEN",
+      "CONSULTORIA"
+    ],
+    "obs": "lista antiga; VERDADES (C5) e MARCA (C4) fora dela"
+  },
+  "e17_pago": {
+    "ligado": false,
+    "fonte": "nenhum sinal de alcance pago"
+  },
+  "aprovacoes": {
+    "no_painel": 52,
+    "publicadas": 41,
+    "programadas": 1,
+    "nao_sairam": 10,
+    "obs": "painel_decisoes 24/12 23h30: sem decisão nova desde 23/12 15h21. O story 'humano' não entrou no painel."
+  },
+  "pulo_cedo_x_final": {
+    "orçamento parado": [
+      35.7,
+      55.2
+    ],
+    "agenda de maio": [
+      50.0,
+      72.1
+    ],
+    "concorrente (29 h)": [
+      76.1,
+      66.3
+    ],
+    "agenda (38 h)": [
+      81.0,
+      72.1
+    ],
+    "obs": "pulo lido cedo errou de 9 a 22 pontos para os dois lados; o de 19/12 foi de 46,2% a 78% entre 19h16 e 21h14 (QUADRO.md)"
+  },
+  "seguidores_lista": "não comparada: otahstudio-brutos fora do acesso desta tarefa agendada (GitHub, 24/12: repositório não habilitado para a sessão; uma tarefa agendada não pode adicionar repositório).",
+  "primeira_frase_x_pulo": {
+    "fala_com_o_dono": {
+      "Teste 03": 53.3,
+      "Teste 07": 55.0,
+      "orçamento parado": 55.2,
+      "Teste 01": 59.7,
+      "Teste 06": 63.8,
+      "fevereiro": 65.3,
+      "Black": 66.1,
+      "concorrente": 66.3,
+      "agenda de maio": 72.1
+    },
+    "outra_pessoa_ou_explicacao": {
+      "Teste 02": 66.7,
+      "recorte 19/12 (48 h)": 78.0,
+      "recorte 20/12 (52,4 h)": 74.4
+    },
+    "mediana": [
+      63.8,
+      74.4
+    ],
+    "obs": "Classificação da análise, feita depois de ver o resultado. Os 2 recortes fecharam. Teste em E26.",
+    "e26_regua": {
+      "media_dos_2_recortes": 76.2,
+      "passa_com_ate": 68.2,
+      "obs": "régua fechada com os 2 recortes (48 h e 52,4 h; o 2º não tem leitura de pulo em 48 h exatas). Ponto 35 do plano pede 69% para o reel 'te pedem desconto'."
+    }
+  },
+  "campos_metricool_vazios": [
+    "IGAC03/IGAC05/IGAC06 (alcance e views por tipo de seguidor)",
+    "IGPF11 (seguidores por publicação)",
+    "IGST (stories)"
+  ],
+  "visitas_x_alcance_08_a_21_12": {
+    "por_dia": {
+      "2026-12-08": {
+        "alcance": 96,
+        "visitas": 4,
+        "reel_no_dia": true
+      },
+      "2026-12-09": {
+        "alcance": 63,
+        "visitas": 5,
+        "reel_no_dia": true
+      },
+      "2026-12-10": {
+        "alcance": 69,
+        "visitas": 11,
+        "reel_no_dia": true
+      },
+      "2026-12-11": {
+        "alcance": 57,
+        "visitas": 12,
+        "reel_no_dia": false
+      },
+      "2026-12-12": {
+        "alcance": 10,
+        "visitas": 4,
+        "reel_no_dia": false
+      },
+      "2026-12-13": {
+        "alcance": 28,
+        "visitas": 9,
+        "reel_no_dia": false
+      },
+      "2026-12-14": {
+        "alcance": 9,
+        "visitas": 6,
+        "reel_no_dia": false
+      },
+      "2026-12-15": {
+        "alcance": 2,
+        "visitas": 3,
+        "reel_no_dia": false
+      },
+      "2026-12-16": {
+        "alcance": 33,
+        "visitas": 6,
+        "reel_no_dia": false
+      },
+      "2026-12-17": {
+        "alcance": 23,
+        "visitas": 5,
+        "reel_no_dia": false
+      },
+      "2026-12-18": {
+        "alcance": 2,
+        "visitas": 1,
+        "reel_no_dia": false
+      },
+      "2026-12-19": {
+        "alcance": 89,
+        "visitas": 3,
+        "reel_no_dia": true
+      },
+      "2026-12-20": {
+        "alcance": 51,
+        "visitas": 3,
+        "reel_no_dia": true
+      },
+      "2026-12-21": {
+        "alcance": 17,
+        "visitas": 3,
+        "reel_no_dia": false
+      }
+    },
+    "dias_com_reel": {
+      "dias": 5,
+      "alcance_somado": 368,
+      "visitas": 26,
+      "visitas_por_dia": 5.2,
+      "visitas_por_100_de_alcance": 7.1
+    },
+    "dias_sem_reel": {
+      "dias": 9,
+      "alcance_somado": 181,
+      "visitas": 49,
+      "visitas_por_dia": 5.4,
+      "visitas_por_100_de_alcance": 27.1
+    },
+    "obs": "conector, relido em 22/12 23h25. 14 dias fechados (08 a 21/12), amostra pequena.",
+    "ultimos_4_dias": {
+      "2026-12-19": 3,
+      "2026-12-20": 3,
+      "2026-12-21": 3,
+      "2026-12-22": 2,
+      "obs": "22/12 aberto (2 às 23h25, alcance 19)"
+    }
+  },
+  "horas_sem_decisao": 32.2,
+  "story_x_story": {
+    "um_nome_so_3_6h": 10,
+    "sabor_concorrente_3_4h": 15,
+    "sabor_concorrente_final": 22,
+    "hering_3_4h": 13,
+    "precinho_8_6h": 21
+  },
+  "visitas_antes_x_depois_19_12": {
+    "08_a_18_12": {
+      "dias": 11,
+      "visitas_por_dia": 6.0
+    },
+    "19_a_21_12": {
+      "dias": 3,
+      "visitas_por_dia": 3.0
+    },
+    "obs": "dias fechados; 22/12 aberto com 2. Queda começou antes dos recortes: 12 a 18/12 deram 4,9 por dia."
+  },
+  "visitas_ultimos_dias": {
+    "2026-12-19": 3,
+    "2026-12-20": 3,
+    "2026-12-21": 3,
+    "2026-12-22": 2,
+    "2026-12-23": 1,
+    "2026-12-24": 1,
+    "obs": "24/12 aberto, sem peça no ar."
+  },
+  "e21": {
+    "pedido": "22/12 13h15",
+    "decididas": [
+      "2026-12-22-reel-pedem-desconto (15h20)",
+      "2026-12-26-reel-mandou-o-preco (15h21)"
+    ],
+    "sem_decisao": [
+      "2026-12-21-story-20h-palavra-humano"
+    ],
+    "horas_ate_decisao": 26.1,
+    "obs": "Régua trocada no ponto 22 (pedido 96 v2): 'decidiu até o prazo do próprio pedido'. O item com prazo (ok até 17h) foi decidido 1h40 antes; os 2 itens sem prazo, sem sinal. Leitura em 30/12 13h13."
+  },
+  "e23": {
+    "fechado": "23/12, deu errado (Spearman +0,16 com 7 de 10; os 3 jobs não saíram)",
+    "consequencia": "a nota de gancho do Predictor deixa de pesar na escolha do começo (docs/EDICAO.md); o Predictor segue rodando e sendo registrado, por ordem do Otávio (12/12)"
+  },
+  "e26_parcial": {
+    "reel": "2026-12-22-reel-pedem-desconto",
+    "pulo": {
+      "5_6h": 55.6,
+      "23h": 61.9,
+      "29.5h": 56.5
+    },
+    "regua": 68.2,
+    "barra_ponto_41": 60.0,
+    "leitura_48h": "2026-12-25T18:13",
+    "obs": "pulo lido antes de 48 h não conta"
+  },
+  "c5_corte_40": {
+    "alcance": 14,
+    "horas": 35.5,
+    "corte": 40,
+    "prazo": "2026-12-25T12:13",
+    "faltam": 26,
+    "ganho_ultimas_19h": 1,
+    "leitura": "sem chance pelo ritmo; pelo ponto 44 do plano, o T6 abastece a fila de marca do M25"
+  },
+  "recortes_x_origem": {
+    "2026-12-17-reel-venda-esquecida": {
+      "alcance": 101,
+      "origem": 54,
+      "razao": 1.87
+    },
+    "2026-12-20-reel-quem-mais-decide": {
+      "alcance": 36,
+      "origem": 33,
+      "razao": 1.09
+    },
+    "2026-12-22-reel-pedem-desconto": {
+      "alcance": 22,
+      "origem": 87,
+      "razao": 0.25,
+      "aberto": true
+    },
+    "obs": "3 recortes, sem padrão contra a origem; em sequência caem (101, 36, 22). n=3: sinal, não regra. O de 26/12 (origem 98) é o 4º."
+  }
+}

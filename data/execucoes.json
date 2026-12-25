@@ -1421,10 +1421,27 @@
       "id": "analise-2026-12-24T23:24",
       "tarefa": "analise",
       "inicio": "2026-12-24T23:24:23-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-24T23:30:17-03:00",
+      "resumo": "Nada saiu hoje e nada devia sair (story 'humano' sem ok); recorte de 26/12 programado e conferido (v2). 142 seguidores (0 no dia, 0 na semana, faltam 58), 14 visitas ao perfil em 7 dias contra 45 (−69%), e o 'te pedem desconto' tem o menor alcance de reel da conta (22 em 29,5 h) com pulo de 56,5%. M25 do Otávio entrou em teste no lugar do M16, 'Palessi' só vai à lista com revisor separado, E27 aberto (chegada nas primeiras horas) e o C5 não alcança o corte de 40 (14); 0 leads, 0 comentários, 0 brutos. Parcial porque a lista de seguidores não foi comparada (otahstudio-brutos não habilitado para esta tarefa).",
+      "etapas": {
+        "posts_medidos": 40,
+        "reels_relidos": 3,
+        "feed_relidos": 1,
+        "stories_lidos": 0,
+        "seguidores": 142,
+        "ganho_dia": 0,
+        "ganho_semana": 0,
+        "publicados_conferidos": 0,
+        "programados_conferidos": 1,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_fechados": 0,
+        "experimentos_abertos": 1,
+        "moldes_em_teste_trocados": 1,
+        "visitas_7d": 14
+      }
     }
   ]
 }

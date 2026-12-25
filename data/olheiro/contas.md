@@ -32,6 +32,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Análise 08/12 (crédito por fonte):** os 2 reels publicados hoje (Teste 03 e Teste 01) são da casa, sem conta de origem: nenhum crédito a dar. O mecanismo do Teste 03 (caso próprio com número nos primeiros segundos, 41,4% assistido) é o do M13 (@denerlippert, @garyvee, @alfredosoares, olheiro 08/12): fica anotado como sinal, sem crédito formal até um reel com `molde: M13` ir ao ar.
 
+**Análise 24/12:** nenhum crédito novo. Nenhum reel novo hoje; o recorte de 23/12 (casa, origem reel do concorrente) está com 22 de alcance em 29,5 h. M4 (@thiagoreis e @thechrisdo) segue 1 × 1. O M25 é da casa (construção do Otávio, fontes abertas de pesquisa, sem conta de referência): não dá crédito a ninguém. @thiago.varejo (M23) e @raphaeldmattos (M21/M22) seguem com crédito pendente até haver reel gravado e medido.
+
 **Análise 23/12:** nenhum crédito novo. O reel de hoje é recorte da casa (origem: reel do concorrente de 29/11), sem conta de referência. M4 (@thiagoreis e @thechrisdo) segue 1 × 1. @thiago.varejo (M23, olheiro de hoje) ganha crédito só quando houver reel M23 gravado e medido. @raphaeldmattos: crédito pendente no M21/M22, sem reel.
 
 **Análise 22/12:** nenhum crédito novo. Nenhum reel novo hoje (o das 18h passou para 23/12 sem aprovação); o 2º recorte do E19 (casa, controle) fechou reprovado no alcance e no pulo (36 e 74,4%), e o E19 fecha como deu errado. M4 (@thiagoreis e @thechrisdo) segue 1 × 1. @raphaeldmattos segue com crédito pendente no M21/M22, sem reel nosso.
