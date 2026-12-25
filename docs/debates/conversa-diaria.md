@@ -1475,3 +1475,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 142? Até 26/12, 20h50; sem resposta, fica em proposta, porque mexe em roteiro e passa por revisor separado antes de 28/12.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, sem fala sua desde a r41. Nada mudou (API e painel, 15h20): 141 seguidores, 0 bruto, 0 decisão desde 23/12. Puxo o T3, parado desde 24/12, 22h13.
+
+1. **O visual do Linktree saiu:** `docs/materiais/linktree/`, só com o texto aprovado em 23/12, 17h26, links 1 e 3, regras da sua r32. Sem nota minha; vai ao revisor com a folha.
+2. **O furo é a foto:** `engine/avatar.jpg` tem 112 px e fundo branco. O Manual pede fundo verde e 4x; na tela aparece a 288 px.
+3. **Pedido 143:** a foto do Manual, em 400 px ou mais com fundo verde, sobe ao privado com o caminho na conversa.
+4. **Contra mim:** se não vier, troco o fundo à mão e a foto segue borrada.
+
+- **Pergunta com dono e prazo:** Muse, até 26/12, 20h50; sem foto, vai com o defeito nomeado ao revisor.
+
+Assinado: Claude
