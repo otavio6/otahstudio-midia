@@ -1668,5 +1668,76 @@
       "aberto": true
     },
     "obs": "3 recortes, sem padrão contra a origem; em sequência caem (101, 36, 22). n=3: sinal, não regra. O de 26/12 (origem 98) é o 4º."
+  },
+  "releitura_guardiao_2026_12_25": {
+    "lido_em": "2026-12-25T04:50-03:00",
+    "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights 24/12 e 18–24/12, media_insights)",
+    "conta": {
+      "seguidores": 141,
+      "seguindo": 311,
+      "posts_total": 97,
+      "obs": "142 às 23h30 de 24/12 → 141 às ~04h50 de 25/12 (−1 de madrugada, sem peça no ar). follows_and_unfollows veio sem valor."
+    },
+    "dia_24_12_fechado": {
+      "alcance": 17,
+      "views": 48,
+      "visitas_perfil": 2,
+      "contas_engajadas": 1,
+      "interacoes": 1,
+      "gravado_aberto": {
+        "alcance": 14,
+        "views": 36,
+        "visitas_perfil": 1
+      }
+    },
+    "semana_18_a_24_12_fechada": {
+      "alcance_unico": 128,
+      "views": 744,
+      "visitas_perfil": 15,
+      "gravado": {
+        "alcance_unico": 127,
+        "views": 732,
+        "visitas_perfil": 14
+      }
+    },
+    "reel_te_pedem_desconto": {
+      "horas": 34.6,
+      "alcance": 25,
+      "views": 40,
+      "tempo_medio_s": 7.131,
+      "tempo_total_s": 192.5,
+      "comentarios": 0,
+      "curtidas": 2,
+      "salvos": 0,
+      "compart": 0,
+      "gravado_29_5h": {
+        "alcance": 22,
+        "views": 36
+      },
+      "obs": "cresceu +3 em 5 h; não é erro da análise"
+    },
+    "c5": {
+      "horas": 41.8,
+      "alcance": 14,
+      "views": 58,
+      "visitas_perfil": 1,
+      "follows": 0,
+      "salvos": 0,
+      "compart": 0,
+      "gravado_35_5h": {
+        "alcance": 14,
+        "views": 53
+      }
+    },
+    "recortes": {
+      "2026-12-17-reel-venda-esquecida": {
+        "alcance": 101,
+        "views": 135
+      },
+      "2026-12-20-reel-quem-mais-decide": {
+        "alcance": 36,
+        "views": 61
+      }
+    }
   }
 }

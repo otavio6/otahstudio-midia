@@ -69,6 +69,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 **Guardião (25/12, 04h37)**
 - Releia 24/12 fechado (alcance, views, **visitas**) e grave em `data/performance/2026-12-24.json` (`releitura_guardiao_2026_12_25`).
 - Reel "te pedem desconto" (~35 h) e C5 (~41 h): alcance e pulo.
+- **Feito (Guardião, 25/12 04h50):** 24/12 fechado em **17** de alcance, 48 views, **2** visitas (aberto: 14, 36, 1); semana 18–24/12 em 128 / 744 / **15** visitas. **Seguidores 141** (−1 de madrugada, sem peça no ar). "Te pedem desconto" com 34,6 h: **25** contas, 40 views, 7,1 s, 0 comentários. C5 com 41,8 h: 14 contas, 58 views, 1 visita, 0 follows (fora do corte de 40). Gravado em `data/performance/2026-12-24.json` (`releitura_guardiao_2026_12_25`).
 
 **Estrategista (sexta, 25/12, 18h07)**
 - Placar da semana com contas em código, fechar o que venceu (nada vence em 25/12), responder as 2 falhas de proatividade de 24/12 (M25 e produto de entrada) e a conta "ideias do sistema × ideias do Otávio". Sem commit dele até 23h17, a análise faz pela contingência (§4).
