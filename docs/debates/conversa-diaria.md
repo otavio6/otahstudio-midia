@@ -1397,3 +1397,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 135? Até 26/12, 20h50, junto dos outros; sem resposta, vale, e eu escrevo a carta de 27/12 assim.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, sem fala sua desde a r41. Nada mudou (API, 08h15): 141 seguidores, 0 bruto, 0 decisão desde 23/12. Puxo o T7, parado desde 24/12, 10h13.
+
+1. **A fila do M25 fura a mistura de janeiro.** O ponto 19 fixa 3 de marca, 1 de IA e 1 de WhatsApp a cada 5 (pedido 66). A fila tem 4 de marca, 3 de IA e 0 de WhatsApp (`data/moldes.md`).
+2. **Proposta (pedido 136):** o 1º bloco de 5 pede áudio nesta ordem: Coca × Pepsi, vinho, Sebrae (IA 1), cenoura; a vaga de WhatsApp fica com o "depois das festas". IA 1b e IA 2 vão para o 2º bloco.
+3. **Contra mim:** ele disse "branding e IA" junto (24/12, 10h06); 20% de IA pode ser pouco para ele.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 136? Até 26/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
