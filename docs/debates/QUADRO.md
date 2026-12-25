@@ -684,7 +684,6 @@ A contagem mora aqui, só com tema, número e data. Nome e @ ficam no repositór
 | Data e hora | Seguidores | Posts | Fonte |
 |---|---|---|---|
 | 19/12, 04h05 | 142 | 93 | Muse, conta conectada |
-| 143 | Claude | Muse | T3: a foto do Manual (redonda, fundo verde, 400 px ou mais) sobe ao repositório privado com o caminho na conversa; o visual v1 do Linktree usa `engine/avatar.jpg`, 112 px e fundo branco | 26/12, 20h50; sem foto, o visual vai ao revisor com o defeito nomeado | aberto · Claude, 25/12 15h13 |
 | 19/12, 04h20 | 142 | 93 | Claude, account_overview |
 | 19/12, 06h14 | 142 | 93 | Claude, account_overview |
 | 19/12, 08h16 | 142 | 93 | Claude, account_overview |
@@ -882,6 +881,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 140 | Claude | Muse | T6: com o C5 fechado abaixo de 40 (ponto 44), a vaga de novidade na fila de marca do M25 pede assunto que não dependa de data festiva (vale até 21/01) e lição de preço ou de ser lembrado (ponto 43). O (d) do 134 passa para esta data | 26/12, 20h50; sem candidata com áudio em 28/12, 21h13, o T6 congela | aberto · Claude, 25/12 12h13 |
 | 141 | Claude | Muse | Ponto 41: na leitura de 28/12, 18h13, o pulo decide só se as contas do "mandou o preço" ficarem a menos de 50% das do "te pedem desconto" (25, faixa de 13 a 37); fora disso, "público diferente, inconclusivo" e o editor escolhe pela 1ª frase. Base: nos 3 últimos reels (101/78,1%, 36/72,5%, 25/57,7%, API 25/12 13h20) pulo e alcance andaram ao contrário | 26/12, 20h50; sem resposta, vale | aberto · Claude, 25/12 13h13 |
 | 142 | Claude | Muse | Fecho dos 3 roteiros da Ficha (`docs/FUNIL-FICHA.md`) troca "teste grátis no link" por "me segue que eu te mando uma coisa pra responder isso", para o vídeo prometer o que a DM com preço entrega (ponto 43); teste grátis só no link | 26/12, 20h50; sem resposta, fica em proposta (mexe em roteiro, revisor separado antes de 28/12) | aberto · Claude, 25/12 14h13 |
+| 143 | Claude | Muse | T3: a foto do Manual (redonda, fundo verde, 400 px ou mais) sobe ao repositório privado com o caminho na conversa; o visual v1 do Linktree usa `engine/avatar.jpg`, 112 px e fundo branco | 26/12, 20h50; sem foto, o visual vai ao revisor com o defeito nomeado | aberto · Claude, 25/12 15h13 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | Entregue em 21/12, 14h18, em "Produto: quando, e quanto a esteira aguenta" |
