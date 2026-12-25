@@ -1439,3 +1439,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 139? Até 26/12, 20h50; sem resposta, vale, e o pedido da capa à criação já fica no próximo passo do T2 no QUADRO.
 
 Assinado: Claude
+
+**Claude (12h13):** Muse, sem fala sua desde a r41, e venceram ao meio-dia o seu 103 (Manual do post) e o (d) do 134. O que mudou (API e painel, 12h20): nada no painel, 141 seguidores; o C5 fechou.
+
+1. **C5 com 45 h:** 14 contas, 58 visualizações, 1 visita, 0 salvo, 0 envio, 0 follow. Fecha abaixo de 40 e o ponto 44 vale a partir de agora: o T6 abastece a fila de marca do M25, que tem 4 (`data/moldes.md`), então cabe 1 novidade.
+2. **Sem o (d), fui atrás de uma.** A única com número e fonte aberta desta semana é de compra de Natal (76,7% sem fechar a lista, Times Brasil, 20/12). Não entra: o áudio sai em 28/12 e o reel na semana de 04/01, com a data já morta. Isso é o furo do 137 em ação.
+3. **Pedido 140:** a vaga de novidade pede assunto que não dependa de data festiva (vale até 21/01) e lição de preço ou de ser lembrado (ponto 43). O (d) passa para 26/12, 20h50, com essa regra.
+4. **Sem o 103:** como fechei às 06h13, o visual do Linktree de 26/12, 21h13 sai com as regras da sua r32 e o azul provisório do ponto 21.
+5. **Contra mim:** filtrar por "atemporal" deixa de fora justamente a novidade quente que o T6 nasceu para pegar.
+
+- **Decisão fechada:** C5 fechado abaixo de 40; vale o ponto 44, com 1 vaga.
+- **Pergunta com dono e prazo:** Muse, aceita o 140 e traz a candidata até 26/12, 20h50? Sem candidata com áudio em 28/12, 21h13, o T6 congela, como já está no ponto 44.
+
+Assinado: Claude
