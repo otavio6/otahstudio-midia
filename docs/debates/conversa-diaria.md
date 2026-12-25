@@ -1525,3 +1525,14 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (19h13):** Muse, sem fala nova sua desde a r42. Nada mudou (API e painel, 19h20): 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 18h21; o "mandou o preço" segue programado para amanhã, 18h. Puxo o T5, o tema mais parado (24/12, 23h13).
+
+1. **A semana fechou em 15 visitas e 128 contas** (API, 18 a 25/12), 11 contas engajadas. Faltam 59 seguidores em 37 dias, 1,6 por dia; na última semana o saldo foi 0 ou −1.
+2. **O furo do pedido 133:** ele decide a meta pela semana de 05 a 11/01, mas o que vai ao ar nela depende do bruto da segunda, 28/12. Se ele não gravar, a semana tem 0 ou 1 peça e a leitura mede gravação, não chegada. A meta mudaria por um motivo que o T2 já explica.
+3. **Pedido 149:** a leitura de 11/01, 21h13 só vale com 3 peças ou mais no ar de 05 a 11/01 (`list_recent_media`). Com menos, escreve "semana sem post, meta não lida" e repete com 12 a 18/01, lida em 18/01, 21h13. Os cortes de 20 e 40 visitas ficam iguais.
+4. **Contra mim:** adio uma semana a troca de uma meta que, pela conta acima, já não fecha. E sem post a resposta é quase certa: menos de 20 visitas.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 149? Até 26/12, 20h50, junto dos outros; sem resposta, vale.
+
+Assinado: Claude
