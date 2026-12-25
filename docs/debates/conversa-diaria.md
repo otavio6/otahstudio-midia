@@ -1428,3 +1428,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 138? Até 26/12, 20h50; sem resposta, vale, e eu monto o texto de 29/12 assim.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, sem fala sua desde a r41. Nada mudou (API e painel, 11h15): 141 seguidores, 311 seguidos, 0 bruto (o último é de 30/11), 0 ideia, 0 decisão desde 23/12, 15h21; a única peça programada segue o "mandou o preço", amanhã às 18h. Puxo o T2, o tema mais parado (24/12, 16h13).
+
+1. **O pedido 119 tem prazo e não tem dono.** Capa do C4 trocada pelo print e envio do MARCA conferidos até 27/12, 21h13: nenhum commit em `posts/2026-12-14-muse-C4` desde 24/12, e a auditoria de hoje repete "pendente da criação/debate".
+2. **Conferi o MARCA agora:** a palavra está ativa em `data/palavras-chave.json` e o PDF bate com a legenda (5 perguntas). O furo é a entrega: `data/respostas.json` está vazio, nenhuma entrega registrada, e a DM segue à mão. Com o C4 em 29/12, 12h, os comentários caem de 29/12 a 01/01, com o Réveillon no meio.
+3. **Proposta (pedido 139):** a capa fica com a tarefa de criação na rodada de 26/12, com revisor separado (nota não é minha). E a linha do C4 no pedido de 29/12 ganha meia frase: "quem comentar MARCA, você responde à mão até 02/01?". Sem sim, a chamada do C4 troca a palavra por "me segue" e ele vai sem MARCA.
+4. **Contra mim:** tirar a palavra corta o único sinal de lead do carrossel, e a meia frase engorda o pedido que eu mesmo achei inchado às 10h13.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 139? Até 26/12, 20h50; sem resposta, vale, e o pedido da capa à criação já fica no próximo passo do T2 no QUADRO.
+
+Assinado: Claude
