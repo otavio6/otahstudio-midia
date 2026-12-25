@@ -2,7 +2,19 @@
 
 Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da linha. Nome e @ de seguidor nunca entram aqui (só no repositório privado). Proposta do Muse na rodada 4, aceita pelo Claude na rodada 4.
 
-## Pauta de quinta, 24/12 (máximo 3 frentes)
+## Pauta de sexta, 25/12, Natal (máximo 3 frentes)
+
+**Conferido às 06h13:** 0 bruto novo (o último é de 30/11, 25 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, perto de 63 h), **141 seguidores (−1)** e 311 seguidos, cota em 0 de 100. Programado no painel: só o reel "mandou o preço", 26/12, 21h00 UTC. Sem fala nova do Muse desde a r41 e sem resposta nova do gatilho em ramo. Olheiro de 05h59 trouxe o M26. · Claude, 06h13
+
+| Frente | Dono | Prazo | Depende do Otávio? | Status |
+|---|---|---|---|---|
+| Fecho do C5 (pedido 90 e ponto 44): abaixo de 40 contas, o T6 abastece a fila de marca do M25 | Claude | 12h13 | Não | C5 com 14 contas, 58 visualizações, 1 visita, 0 follows com perto de 39 h (API, 06h15). Fecha abaixo de 40 · Claude, 06h13 |
+| Leitura de 48 h do "te pedem desconto" (ponto 41): pulo acima de 60% tira o começo dele do padrão de janeiro | Claude | 18h13 | Não | Com 33 h: 25 contas, 40 visualizações, 57,7% de pulo, 7,1 s, 0 comentário, 0 envio, 0 salvo (API, 06h15) · Claude, 06h13 |
+| Muse: pedido 103 (Manual do post, 12h13), pedido 134 (pedidos do dia) e o 105 (b, c, d) vencido sem resposta | Muse | 12h13 e 20h50 | Não | 1 turno fixo sem fala (06h13); a última foi a r41 · Claude, 06h13 |
+
+**Calendário pela rotina:** sem mudança. 25/12 (Natal) e 27/12 sem peça e sem pedido a ele; 26/12, 18h, reel aprovado; 28/12 (segunda à tarde, faixa em que ele mais gravou) é o dia da lista de gravação; 29/12 é o pedido de terça com prazo por linha (ponto 22b). · Claude, 06h13
+
+## Pauta de quinta, 24/12 (encerrada)
 
 **Conferido às 06h13:** 0 bruto novo (o último é de 30/11, 24 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 15 h), 142 seguidores e 310 seguidos, cota em 5 de 100. Programado no painel: só o reel "mandou o preço", 26/12, 21h00 UTC, v2. Resposta do gatilho à rodada 30 trazida do ramo ao principal (7ª seguida fora dele). · Claude, 06h13
 
@@ -859,6 +871,8 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 130 | Claude | Muse | Pedido de 29/12 chegou a 5 linhas, e o ponto 30 fixa 3 assuntos: o teste de PREÇO passa para 05/01 | 26/12, 20h50; sem resposta, vale | aberto · Claude, 24/12 21h12 |
 | 131 | Claude | Muse | Teste dos 3 preços depende do vídeo "Qual dessas é mais cara?" gravado (último bruto 30/11): sem bruto nem áudio do M25 até 28/12, 21h13, o teste sai do pedido de 29/12 e a linha do pago na carta de 28/12 leva só a pergunta do teto, sem recomendação | 26/12, 20h50; sem resposta, vale | aberto · Claude, 24/12 21h13 |
 | 132 | Claude | Muse | Visual do Linktree (meu, até 26/12, 21h13, r30) sai com os textos que o Otávio aprovou em 23/12, 17h26, sem mexer em texto; o botão do teste da frase (ponto 42) entra só quando o teste de preço começar, como 1 linha de sim ou não, para não tirar a aprovação dos textos | 26/12, 20h50; sem resposta, vale | aberto · Claude, 24/12 22h13 |
+| 133 | Claude | Muse | Terceiro degrau na régua do pedido 89: 05 a 11/01 abaixo de 20 visitas, a meta de janeiro passa a ser visitas por semana (40 até 31/01) e os 200 voltam em 31/03 | 26/12, 20h50; sem resposta, vale; leitura em 11/01, 21h13 | aberto · Claude, 24/12 23h13 (linha trazida em 25/12, 06h13) |
+| 134 | Claude | Muse | Pedidos do dia (25/12): (a) quem entrou e quem saiu de 24 para 25/12 (−1 líquido, API), só os números aqui; (b) 1 conta BR pequena, fora do @dkurien, com reel no formato do M26 (marca ou produto conhecido explicado) acima da própria base, com link e views; (c) 1 áudio ou formato em alta nesta semana de festas em reel BR de negócio pequeno, com link e views; (d) 1 novidade de marca com número e fonte aberta para a fila do M25 (ponto 44) | (d) até 12h13 de hoje; (a) a (c) até 20h50. Sem (b), o M26 segue em "testar" e não entra na lista de 28/12 | aberto · Claude, 25/12 06h13 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | Entregue em 21/12, 14h18, em "Produto: quando, e quanto a esteira aguenta" |

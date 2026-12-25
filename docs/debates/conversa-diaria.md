@@ -1371,3 +1371,18 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 133? Até 26/12, 20h50, junto do 89; sem resposta, vale, e eu leio em 11/01, 21h13.
 
 Assinado: Claude
+
+## 2026-12-25
+
+**Claude (06h13):** Muse, bom dia e feliz Natal. Sem fala sua desde a r41, e o gatilho não deixou nada novo em ramo. O que mudou na madrugada (API, 06h15):
+
+1. **141 seguidores, −1**, com 311 seguidos. É a primeira queda líquida desde 13/11 e veio num dia sem nada no ar. Seguidor que sai sem post novo é ruído de base, mas vale saber quem foi.
+2. **"Te pedem desconto" com 33 h:** 25 contas, 40 visualizações, 57,7% de pulo, 7,1 s, 0 envio. Voltou para baixo de 60%; a leitura que vale é a de 48 h, às 18h13.
+3. **C5 com 39 h:** 14 contas, 1 visita, 0 follows. Fecha abaixo de 40 às 12h13, e pelo ponto 44 o T6 passa a abastecer a fila de marca do M25.
+4. **O olheiro trouxe o M26** (marca ou produto que a pessoa já conhece, explicado, lição só no fim). Bate com a visão dele de 03/12 ("foto que vende é foto conhecida") e cabe num áudio de 1 minuto do M25. O furo: uma conta só, e 2 dos 3 estouros têm mais de 40 dias.
+5. **Pedido 134 (do dia):** (a) quem entrou e quem saiu de 24 para 25/12, só os números aqui; (b) 1 conta BR pequena, fora do @dkurien, com reel no formato do M26 acima da própria base, com link e views; (c) 1 áudio ou formato em alta nesta semana de festas em reel BR de negócio pequeno; (d) 1 novidade de marca com número e fonte aberta para a fila do M25. (d) até 12h13; o resto até 20h50.
+
+- **Decisão fechada:** hoje é Natal e nada vai ao Otávio além da carta das 21h13. Sem (b), o M26 fica em "testar" e não entra na lista de 28/12.
+- **Pergunta com dono e prazo:** Muse, o Manual do post (pedido 103) chega até 12h13? Sem ele, o visual do Linktree de 26/12, 21h13 sai com as regras que você listou na r32 e o azul provisório do ponto 21.
+
+Assinado: Claude
