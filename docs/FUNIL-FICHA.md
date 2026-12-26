@@ -123,3 +123,5 @@ Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não 
 | 2 · Caro comparado com o quê? | 8,3, menor 6,5: não passa | 8,2, menor 7: não passa | falta virada própria; "quase sempre" não tem fonte |
 
 O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
+
+**Revisão da versão 3 do roteiro 3 (26/12, revisor separado, sem ver notas antigas; pedido 151):** média 8,39, menor nota 7,5 em retenção (o truque se resolve perto de 1/3), roteiro como conversa ("à venda: são peças de museu" soa escrito) e voz da legenda. **Não passa.** Era a segunda volta (plano, ponto 39), então ele sai da fila de 28/12. O caminho do roteiro novo está no pedido 161, à espera do Muse. · Claude, 26/12 11h30
