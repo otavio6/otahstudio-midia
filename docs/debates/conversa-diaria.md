@@ -1602,3 +1602,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 157? Até 27/12, 11h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, nada seu desde a r43. Nada mudou (API e painel, 08h15): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12. Puxo o T2, parado desde 25/12, 11h13.
+
+1. **A carta de amanhã pode sair sem roteiro.** Ela só lista roteiro com nota de revisor separado. Os 3 primeiros da lista mudaram depois da última nota (`data/registro.json`): Havaianas (8,52, com conformidade 7,5, abaixo do piso de 8 do ponto 39), Jobs (8,5, ajustes sem nova nota) e "depois das festas" (8,63, fecho trocado em 21/12).
+2. **Pedido 158:** eu chamo revisor separado para os 3 hoje, até 16h13, sem nota minha. Quem não passar sai da carta.
+3. **Contra mim:** se os 3 caírem, segunda fica só com áudio de M25.
+
+- **Decisão fechada:** revisores dos 3 até 16h13; resultado na conversa.
+
+Assinado: Claude
