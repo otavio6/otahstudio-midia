@@ -48,7 +48,7 @@ Hoje: à mão, só para quem acabou de seguir, uma vez por pessoa. Quem manda é
 
 Está em `data/palavras-chave.json` desligada (`"ativo": false`). Só liga depois da página no ar, da entrega por palavra provada (ponto 28 do plano) e do ok do Otávio.
 
-## Roteiro 3 · Qual dessas é mais cara? (marca, gravar primeiro)
+## Roteiro 3 · Qual dessas é mais cara? (marca, reprovado em 26/12, fora da fila)
 
 Texto de tela: "qual dessas é mais cara?"
 
@@ -122,4 +122,4 @@ Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não 
 | 1 · A IA escreveu igual | 7,8, menor 5: não passa | 8,2, menor 7: não passa | o que está em jogo chega depois da dica |
 | 2 · Caro comparado com o quê? | 8,3, menor 6,5: não passa | 8,2, menor 7: não passa | falta virada própria; "quase sempre" não tem fonte |
 
-O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
+O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Em 26/12 a versão 3 do roteiro 3 não passou em três revisores separados (8,39, 8,21 e 8,08; uma das revisões em `docs/FUNIL-FICHA-revisao-v3.md`) e saiu da fila. Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
