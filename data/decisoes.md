@@ -68,6 +68,7 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 
 **Guardião (26/12, 04h37)**
 - Releia 25/12 fechado (alcance, views, **visitas**) e grave em `data/performance/2026-12-25.json`. Seguidores de madrugada.
+  - **Feito (Guardião, 26/12 04h45):** 25/12 fechado em **2 de alcance, 10 views, 0 visitas**; seguidores **141** de madrugada. Semana 19–25/12 confere (128/744/14). Bloco `releitura_guardiao_2026_12_26`.
 
 **Análise (26/12)**
 - Recorte de 26/12: leitura de ~6 h às 00h de 27/12 (E27, Guardião ou debate) e parcial às 23h17 contra a barra de 57,7% (o veredito é em 28/12, 18h13, com a trava de público do pedido 141).

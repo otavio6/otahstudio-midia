@@ -1623,5 +1623,68 @@
   "campeao": "recorte 'venda esquecida' (19/12): 101 contas",
   "pior": "C5 (23/12): 14 contas; entre os reels, 'te pedem desconto' (23/12): 25 contas",
   "peca_que_trouxe_seguidor": "nenhuma medida (0 follows no C5; a API não dá follows de reel)"
+ },
+ "releitura_guardiao_2026_12_26": {
+  "lido_em": "2026-12-26T04:45-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights, media_insights)",
+  "conta": {
+   "seguidores": 141,
+   "seguindo": 311,
+   "posts_total": 97
+  },
+  "dia_25_12_fechado": {
+   "alcance": 2,
+   "views": 10,
+   "visitas_perfil": 0,
+   "contas_engajadas": 1,
+   "interacoes": 1,
+   "obs": "gravado aberto às 23h25 como 1/6/0; Natal sem peça no ar"
+  },
+  "semana_19_a_25_12": {
+   "alcance": 128,
+   "views": 744,
+   "visitas_perfil": 14,
+   "contas_engajadas": 12,
+   "gravado": [
+    128,
+    740,
+    14
+   ]
+  },
+  "semana_12_a_18_12": {
+   "alcance": 62,
+   "views": 332,
+   "visitas_perfil": 34,
+   "gravado": [
+    62,
+    332,
+    34
+   ]
+  },
+  "pecas": {
+   "te_pedem_desconto": {
+    "alcance": 25,
+    "views": 40,
+    "tempo_medio_s": 7.13,
+    "compart": 0,
+    "salvos": 0
+   },
+   "C5": {
+    "alcance": 15,
+    "views": 60,
+    "visitas_perfil": 1,
+    "follows": 0,
+    "obs": "gravado 14/58; +1 depois do fechamento do corte de 40"
+   },
+   "recorte_19_12": {
+    "alcance": 101,
+    "views": 135
+   },
+   "recorte_20_12": {
+    "alcance": 36,
+    "views": 61
+   }
+  },
+  "diferencas_acima_de_10pct": "nenhuma fora de dia aberto (25/12: 1 → 2 de alcance, número pequeno)"
  }
 }
