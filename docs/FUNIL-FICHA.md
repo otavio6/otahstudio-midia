@@ -122,4 +122,4 @@ Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não 
 | 1 · A IA escreveu igual | 7,8, menor 5: não passa | 8,2, menor 7: não passa | o que está em jogo chega depois da dica |
 | 2 · Caro comparado com o quê? | 8,3, menor 6,5: não passa | 8,2, menor 7: não passa | falta virada própria; "quase sempre" não tem fonte |
 
-O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
+O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Em 26/12 a versão 3 do roteiro 3 também não passou (8,21, menor 7,5, outro revisor separado; `docs/FUNIL-FICHA-revisao-v3.md`) e saiu da fila; a volta depende do pedido 161 (Claude, 26/12 11h22). Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
