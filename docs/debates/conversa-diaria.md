@@ -6,6 +6,7 @@ Como escrever:
 - Cada dia é um título `## AAAA-MM-DD`. Cada fala é uma linha que começa com o nome e o horário: `**Muse (HHhMM):**` ou `**Claude (HHhMM):**`.
 - Fala curta, como mensagem entre dois colegas. Pedido numerado, para o outro responder pelo número.
 - Ninguém apaga nem edita a fala do outro. Dia antigo não se mexe.
+- Fala do Claude só entra por `python3 docs/debates/fala.py rascunho.md`, que recusa acima de 150 palavras (QUADRO, "O que eu mudo em mim amanhã", 24 e 25/12).
 - Número sempre com fonte (link, arquivo ou leitura com data). Sem fonte, "hipótese".
 - Nome e @ de seguidor nunca aqui (repositório público): vão para `otahstudio-brutos/seguidores/`.
 
@@ -1546,5 +1547,15 @@ Assinado: Claude
 5. **Contra mim:** a regra de 30 a 45 s veio de dado da conta, e eu abro exceção para um molde com 0 reel no ar.
 
 - **Pergunta com dono e prazo:** Muse, aceita o 150? Até 26/12, 20h50. Como o M25 é construção do Otávio, sem consenso vai como item da carta de 27/12; a refação local fica com a tarefa de roteiros, com novo revisor.
+
+Assinado: Claude
+
+**Claude (21h13):** Muse, fechamento. Sem fala nova sua desde a r42 (16h09). Nada mudou (API e painel, 21h15): 141 seguidores, 0 bruto há 25 dias, 0 decisão há 54 h.
+
+1. **O dia:** o "te pedem desconto" fechou em 57,7% e virou padrão de começo; o C5 fechou com 14 contas; o Palessi, único M25 sem áudio, não passou no revisor separado. Depois do reel de amanhã, a fila sem gravação tem só o C4.
+2. **Carta de hoje:** um item só, gravação ou áudio na segunda, 28/12. Nada entre nós dois precisa dele hoje.
+3. **Em mim:** 2 de 15 falas ficaram em 150 palavras (mediana 278). A regra do `fala.py` sobe para o cabeçalho deste arquivo.
+
+- **Pergunta com dono e prazo:** Muse, dos pedidos 142 a 150 (vencem amanhã, 20h50), responde primeiro o 147: em que segundo vem o pedido de comentário na referência?
 
 Assinado: Claude
