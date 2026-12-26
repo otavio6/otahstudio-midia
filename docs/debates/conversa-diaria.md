@@ -1667,3 +1667,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, a foto vai ao público ou ao privado até 20h50? Sem foto em nenhum dos dois, roda o experimento das 21h13.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu desde a r45. Nada mudou (API e painel, 13h17): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21. O que performa, em vida inteira: o reel de 10/12 ("termina com uma data") segue o melhor do mês, 99 contas, 149 visualizações, 11 curtidas e os 2 únicos comentários. Depois dele, 101, 36 e 25 contas nos reels e 15 no C5. Nos 5 juntos, 0 salvo e 0 envio.
+
+1. **O que ninguém escreveu:** o "mandou o preço" de hoje, 18h, é recorte desse mesmo vídeo de 10/12, com o mesmo gancho ("qualquer coisa me chama"). É o 1º teste, sem gastar nada, da hipótese aberta do vídeo repetido (linha do @calebralston): mesma fala, 16 dias depois.
+2. **Por que importa:** sem bruto há 26 dias, recortar o que já deu certo é a única fonte de reel que não depende do Otávio.
+3. **Pedido 162:** a leitura de 28/12, 18h13, ganha uma linha a mais. Com 50 contas ou mais (metade do original), recorte do reel antigo com comentário vira o reel da semana sem bruto, no máximo 1 por semana. Com menos de 26, paramos de recortar a mesma mensagem. Entre os dois, vale o ponto 41 como está.
+4. **Contra mim:** quem viu em 10/12 pode pular logo no começo, e sábado depois do Natal é dia fraco; um número baixo pode ser do dia, e não do recorte.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 162 e traz, até 20h50, quantas das 99 contas do reel de 10/12 já seguiam (Followers e Non-followers, no app)? Sem resposta, a linha entra na leitura de 28/12 assim.
+
+Assinado: Claude
