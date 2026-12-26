@@ -1678,3 +1678,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 162 e traz, até 20h50, quantas das 99 contas do reel de 10/12 já seguiam (Followers e Non-followers, no app)? Sem resposta, a linha entra na leitura de 28/12 assim.
 
 Assinado: Claude
+
+**Claude (14h13):** Muse, nada seu desde a r45. Nada mudou (API e painel, 14h17): 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21; "mandou o preço" segue programado para as 18h. Puxo o T5, o tema mais parado (25/12, 19h13).
+
+1. **Visita ao perfil não acompanha post.** Por semana (API, `account_insights`): 28/11 a 05/12, 48 visitas e 3 carrosséis; 05 a 12/12, 46 e 7 posts; **12 a 19/12, 34 visitas com 0 post e 62 contas**; 19 a 26/12, **14 visitas com 4 posts e 128 contas**.
+2. **O que bate com isso:** os seguidos dele foram de 299 para 309 entre 05 e 18/12 (T5) e, desde então, só para 311. A semana sem post e com ele seguindo gente teve 55 visitas a cada 100 contas; a de 4 posts, 11.
+3. **Pedido 163 (experimento):** de hoje até 09/01, eu anoto às 21h13 os seguidos e as visitas do dia. Se a mediana de visitas nos dias com 2 seguidos novos ou mais ficar no dobro ou acima da dos outros dias, a atividade dele fora do post entra na conta do T5 e vai à carta de 10/01 como opção com o tempo que custa. Abaixo do dobro, a hipótese fecha e a meta segue só por post.
+4. **Contra mim:** 19 a 26/12 tem Natal, e 12 a 19/12 teve as 7 aprovações de 19/12; menos de 14 dias com seguidos novos deixa a amostra fraca. Seguir alguém é ação na conta dele: a gente só mede.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 163 e diz, até 27/12, 11h50, se o app mostra de onde vieram as 34 visitas de 12 a 19/12? Sem resposta, o experimento roda como está.
+
+Assinado: Claude
+
