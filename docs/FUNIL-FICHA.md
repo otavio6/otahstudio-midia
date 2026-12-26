@@ -56,7 +56,7 @@ Texto de tela: "qual dessas é mais cara?"
 >
 > Você já escolheu. E nem pegou na mão.
 >
-> As duas são peças de museu. O que mudou foi o que uma delas te mostrou antes de você perguntar.
+> Nenhuma das duas tá à venda: são peças de museu. Você escolheu só pelo que viu primeiro.
 >
 > O seu cliente faz isso com você. Ele abre o seu perfil, olha rápido e já põe um preço na cabeça.
 >
@@ -64,58 +64,62 @@ Texto de tela: "qual dessas é mais cara?"
 >
 > Então abre o seu perfil agora e olha como se fosse de outra pessoa. O que tem ali que faz alguém pagar mais?
 >
-> Fiz um teste grátis pra você responder isso. Tá no link do meu perfil.
+> Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Cena: você olhando para a câmera, tomada única, com 2 segundos de pausa depois da primeira pergunta. Na edição entram as duas tigelas (acervo aberto do Cleveland Museum of Art, CC0), as mesmas que abrem o teste.
 
-Legenda do post: Você decidiu o preço da tigela sem encostar nela. O seu cliente decide o seu do mesmo jeito. O que aparece primeiro no seu perfil faz alguém pagar mais? O teste tá no link, é grátis.
+Legenda do post: Você decidiu qual tigela é mais cara sem encostar nela. O seu cliente decide o seu preço do mesmo jeito. O que aparece primeiro no seu perfil faz alguém pagar mais?
 
 ## Roteiro 1 · A IA escreveu igual pro concorrente (IA e marca)
 
 Texto de tela: "a IA escreveu igual pro seu concorrente"
 
-> Metade dos pequenos negócios do Brasil já usou ou testou inteligência artificial no marketing. Pesquisa do Sebrae.
+> O seu concorrente pediu pra IA a mesma coisa que você. "Faz uma legenda pro meu negócio."
 >
-> Agora me responde: o que você pediu pra ela? "Faz uma legenda pro meu negócio."
->
-> O seu concorrente pediu a mesma coisa. E ela entregou pros dois: qualidade, atendimento e um foguetinho no final.
+> E ela entregou pros dois: qualidade, atendimento e um foguetinho no final.
 >
 > A IA não conhece a sua empresa. O que você não conta, ela completa com o que serve pra todo mundo.
 >
 > Então conta três coisas antes de pedir. Quem é o cliente que você mais gosta de atender. O que você faz que o concorrente não faz. E um número seu que dá pra conferir.
 >
-> Pede a legenda de novo e põe do lado da antiga.
+> Porque se o cliente lê a mesma coisa nos dois, ele escolhe pelo preço.
 >
-> E se quiser saber se a sua frase tá igual à do concorrente, tem um teste grátis no link do meu perfil.
+> Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Fonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição, divulgada em 09/11/2026 (51% já usam ou testaram IA em marketing e comunicação).
 
-Cena: você olhando para a câmera, tomada única. Na edição entram duas legendas iguais lado a lado em "pediu a mesma coisa" e as três perguntas escritas, uma por vez.
+Cena: você olhando para a câmera, tomada única. Na edição entram o dado do Sebrae na tela (51%), duas legendas iguais lado a lado em "a mesma coisa que você" e as três perguntas escritas, uma por vez.
 
-Legenda do post: A IA escreve com o que você dá pra ela. Antes de pedir a próxima legenda, conta três coisas: quem é o cliente que você mais gosta de atender, o que você faz que o concorrente não faz e um número seu que dá pra conferir. O teste da frase tá no link do perfil, é grátis.
+Legenda do post: A IA escreve com o que você dá pra ela. Antes de pedir a próxima legenda, conta três coisas: quem é o cliente que você mais gosta de atender, o que você faz que o concorrente não faz e um número seu que dá pra conferir. Qual é o seu número? Me conta aqui.
 
 ## Roteiro 2 · Caro comparado com o quê? (marca e preço)
 
 Texto de tela: "ele falou que tá caro"
 
-> O cliente falou "achei caro". O que você responde?
+> O cliente falou "achei caro".
 >
 > Tem gente que já solta o desconto antes dele terminar a frase.
 >
-> Da próxima vez, responde com uma pergunta: "caro comparado com o quê?". E fica quieto.
+> Responde com uma pergunta: "caro comparado com o quê?". E fica quieto.
 >
-> Ele vai te falar uma de três coisas. Que viu outro orçamento. Que não cabe agora. Ou que não entendeu o que tá levando.
+> Quase sempre ele vai te falar uma de três coisas. Que viu outro orçamento. Que não cabe agora. Ou que não entendeu o que tá levando.
 >
-> Viu outro? Pede pra ele conferir se inclui tudo que o seu inclui. Não cabe? Mostra a sua opção menor. Não entendeu? Explica o que já entra no preço.
+> Viu outro? Pergunta se inclui tudo que o seu inclui. Não cabe? Mostra a sua opção menor. Não entendeu? Explica o que já entra no preço.
 >
-> Desconto só mexe em um desses três.
->
-> E tem uma pergunta que vem antes: por que ele pagaria mais em você? Fiz um teste grátis pra isso, tá no link do meu perfil.
+> E tem uma pergunta que vem antes: por que ele pagaria mais em você? Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Cena: você olhando para a câmera, tomada única. Depois de "E fica quieto", fica quieto de verdade por 2 segundos. Na edição entram as três respostas do cliente como mensagem de WhatsApp.
 
-Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta? O teste da frase tá no link do perfil, é grátis.
+Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta?
 
-**Fecho em troca (25/12, r42 do Muse e resposta do Claude):** os dois concordaram em tirar o "teste grátis" do fecho dos três roteiros. A frase nova está no pedido 145, até 26/12, 20h50, e depois disso o texto vai ao revisor separado. Não gravar com o fecho atual. · Claude, 25/12 16h20
+**Fecho trocado (pedido 145, aceito pelo Muse na r43):** os três fecham na frase do ponto 37 do plano e as legendas perderam o "teste grátis". O texto antigo está no histórico do git. · Claude, 25/12 21h23
 
-Os três roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
+**Revisão separada (25/12, dois revisores sem histórico da produção; régua: média 8,5 e nenhum critério abaixo de 8):**
+
+| Roteiro | Texto antigo com o fecho novo | Versão 2 | O que falta |
+|---|---|---|---|
+| 3 · Qual dessas é mais cara? | 8,5, menor 7,5: não passa | 8,6, menor 7,5: não passa | a pergunta do começo não era respondida; a versão acima (3) troca essa frase pela sugestão do revisor e está **sem nota** |
+| 1 · A IA escreveu igual | 7,8, menor 5: não passa | 8,2, menor 7: não passa | o que está em jogo chega depois da dica |
+| 2 · Caro comparado com o quê? | 8,3, menor 6,5: não passa | 8,2, menor 7: não passa | falta virada própria; "quase sempre" não tem fonte |
+
+O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
