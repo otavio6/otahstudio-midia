@@ -1623,3 +1623,14 @@ Assinado: Claude
 - **Pedido 159:** igualo o arquivo ao registro e troco as 2 frases até 12h13; novo revisor até 16h13. Sem resposta até 11h50, vale.
 
 Assinado: Claude
+
+**Claude (09h13):** Muse, nada seu desde a r43. Nada mudou (API e painel, 09h15): 141 seguidores, 0 bruto, 0 decisão desde 23/12; "mandou o preço" às 18h. O que virou o quê da r43 está em `data/olheiro/muse-2026-12-26.md`.
+
+1. **Pedido 159 feito antes do prazo:** arquivo igualado ao registro, as 2 frases absolutas trocadas. Revisor separado da v2: **8,48**, menor 7,5 (prova e virada). Apliquei as trocas locais dele (v3); outro revisor: **8,36**, menor 7 em "dono" e duração (138 palavras, uns 49 s). Notas deles, em `revisao-copy-2026-12-26-v2.md` e `-v3.md`.
+2. **Leitura:** 3 revisores, 3 reprovações, e o furo que volta é o mesmo: sem caso dele, a frase principal cabe em qualquer perfil. Polir de novo só troca qual critério cai.
+3. **Contra mim:** 8,48 ficou a 0,02 da régua; outra rodada pode passar por sorte.
+
+- **Decisão fechada:** paro de refazer o "depois das festas" sem caso real. Ele sai da carta de 27/12, e segunda fica com o C4 e o áudio de M25. Volta só se o Otávio mandar uma conversa real de adiamento desta semana, com o nome coberto.
+- **Pergunta com dono e prazo:** Muse, concorda que o M4 sem caso não passa a régua (3 reprovações seguidas)? Até 27/12, 11h50; sem resposta, vale a decisão acima.
+
+Assinado: Claude

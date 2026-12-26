@@ -7707,7 +7707,7 @@
   "data": null,
   "horario": null,
   "formato": "reel",
-  "versao": 1,
+  "versao": 3,
   "titulo": "Reel: “depois das festas a gente vê”",
   "tema": "Cena de venda no WhatsApp: o cliente adia para depois das festas e o dono responde 'combinado'. Duas mensagens prontas: a da data e a da objeção.",
   "fonte": "olheiro 15/12, R3 · molde de @thiagoreis https://www.instagram.com/reel/DgSmwfBJRg3/ e do nosso Teste 07 (2026-12-10)",
@@ -7727,16 +7727,16 @@
    "tela": "A VENDA QUE SOME EM JANEIRO",
    "fala": [
     "Seu cliente falou \"depois das festas a gente vê\", e você respondeu \"combinado\".",
-    "Cara, essa venda acabou de sumir.",
+    "Cara, você acabou de deixar essa venda pra sorte.",
     "Em janeiro ele volta com IPVA, matrícula, mala pra desfazer, e você com vergonha de chamar.",
-    "Só que tem gente que escuta isso e entra em janeiro com horário marcado. Com duas mensagens. Sabe quais?",
-    "\"Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?\"",
-    "E se ele fugir da data, vem a segunda: \"o que ficou faltando pra você?\" Aí aparece o motivo de verdade.",
     "Procura \"depois das festas\" no calendário. Não existe. Quem põe a data é você.",
-    "Digita \"festas\" na busca do WhatsApp e manda a primeira pra cada um, hoje. Aí você descansa sem conversa parada na cabeça.",
-    "Manda esse vídeo pra quem responde o WhatsApp com você."
+    "E dá pra pôr essa data com duas mensagens. Sabe quais?",
+    "\"Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?\"",
+    "E se ele fugir da data, vem a segunda: \"o que ficou faltando pra você?\" Aí costuma aparecer o motivo de verdade.",
+    "Digita \"festas\" na busca do WhatsApp e manda a primeira pra cada um, hoje. Aí você descansa sem conversa parada.",
+    "Manda esse vídeo pra quem responde o WhatsApp com você, antes do próximo \"combinado\"."
    ],
-   "batidas": "gancho 0–4 s · cena 4–11 s · tensão 11–17 s · virada (a resposta pronta) 17–24 s · desdobramento 24–31 s · princípio 31–36 s · ação 36–42 s · chamada 42–45 s",
+   "batidas": "gancho 0–4 s · cena 4–11 s · virada (quem põe a data é você) 11–17 s · as duas mensagens 17–31 s · alívio 31–36 s · ação 36–42 s · chamada 42–45 s",
    "cena": "Falado para a câmera, celular na mão. Atrás do título, print de conversa genérica com a última mensagem 'depois das festas a gente vê'. Durante a fala 7, texto de tela: tira o 'claro' e troca o dia e a hora de cada um.",
    "gravacao": "~140 palavras, até 45 s. Usando um gancho de reserva, pular a frase 1 e abrir a 2 com 'Em janeiro o cliente volta'. Perde a validade por volta de 30/12.",
    "tipo": "seguidor"
@@ -7745,7 +7745,7 @@
   "copy_skill": "copythinkers/viral",
   "notas": {
    "copy": 8.63,
-   "copy_obs": "A5 independente, 16/12: 8,55 (reprova por retenção e duração) → 8,63 (passa, nenhum abaixo de 8)"
+   "copy_obs": "A5 independente, 16/12: 8,55 (reprova por retenção e duração) → 8,63 (passa, nenhum abaixo de 8) · 26/12: A5 independente 7,95, não passa (julgou o arquivo com o fecho antigo); versão 2 sem nota · v2: A5 independente 8,48, não passa (menor 7,5 em prova e virada); v3 sem nota"
   },
   "status": "roteiro",
   "gravar_em": "1º da fila (sessão de sábado, 19/12, ou antes)",
@@ -7765,6 +7765,16 @@
     "em": "2026-12-21T12:18-03:00",
     "por": "debate",
     "o_que": "última fala trocada para o pedido de envio, já acordado em 20/12 (plano, ponto 25); a nota 8,63 é do texto com o fecho anterior"
+   },
+   {
+    "em": "2026-12-26T09:20-03:00",
+    "por": "debate",
+    "o_que": "pedido 159: roteiro.md igualado ao registro (fecho em envio) e as 2 frases absolutas trocadas (falas 2 e 4), pela revisão A5 de 26/12 (7,95, não passa). A nota 8,63 não vale para esta versão; novo revisor separado até 16h13"
+   },
+   {
+    "em": "2026-12-26T09:45-03:00",
+    "por": "debate",
+    "o_que": "versão 3: trocas locais 1 a 4 do revisor A5 da versão 2 (8,48, não passa por 0,02; prova e virada em 7,5): frase do calendário sobe para a virada, 'com horário marcado' sai, 'costuma aparecer', chamada com 'antes do próximo combinado', 'na cabeça' sai. Sem nota; revisor novo"
    }
   ]
  },
