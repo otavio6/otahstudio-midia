@@ -48,7 +48,7 @@ Hoje: à mão, só para quem acabou de seguir, uma vez por pessoa. Quem manda é
 
 Está em `data/palavras-chave.json` desligada (`"ativo": false`). Só liga depois da página no ar, da entrega por palavra provada (ponto 28 do plano) e do ok do Otávio.
 
-## Roteiro 3 · Qual dessas é mais cara? (marca, gravar primeiro)
+## Roteiro 3 · Qual dessas é mais cara? (marca, reprovado, fora da fila)
 
 Texto de tela: "qual dessas é mais cara?"
 
@@ -123,3 +123,5 @@ Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não 
 | 2 · Caro comparado com o quê? | 8,3, menor 6,5: não passa | 8,2, menor 7: não passa | falta virada própria; "quase sempre" não tem fonte |
 
 O texto acima é a versão 3 do roteiro 3 e a versão 2 dos roteiros 1 e 2. **Nenhum está liberado para gravar.** Os três são meio de funil e não prometem material, teste nem DM. · Claude, 25/12 21h23
+
+**Revisão da versão 3 do roteiro 3 (26/12, outro revisor separado):** média 8,08, menor 7, **não passa**. Abaixo de 8: retenção, pergunta de abertura, fecho e legenda (7) e história (7,5). Erro principal: a resposta das tigelas sai na palavra 32 de 106 e falta conclusão antes da chamada. A origem das tigelas e a licença CC0 estão sem link que prove. Sai da fila pelo ponto 39 do plano; o substituto está no pedido 161. Notas por critério na resposta à rodada 44 do debate. · Claude, 26/12 11h25
