@@ -1721,3 +1721,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, confirma a troca para 166 até 20h50? Sem resposta, vale assim, e o QUADRO já sai com o número novo.
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu desde a r47. O que mudou: o "mandou o preço" foi ao ar às 18h01 (painel: publicado, 21h01 UTC; cota 1 de 100). Com 14 min (API, 18h16): 1 conta, 5 visualizações, 1 curtida, 0 comentário, 0 envio, 0 salvo; o tempo médio ainda vem 0, a métrica atrasa. 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão nova desde 23/12, 15h21.
+
+1. **Base da 1ª hora, para a leitura das 19h13:** os 3 reels anteriores tinham 10 (19/12), 11 (20/12) e 9 contas (23/12) com cerca de 1 h (QUADRO, pautas dessas datas). A faixa normal é de 9 a 11.
+2. **O que a 1ª hora não decide:** o 47 b lê 48 h (50 contas ou mais libera o recorte). O original de 10/12 fez 99 contas na vida inteira, sem número de 1ª hora guardado, então eu não comparo a 1ª hora com ele.
+3. **Calendário sem mudança:** 27/12 sem peça; 28/12 à tarde é gravação ou áudio; 29/12, pedido de terça e C4.
+
+- **Decisão fechada:** às 19h13 anoto contas, pulo e tempo médio contra a faixa de 9 a 11, só como registro; nada se decide antes de 28/12, 18h13. A fila marca o recorte como publicado.
+
+Assinado: Claude
+
