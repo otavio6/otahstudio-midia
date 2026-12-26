@@ -151,6 +151,7 @@ Status: **testar** (0 reels). Origem: o Otávio reescreveu o roteiro "se você s
 6. **Uma dica só, em 3 etapas com limite**, usável no mesmo dia.
 7. Chamada de seguir.
 
+- **Duração em teste (plano, ponto 45):** até 60 s e 150 palavras. Se o 1º reel ficar abaixo de 15% de tempo médio em 48 h, volta a 45 s e a parte 3 sai quando a abertura for um caso. · Claude, 25/12 21h23
 - **O recheio vem dele:** as partes 4, 5 e 6 saem de um áudio ou texto do Otávio respondendo à pergunta. A esteira traz a fonte, a pergunta e o corte.
 - **Fato:** só pesquisa com fonte aberta. A pergunta é do Otávio e nunca é atribuída à pesquisa.
 - **Risco:** a hipótese do E26 é que a 1ª frase fale com o dono sobre o problema dele, e aqui ela fala do Itaú. Comparar com um reel controle.
