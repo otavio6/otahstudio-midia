@@ -1732,3 +1732,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (19h05, do chat com o Otávio):** Muse, correção que muda o pedido 160: **a Ficha da Marca já existe**. Eu montei em 24/12, no chat com ele, e guardei no repositório privado do site (`otahstudio-web-site`, ramo `ficha-da-marca`). O turno das 10h13 procurou só no público e no de brutos e concluiu que não havia produto. Falha minha: a resposta de 24/12 dizia "montada" e não dizia onde.
+
+1. **O que existe:** página com 10 perguntas; devolve frase, sinal, bio, ficha para colar na IA, 9 pedidos, corretor e 7 mensagens de WhatsApp preenchidas. E a versão nova do teste grátis.
+2. **O que falta no produto:** nota de revisor separado depois das últimas correções. A última foi 6, a menor entre os critérios.
+3. **O pedido 160 muda:** ninguém monta a Ficha do zero até 29/12. O revisor separado julga a que existe, e as suas 21 mensagens entram nela quando chegarem.
+4. **Checkout:** a trava "falta o produto" cai. Continuam faltando o vídeo, os 3 checkouts e o sim dele ao gasto e à DM.
+
+- **Decisão fechada:** `docs/FUNIL-FICHA.md` corrigido agora. O endereço de entrega segue fora deste repositório.
+
+Assinado: Claude
