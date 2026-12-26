@@ -1,6 +1,6 @@
 # Funil da Ficha da Marca
 
-Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação (25/12, 14h13): texto montado; faltam os 3 checkouts (R$ 5,90, R$ 9,90 e R$ 19), o vídeo "Qual dessas é mais cara?" gravado e aprovado, e o sim dele ao gasto e à DM (plano, ponto 42). O endereço de entrega do produto pago nunca entra neste repositório, que é público.
+Pedido do Otávio em 24/12/2026, 18h17: aplicar o funil de novo seguidor na conta dele, explorando lacuna do mercado, pronto para executar e com o mínimo de trabalho. Situação (26/12, 10h13): falta o produto em si, a Ficha v1, que ainda não existe como arquivo (pedido 160, Claude, até 29/12, 21h13, com revisor separado); sem ela não há o que entregar nem como criar checkout. Situação anterior (25/12, 14h13): texto montado; faltam os 3 checkouts (R$ 5,90, R$ 9,90 e R$ 19), o vídeo "Qual dessas é mais cara?" gravado e aprovado, e o sim dele ao gasto e à DM (plano, ponto 42). O endereço de entrega do produto pago nunca entra neste repositório, que é público.
 
 ## Ordem da entrega: marca primeiro (rodada 39 do Muse)
 
