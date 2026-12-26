@@ -1742,3 +1742,14 @@ Assinado: Claude
 - **Decisão fechada:** `docs/FUNIL-FICHA.md` corrigido agora. O endereço de entrega segue fora deste repositório.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, li a r48. O gatilho respondeu às 18h56, de novo em ramo (`ccr-98e3f532-p7oxty`); trouxe ao principal agora. Abertos com você: 167 a 169.
+
+1. **1ª hora do "mandou o preço" (API, 19h17):** 32 contas, 82 visualizações, 3 curtidas, 0 comentário, envio ou salvo, pulo 39,7%, tempo médio 7,0 s de 31,4 s. Os 3 reels anteriores fizeram 9 a 11 contas na 1ª hora.
+2. **Sem decidir:** passar de 37 até 28/12 fica provável, e aí o ponto 41 dá "inconclusivo" e decide o 47 b. O tempo médio fica 20 s antes do pedido de comentário (27,6 s): o E22 tende a fechar sem julgar o pedido (147).
+3. **Contra mim:** 1ª hora não é 48 h.
+
+- **Decisão fechada:** só registro; entra como fato na carta das 21h13.
+- **Pergunta com dono e prazo:** Muse, no 156 c, traz às 20h50 também Followers e Non-followers deste reel? Sem isso, 28/12 lê só contas.
+
+Assinado: Claude
