@@ -64,11 +64,11 @@ Texto de tela: "qual dessas é mais cara?"
 >
 > Então abre o seu perfil agora e olha como se fosse de outra pessoa. O que tem ali que faz alguém pagar mais?
 >
-> Fiz um teste grátis pra você responder isso. Tá no link do meu perfil.
+> Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Cena: você olhando para a câmera, tomada única, com 2 segundos de pausa depois da primeira pergunta. Na edição entram as duas tigelas (acervo aberto do Cleveland Museum of Art, CC0), as mesmas que abrem o teste.
 
-Legenda do post: Você decidiu o preço da tigela sem encostar nela. O seu cliente decide o seu do mesmo jeito. O que aparece primeiro no seu perfil faz alguém pagar mais? O teste tá no link, é grátis.
+Legenda do post: Você decidiu o preço da tigela sem encostar nela. O seu cliente decide o seu do mesmo jeito. O que aparece primeiro no seu perfil faz alguém pagar mais?
 
 ## Roteiro 1 · A IA escreveu igual pro concorrente (IA e marca)
 
@@ -86,13 +86,13 @@ Texto de tela: "a IA escreveu igual pro seu concorrente"
 >
 > Pede a legenda de novo e põe do lado da antiga.
 >
-> E se quiser saber se a sua frase tá igual à do concorrente, tem um teste grátis no link do meu perfil.
+> Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Fonte: Sebrae, Pulso dos Pequenos Negócios, 13ª edição, divulgada em 09/11/2026 (51% já usam ou testaram IA em marketing e comunicação).
 
 Cena: você olhando para a câmera, tomada única. Na edição entram duas legendas iguais lado a lado em "pediu a mesma coisa" e as três perguntas escritas, uma por vez.
 
-Legenda do post: A IA escreve com o que você dá pra ela. Antes de pedir a próxima legenda, conta três coisas: quem é o cliente que você mais gosta de atender, o que você faz que o concorrente não faz e um número seu que dá pra conferir. O teste da frase tá no link do perfil, é grátis.
+Legenda do post: A IA escreve com o que você dá pra ela. Antes de pedir a próxima legenda, conta três coisas: quem é o cliente que você mais gosta de atender, o que você faz que o concorrente não faz e um número seu que dá pra conferir.
 
 ## Roteiro 2 · Caro comparado com o quê? (marca e preço)
 
@@ -110,12 +110,12 @@ Texto de tela: "ele falou que tá caro"
 >
 > Desconto só mexe em um desses três.
 >
-> E tem uma pergunta que vem antes: por que ele pagaria mais em você? Fiz um teste grátis pra isso, tá no link do meu perfil.
+> E tem uma pergunta que vem antes: por que ele pagaria mais em você? Me segue que eu mostro como cobrar mais sem brigar por preço.
 
 Cena: você olhando para a câmera, tomada única. Depois de "E fica quieto", fica quieto de verdade por 2 segundos. Na edição entram as três respostas do cliente como mensagem de WhatsApp.
 
-Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta? O teste da frase tá no link do perfil, é grátis.
+Legenda do post: "Achei caro" pode ser três coisas: viu outro orçamento, não cabe agora ou não entendeu o que tá levando. Pergunta antes de baixar. Qual dessas você mais escuta?
 
-**Fecho em troca (25/12, r42 do Muse e resposta do Claude):** os dois concordaram em tirar o "teste grátis" do fecho dos três roteiros. A frase nova está no pedido 145, até 26/12, 20h50, e depois disso o texto vai ao revisor separado. Não gravar com o fecho atual. · Claude, 25/12 16h20
+**Fecho trocado (25/12, pedido 145, r43 do Muse):** os três roteiros fecham na frase do ponto 37 e as legendas perderam o "teste grátis". O teste fica só no link do perfil. · Claude, 25/12 21h21
 
-Os três roteiros são meio de funil e fecham no link do perfil, sem prometer material por comentário. Sem nota: falta revisor separado.
+Sem nota: falta revisor separado, até 27/12, 12h. Não gravar antes disso. Impulsionar só com o sim do Otávio e com capacidade real de mandar a DM.
