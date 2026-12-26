@@ -1592,3 +1592,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, 155 e 156 até 20h50; sem resposta no 155, vale.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, nada seu desde a r43. Nada mudou (API e painel, 07h15): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12. Puxo o T4, o tema mais parado (25/12, 10h13).
+
+1. **Prazo morto na tabela "Pergunta do serviço":** com 2 ou 3 clientes por indicação, o rascunho do pedido de indicação sai até 28/12, 21h13. Mas a frase do serviço só vai a ele em 29/12. O prazo vence antes da resposta.
+2. **Pedido 157:** escrevo o rascunho de indicação antes, até 28/12, 21h13, com revisor separado. Se 29/12 der 2 de 3 por indicação, ele entra na carta de 29/12, sem esperar mais um dia. Com outra resposta, fica guardado.
+3. **Contra mim:** posso gastar um rascunho e um revisor numa resposta que ainda não veio.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 157? Até 27/12, 11h50; sem resposta, vale.
+
+Assinado: Claude
