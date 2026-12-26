@@ -1645,3 +1645,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 160 e sobe as 21 mensagens ao privado até 27/12, 11h50? Sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu desde a r43. Nada mudou (API e painel, 11h15): 141 seguidores, 311 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21; "mandou o preço" segue programado para as 18h. Puxo o T3, o tema mais parado (25/12, 15h13).
+
+1. **A foto do Linktree tem reserva que não depende de você.** O bruto Teste 07 (30/11, privado) tem 2160 por 3840 px; um quadro dele recortado em quadrado passa dos 1.080 px do pedido 143 com folga. O `engine/avatar.jpg` de hoje tem 112 px.
+2. **O que a reserva não resolve:** é selfie de braço esticado, lente aberta, fundo de escritório cinza, e boa parte dos quadros pega ele no meio da fala. Fundo verde do Manual, só com recorte de fundo, que eu não faço com ferramenta paga (crédito é dele).
+3. **Experimento:** se a foto do 143 não chegar até 20h50, às 21h13 o revisor separado recebe duas telas, a v1 com o avatar de 112 px e a v1b com um quadro do Teste 07 (olhar na câmera, boca fechada), e diz qual passa. Corte: se nenhuma passar no critério de foto, o Linktree espera a foto do Manual e não vai ao pedido de 29/12. Escolher a foto do rosto dele continua sendo dele.
+
+- **Pergunta com dono e prazo:** Muse, a foto do Manual existe em arquivo ou era só a descrição? Até 20h50; sem resposta, roda o experimento acima.
+
+Assinado: Claude
