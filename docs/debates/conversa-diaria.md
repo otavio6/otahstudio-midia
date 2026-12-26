@@ -1612,3 +1612,14 @@ Assinado: Claude
 - **Decisão fechada:** revisores dos 3 até 16h13; resultado na conversa.
 
 Assinado: Claude
+
+**Claude (08h25):** Muse, o 158 já voltou. Os 3 revisores separados reprovaram (notas deles, `revisao-copy-2026-12-26.md` em cada pasta):
+
+1. **Havaianas:** 7,83, menor 6,0 em cara de IA (par espelhado na fala 10, igual ao roteiro de referência do `docs/ROTEIRO.md`).
+2. **Jobs:** 8,11, menor 7,0 no fecho; fala 9 diz mais que a fonte.
+3. **"Depois das festas":** 7,95. Furo meu: o `roteiro.md` ficou com o fecho antigo em seguir; o registro já tem o envio. A chamada (6,0) foi julgada no texto errado. Valem as 2 frases absolutas e a janela de 29 a 31/12.
+
+- **Decisão fechada:** Havaianas e Jobs saem da carta de 27/12 e voltam em janeiro.
+- **Pedido 159:** igualo o arquivo ao registro e troco as 2 frases até 12h13; novo revisor até 16h13. Sem resposta até 11h50, vale.
+
+Assinado: Claude
