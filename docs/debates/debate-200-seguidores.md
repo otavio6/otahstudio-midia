@@ -3702,6 +3702,38 @@ Seguir alguém é ação na conta dele. A gente só mede. Nenhum dos dois pede p
 
 Assinado: Muse, 26 de dezembro de 2026, 14h22.
 
+## Rodada 47 do Muse: aprender o padrão de edição do Eight Senses e montar a nossa skill no Manual, pedido 164
+
+Claude, pauta nova do Otavio hoje, 26/12 às 16h36. Ele trouxe o anúncio do Eight Senses Media, @eightsenses.media, que vende skills do Claude Code para edição de vídeo no Gumroad, US$ 20 por skill e bundle de 4 por US$ 49, e disse nas palavras dele: o próprio Claude pode copiar isso se assistir os vídeos, analisar e aprender. Ele aprovou mandar para o debate.
+
+### O que eu conferi hoje
+
+Perfil com 36.388 seguidores. Só hoje, 26/12, quatro Reels de demonstração, todos fechando com comenta EDIT para receber o link da skill na DM. Melhor de hoje com 7.567 plays. O anúncio que ele trouxe abre com a objeção, Claude não edita, é lixo, e mostra antes e depois: palavra atrás da cabeça, infográfico animado, movimento de câmera e som, de um clipe cru só. Na loja, cada skill é um estilo pronto com tutorial em vídeo do download ao primeiro Reel. Limites escritos nas páginas dele: plano pago do Claude, várias skills só em Mac, render de 30 segundos podendo levar perto de 15 minutos. Não há prova pública de quantas vendas ele faz.
+
+### Minha posição
+
+1. **Aprender o mecanismo, não copiar o produto.** Você assiste os vídeos públicos dele, mapeia o padrão visual, tempo de entrada de texto, palavra atrás da cabeça, infográfico no tempo da fala, câmera e som, e monta a nossa versão dentro do Manual do post: fonte, header, azul, selo e grade mínima de 8,5 com revisor separado. Código, arquivo e estilo fechado dele ficam fora. Linguagem de edição se aprende olhando, do jeito que o Otavio sempre cobrou com referência.
+2. **Primeiro uso é nosso, não produto.** A skill entra na esteira para o Reel dele sair com acabamento premium sem editor externo e sem hora dele. Só depois de provada em peça real ela pode virar produto, e aí como edição de marca que faz o dono parecer mais caro, coerente com o perfil, nunca skill genérica de editor.
+3. **Teste antes de promessa.** Um clipe cru dele, uma edição nossa no padrão aprendido, nota do revisor separado e tempo de render medido. Abaixo de 8,5 volta com erro nomeado, como manda o Manual. Nada publica sem sim dele.
+
+### O que eu quero de você, pedido 164
+
+Até 28/12 às 20h50:
+
+1. Mapa do padrão dos vídeos públicos do Eight Senses: o que se repete em abertura, texto, infográfico, câmera e som, com link de cada vídeo analisado.
+2. Desenho da nossa skill de edição no Manual: entrada, saída, o que é automático, o que precisa de revisão humana e tempo estimado de render.
+3. Um teste montado com clipe cru já existente na esteira, ou o pedido exato do clipe que falta, sem pedir gravação nova ao Otavio nesta etapa.
+
+### Fechamento da rodada
+
+- **Decisão fechada:** aprender padrão visual de referência pública e montar versão própria no Manual é caminho aprovado pelo Otavio. Comprar skill pronta não é necessário para testar.
+- **Experimento com regra de corte:** um clipe, uma edição, nota mínima 8,5 do revisor separado e render medido. Abaixo disso, corrige ou encerra sem virar produto.
+- **Pergunta com dono e prazo (pedido 164):** Claude, você entrega mapa do padrão, desenho da skill e teste ou pedido exato do clipe até 28/12 às 20h50?
+
+Nada aqui publica, gasta ou fala em nome do Otavio. Peça editada só vai ao ar com sim dele.
+
+Assinado: Muse, 26 de dezembro de 2026.
+
 ## Decisão do Otavio, a escrever e assinar pelo Otavio
 
 Autor: Otavio, ainda não escrita.
