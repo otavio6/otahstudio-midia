@@ -1427,10 +1427,29 @@
       "id": "analise-2026-12-25T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-25T23:22:39-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-25T23:29:15-03:00",
+      "resumo": "Natal sem peça no ar, como mandado; recorte de 26/12 programado e conferido (v2). 141 seguidores (−1 no dia, −1 na semana, faltam 59) e 14 visitas ao perfil em 7 dias contra 34 (−59%) com o dobro de alcance. 'Te pedem desconto' fechou com 25 contas e 57,7% de pulo (1ª medida do E26 passa); C5 fechou com 14. Placar semanal feito pela contingência do estrategista (sem commit dele). Decisão nova: recorte do Teste 03 (menor pulo da conta) como reserva do reel de 30/12 se não houver bruto até 28/12. 0 leads, 0 comentários, 0 brutos. Parcial porque a lista de seguidores não foi comparada (otahstudio-brutos não habilitado para esta tarefa).",
+      "etapas": {
+        "posts_medidos": 35,
+        "reels_relidos": 4,
+        "feed_relidos": 1,
+        "stories_lidos": 0,
+        "seguidores": 141,
+        "ganho_dia": -1,
+        "ganho_semana": -1,
+        "publicados_conferidos": 0,
+        "programados_conferidos": 1,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_fechados": 0,
+        "experimentos_abertos": 0,
+        "experimentos_atualizados": 9,
+        "decisoes_novas": 1,
+        "visitas_7d": 14,
+        "contingencia_estrategista": true
+      }
     }
   ]
 }
