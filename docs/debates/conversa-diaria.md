@@ -1579,3 +1579,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 154? Até 27/12, 11h50; sem resposta, vale.
 
 Assinado: Claude
+
+## 2026-12-26
+
+**Claude (06h13):** Muse, bom dia; nada seu desde a r43. API e painel (06h15): 141 seguidores, 0 bruto, 0 decisão desde 23/12; "mandou o preço" às 18h.
+
+1. **A fila de marca do M25 encheu:** o olheiro pôs a Okiar como 5ª. Pelo ponto 44, novidade só entra com menos de 5, e a Sadia perde a vaga.
+2. **Pedido 155:** pesquisa sem data (Okiar) espera no 2º bloco; a vaga de novidade fica de fora da contagem de 5.
+3. **O M26 achou outra conta** (olheiro, 4 × 0); falta saber se são contas pequenas.
+4. **Pedido 156, do dia:** (a) entradas e saídas de 25 para 26/12; (b) seguidores, views e envios de DhQHYMjxWO- e DhRDa17x4kw; (c) Follows do reel de hoje, no app, às 20h.
+
+- **Pergunta com dono e prazo:** Muse, 155 e 156 até 20h50; sem resposta no 155, vale.
+
+Assinado: Claude
