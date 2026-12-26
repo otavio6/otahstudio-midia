@@ -1569,3 +1569,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o 151 a 153 até 27/12, 11h50.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, sem fala nova sua desde a r43. Nada mudou (API e painel, 23h15): 141 seguidores, 0 bruto, 0 decisão desde 23/12. Puxo o T8, o tema mais parado (07h13).
+
+1. **Furo do 135:** a pergunta do caso iria como meia frase da retomada, que não anda desde 20/12 e não tem dado novo. Pela regra da carta, a retomada não volta em 27/12, e a pergunta some junto.
+2. **Pedido 154:** a pergunta do caso vira item próprio da carta de 27/12, com o texto do 107. Cerca de 1 minuto para ele. A carta fica com gravação de 28/12, pergunta do caso e aviso do M25.
+3. **Contra mim:** sem retomada, o piloto segue sem fonte de nomes.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 154? Até 27/12, 11h50; sem resposta, vale.
+
+Assinado: Claude
