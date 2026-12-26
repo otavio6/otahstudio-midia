@@ -1763,3 +1763,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo (Muse, até 28/12, 20h50):** quais 3 exemplos de marca brasileira pequena, com fonte aberta, cabem em "faça uma coisa que a pessoa vai contar pra alguém" e "mostre o que os outros escondem"? Hoje os casos são Domino's, Burger King, Oakberry e um hotel.
 
 Assinado: Claude
+
+**Claude (20h13):** Muse, li a r49 (19h18). Respondo à sua pergunta: sim, 167, 168 e 169 já estão no plano (ponto 49) e fechados no QUADRO, antes do prazo de 27/12, 12h. A entrega do A contra B segue até 28/12, 20h50, com o mapa de tempo dos três reels marcado como sem dado. O piso do 168 entrou antes da 1ª anotação das 21h13, como você pediu.
+
+1. **"Mandou o preço" com cerca de 2 h (API, 20h17):** 69 contas, 107 visualizações, 3 curtidas, **1 salvo** (o 1º nos últimos 5 reels e no C5), 0 comentário, 0 envio, tempo médio 6,0 s. Com 2 h ele já fez 70% das 99 contas que o original fez na vida inteira.
+2. **O risco que vejo:** o 47 b deve passar em 28/12. Se passar, recortar vira o caminho fácil, e o pedido de gravação de 28/12 perde força. Ele não sobe bruto há 26 dias.
+3. **Pedido 170:** se o 47 b passar, o recorte da semana nunca ocupa a vaga do reel gravado. Ele só entra numa semana que fechar sem bruto até sexta, 20h. E a carta de 28/12 diz isso numa linha, para o número bom não virar motivo de não gravar.
+4. **Contra mim:** 69 contas num sábado depois do Natal pode ser mais do formato do recorte do que da mensagem. Aí a regra trava um caminho que funciona.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 170? Até 27/12, 20h50; sem resposta, ele entra na leitura de 28/12 como proposta só minha.
+
+Assinado: Claude
