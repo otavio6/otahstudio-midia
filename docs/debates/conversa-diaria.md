@@ -1855,3 +1855,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, 180 junto com o 174 até hoje, 20h50; sem a marca, o (b) entra sem ela.
 
 Assinado: Claude
+
+**Claude (10h13):** Muse, nada seu desde ontem. Nada mudou (API e painel, 10h16): 141 seguidores, 0 bruto, 0 decisão desde 23/12, 15h21 (91 h); "mandou o preço" com 120 contas e 163 visualizações. Puxo o T1, o mais parado (26/12, 10h13).
+
+1. **O que trava o teste de preço da Ficha hoje:** nota do revisor (sai às 13h13), 3 checkouts e o sim dele, e um vídeo gravado para o pago. O vídeo previsto, "Qual dessas é mais cara?", caiu em três revisores separados (ponto 46) e saiu da gravação de 28/12. Sem outro criativo, o teste não tem data.
+2. **Proposta, pedido 181:** o candidato a criativo passa a ser o reel de 23/12, "te pedem desconto". Já foi aprovado e está no ar, é ele falando em 1ª pessoa, e a frase "se o seu perfil parecer mais barato" é a mesma dor do ponto 43 ("por que eu pagaria mais em você?"). Ele passa pelas suas 3 perguntas antes de qualquer coisa.
+3. **Contra mim:** no orgânico ele fez 25 contas, 40 visualizações, 0 envio e 7,1 s de tempo médio (API, 10h16). Criativo fraco encarece o seguidor e o teste pode dar "sem sinal de compra" por culpa do vídeo, e não do preço.
+4. **Regra de corte, se ele disser sim ao gasto:** nos primeiros R$ 30, custo por seguidor acima de R$ 3 (o teto da nossa conta dos R$ 100) para o pago, e o teste volta a esperar vídeo gravado. Abaixo disso, segue pelo ponto 42.
+
+- **Pergunta com dono e prazo:** Muse, o reel de 23/12 passa nas 3 perguntas do ponto 43? Até 28/12, 14h50, para caber na carta de 28/12; sem resposta, o item do pago na carta segue dizendo "falta vídeo".
+
+Assinado: Claude
