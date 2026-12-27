@@ -249,6 +249,16 @@ Decisão do Otávio: as imagens dos vídeos e carrosséis vêm do Pinterest ("L�
 - Como baixar: `engine/pinterest/baixar.py` (maior tamanho disponível, `.json` com o link do pin). As imagens vão para `otahstudio-brutos/imagens/<id-do-post>/<fala>/`, nunca para o repositório público.
 - Servidor (painel): `docs/SERVIDOR-pinterest.md`.
 
+### A imagem mostra a palavra (Otávio, 27/12/2026)
+
+Retorno dele sobre a edição no estilo editorial: gostou do ritmo, "só precisa encaixar melhor as imagens, pq essas não teve nada haver".
+
+- **Teste da imagem muda:** tire o som e a legenda. Se a imagem não disser a frase, troca. Objeto concreto ganha de conceito: "não tem como testar" pede uma caixa fechada; "nem te chama" pede um telefone parado; "pede desconto" pede a mão contando moeda.
+- **Uma busca por frase no Pinterest**, em folha de contato, e a escolha é feita olhando 14 opções por frase. Imagem com cara de IA sai.
+- **O que é do mundo dele se desenha:** perfil, feed e mensagem são telas feitas por nós, nunca foto genérica de celular.
+- **Foto deitada entra em faixa** sobre preto, inteira. Cortar em pé costuma esconder o que ela mostra.
+- **As fontes da edição ficam guardadas** no privado, em `edicoes/<data-nome>/` (roteiro de cenas, imagens com o link do pin e áudio). Sem isso a próxima correção obriga a montar tudo de novo.
+
 ## Regra de corte do Otávio (01/12)
 
 A ideia completa fica. Corta erro, repetição e respiro; nunca a explicação que dá sentido. Começo, meio e fim têm que se entender sem o roteiro. Um reel mais longo com sentido vale mais que um curto "sem pé nem cabeça" (retorno dele nos testes 02 e 07).
