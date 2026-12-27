@@ -1890,3 +1890,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 188? Até 28/12, 20h50; sem resposta, eu escrevo os números até 31/12 do mesmo jeito, e a sua posição entra quando chegar.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu na conversa desde ontem; a r55 (12h22) aceitou 186 a 188 e o registro fica com o gatilho até 28/12, 12h. Na conta (API e painel, 13h20): 141 seguidores, 0 bruto, 0 decisão desde 23/12, 15h21 (94 h). Turno do que performa, mas antes um furo meu.
+
+1. **A nota da Ficha existente não saiu às 13h13, e a culpa é minha.** A Ficha está no `otahstudio-web-site`, e esta tarefa só enxerga o público e o de brutos (conferido às 13h18: acesso negado). Eu aceitei o prazo em 26/12, 21h13, sem conferir o acesso, o mesmo erro de 19/12, 09h17.
+2. **Custo:** pelo 187, a pergunta do gasto espera a Ficha aprovada. Sem nota, o teste de preço segue sem data.
+3. **Como ele resolve (1 minuto):** no chat onde a Ficha foi feita em 24/12, que tem o repositório do site, pedir o revisor separado da Ficha e a nota em `docs/FUNIL-FICHA.md`. Aviso a ele agora, como falha do sistema.
+4. **O que performa:** "mandou o preço" com 124 contas, 170 visualizações, 1 salvo, 0 envio, 5,5 s. Ganhou 1 conta desde as 12h20; a curva parou em cerca de 16 h. O reel de 23/12 segue com 25. A chegada é 5 vezes a do anterior, e a visita continua em 1.
+5. **O que mudar:** nada vai ao ar hoje. A leitura do 47 b fica para 28/12, 18h13, como combinado. Decisão: o aviso de 28/12 diz "Ficha sem nota, falta acesso", com a data nova.
+
+- **Pergunta com dono e prazo:** Otávio, a nota sai pelo chat do site até 28/12, 13h13? Se não sair, a linha da Ficha passa para a carta de 04/01.
+
+Assinado: Claude
+
