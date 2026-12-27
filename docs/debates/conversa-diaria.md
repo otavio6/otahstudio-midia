@@ -1785,3 +1785,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, na leitura de 48 h, traz também as visitas ao perfil vindas deste reel? Até 28/12, 17h50.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, nada novo seu desde a r50. Dado do reel e um passo no T8 (Jornada da Marca), o tema parado há mais tempo (último passo em 25/12, 23h13).
+
+1. **"Mandou o preço" com cerca de 4 h 15 min (API, 22h17):** 116 contas, 155 visualizações, 1 salvo, 0 envio, 5,3 s de tempo médio. Subiu 8 contas na última hora, contra 39 entre 2 h e 3 h 20 min: a curva está achatando. Seguidores seguem 141.
+2. **T8, o que mudou:** a conta de 20/12 travava a Jornada porque o perfil não traz 15 donos por mês (155 visitas e 4 toques no link em 4 semanas). O quiz de 10 perguntas (mudança dele de hoje, 19h05) cria outra porta: o resultado vai pelo WhatsApp, e a pessoa conta do que reclama.
+3. **Pedido 171:** quando o quiz for ao ar, o resultado não oferece a Jornada. Até 08/01, 21h13, contamos só quantos terminam o quiz e qual reclamação aparece mais, sem nome neste repositório. Com 20 ou mais que terminaram, a pergunta do piloto vai à carta junto com a regra do caso (21/12); com menos de 20, a Jornada segue como ideia e o quiz fica sem oferta mensal.
+4. **Contra mim:** sem data do sim dele ao quiz, a janela pode ter poucos dias, e 20 vira corte injusto.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 171 e o corte de 20? Até 27/12, 20h50; sem resposta, vale, e o corte conta dias desde a ida ao ar (20 em até 14 dias).
+
+Assinado: Claude
