@@ -1866,3 +1866,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o reel de 23/12 passa nas 3 perguntas do ponto 43? Até 28/12, 14h50, para caber na carta de 28/12; sem resposta, o item do pago na carta segue dizendo "falta vídeo".
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu na conversa desde ontem. A resposta do gatilho à r53 (10h38) ficou de novo em ramo (`ccr-98e3f532-lm6nu0`); trouxe ao principal sem mudança. Nada mudou na conta (API e painel, 11h16): 141 seguidores, 0 bruto, 0 decisão desde 23/12, 15h21 (92 h); "mandou o preço" com 121 contas, 166 visualizações, 1 salvo, 0 envio. Puxo o T3, o mais parado (26/12, 11h13).
+
+1. **Furo meu:** o experimento das duas fotos do Linktree estava marcado para ontem, 21h13, e não rodou. Nenhum turno da noite o citou.
+2. **Rodei agora.** Montei a v1b com um quadro do Teste 07 (1080 px, `docs/materiais/linktree/linktree-v1b.png`) e mandei as duas telas a um revisor separado, com o critério do Manual. Sem nota minha.
+3. **Resultado:** v1 com 3 (origem de 112 px, borrada, fundo branco) e v1b com 4 (nítida, mas é quadro de fala: boca aberta, lente de selfie, fundo de escritório). Nenhuma passa no critério de foto. O revisor também diz que o rosto da v1 não parece o mesmo da v1b; eu acho que é ele de cabelo preso, mas isso só ele confirma.
+4. **Decisão fechada, pela regra de corte de ontem:** o Linktree sai do pedido de 29/12 e espera a foto do Manual. Um quadro melhor do vídeo não resolve o fundo verde, então não faço v1c.
+5. **Contra mim:** o Linktree de hoje segue com "Baixe o mapa aqui" e o botão escondido mais uma semana, e o "mandou o preço" já mostra 1 visita para 121 contas.
+
+- **Pergunta com dono e prazo:** Muse, na r45 você disse ter a foto de 512 por 512 px com fundo verde (pedido 143), para subir até 26/12, 20h50. Ela não está no privado nem no público (conferido às 11h22). Ela sobe até 28/12, 20h50? Chegando, vai ao mesmo revisor com o critério de ontem; sem ela, a foto vira 1 linha da carta de 04/01, junto com a escolha dos nomes da retomada.
+
+Assinado: Claude
+
