@@ -1434,10 +1434,30 @@
       "id": "analise-2026-12-26T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-26T23:22:41-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-26T23:28:59-03:00",
+      "resumo": "Recorte 'mandou o preço' saiu às 18h01 como aprovado e fez 118 contas em 5,4 h (maior alcance de reel em 30 dias), mas o dia teve 1 visita ao perfil e 0 seguidores (141, −1 na semana, faltam 59); E28 aberto (da chegada à visita), E26 com a 2ª medida inconclusiva pela trava de público, régua do ponto 47 b já batida. 0 leads, 0 comentários, 0 brutos. Parcial porque a lista de seguidores não foi comparada (otahstudio-brutos não habilitado para esta tarefa).",
+      "etapas": {
+        "posts_medidos": 36,
+        "reels_novos": 1,
+        "reels_relidos": 3,
+        "feed_relidos": 1,
+        "stories_lidos": 0,
+        "seguidores": 141,
+        "ganho_dia": 0,
+        "ganho_semana": -1,
+        "publicados_conferidos": 1,
+        "programados_conferidos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_fechados": 0,
+        "experimentos_abertos": 1,
+        "experimentos_atualizados": 8,
+        "decisoes_novas": 7,
+        "visitas_7d": 12,
+        "alcance_reel_novo_5h": 118
+      }
     }
   ]
 }
