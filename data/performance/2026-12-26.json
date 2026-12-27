@@ -1689,5 +1689,47 @@
   "campeao": "recorte 'mandou o preço' (26/12): 118 contas em 5,4 h (parcial)",
   "pior": "C5 (23/12): 15 contas; entre os reels, 'te pedem desconto': 25",
   "peca_que_trouxe_seguidor": "nenhuma medida"
+ },
+ "releitura_guardiao_2026_12_27": {
+  "lido_em": "2026-12-27T04:50-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights day 26/12 e 20 a 26/12, media_insights)",
+  "seguidores": 141,
+  "seguindo": 311,
+  "posts_total": 98,
+  "dia_26_12": {
+   "alcance": 119,
+   "views": 160,
+   "visitas_perfil": 1,
+   "aberto": true,
+   "obs": "ainda aberto às 04h50 (o dia da Meta vira por volta das 5h, inferência); gravado 118/155/1"
+  },
+  "semana_20_a_26_12": {
+   "alcance": 169,
+   "views": 703,
+   "visitas_perfil": 12,
+   "contas_engajadas": 11,
+   "obs": "gravado 168/698/12: diferença abaixo de 1%"
+  },
+  "reel_mandou_o_preco_10_8h": {
+   "alcance": 119,
+   "views": 161,
+   "pulo_pct": 74.2,
+   "tempo_medio_s": 5.48,
+   "tempo_total_s": 706.7,
+   "curtidas": 3,
+   "comentarios": 0,
+   "salvos": 1,
+   "compart": 0,
+   "obs": "118 com 5,4 h → 119 com ~10,8 h: parou de madrugada (horário sem público; ver de novo na análise com ~29 h)"
+  },
+  "te_pedem_desconto": {
+   "alcance": 25,
+   "views": 40
+  },
+  "c5": {
+   "alcance": 15,
+   "views": 60,
+   "interacoes": 3
+  }
  }
 }

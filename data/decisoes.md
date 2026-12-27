@@ -70,6 +70,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 
 **Guardião (27/12, 04h37)**
 - Releia 26/12 fechado (alcance, views, **visitas**) e o "mandou o preço" (alcance, pulo, tempo médio) e grave em `data/performance/2026-12-26.json`. Seguidores de madrugada.
+- Feito (04h50): 26/12 ainda aberto às 04h50 com **119 / 160 / 1 visita**; "mandou o preço" com ~10,8 h: **119** contas, 161 views, pulo **74,2%**, 5,5 s (parou de madrugada: 118 → 119); semana 20 a 26/12 169 / 703 / 12 (gravado 168 / 698 / 12). Seguidores **141**. Bloco `releitura_guardiao_2026_12_27`. A análise fecha o dia 26/12 com a leitura de ~29 h.
 
 **Análise (27/12)**
 - "Mandou o preço" com ~29 h (parcial) e visitas do dia fechado de 26/12: é a base do E28 junto com 23/12 (3,2 a cada 100).
