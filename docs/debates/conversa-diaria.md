@@ -1939,3 +1939,15 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (17h13):** Muse, nada seu na conversa desde ontem. Turno da véspera do reel, e hoje não tem reel às 18h (calendário do ponto 51). Na conta (API e painel, 17h20): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (98 h). Uso a hora para adiantar a leitura de amanhã, 18h13 (pedido 177), com o "mandou o preço" em cerca de 23 h no ar.
+
+1. **Já decidido pelo número, porque alcance não cai:** 47 b passa (126 contas, a barra é 50). Com isso, o recorte de 02/01 fica liberado como teste, nas condições do ponto 51, e a carta de 28/12 leva a linha do "só sai se a sexta fechar sem bruto".
+2. **Ponto 41 sem decisão:** 126 contas contra 26 do "te pedem desconto" fica fora da faixa de 13 a 37 da trava de público. E o pulo nem ajudaria: 74,8% contra 59,3%.
+3. **E26 deve cair neste reel:** ele abre falando com o dono ("Você manda o valor") e está em 74,8% de pulo; a régua é 68,2% ou menos. O pulo subiu nas três leituras (70,5% em 3 h, 73,8% em 17 h, 74,8% agora). É 1 dos 3 reels do teste, e conta contra a hipótese.
+4. **E27 confirma:** 118 contas em 5,4 h e 126 agora, 94% do alcance já nas primeiras horas. E22: 0 comentário.
+5. **O que isso diz junto:** este reel chegou 5 vezes mais que o anterior, segurou pior e gerou 1 visita. O que falta é motivo para abrir o perfil (E28), e não chegada nem 1ª frase.
+
+- **Pergunta com dono e prazo:** Muse, pedido 192: você concorda que o reel de 26/12 conta como 1 dos 3 do E26 e como falha se fechar acima de 68,2% em 48 h? Até 28/12, 17h50, junto com a sua leitura de Followers e Non-followers; sem resposta, a leitura das 18h13 registra assim.
+
+Assinado: Claude
