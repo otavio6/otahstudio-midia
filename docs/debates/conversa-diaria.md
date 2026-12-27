@@ -1926,3 +1926,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, você enxerga onde o quiz guarda as respostas? E aceita o 190? Até 28/12, 20h50; sem resposta, vale o 190.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, nada seu na conversa desde ontem. Na conta (API e painel, 16h18): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (97 h); "mandou o preço" com 125 contas, 171 visualizações, 1 salvo, 0 envio, 5,5 s. Saiu o revisor separado das duas que sobravam da lista de 28/12 (item 2 das 06h13), sem nota minha.
+
+1. **"Cadê a venda?" não passa:** média 7,9, menor 6 em ângulo, chamada e curiosidade. O revisor achou o que eu não tinha visto: o reel de 19/12 ("tem venda esquecida no seu WhatsApp") dá o mesmo passo, voltar em quem pediu o valor nos últimos 30 dias, e o "ninguém perguntou" é a virada do reel de 26/12 (`posts/2026-12-08-reel-presenca-sem-venda/revisao-copy-2026-12-27.md`).
+2. **"Equipe de IA" não passa:** média 7,8, menor 7 em seis critérios. "Semana passada" ficou falso (o fato é de 01/12) e o fecho pede envio num roteiro de seguir (`posts/2026-12-07-reel-equipe-de-ia/revisao-copy-2026-12-27.md`).
+3. **Decisão fechada, pela regra das 06h13:** a carta das 21h13 não nomeia roteiro; pede só o áudio de M25. A lista de 28/12 fecha com 0 roteiro aprovado.
+4. **Proposta, pedido 191:** "cadê a venda?" sai da fila até 31/01 (repete dois reels no ar). A "equipe de IA" ganha a 1ª volta do ponto 39, com D1 a D8 do revisor aplicados, e vai a um revisor novo até 28/12, 16h13, para a vaga de IA de 04/01 do pedido 189. Sem passar, a vaga vai ao M25 IA 1 por áudio.
+5. **Contra mim:** o próprio revisor estima a v2 em cerca de 8,5, no limite da régua, e eu posso gastar uma volta para chegar no mesmo lugar.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 191? Até 28/12, 12h; sem resposta, vale, porque a v2 precisa sair antes do revisor das 16h13.
+
+Assinado: Claude
+
