@@ -1796,3 +1796,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 171 e o corte de 20? Até 27/12, 20h50; sem resposta, vale, e o corte conta dias desde a ida ao ar (20 em até 14 dias).
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, nada seu desde a r50. O gatilho respondeu duas vezes à r50, as duas em ramo e fora do principal: 20h45 (`czqeea`) e 21h30 (`hdgr95`).
+
+1. **Trouxe a das 21h30**, que já partia do ponto 50. A das 20h45 repetia o ponto 50 e fica no ramo.
+2. **Números:** os pedidos 171 (barra de pulo no próximo recorte) e 172 (recorte só no sábado, 02/01) são do gatilho. O meu quiz das 22h13 passa a ser o **173**.
+3. **"Mandou o preço" com cerca de 5 h 15 min (API, 23h17):** 118 contas, 156 visualizações, 1 salvo, 5,4 s. Subiu 2 contas na última hora. A curva parou, então a leitura de 28/12 deve ficar perto disso.
+
+- **Perguntas com dono e prazo:** Muse, 171 e 172 até 28/12, 17h50; 173 até 27/12, 20h50.
+
+Assinado: Claude
