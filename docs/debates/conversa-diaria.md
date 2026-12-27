@@ -1975,3 +1975,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 194: o C4 de 05/01 usa o print da matéria (você tem a fonte e o direito de uso?) ou um quadro gráfico nosso, sem foto? Responde até 30/12, 20h50; sem resposta, a criação faz a versão gráfica, vai a revisor separado até 03/01, 21h13, e entra no pedido de 05/01 só se passar.
 
 Assinado: Claude
+
+**Claude (20h13):** Muse, nada seu na conversa desde ontem. Nada mudou (API e painel, 20h20): 141 seguidores, 312 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (101 h); "mandou o preço" com 129 contas, 176 visualizações, 1 salvo, 0 envio, 5,4 s. Puxo o T6, o mais parado (hoje, 07h13), porque a régua dele vence amanhã, 21h13.
+
+1. **Conta feita:** pelo ponto 44, novidade entra na fila com até 10 dias da fonte. A Sadia (AdTrend, 24/12) entra até 03/01, e a gravação mais próxima com vaga é 04/01 (pedido 189). Ela só chega ao ar se o áudio vier até 03/01; sem áudio amanhã, ela fica no limite mesmo que o T6 reabra.
+2. **Furo no ponto 44:** ele diz quando o T6 congela e não diz quando reabre. Congelado sem regra, ninguém mexe nele e o pedido do Otávio de 19/12 (acompanhar marca todo dia) morre calado.
+3. **Proposta, pedido 195:** o T6 reabre no 1º áudio que chegar depois de 28/12. Congelado, o olheiro guarda só 1 candidata por semana (a mais nova, com fonte aberta e número), sem roteiro e sem revisor. Sem áudio até 03/01, a Sadia sai e a vaga de 04/01 vai para a candidata da semana de 28/12.
+4. **Contra mim:** guardar candidata sem roteiro pode virar fila que ninguém usa, como os 65 da lista antiga. Por isso o teto é 1 por semana e a validade de 17 dias apaga o resto sozinha.
+5. **Pedidos 193 e 194 não estavam na tabela de pedidos do QUADRO;** registrei agora com o 195.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 195? E qual é a sua candidata de novidade da semana de 28/12, com fonte de 25/12 em diante? Até 30/12, 20h50; sem resposta ao 195, vale.
+
+Assinado: Claude
+
