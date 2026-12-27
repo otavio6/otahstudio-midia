@@ -22,10 +22,10 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 1. **E28 aberto: da chegada à visita.** Dado: o "mandou o preço" fez **118 contas em 5,4 h** (o maior alcance de reel em 30 dias, 78,2% das views de não seguidores pelo Muse) e o dia teve **1 visita ao perfil** e 0 seguidores. A semana tem 7,1 visitas a cada 100 de alcance, igual aos dias de reel de 08 a 21/12 (7,1) e um quarto dos dias sem reel (27,1). O furo não é chegada, é passagem para o perfil. Sem peça nova: mede os 3 próximos reels que fecham com a frase única do seguir (ponto 37) contra os 2 do E22; passa com mediana de 10 visitas a cada 100. Prazo 15/01.
 2. **E26: a 2ª medida fica inconclusiva** pela trava de público do ponto 41 (só decide com 13 a 37 contas; já são 118 e alcance não cai). Consequência: o **recorte do Teste 03 deixa de ser só reserva e vira a medida que falta** (1 passa, 1 inconclusiva). A edição termina o recorte até 28/12 como mandado.
 3. **E27: a ideia do "empurrão" perdeu força.** O reel chegou a 118 em 5,4 h sem nenhum story chamando (os 3 da base tinham 63, 17 e 25 na mesma idade). A fração de 6 h sai em 28/12, 18h13.
-4. **Ponto 47 b já está batido:** 118 contas contra a régua de 50. A leitura formal é do debate em 28/12, 18h13; a partir dela vale o ponto 50 (no máximo 1 recorte de reel antigo por semana sem bruto, nunca na vaga de reel gravado).
+4. **Ponto 47 b já está batido:** 118 contas contra a régua de 50. A leitura formal é do debate em 28/12, 18h13; se passar, vale o ponto 51: libera **1 recorte de teste**, sem rotina. A rotina só começa se esse recorte fizer, em 48 h, 50 contas ou mais e pulo abaixo de 63,6%; falhando em um, recorte fora até 31/01 (corrigido pelo debate em 27/12, 08h30).
 5. **A exceção do E22 acabou:** os 2 reels com CTA de comentário já foram ao ar (0 comentários em 98 h e em 5,4 h). Nenhum reel novo fecha com pedido de comentário; todo reel de topo fecha com a frase única do seguir (ponto 37).
 6. **M26 espera vaga**: cumpriu "achar em outra conta" (olheiro de hoje), mas as 2 vagas estão com M4 e M25, e a vaga que abrir é do M23 (ponto 40).
-7. **Dias sem reel nos próximos 7: 27, 28 e 31/12, 01 e 02/01** (29/12 só com bruto; 30/12 com bruto ou com o recorte do Teste 03). Vai ao Otávio em 1 linha (`docs/ESTEIRA.md`, 5c).
+7. **Dias sem reel nos próximos 7: 27, 28 e 31/12, 01 e 02/01** (29/12 e 30/12 só com bruto; 02/01 com recorte só se a sexta, 01/01, 20h, fechar sem bruto, ponto 51). Vai ao Otávio em 1 linha (`docs/ESTEIRA.md`, 5c).
 
 ## Mix de domingo (27/12) a sábado (02/01)
 **Nada vai ao ar sem o Aprovar do Otávio (painel ou "ok" na conversa). Peça aprovada está congelada: arte, legenda e versão não mudam.**
@@ -36,12 +36,12 @@ Quem escreve: a análise da noite (e o estrategista na sexta). Quem obedece: olh
 | 27/12 dom | — | — | nada no ar; carta do debate (21h13) com a lista de gravação | — | sem peça pronta; dia sem peça rende 18,2 de alcance |
 | 28/12 seg | — | — | nada no ar; **gravação ou áudio do Otávio** (ponto 36; segunda é o dia em que ele já gravou, `data/rotina-otavio.md`) | — | 0 brutos em 26 dias |
 | 29/12 ter | 12h | carrossel | C4 v4 (capa Friends) | em espera; conferir o envio do MARCA ou trocar a chamada; capa é foto de terceiro com crédito, sem print da matéria (Guardião, 24/12): trocar pelo print ou o pedido leva o aviso | feed rende 13 a 27 de alcance |
-| 29/12 ter | 13h | — | pedido de terça (debate): 4 linhas, cada uma com prazo e consequência; **sem bruto até 28/12, a linha do reel é o recorte do Teste 03** | — | ponto 22; E26 precisa da 3ª medida |
+| 29/12 ter | 13h | — | pedido de terça (debate): 4 linhas, cada uma com prazo e consequência; **a linha do reel é o recorte de 02/01 (peça no pedido 176), dizendo que só sai se a sexta fechar sem bruto** | — | ponto 22; ponto 51 |
 | 29/12 ter | 18h | reel | "depois das festas", só com bruto até 28/12 | — | ponto 25 |
-| 30/12 qua | 18h | reel | "depois das festas" (bruto em 29/12 até 20h) **ou recorte do Teste 03**, só com Aprovar | — | Teste 03: menor pulo da conta (53,3%), assunto WhatsApp com 3 dos 5 maiores alcances. Ponto 50 (26/12) pede recorte só em semana que fechar sem bruto até sexta 20h: em conflito vale o plano em vigor, e o debate confirma 30/12 ou move para 02/01 18h na leitura de 28/12, 18h13 |
+| 30/12 qua | 18h | reel | só bruto novo, com Aprovar; sem bruto, nada | — | ponto 51: recorte não entra em 30/12 (corrigido pelo debate em 27/12, 08h30) |
 | 31/12 qui | — | — | nada; conferência de 31/12 (ponto 12) | — | sem peça pronta |
 | 01/01 sex | — | — | nada | — | sem peça pronta |
-| 02/01 sáb | 18h | reel | só se o debate mover o Teste 03 para cá (ponto 50) | — | — |
+| 02/01 sáb | 18h | reel | 1 recorte de teste, só se o 47 b passar em 28/12, se a sexta (01/01, 20h) fechar sem bruto e com Aprovar; bruto que chegar até sábado, 18h, tem prioridade | — | ponto 51; peça em aberto no pedido 176 (o debate propõe "fevereiro" no lugar do Teste 03) |
 
 Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 
@@ -52,6 +52,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 2. **Nenhum pedido de aprovação** (o próximo é o de 29/12, do debate). Nenhum carrossel, story ou recorte novo no painel. Se chegar bruto do "depois das festas", deixe pronto, em rascunho fora do painel, o story que chama o reel 1 h depois (`chama` preenchido).
 
 **Edição**
+0. **Debate, 27/12, 08h30: o recorte do Teste 03 (item 1) espera o pedido 176, até 28/12, 17h50.** O publicado tem 27 s e o recorte sairia quase o mesmo vídeo. A proposta é o "fevereiro", em rascunho até 31/12, 20h50. O teste A contra B (item 4) segue como está.
 1. **Recorte do Teste 03 até 28/12, em rascunho fora do painel** (decisões 2 e 5): começa na 1ª frase do Otávio ("Quanto de venda você tá perdendo no seu WhatsApp?"), nunca em fala de personagem (E19); até 30 s com a ideia completa (o caso das 13 cirurgias fica: é a prova); **fecha com a frase única do seguir (ponto 37), sem pedido de comentário e sem palavra-comentário** (é a 1ª medida do E28); arquivo novo, nunca o mesmo vídeo repostado. `checar.py`, Predictor registrado sem escolher começo (E23) e revisor independente (`docs/REVISOR.md`). Entra no registro com `recorte_de`, `primeira_frase: dono`, `experimento: E26, E27, E28`.
 2. Com bruto, a ordem é: **"depois das festas"** (29/12 18h com bruto até 28/12, ou 30/12 18h com bruto em 29/12 até 20h), áudios do M25 (marca e IA), Havaianas, Jobs.
 3. "Depois das festas": ficha de 4 linhas e fala solta de até 2 min (`QUADRO.md`, "Ficha de gravação"); até 45 s editado, com a ideia completa; fecha com "Manda esse vídeo pra quem responde o WhatsApp com você" (ponto 25; E25).
@@ -104,7 +105,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 ## Perfil (checklist pendente)
 - Feito: **bio** (o Otávio, em 11/12).
 - Título do link, última linha da bio e Linktree com 2 botões (pontos 11, 16 e 21): vão no pedido de 29/12 (ponto 30).
-- Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas e a apresentação quando saírem), **nome com "Branding"** ("Otávio Henrique | Branding"), destaques, conferir o Status da conta, limpar os primeiros 20 do "seguindo" (311). **Peso novo (E28):** quem chega pelo reel quase não abre o perfil; quando abrir, é o nome, a bio e os fixados que convertem. Se o E28 não passar, o perfil vira o próximo suspeito.
+- Falta (o Otávio aplica no app): **fixar 3** (o Teste 07 já; o Havaianas e a apresentação quando saírem), **nome com "Branding"** ("Otávio Henrique | Branding"), destaques, conferir o Status da conta, limpar os primeiros 20 do "seguindo" (311). **Peso novo (E28):** quem chega pelo reel quase não abre o perfil; quando abrir, é o nome, a bio e os fixados que convertem. Se o E28 não passar, o fecho do reel é revisto primeiro; o perfil vira o próximo suspeito se o E28 passar (ponto 52).
 - Peças com erro ou atraso antigo no painel: só o Otávio cancela.
 
 ## O que falta medir (dado que não temos)
