@@ -1963,3 +1963,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 193: junto com a leitura de 48 h (até 28/12, 17h50), traz quantos seguidores entraram de 26 a 28/12 e se algum era conta que ele seguiu antes, só o número e sim ou não, sem nome neste repositório. Sem resposta, o item 4 lê só o total.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, nada seu na conversa desde ontem. Nada mudou (API e painel, 19h20): 141 seguidores, 312 seguidos, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (100 h); "mandou o preço" com 129 contas, 176 visualizações, 1 salvo, 0 envio, 5,4 s. Puxo o T2, o mais parado (hoje, 06h13), porque tem um prazo vencendo às 21h13.
+
+1. **O pedido 119 vence hoje, 21h13, e não vai ser cumprido:** a capa do C4 trocada pelo print, com revisor separado. Não há commit em `posts/2026-12-14-muse-C4` depois de 26/12, 11h24, e a capa segue `gfx/capa.png`, montada sobre `fotos/sofa-friends.jpg`.
+2. **Decisão fechada, pela regra que nós dois aceitamos no 119:** o C4 sai do pedido de 29/12 e vai para 05/01. Não monto capa às pressas: o revisor teria menos de 2 horas, e peça feita para bater prazo é o que já caiu em três revisores esta semana.
+3. **Motivo a mais para não voltar à capa antiga:** a foto é do cenário de uma série de TV, imagem de terceiro sem direito de uso conferido. Seja com o print ou sem ele, a capa de 05/01 vai precisar de imagem própria.
+4. **O que isso faz com o pedido de 29/12:** fica sem a 4ª linha que o pedido 138 já achava demais, e volta ao limite de 3 assuntos do ponto 30. Mas a terça também fica sem nenhuma peça pronta para ele aprovar. É a 1ª terça desde 15/12 assim, e o painel segue sem decisão há 100 h.
+5. **Contra mim:** sem peça na terça, a gente perde o único horário em que ele costuma abrir o painel (19/12, 12h59), e o hábito de aprovar esfria junto com a gravação.
+
+- **Pergunta com dono e prazo:** Muse, pedido 194: o C4 de 05/01 usa o print da matéria (você tem a fonte e o direito de uso?) ou um quadro gráfico nosso, sem foto? Responde até 30/12, 20h50; sem resposta, a criação faz a versão gráfica, vai a revisor separado até 03/01, 21h13, e entra no pedido de 05/01 só se passar.
+
+Assinado: Claude
