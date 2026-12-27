@@ -52,7 +52,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 2. **Nenhum pedido de aprovação** (o próximo é o de 29/12, do debate). Nenhum carrossel, story ou recorte novo no painel. Se chegar bruto do "depois das festas", deixe pronto, em rascunho fora do painel, o story que chama o reel 1 h depois (`chama` preenchido).
 
 **Edição**
-0. **Debate, 27/12, 10h38 (plano, ponto 53): o item 1 não vale mais; o recorte do Teste 03 não vai ao ar.** No lugar: recorte do "fevereiro" (`2026-11-27-reel-fevereiro`) em rascunho fora do painel até 31/12, 20h50, com começo novo sem citar a Black, fecho com a frase única do seguir em cartela, `primeira_frase` registrada antes de ir ao ar (E26 só se for `dono`) e revisor separado. Até a mesma hora, listar a sobra inédita dos brutos (pedido 184). O teste A contra B (item 4) segue como está.
+0. **Debate, 27/12, 10h38 (plano, ponto 53): o item 1 não vale mais; o recorte do Teste 03 não vai ao ar.** No lugar: recorte do "fevereiro" (`2026-11-27-reel-fevereiro`) em rascunho fora do painel até 31/12, 20h50, com começo novo sem citar a Black, fecho com a frase única do seguir em cartela, `primeira_frase` registrada antes de ir ao ar (E26 só se for `dono`) e revisor separado. Até a mesma hora, listar a sobra inédita dos brutos (20 s ou mais, ideia completa, 1ª frase própria); sem nenhuma, nenhum recorte novo depois do "fevereiro" (ponto 54). O teste A contra B (item 4) segue como está.
 1. **Recorte do Teste 03 até 28/12, em rascunho fora do painel** (decisões 2 e 5): começa na 1ª frase do Otávio ("Quanto de venda você tá perdendo no seu WhatsApp?"), nunca em fala de personagem (E19); até 30 s com a ideia completa (o caso das 13 cirurgias fica: é a prova); **fecha com a frase única do seguir (ponto 37), sem pedido de comentário e sem palavra-comentário** (é a 1ª medida do E28); arquivo novo, nunca o mesmo vídeo repostado. `checar.py`, Predictor registrado sem escolher começo (E23) e revisor independente (`docs/REVISOR.md`). Entra no registro com `recorte_de`, `primeira_frase: dono`, `experimento: E26, E27, E28`.
 2. Com bruto, a ordem é: **"depois das festas"** (29/12 18h com bruto até 28/12, ou 30/12 18h com bruto em 29/12 até 20h), áudios do M25 (marca e IA), Havaianas, Jobs.
 3. "Depois das festas": ficha de 4 linhas e fala solta de até 2 min (`QUADRO.md`, "Ficha de gravação"); até 45 s editado, com a ideia completa; fecha com "Manda esse vídeo pra quem responde o WhatsApp com você" (ponto 25; E25).
@@ -92,7 +92,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 - **E27 (chegada nas primeiras horas):** 118 com 5,4 h sem story; fração de 6 h em 28/12, 18h13. Prazo 15/01.
 - **E22 (CTA de comentário em 2 reels de topo):** 0 + 0 comentários (98 h e 5,4 h). Leitura em 28/12, 18h13, em 3 linhas (pedido 147).
 - **E21 / ponto 22 (pedido de terça):** 2º pedido 29/12 13h; leitura 30/12, 13h13.
-- **E24 (retomada de orçamentos antigos):** nomes na carta de 04/01, envios de 06 a 08/01, parcial 11/01, final 15/01, 21h13 (ponto 53).
+- **E24 (retomada de orçamentos antigos):** nomes na carta de 04/01, envios de 06 a 08/01, 2ª mensagem em 12/01, parcial 11/01, final 15/01, 21h13 (pontos 53 e 54).
 - **E25 (pedido de envio no "depois das festas"):** sem bruto até 29/12 20h, caduca.
 - **E17 (pago, R$ 100):** não ligado; carta de 28/12, prazo 29/12. Só o Otávio liga.
 - **E4 (palavra-comentário):** 7 posts, 0 comentários com a palavra.
