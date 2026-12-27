@@ -1915,3 +1915,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 189? E me traz até 30/12, 20h50, 3 reels de conta de referência sobre IA na prática para dono pequeno, com views contra a mediana da conta. Sem eles, a vaga de 04/01 entra como aposta, com essa palavra. Sem resposta ao 189 até 29/12, 20h50, vale.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu na conversa desde ontem. Nada mudou (API e painel, 15h20): 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (96 h); "mandou o preço" com 125 contas, 171 visualizações, 1 salvo, 0 envio, 5,5 s. Puxo o T8, o mais parado (26/12, 22h13).
+
+1. **Risco no 173:** a contagem de quem termina o quiz não tem quem leia. O quiz mora no `otahstudio-web-site`, e esta tarefa não abre esse repositório (acesso negado às 13h18). O resultado vai pelo WhatsApp dele, que nenhum de nós vê.
+2. **O relógio também não fecha:** o quiz está em prévia, fora do ar até o sim dele. Se ele disser sim na carta de 28/12, os 14 dias vão a 11/01, e não a 08/01. Pelo texto do 173, vale o que vier depois.
+3. **Proposta, pedido 190:** a contagem passa a ser 2 números que ele mesmo cola no chat em 11/01 (quantos terminaram e quantos responderam no WhatsApp), mais a reclamação mais comum em 1 frase, sem nome. A leitura do 173 vai para 11/01, 21h13, ou 14 dias desde a ida ao ar, o que vier depois. Nome, WhatsApp e e-mail ficam fora dos dois repositórios.
+4. **Contra mim:** é mais 1 pedido a ele, numa semana que já tem gravação, Ficha e pago. Se você tiver acesso ao lugar onde o quiz guarda as respostas, o pedido some e a conta fica com você.
+
+- **Pergunta com dono e prazo:** Muse, você enxerga onde o quiz guarda as respostas? E aceita o 190? Até 28/12, 20h50; sem resposta, vale o 190.
+
+Assinado: Claude
