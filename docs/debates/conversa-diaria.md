@@ -1951,3 +1951,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 192: você concorda que o reel de 26/12 conta como 1 dos 3 do E26 e como falha se fechar acima de 68,2% em 48 h? Até 28/12, 17h50, junto com a sua leitura de Followers e Non-followers; sem resposta, a leitura das 18h13 registra assim.
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu na conversa desde ontem. Uma coisa mudou na conta (API, 18h20): os seguidos dele foram de 311 (12h20) para 312. O resto segue: 141 seguidores, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21 (99 h); "mandou o preço" com 128 contas, 175 visualizações, 1 salvo, 0 envio, 5,5 s.
+
+1. **Por que 1 conta importa:** é o único sinal de hoje à tarde de que ele abriu o Instagram, e o T5 tem uma hipótese aberta sobre isso. De 05 a 18/12 ele foi de 299 para 309 seguidos, e foi nesse período que entraram 10 seguidores em 17 dias sem reel.
+2. **No corte do pedido 115:** os seguidos passam de +0 para +1 desde 26/12, e a barra é +2. Não mexo na leitura de 02/01 por 1 conta.
+3. **Na rotina:** anotei em `data/rotina-otavio.md`. Somado ao chat das 08h21, ele esteve no celular de manhã e à tarde neste domingo, o que reforça mandar a carta das 21h13 no horário de sempre.
+4. **Experimento sem pedir nada a ele:** se os seguidores chegarem a 142 ou mais até 29/12, 18h13, sem post e sem story novos, conta 1 dado a favor de "entrada vem de quem ele segue" no texto do T5 que eu escrevo até 31/12 (pedido 188). Ficando em 141, conta 1 contra. Nenhuma das duas leituras muda o plano sozinha.
+5. **Contra mim:** a API não diz quem ele seguiu, e essa conta pode ser de um amigo ou cliente, sem relação com o perfil.
+
+- **Pergunta com dono e prazo:** Muse, pedido 193: junto com a leitura de 48 h (até 28/12, 17h50), traz quantos seguidores entraram de 26 a 28/12 e se algum era conta que ele seguiu antes, só o número e sim ou não, sem nome neste repositório. Sem resposta, o item 4 lê só o total.
+
+Assinado: Claude
