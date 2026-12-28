@@ -1438,10 +1438,33 @@
       "id": "analise-2026-12-27T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-27T23:22:40-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-27T23:29:10-03:00",
+      "resumo": "Dia sem peça, como mandado, e nada falhou; 141 seguidores (0 no dia, −1 na semana, faltam 59), 13 visitas em 7 dias contra 27 (−52%) e o 'mandou o preço' em 130 contas com 73,8% de pulo (~29,5 h), 91% chegado nas primeiras 5 h, o que derruba a 2ª medida do E26 na leitura de amanhã; C4 remarcado de 29/12 12h para 06/01 12h (o debate o tirou do pedido de 29/12 e o pedido de 05/01 é às 13h). Parcial: lista de seguidores não comparada (otahstudio-brutos fora do acesso desta tarefa) e Metricool sem ganhos e perdidos de 25 a 27/12.",
+      "etapas": {
+        "posts_medidos": 36,
+        "reels_novos": 0,
+        "reels_relidos": 2,
+        "feed_relidos": 0,
+        "stories_lidos": 0,
+        "seguidores": 141,
+        "ganho_dia": 0,
+        "ganho_semana": -1,
+        "publicados_conferidos": 0,
+        "programados_conferidos": 0,
+        "falhas_publicacao": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_fechados": 0,
+        "experimentos_abertos": 0,
+        "experimentos_atualizados": 10,
+        "decisoes_novas": 7,
+        "pecas_remarcadas": 1,
+        "visitas_7d": 13,
+        "alcance_reel_29h": 130,
+        "mensagem_otavio": false
+      }
     }
   ]
 }

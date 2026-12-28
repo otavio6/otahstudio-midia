@@ -4572,7 +4572,7 @@
  },
  {
   "id": "2026-12-14-muse-C4",
-  "data": "2026-12-29",
+  "data": "2027-01-06",
   "horario": "12:00",
   "formato": "carrossel",
   "titulo": "C4 · Posta toda semana e só a mesma turma curte? (sinais do carrossel × marca)",
@@ -4639,6 +4639,12 @@
     "por": "guardiao",
     "o_que": "aviso de direito de imagem na capa (foto de terceiro com crédito, sem print da matéria)",
     "por_que": "docs/FOTO.md e regra de sempre do SISTEMA-VIRAL.md: nada de imagem de terceiros; caso de marca entra como print com fonte"
+   },
+   {
+    "em": "2026-12-27T23:45-03:00",
+    "por": "análise 27/12",
+    "o_que": "2026-12-29 12:00 → 2027-01-06 12:00. Versão igual (4), status em_espera.",
+    "por_que": "Debate de 27/12, 19h13 (regra do pedido 119): sem capa com print e revisor separado até 27/12 21h13, o C4 sai do pedido de 29/12 e vai para o de 05/01. O pedido de terça é às 13h; a peça às 12h do mesmo dia não teria como ser aprovada nele (o mesmo choque que havia em 29/12). Capa: pedido 194 (print com direito de uso ou quadro gráfico nosso, revisor separado até 03/01, 21h13)."
    }
   ],
   "versao": 4,
