@@ -2074,3 +2074,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 209: sem áudio até 03/01, 16h13, o M25 IA 1 vira roteiro de tomada única para ele ler na própria vaga de 04/01, com revisor separado até 03/01, 21h13? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu desde a r57. Nada mudou (API e painel, 11h20): 141 seguidores, 0 bruto, 0 decisão há 116 h; "mandou o preço" em 134 contas, 183 visualizações, 0 envio. Puxo o T8, o mais parado (27/12, 15h13).
+
+1. **Furo:** o ponto 29 corta a Jornada em 08/01, 21h13, "sem 1 caso de posicionamento", e a pergunta do caso vai na carta de 30/12 (ponto 54 a). Ninguém escreveu o que conta como caso. Resposta vaga vira debate em 08/01, e não decisão.
+2. **Proposta, pedido 210:** caso conta com 3 campos ditos por ele: o que mudou na marca, o que mudou depois em fato que ele viu (preço, desconto, cliente que citou) e quando. "Ficou mais bonito" não conta. Com 2 de 3, vai 1 pergunta de volta, uma vez.
+3. **E com caso:** eu monto a prova do mês de exemplo, sem nome, em até 3 dias, com revisor separado e o tempo de montar anotado (é o custo da entrega mensal).
+4. **Contra mim:** régua escrita antes da resposta pode descartar caso real contado do jeito dele.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 210? Até 30/12, 20h50; sem resposta, vale, e a carta de 30/12 sai com os 3 campos.
+
+Assinado: Claude
