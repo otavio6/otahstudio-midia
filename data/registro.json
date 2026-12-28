@@ -3274,7 +3274,7 @@
   "data": null,
   "horario": "18:00",
   "formato": "reel",
-  "versao": 1,
+  "versao": 2,
   "titulo": "Reel: montei uma equipe de IA e ela erra assim",
   "tema": "Topo · ouro 2 (IA trabalhando de verdade num negócio pequeno): o Otávio mostra o time de agentes que faz o conteúdo dele, o erro que ela cometia e como a correção vira regra; o passo para o dono começar com uma tarefa",
   "ouro": "2. IA trabalhando de verdade num negócio pequeno (lista 2: I, E, H)",
@@ -3293,13 +3293,13 @@
    "tela": "MINHA EQUIPE DE IA ERRA ASSIM",
    "fala": [
     "O roteiro desse vídeo foi escrito por uma equipe de IA que eu montei. E ela erra.",
-    "Uma parte pesquisa o que tá funcionando, outra escreve, outra edita, e outra olha os números de noite.",
-    "Semana passada ela editou dois vídeos meus cortando a explicação no meio. Ficou curto e sem pé nem cabeça.",
-    "Se eu deixasse rodando sozinha, ia postar todo dia vídeo que ninguém entende.",
-    "Aí eu escrevi a correção, e ela virou regra: corta erro e respiro, a explicação fica.",
-    "A IA só acerta o seu jeito quando você escreve qual é o seu jeito.",
-    "Quer começar? Escolhe uma tarefa que você repete toda semana, explica pra IA como você faz, e corrige o resultado. Cada correção vira uma regra escrita.",
-    "Manda pra quem acha que IA só serve pra escrever legenda."
+    "Uma parte pesquisa, outra escreve, outra edita e outra olha os números de noite.",
+    "No começo de dezembro ela cortou a explicação de dois vídeos meus no meio. Ficou sem pé nem cabeça.",
+    "Se eu deixasse sozinha, ia postar vídeo que ninguém entende.",
+    "Aí eu escrevi a correção: pode cortar erro e pausa, a explicação fica. E isso só funcionou por um motivo.",
+    "Quem usa IA só pra legenda nunca ensinou nada pra ela. Ela só acerta o seu jeito quando você escreve qual é o seu jeito.",
+    "Quer começar? Pega uma tarefa que você repete toda semana, explica pra IA como você faz e corrige o resultado.",
+    "É esse time que faz os vídeos daqui. Me segue que eu mostro como cobrar mais sem brigar por preço."
    ],
    "batidas": {
     "gancho": "0-4 s",
@@ -3313,7 +3313,7 @@
    },
    "tipo": "seguidor",
    "cena": "No escritório, à noite, notebook aberto (tela pode aparecer só com o painel genérico, sem dados de cliente). No gancho, olha para a câmera; na fala 3, aponta para a tela.",
-   "gravacao": "Gravar os 3 ganchos. 135 palavras (~42 s). Na tela, opcional na fala 7: 'Sebrae: 38% de quem não quer usar IA cita falta de conhecimento'."
+   "gravacao": "Gravar os 3 ganchos. 145 palavras (~45 s, no teto). Pausa e olhar para a tela antes da fala 3. Sem número na tela (a fonte do Sebrae não abriu na revisão de 27/12). Se a leitura em voz alta passar de 45 s, cortar 'de noite' (fala 2) e 'o resultado' (fala 7), nunca a explicação."
   },
   "edicao": {
    "gancho_tipo": "cena",
@@ -3335,16 +3335,22 @@
   "status": "reserva",
   "instagram_media_id": null,
   "permalink": null,
-  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva.",
+  "obs": "Criado em 02/12 a partir do ouro. Assunto que só o Otávio pode contar (prova vivida). | 02/12 rodada 2 do revisor de copy: 9 (passa); D1 e D2 opcionais aplicados. | 05/12: fora do calendário (plano Muse em vigor); fica como reserva. | 28/12 10h13 (conversa, ponto 56 c): v2 com D1 a D8 da revisão A5 de 27/12 (7,8), refação local; vai a revisor novo até 16h13. | 28/12 revisor A5 novo: 7,64, não passa; sem 2ª volta (ponto 56 c), fica em reserva.",
   "revisoes": [
    {
     "em": "2026-12-04T23:45-03:00",
     "por": "analise",
     "nota": "04/12 · remarcado pela análise · 07/12 ficou com o Teste 07 (pronto); vai para 09/12 para pôr IA nos próximos 5 reels (regra do Otávio de 04/12: 2 de cada 5 sobre IA). Não gravado (2026-12-07 18:00 → 2026-12-09 18:00)"
+   },
+   {
+    "em": "2026-12-28T10:30-03:00",
+    "por": "conversa",
+    "nota": "v2: D1 data verdadeira, D2 fecho de seguir de janeiro, D3 pergunta aberta na fala 5, D4 pensamento do público na fala 6, D5 fala 2 curta, D6 tela com número tirada, D7 enxugamento, D8 desejo riqueza."
    }
   ],
   "status_anterior": "roteiro",
-  "data_anterior": "2026-12-09"
+  "data_anterior": "2026-12-09",
+  "desejo": "riqueza"
  },
  {
   "id": "2026-12-08-reel-presenca-sem-venda",
