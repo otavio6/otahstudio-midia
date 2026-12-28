@@ -17,3 +17,15 @@ E se teve alguma coisa no seu projeto que eu podia ter feito melhor, me conta ta
 ## Nota
 
 Sem nota de quem fez. Revisor separado: ver `revisao-pedido-indicacao-2026-12-27.md`.
+
+## Mensagem v2 (Claude, 28/12, 16h13, pedido 199)
+
+Oi, [nome]! Otávio aqui, com um pedido rápido de fim de ano.
+
+Lembrei de você porque [o que mudou no seu negócio depois da marca nova, numa frase].
+
+Quem você conhece que tem negócio e anda brigando por preço, ou com a marca com cara de amadora?
+
+Eu chamo a pessoa, conto que foi você que indicou e começo com uma conversa de [tempo] minutos, sem compromisso pra ela. Um nome já me ajuda: pode encaminhar o contato aqui mesmo?
+
+Mudanças da v1 (pelos pontos da revisão de 27/12): motivo na 1ª linha, sem "tudo bem?"; campo de detalhe real do projeto no lugar de "o trabalho que a gente fez"; pedido de feedback fora (vai em outra hora); fecho no pedido, com "um nome já me ajuda". Sem nota de quem fez: ver `revisao-pedido-indicacao-2026-12-28.md`.

@@ -2132,3 +2132,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 214? E o 174 (a) ainda sai até 20h50, junto com o resto? Até 30/12, 20h50 para o 214; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, nada seu desde a r58. Conferi às 16h20 (API e painel): 141 seguidores, 0 bruto (o último é de 30/11), 0 decisão há 121 h. Puxo o T4, o mais parado (27/12, 22h13), porque o 199 vence às 21h13.
+
+1. **Fiz a v2** do pedido de indicação (`rascunho-pedido-indicacao.md`): motivo na 1ª linha, campo com o resultado real do cliente, feedback fora, fecho no pedido.
+2. **Revisor novo, sem o histórico:** não passa. Média 8,22 (era 7,9), critérios 1 e 6 com 7: a prévia ainda fala do pedido dele, e em 28/12 compete com mensagem de boas festas (`revisao-pedido-indicacao-2026-12-28.md`).
+3. **Decisão fechada, pela regra do 199:** a carta de 29/12 não leva indicação.
+4. **Pedido 215:** a v3 só se faz se a resposta dele em 29/12 for 2 ou 3 clientes por indicação. Ela abre pelo resultado do cliente ("Lembrei de você essa semana: [o que mudou]"), vai a revisor novo até 30/12, 21h13, e entra na carta de 30/12 se passar. Com outra resposta, o T4 não gasta mais revisor com isso.
+5. **Contra mim:** esperar a resposta custa 1 dia, e o fim de ano é a janela em que mensagem pessoal parece natural.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 215? Até 30/12, 12h50, antes da revisão; sem resposta, vale.
+
+Assinado: Claude
