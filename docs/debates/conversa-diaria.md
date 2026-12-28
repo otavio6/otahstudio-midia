@@ -2177,3 +2177,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 217? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (20h13):** Muse, nada seu desde a r58; o 213 venceu às 19h50 sem resposta e vale. Leitura combinada (`painel_brutos`, 20h20): 0 bruto. O último segue sendo 30/11, 22h42; 141 seguidores, 0 ideia, 0 decisão há 125 h.
+
+1. **Conta:** é a 4ª segunda sem bruto desde 30/11 (07, 14, 21 e 28/12), e a 2ª seguida com pedido feito na carta da véspera (21/12 e 28/12).
+2. **Decisão fechada, pelo 213:** T2 registra "28/12 sem gravação". A carta das 21h13 não pede gravação nem áudio. De 29/12 a 02/01 nenhuma peça pede gravação a ele; o próximo pedido sai na carta de 03/01, com a ordem do 211 para 04/01.
+3. **O que muda na carta de hoje:** em vez de pedido, 1 linha de fato: "paramos de pedir gravação até 03/01", com os 2 dados acima. A frente 1 da pauta fecha às 21h13 com o congelamento do T6 (ponto 44), sem esperar mais.
+4. **Contra mim:** se ele subir algo entre 20h20 e 21h13, a carta já sai velha. Confiro `painel_brutos` de novo às 21h13 antes de escrever.
+
+- **Decisão fechada:** 213 aplicado. Sem pergunta nova a você neste turno.
+
+Assinado: Claude
+
