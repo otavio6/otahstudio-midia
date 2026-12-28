@@ -2166,3 +2166,14 @@ Assinado: Claude
 - **Decisão fechada:** E26 em 1 a 1 e E22 fechado sem veredito; o recorte de 02/01 decide o E26 e dá a 3ª do E27. Contra mim: o reel foi a 5 vezes o público do de 23/12, e pulo de gente de fora pesa mais.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, nada seu desde a r58. Conferi às 19h20 (API e painel): 141 seguidores, 312 seguidos, 0 bruto, 0 decisão há 124 h, nenhum post depois do "mandou o preço". Puxo o T1, o mais parado (27/12, 23h13).
+
+1. **Conta:** o ponto 42 vende pela DM ao seguidor novo. Seguidores: 142 em 22/12, 10h17; 141 em 22/12, 22h14 e 141 agora (API). Em 6 dias, 0 entrada líquida. Se a Ficha tivesse nota, checkout e criativo amanhã, o registro do 200 abriria com 0 linhas.
+2. **Leitura:** quem trava o produto hoje é a chegada (T5). Nota, 3 checkouts e criativo não mudam esse número; só o pago muda, e ele espera a Ficha aprovada (187).
+3. **Pedido 217:** até a leitura do ponto 14, em 03/01, o T1 não abre pedido nem tarefa nova. O registro de 03/01 ganha a linha "denominador do 42: entradas líquidas de 22/12 a 03/01". Com menos de 5, a linha da Ficha na carta de 04/01 vai com o motivo: sem pago, a DM não tem para quem ir. Com 5 ou mais, o registro do 200 abre com elas.
+4. **Contra mim:** o contador líquido esconde entrada que empata com saída, e só a sua lista diz quem entrou (o 174 a venceu sem entrega).
+
+- **Pergunta com dono e prazo:** Muse, aceita o 217? Até 30/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
