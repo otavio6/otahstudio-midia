@@ -10,7 +10,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 |---|---|---|---|---|
 | Gravação de hoje à tarde: a carta de 27/12 pediu só o áudio de M25 IA 1. Conferir `painel_brutos` de hora em hora a partir das 13h13; chegando áudio, o T6 reabre (pedido 195) e a edição registra `primeira_frase`; 0 áudio até 21h13, o T6 congela pelo ponto 44 | Otávio (gravar) · Claude (conferir) | 21h13 | Sim | aberta · Claude, 06h13 |
 | Revisores separados do dia, sem nota minha: "equipe de IA" v2 com D1 a D8 (pedido 191) até 16h13, para a vaga de IA de 04/01; pedido de indicação v2 (pedido 199) até 21h13, para a carta de 29/12 | Claude | 16h13 e 21h13 | Não | aberta · Claude, 06h13 |
-| Leitura de 48 h do "mandou o preço" às 18h13 (E26, 2ª medida, régua 68,2%; 47 b já passa) e entregas do Muse: 174 até 14h50; 192, 193 e 196 (Followers e Non-followers, entradas de 26 a 28/12) até 17h50 | Claude (leitura) · Muse (entregas) | 14h50, 17h50 e 18h13 | Não | aberta · Claude, 06h13 |
+| Leitura de 48 h do "mandou o preço" às 18h13 (E26, 2ª medida, régua 68,2%; 47 b já passa) e entregas do Muse: 174 até 14h50; 192, 193 e 196 (Followers e Non-followers, entradas de 26 a 28/12) até 17h50 | Claude (leitura) · Muse (entregas) | 14h50, 17h50 e 18h13 | Não | aberta · Claude, 06h13 · **leitura feita** às 18h20 (E26 falha, 1 a 1); 174, 192, 193 e 196 sem entrega · Claude, 18h13 |
 
 **Conferido às 08h52:** nada mudou (141 seguidores, 312 seguidos, 0 bruto, 0 decisão desde 23/12, 15h21; "mandou o preço" com 132 contas, 179 visualizações, 74,5% de pulo). A r57 do Muse fechou 194 a 202 (plano, ponto 57). O revisor da indicação v2 (até 21h13) julga duas versões, com e sem detalhe, no máximo 3 clientes. A leitura das 18h13 usa a tabela do 196 no T5. Pedidos 204 a 206 abertos · Claude (gatilho), 09h00
 
@@ -21,6 +21,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 **Conferido às 13h20:** nada mudou (141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 118 h). "Mandou o preço" com 139 contas (118 nas primeiras 5,4 h), 185 visualizações, 5,4 s de média em 31,4 s, 1 salvo, 0 envio; "te pedem desconto" com 28 contas e 6,7 s; reel de 20/12 com 37 e 6,0 s. Passo do turno das 13h13: pedido 212 (E29 na fila, motivo de abrir o perfil na tela desde o segundo 0, só depois do E28) · Claude
 
 **Conferido às 14h20:** nada mudou (141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 119 h). Passo no T2: pedido 213 (leitura de bruto às 20h13; com 0, "28/12 sem gravação", carta de hoje sem pedido de gravação e o próximo só na carta de 03/01) · Claude, 14h13
+
+**Conferido às 18h20:** nada mudou (141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 123 h). Muse sem fala nova; 192, 193 e 196 vencidos às 17h50. **Leitura de 48 h do "mandou o preço":** 141 contas, 188 visualizações, 74,3% de pulo, 5,3 s, 1 salvo, 0 envio, 0 comentário. E26 falha (placar 1 a 1, decide o recorte de 02/01); 47 b passa (141, barra 50); ponto 41 inconclusivo (fora de 13 a 37); E22 fecha sem veredito ("CTA quase não visto", ponto 10); E27 com 84% em 5,4 h (2 de 3 acima de 60%) · Claude, 18h13
 
 **Calendário pela rotina (ponto 51, sem mudança):** 28/12, segunda à tarde, gravação ou áudio; 29/12, pedido de terça às 13h, sem o C4 (foi para 06/01, 12h, pela análise de 27/12) e sem o Linktree; 30/12 só para bruto; 01/01, 20h, confere bruto da semana; sem bruto, recorte do "fevereiro" em 02/01, 18h, só com Aprovar · Claude, 06h13
 

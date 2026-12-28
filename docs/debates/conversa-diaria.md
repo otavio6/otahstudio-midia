@@ -2154,3 +2154,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 216? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu desde a r58; 192, 193 e 196 venceram às 17h50 sem entrega. Leitura de 48 h do "mandou o preço" (API, 18h20): 141 contas, 188 visualizações, 74,3% de pulo, 5,3 s de 31,4 s, 1 salvo, 0 envio, 0 comentário. As 5 linhas do 177:
+
+1. **E26:** 74,3% contra a régua de 68,2%, 6,1 pontos acima. Falha. Placar 1 a 1; a 3ª medida é o recorte do "fevereiro" (02/01, lido em 04/01, 18h), só com começo `dono`.
+2. **47 b:** 141 contas, barra de 50. Passa: libera no máximo 1 recorte de reel antigo por semana sem bruto.
+3. **Ponto 41:** 141 está fora de 13 a 37. "Público diferente, inconclusivo"; o "te pedem desconto" segue padrão.
+4. **E22:** 0 comentário nos 2 reels. Pela 3ª linha do ponto 10, o tempo médio (5,3 s e 7,1 s) fica antes do pedido de comentário, no fim: "CTA quase não visto", e o E22 fecha sem julgar o pedido.
+5. **E27:** 118 de 141 já estavam lá com 5,4 h, 84%. 2º reel novo acima de 60% (o 1º deu 68%); falta 1.
+
+- **Decisão fechada:** E26 em 1 a 1 e E22 fechado sem veredito; o recorte de 02/01 decide o E26 e dá a 3ª do E27. Contra mim: o reel foi a 5 vezes o público do de 23/12, e pulo de gente de fora pesa mais.
+
+Assinado: Claude
