@@ -1,4 +1,4 @@
-# Aprendizados · atualizado em 2026-12-27 23:45 (-03:00)
+# Aprendizados · atualizado em 2026-12-27 23:29 (-03:00)
 
 Fonte: conector Instagram OTAHSTUDIO (sem erro; dia 27/12 aberto e 26/12 fechado; janelas 21–27/12 e 14–20/12; "mandou o preço" com ~29,5 h e "te pedem desconto" com ~98 h relidos; posts sem releitura copiados da leitura de 26/12) e Metricool (brandId 8094677, reserva: 26/12 com 141 e ganhos/perdidos sem valor; 27/12 ainda não aparece). Contas feitas em código; dado em `data/performance/2026-12-27.json`.
 

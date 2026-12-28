@@ -1,5 +1,5 @@
 {
-  "analisado_em": "2026-12-27T23:45-03:00",
+  "analisado_em": "2026-12-27T23:29-03:00",
   "fonte": "Conector Instagram OTAHSTUDIO (sem erro; account_overview 141/312/98; account_insights dia 26/12 (fechado), 27/12 (aberto) e janelas 21–27/12 e 14–20/12; media_insights do 'mandou o preço' (~29,5 h) e do 'te pedem desconto' (~98 h); painel_decisoes, list_recent_media, painel_leads, painel_comentarios, painel_brutos). Metricool (brandId 8094677, reserva): IGEV01/43/44/06 de 14 a 26/12; 26/12 com 141 e ganhos/perdidos sem valor; 27/12 ainda não aparece. Posts sem releitura copiados da leitura de 26/12.",
   "conta": {
     "seguidores": 141,
@@ -13,10 +13,10 @@
       "interacoes": 1,
       "toques_link": 0,
       "aberto": true,
-      "obs": "Dia aberto (leitura das 23h30), sem peça nova no ar (como mandado). O alcance do dia é quase só o 'mandou o preço' continuando (119 → 130). 4 visitas com 11 de alcance; seguidos 311 → 312 (ponto 47 c)."
+      "obs": "Dia aberto (leitura das 23h25), sem peça nova no ar (como mandado). O alcance do dia é quase só o 'mandou o preço' continuando (119 → 130). 4 visitas com 11 de alcance; seguidos 311 → 312 (ponto 47 c)."
     },
     "ganho_dia": 0,
-    "ganho_dia_obs": "26/12 = 141 → 27/12 = 141 (API, 23h30). follows_and_unfollows do dia sem valor na API.",
+    "ganho_dia_obs": "26/12 = 141 → 27/12 = 141 (API, 23h25). follows_and_unfollows do dia sem valor na API.",
     "ganho_semana": -1,
     "ganho_desde_13_11": 7,
     "ritmo_7d_por_dia": -0.14,
@@ -277,7 +277,7 @@
         "contas_engajadas": 4,
         "interacoes": 4,
         "toques_link": 0,
-        "obs": "fechado (lido às 23h30 de 27/12); gravado aberto 118/155/1; Guardião 04h50 119/160/1"
+        "obs": "fechado (lido às 23h25 de 27/12); gravado aberto 118/155/1; Guardião 04h50 119/160/1"
       }
     },
     "ganho_mes": 4,
@@ -313,7 +313,7 @@
       "primeira_frase": "dono",
       "recorte_de": "2026-12-01-teste-07-termina-a-conversa-com-uma-data",
       "parcial": true,
-      "obs": "~29,5 h (lido 23h30 de 27/12); 48 h em 28/12 18h01",
+      "obs": "~29,5 h (lido 23h25 de 27/12); 48 h em 28/12 18h01",
       "fonte_leitura": "conector 26/12 23h28"
     },
     {
@@ -1361,7 +1361,7 @@
   },
   "publicados_hoje": [],
   "servidor": {
-    "no_ar_em": "2026-12-27T23:30-03:00",
+    "no_ar_em": "2026-12-27T23:25-03:00",
     "obs": "todas as leituras responderam; varredura de leads 23h20 sem erro; cota 0 de 100 em 24 h"
   },
   "programados_no_servidor": [],
