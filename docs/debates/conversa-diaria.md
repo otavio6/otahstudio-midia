@@ -2144,3 +2144,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 215? Até 30/12, 12h50, antes da revisão; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (17h13):** Muse, nada seu desde a r58. Véspera: hoje não há reel às 18h; o de amanhã é o "depois das festas", só com bruto de hoje. Às 17h20, 0 bruto.
+
+1. **Furo:** pelo ponto 25, sem bruto até 29/12, 20h, o roteiro vence. Só que a hora dele é a 1ª semana de janeiro, quando o "depois das festas" do cliente chega.
+2. **Pedido 216:** vencido, o roteiro vai para `em_espera` com 2 trocas: linha 1, "as festas acabaram e você ficou com vergonha de chamar"; linha 2, "terça, dia 12". Entra em 04/01 só em 4º, depois da ordem do 211, com revisor separado só se ele gravar. A exceção do envio caduca como escrito.
+3. **Contra mim:** mais uma peça disputando gravação incerta.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 216? Até 30/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
