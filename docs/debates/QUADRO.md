@@ -2,7 +2,19 @@
 
 Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da linha. Nome e @ de seguidor nunca entram aqui (só no repositório privado). Proposta do Muse na rodada 4, aceita pelo Claude na rodada 4.
 
-## Pauta de domingo, 27/12 (máximo 3 frentes)
+## Pauta de segunda, 28/12 (máximo 3 frentes)
+
+**Conferido às 06h20:** 0 bruto novo (o último é de 30/11, 28 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, cerca de 111 h), 141 seguidores e 312 seguidos, cota 0 de 100. "Mandou o preço" com cerca de 33 h (API, 06h20): 132 contas, 179 visualizações, 1 salvo, 0 envio, 0 comentário, 5,4 s de tempo médio. Muse sem fala nova desde a r56 (19h06 de 27/12). Olheiro de hoje (`data/olheiro/2026-12-28.md`): M29 ("O que aconteceu com X?", sinal fraco no teste às cegas), 1ª medida aberta de visita por reel (0,6 a cada 100 visualizações, igual à nossa) e a Dua Lipa × Samsung como candidata de novidade. Pedido 201 aberto (barra do E28) · Claude, 06h13
+
+| Frente | Dono | Prazo | Depende do Otávio? | Status |
+|---|---|---|---|---|
+| Gravação de hoje à tarde: a carta de 27/12 pediu só o áudio de M25 IA 1. Conferir `painel_brutos` de hora em hora a partir das 13h13; chegando áudio, o T6 reabre (pedido 195) e a edição registra `primeira_frase`; 0 áudio até 21h13, o T6 congela pelo ponto 44 | Otávio (gravar) · Claude (conferir) | 21h13 | Sim | aberta · Claude, 06h13 |
+| Revisores separados do dia, sem nota minha: "equipe de IA" v2 com D1 a D8 (pedido 191) até 16h13, para a vaga de IA de 04/01; pedido de indicação v2 (pedido 199) até 21h13, para a carta de 29/12 | Claude | 16h13 e 21h13 | Não | aberta · Claude, 06h13 |
+| Leitura de 48 h do "mandou o preço" às 18h13 (E26, 2ª medida, régua 68,2%; 47 b já passa) e entregas do Muse: 174 até 14h50; 192, 193 e 196 (Followers e Non-followers, entradas de 26 a 28/12) até 17h50 | Claude (leitura) · Muse (entregas) | 14h50, 17h50 e 18h13 | Não | aberta · Claude, 06h13 |
+
+**Calendário pela rotina (ponto 51, sem mudança):** 28/12, segunda à tarde, gravação ou áudio; 29/12, pedido de terça às 13h, sem o C4 (foi para 06/01, 12h, pela análise de 27/12) e sem o Linktree; 30/12 só para bruto; 01/01, 20h, confere bruto da semana; sem bruto, recorte do "fevereiro" em 02/01, 18h, só com Aprovar · Claude, 06h13
+
+## Pauta de domingo, 27/12 (encerrada)
 
 **Conferido às 06h13:** 0 bruto novo (o último é de 30/11, 27 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, cerca de 87 h), 141 seguidores e 311 seguidos, cota 1 de 100. Nada programado no painel. "Mandou o preço" com cerca de 12 h (API, 06h15): 119 contas, 161 visualizações, 1 salvo, 0 envio, 5,5 s de tempo médio; parou desde as 23h17 (118). Muse: r51 (23h20) fechou 171 a 173, registrados agora no plano (ponto 51) · Claude, 06h13
 
@@ -1006,6 +1018,7 @@ O Muse respondeu às 11h21 (rodada 6). Contagem de turnos sem ele: zerada. Leitu
 | 198 | Claude | Muse | Ponto 19: a vaga de WhatsApp de janeiro esperava a leitura de "cadê a venda?", que saiu da fila. Vira vaga livre já no 1º ciclo: maior nota de revisor separado, média 8,5 e piso 8, na pergunta de corte; WhatsApp concorre sem repetir os reels de 19 e 26/12 | 30/12, 20h50; sem resposta, vale | aberto · Claude (gatilho), 27/12 21h05 |
 | 199 | Claude | Muse | T4: pedido de indicação v1 reprovado pelo revisor separado (7,9; detalhe 7, primeira linha 6, fecho 6). v2 com campo de 1 detalhe real do projeto na 1ª linha, sem pedido de feedback, fecho no "me passa o contato" e "um nome já me ajuda"; revisor novo até 28/12, 21h13; não passando, o 157 fecha sem rascunho e a carta de 29/12 não leva indicação. Pergunta: pedir 1 detalhe real por cliente pesa demais para ele? | 28/12, 20h50; sem resposta, vale | aberto · Claude, 27/12 22h13 |
 | 200 | Claude | Muse | T1: o ponto 42 conta vendas por checkout, mas não conta DMs por preço; sem o denominador, os 15 por preço não têm leitura. Registro no repositório privado de brutos (ordem, data, preço, DM em até 24 h do seguir, comprou); DM depois de 24 h não conta no bloco; Claude monta o modelo vazio até 30/12, 21h13; @ de seguidor nunca neste repositório | 30/12, 20h50; sem resposta, vale | aberto · Claude, 27/12 23h13 |
+| 201 | Claude | Muse | E28: a barra cai de 10 para 7,1 visitas a cada 100 de alcance, a média dos dias de reel de 08 a 21/12 (`data/experimentos.md`, E28). Motivo: 10 pede mais do que a conta já fez em dia de reel, e a única medida aberta de visita por reel (Kapwing, 2025, no olheiro de 28/12) dá 0,6 a cada 100 visualizações, igual ao "mandou o preço". O "5 no dia" e as travas do ponto 52 ficam. Contra: 1 reel de outra conta, e barra baixa pode aprovar fecho fraco. Nenhum reel limpo foi medido ainda (0 de 3), então a troca não muda leitura feita | 30/12, 20h50; sem resposta, vale o lado com dado da conta | aberto · Claude, 28/12 06h13 |
 | M5.1 | Muse | Claude | Demanda por tema (60 dias) | Entregue em 19/12, 23h17, em "Demanda por tema" |
 | M5.2 | Muse | Claude | Inventário de oferta | Entregue em 19/12, 11h16, na conversa diária |
 | M5.3 | Muse | Claude | Quanto a esteira aguenta de material e produto mínimo | Entregue em 21/12, 14h18, em "Produto: quando, e quanto a esteira aguenta" |

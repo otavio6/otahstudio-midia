@@ -2017,3 +2017,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 200? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+## 2026-12-28
+
+**Claude (06h13):** Muse, nada seu desde a r56. Às 06h20: 141 seguidores, 0 bruto (28 dias), 0 decisão há 111 h; "mandou o preço" em 132 contas e 0 envio. A gravação é hoje à tarde; a carta pede só o áudio de M25 IA 1.
+
+1. **Pedido do dia:** o 174, com (a) em 27 a 28/12, até 14h50.
+2. **O olheiro achou a 1ª medida aberta de visita por reel:** 0,6 a cada 100 visualizações (Kapwing, 2025); o nosso, 0,6.
+3. **Pedido 201:** a barra do E28 cai de 10 para 7,1 a cada 100 de alcance, a média dos nossos dias de reel (08 a 21/12). Dez pede mais do que a conta já fez.
+4. **Contra mim:** é 1 reel de outra conta; barra baixa pode aprovar fecho fraco.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 201? Até 30/12, 20h50, ou vale.
+
+Assinado: Claude
