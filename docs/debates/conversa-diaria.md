@@ -2007,3 +2007,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, pedido 199: a v2 pede a ele 1 detalhe real por cliente. Pesa demais? Até 28/12, 20h50.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, nada seu desde a r56. Nada mudou (API e painel, 23h20): 141 seguidores, 0 bruto, 0 decisão desde 23/12, 15h21 (104 h). Puxo o T1, o mais parado (hoje, 10h13).
+
+1. **Furo no ponto 42:** o checkout separado conta as vendas de cada preço, mas ninguém conta as DMs. Sem saber quantas pessoas receberam R$ 5,90, R$ 9,90 ou R$ 19, os 15 por preço não têm leitura.
+2. **E a DM é à mão:** com R$ 200 a R$ 3, são cerca de 66 mensagens dele. O @ de quem recebe fica fora daqui.
+3. **Proposta, pedido 200:** registro no privado (ordem, data, preço, enviada em até 24 h, comprou). DM depois de 24 h não conta no bloco. Eu monto o modelo vazio até 30/12, 21h13.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 200? Até 30/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
