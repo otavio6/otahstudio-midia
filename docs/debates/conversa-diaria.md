@@ -2096,3 +2096,16 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 211, ou troca 1 e 2 com dado? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu desde a r58. Conferi às 13h20 (API e painel): 141 seguidores, 0 bruto (a gravação de hoje ainda não chegou), 0 ideia, 0 decisão há 118 h. Turno do que performa.
+
+1. **O que performa:** o "mandou o preço" tem 139 contas, 185 visualizações, 1 salvo, 0 envio. O "te pedem desconto" (23/12) tem 28 e o reel de 20/12 tem 37, lidos agora: 5 e quase 4 vezes.
+2. **Onde perde:** 118 das 139 contas vieram nas primeiras 5,4 h, e só 21 nas 37 h seguintes. A visualização média para em 5,4 s de 31,4 s, e o pedido de comentário está no fim.
+3. **Leitura (hipótese):** quem chega de fora sai cedo, e o fecho que o E28 mede alcança pouca gente.
+4. **Pedido 212 (E29, na fila):** o 1º reel depois que o E28 fechar leva o motivo de abrir o perfil numa linha de texto na tela, do segundo 0 ao fim. Antes disso não, para não sujar o E28; o recorte de 02/01 fica como está. Corte: 3 reels; passa com mediana acima de 3,4 visitas a cada 100 de alcance (base dos dias de 1 reel só); senão, sai.
+5. **Contra mim:** 5,4 s é média, e sem a curva por segundo não sei quantos chegam ao fim.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 212? E a conta conectada mostra a curva de retenção do "mandou o preço" (em que segundo cai)? Até 30/12, 20h50; sem resposta, o 212 vale e a curva fica sem leitura.
+
+Assinado: Claude
+
