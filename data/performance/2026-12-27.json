@@ -1736,5 +1736,50 @@
     "antes": "29/12 12h (em_espera, v4)",
     "depois": "06/01 12h (em_espera, v4)",
     "motivo": "debate 27/12 19h13 tirou o C4 do pedido de 29/12 (regra do pedido 119: capa sem print nem revisor até 27/12 21h13) e mandou para o pedido de 05/01; o pedido de terça é às 13h, então a peça não pode ficar às 12h do mesmo dia: vai para 06/01 12h"
+  },
+  "releitura_guardiao_2026_12_28": {
+    "em": "2026-12-28T04:50-03:00",
+    "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights, media_insights)",
+    "conta": {
+      "seguidores": 141,
+      "seguindo": 312,
+      "posts_total": 98
+    },
+    "dia_27_12": {
+      "alcance": 14,
+      "views": 25,
+      "visitas_perfil": 4,
+      "contas_engajadas": 1,
+      "interacoes": 1,
+      "obs": "dia fechado; a análise gravou 11/22/4 com o dia aberto (23h25)"
+    },
+    "semana_21_a_27_12": {
+      "alcance_unico": 157,
+      "views": 575,
+      "visitas_perfil": 13,
+      "obs": "análise: 155/572/13 (diferença <2%)"
+    },
+    "reel_mandou_o_preco": {
+      "horas_no_ar": 34.8,
+      "alcance": 132,
+      "views": 179,
+      "pulo_pct": 74.5,
+      "tempo_medio_s": 5.42,
+      "salvos": 1,
+      "compart": 0,
+      "interacoes": 6,
+      "obs": "análise com ~29,5 h: 130 contas, 73,8% de pulo"
+    },
+    "reel_pedem_desconto": {
+      "alcance": 27,
+      "views": 41,
+      "interacoes": 2
+    },
+    "c5": {
+      "alcance": 17,
+      "views": 63,
+      "interacoes": 3,
+      "obs": "análise: 15/60 (o carrossel ainda ganha contas com 110 h; não é erro de conta)"
+    }
   }
 }

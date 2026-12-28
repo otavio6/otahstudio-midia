@@ -70,6 +70,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 
 **Guardião (28/12, 04h37)**
 - Releia 27/12 fechado (alcance, views, **visitas**) e o "mandou o preço" (alcance, pulo, tempo médio) e grave em `data/performance/2026-12-27.json`. Seguidores e seguidos de madrugada.
+- Feito (04h50): 27/12 fechou com **14** de alcance, 25 views e **4 visitas** (a análise tinha 11/22/4 com o dia aberto); semana 21 a 27/12 157/575/13. "Mandou o preço" com ~34,8 h: **132** contas, 179 views, **74,5%** de pulo, 5,42 s. 141 seguidores e 312 seguidos de madrugada. Bloco `releitura_guardiao_2026_12_28` em `performance/2026-12-27.json`.
 
 **Análise (28/12)**
 - "Mandou o preço" com 48 h: a leitura oficial é a do debate às 18h13; a análise grava a sua (~53 h) ao lado e atualiza as medianas dos moldes (11 reels com 48 h+).
