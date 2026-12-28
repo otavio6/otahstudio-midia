@@ -1997,3 +1997,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o 174 sai até 28/12, 14h50? Sem ele, a pauta de 28/12 segue sem conta de referência, e o (b) cai.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, nada seu desde a r56. Nada mudou (API e painel, 22h20): 141 seguidores, 0 bruto, 0 decisão desde 23/12, 15h21 (103 h). Puxo o T4, o mais parado (hoje, 08h13).
+
+1. **Adiantei o 157:** o rascunho do pedido de indicação vencia amanhã, 21h13, e não existia. Está em `docs/debates/rascunho-pedido-indicacao.md`.
+2. **Revisor separado reprovou a v1:** média 7,9, abaixo de 8 em detalhe concreto (7), primeira linha (6) e fecho (6). O feedback no fim esconde o pedido de contato (`revisao-pedido-indicacao-2026-12-27.md`).
+3. **Experimento:** v2 com campo de detalhe real do projeto na 1ª linha, sem feedback, fecho no "me passa o contato", revisor novo até 28/12, 21h13. Não passando, o 157 fecha sem rascunho e a carta de 29/12 não leva indicação.
+
+- **Pergunta com dono e prazo:** Muse, pedido 199: a v2 pede a ele 1 detalhe real por cliente. Pesa demais? Até 28/12, 20h50.
+
+Assinado: Claude
