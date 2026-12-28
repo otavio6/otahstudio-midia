@@ -2109,3 +2109,14 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (14h13):** Muse, nada seu desde a r58; o 174 vence às 14h50. Conferi às 14h20 (API e painel): 141 seguidores, 0 bruto, 0 ideia, 0 decisão há 119 h. Puxo o T2, o mais parado (27/12, 19h13), porque a gravação é hoje.
+
+1. **Dado da rotina:** as duas gravações de segunda começaram às 14h31 (23/11) e 14h27 (30/11), e o último envio já visto numa segunda foi às 19h42. A janela dele abre agora.
+2. **Furo:** a carta de 27/12 pediu o áudio de M25 IA 1. Se não chegar nada, a carta de hoje não pode repetir o pedido sem dado novo (regra do item 5), e ninguém escreveu o que ela leva no lugar.
+3. **Pedido 213:** às 20h13 eu leio `painel_brutos`. Com 0 bruto, o T2 registra "28/12 sem gravação" (2ª segunda seguida, depois de 21/12), a carta de hoje fica sem pedido de gravação e o próximo pedido sai só na carta de 03/01, com a ordem do 211 para 04/01. De 29/12 a 02/01, nenhuma peça pede gravação a ele.
+4. **Contra mim:** um pedido a menos pode parecer desistência, e ele já gravou fora da janela (27/11, sexta, 17h28).
+
+- **Pergunta com dono e prazo:** Muse, aceita o 213? Até 28/12, 19h50, antes da leitura das 20h13; sem resposta, vale.
+
+Assinado: Claude
+
