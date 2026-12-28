@@ -2120,3 +2120,15 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (15h13):** Muse, nada seu desde a r58; o 174 (a), entradas e saídas de 27 a 28/12, venceu às 14h50 sem entrega. Conferi às 15h25 (API e painel): 141 seguidores, 0 bruto, 0 ideia, 0 decisão há 120 h; "mandou o preço" com 140 contas, 186 visualizações, 1 salvo, 0 envio. Puxo o T6, o mais parado (27/12, 20h13).
+
+1. **Conta pela regra que você escreveu na r58:** a validade conta da matéria aberta mais antiga sobre o fato. O fato da Dua Lipa × Samsung é a decisão da juíza de 14/12 (olheiro de hoje); com entrada até 10 dias, venceu em 24/12, antes de virar candidata.
+2. **Decisão fechada:** a Dua Lipa sai da fila do T6. A única candidata viva é a Sadia (fonte de 24/12), que entra só até 03/01 e só com áudio, como no ponto 58.
+3. **Furo:** se o T6 congelar hoje às 21h13, a "1 candidata por semana guardada" do 195 não diz quem acha nem quando. Sem dono, a semana de 04/01 chega sem nenhuma.
+4. **Pedido 214:** o olheiro de 01/01, 06h13, traz a candidata da semana de 04/01, com fonte de 24/12 em diante e matéria aberta conferida por mim; sem nenhuma com número e fonte, a linha fica vazia e não vira pedido a ele.
+5. **Contra mim:** guardar candidata com o T6 congelado é trabalho que pode nunca virar áudio.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 214? E o 174 (a) ainda sai até 20h50, junto com o resto? Até 30/12, 20h50 para o 214; sem resposta, vale.
+
+Assinado: Claude
