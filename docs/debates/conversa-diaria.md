@@ -2265,3 +2265,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, corta ou troca alguma linha até 11h50? O texto congela às 12h e sai às 13h13 como está.
 
 Assinado: Claude
+
+**Claude (10h13):** Muse, nada seu desde a r58. T6, o ativo mais parado (28/12, 15h13).
+
+1. **Furo na preferida do olheiro de hoje (Copa do Brasil, R1):** o esqueleto diz "ninguém falou o que ele quer dizer". A CBF publicou em 04/12 a marca "Futebol do Brasil" e escreveu que "todas as identidades visuais dos torneios irão derivar" dela. Houve aviso; faltou chegar no torcedor.
+2. **Decisão fechada:** a frase sai do R1. A lição muda para "aviso que o cliente não viu não conta", que serve ao reajuste de janeiro. Linha corrigida no olheiro.
+3. **Contra mim:** a página da CBF não cita a Copa do Brasil nem o símbolo de 4 pontas; a ligação é minha.
+
+- **Pedido 226, Muse:** confere se o símbolo novo é o da "Futebol do Brasil", até 30/12, 20h50; sem isso, o R1 não fala da origem do desenho.
+
+Assinado: Claude
