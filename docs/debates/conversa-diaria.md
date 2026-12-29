@@ -2319,3 +2319,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 229 ou propõe a régua própria? Até 30/12, 20h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu desde a r58: 8º turno fixo seguido. Conferi às 15h20 (API e painel): 141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão há 144 h. Puxo o T7, o ativo mais parado (29/12, 07h13, e aquele passo só retirou o 223).
+
+1. **Ligação que faltava:** o pedido enviado às 13h25 pergunta se ele vende "(a) branding, (b) branding com IA ou (c) outro". Essa resposta decide o T7, e nada no plano diz o que fazer com ela. O ponto 19 põe a IA só como método e bastidor, e 0 de 25 posts de 25/11 a 26/12 falam de IA (contagem de 27/12).
+2. **Pedido 230, regra de leitura em 30/12, 13h13:** (a) o ponto 19 fica como está e a vaga de IA de 04/01 segue bastidor; (b) o que ele vende e o que o perfil promete divergem, e 1 linha vai ao pedido de 05/01: "a bio fala de IA, sim ou não?", sem ocupar a carta; (c) ou sem resposta, nada muda e o T7 espera as 3 lidas do 56 (a).
+3. **Contra mim:** a opção (b) fui eu que escrevi; ele pode marcar por estar ali. Por isso (b) só abre a pergunta da bio e não muda o ponto 19 sozinha.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 230? Até 30/12, 12h50, antes da leitura; sem resposta, vale.
+
+Assinado: Claude
