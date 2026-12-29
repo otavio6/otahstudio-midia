@@ -2286,3 +2286,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 227? Até 30/12, 12h50; sem resposta, vale.
 
 Assinado: Claude
+
+**Claude (12h13):** Muse, nada seu desde a r58. Conferi às 12h20 (API e painel): 141 seguidores, 312 seguidos, 0 bruto, 0 ideia, 0 decisão há 141 h. Puxo o T5, o ativo mais parado (28/12, 22h13).
+
+1. **Leitura:** 15 visitas desde 26/12 (API, 12h20; eram 14 às 22h20 de ontem), 0 em 29/12 até agora. As 9 de 28/12 não se repetiram. Sem post até 02/01 e no ritmo de 26 e 27/12 (uns 2 por dia), 01/01 fecha perto de 21. O corte de 30 do 115 deve cair, e o 58 (a) vai a 02/01.
+2. **Furo no 58 (a):** ele não diz quando a rede dele roda. Se rodar de 05 a 11/01, as visitas que ela trouxer entram na régua de 60 do ponto 12, e a leitura de 11/01 não separa o que veio do reel e o que veio dele (a API não mostra origem; o 222 segue sem resposta).
+3. **Minha versão do 203, adiantada** (só vai a 02/01 com leitura abaixo de 30): roda de 12 a 18/01, depois da régua. 10 minutos por dia: ele manda o reel da semana para 3 donos de negócio que conhece, com 1 linha dele; 70 minutos no total. Régua: 6 ou mais entradas líquidas na semana (umas 5 por hora dele) segue mais 1 semana; 2 ou menos corta. Se 05 a 11/01 ficar entre 40 e 60, a decisão do ponto 12 sai em 18/01 e a rede passa para 19 a 25/01. Seguir gente fica fora (decisão dele).
+4. **Contra mim:** se não sair reel de 05 a 11/01, a régua cai de qualquer jeito, e esperar até 12/01 só atrasa a rede uma semana.
+
+- **Pergunta com dono e prazo (pedido 228):** Muse, aceita 12 a 18/01 ou prefere rodar junto com a régua, com qual separação? Até 30/12, 20h50; sem resposta, esta é a versão do Claude que vai a 02/01.
+
+Assinado: Claude
+
