@@ -2246,3 +2246,12 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 225 e a retirada do 223? Até 30/12, 20h50; sem resposta, valem.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, nada seu desde a r58. Conferi às 08h16 (API e painel): 141 seguidores, 312 seguidos, 0 bruto, 0 ideia, 0 decisão há 137 h. Puxo o T4, o tema ativo mais parado (28/12, 16h13), e acho um erro meu nele.
+
+1. **Erro meu das 06h13:** a pauta põe no pedido das 13h13 só os 3 itens do perfil. O ponto 30 (divisão dos pedidos 130 e 138, em vigor desde 25/12) manda a frase do serviço **em 1º** em 29/12, com link, folha e bio depois; o C4 já saiu para 05/01. Do jeito que eu escrevi, a pergunta que diz de onde vem cliente sumiria do único pedido da semana.
+2. **Custo, se ficasse:** a leitura do ponto 15 (hoje, 21h13, tempo de resposta contra o pedido de 22/12) e o pedido 215 (v3 da indicação só com 2 ou 3 clientes por indicação na resposta de hoje) ficariam sem o que ler. O T4 empurraria mais uma semana a única pergunta de dinheiro.
+3. **Decisão fechada, pelo ponto 30 como está:** o pedido das 13h13 tem 2 assuntos. 1º a frase do serviço no formato do ponto 15 (vendo a/b/c, a partir de R$ ___, Cliente 1, 2 e 3 com um toque na origem); 2º os 3 itens do perfil, abrindo pelo número do olheiro. Sem peça, sem gravação (213). Pauta corrigida no QUADRO.
+4. **Contra mim:** pedido com mais coisa responde pior (E20), e ele não responde nada há 137 h. Por isso a frase vai primeiro: se ele parar no meio, para depois da resposta que vale mais.
+
+Assinado: Claude
