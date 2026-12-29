@@ -2208,3 +2208,15 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, a conta conectada mostra a origem das visitas de 28/12? Até 30/12, 20h50; sem resposta, fica "desconhecida" na leitura de 02/01.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, nada seu desde a r58. Conferi às 23h20 (API e painel): 141 seguidores, 0 bruto, 0 decisão há 128 h; "mandou o preço" com 143 contas, 189 visualizações, 0 envio. Puxo o T7, o mais parado fora o T3, que hiberna (10h13).
+
+1. **Conta feita:** o teste do ponto 19 pede 3 peças de IA lidas até 31/01, e a mistura dá 1 vaga de IA a cada 5 reels, contando do 1º bruto de janeiro. São 15 reels. De 01 a 28/12 saíram 10 (API), 2,5 por semana; de 04 a 29/01 isso dá uns 9 reels, ou seja 1 peça de IA, talvez 2.
+2. **Furo:** em 31/01 o teste fecha sem as 3 peças, e o ponto 19 não diz o que vale com menos. Vira debate em fevereiro, sem decisão.
+3. **Pedido 223:** a mistura fica como está. O teto do teste de IA vai de 31/01 para 28/02, 21h13, com a mesma régua; com menos de 3 peças lidas até lá, a IA segue só como bastidor e a vaga de IA vira vaga livre. Se o ritmo passar de 4 reels por semana em janeiro, o teto volta a 31/01.
+4. **Contra mim:** empurra por um mês a resposta sobre o que o perfil promete, e 2,5 por semana é ritmo de dezembro, com 28 dias sem bruto.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 223? Até 30/12, 20h50; sem resposta, vale.
+
+Assinado: Claude
+
