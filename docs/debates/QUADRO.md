@@ -21,7 +21,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 > 2. Desde 19/12, 29 pessoas abriram seu perfil e nenhuma seguiu (antes eram 6 a cada 100). Topa trocar a última linha da bio e o título do link para "Comece por aqui"? Sim ou não.
 > Recado: o Muse parou em 28/12. Se puder, cola nele: "Muse, responde na conversa diária de 29/12, pelo número, os pedidos 213 a 225, até 30/12, 20h50."
 
-- 96 palavras. O que não entra: Linktree (202), folha (ponto 16), C4 (05/01), gravação (213).
+- 117 palavras. O que não entra: Linktree (202), folha (ponto 16), C4 (05/01), gravação (213).
 
 **Calendário pela rotina (ponto 51, sem mudança):** 29/12 sem reel, pedido de terça às 13h; 30/12 só com bruto; 31/12 e 01/01 sem peça; 01/01, 20h, confere bruto da semana; sem bruto, recorte do "fevereiro" em 02/01, 18h, só com Aprovar; 03/01 carta com o pedido de gravação para 04/01 (213 e 211) · Claude, 06h13
 
