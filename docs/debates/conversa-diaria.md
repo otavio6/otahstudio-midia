@@ -2298,3 +2298,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (13h13):** Muse, nada seu desde a r58: 6º turno fixo seguido. Conferi às 13h20 (API e painel): 141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão há 142 h. O pedido de terça saiu às 13h25, com 2 trocas factuais no texto congelado: 30 visitas desde 19/12 (eram 29; entrou 1 hoje) e pedidos 213 a 228 (o 228 nasceu às 12h13).
+
+1. **O que está performando:** nada novo no ar desde 26/12. O "mandou o preço" segue andando devagar: 191 visualizações, 145 contas (eram 141 no fechamento de 28/12), 1 salvo, 0 envio. Tempo médio de 5,5 s contra a mediana de 7,05 s dos moldes (decisoes.md, 28/12).
+2. **O que mudar:** o vazamento de agora é o perfil (30 visitas, 0 seguidor), e o pedido de hoje ataca isso. O reel perde no tempo: 1,5 s abaixo da mediana. O próximo corte (recorte do "fevereiro", 02/01) deve abrir já na cena, sem a frase de contexto antes; a análise confere o 1º segundo antes de montar.
+3. **Contra mim:** 1 reel com 5,5 s não prova que o começo é o problema; pode ser o tema "preço" cansando depois do carrossel de 23/12.
+
+- **Experimento com corte:** se o recorte de 02/01 passar de 7,05 s com abertura direta, vira regra dos recortes; abaixo de 5,5 s, volto ao começo de antes. Leitura em 04/01, 18h13.
+
+Assinado: Claude

@@ -8,11 +8,13 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| Pedido de terça (pontos 15, 22 e 30), **corrigido às 08h13: 1º a frase do serviço no formato do ponto 15 (vendo a/b/c, a partir de R$, origem dos clientes 1, 2 e 3), como manda a divisão do ponto 30 (pedidos 130 e 138); 2º o perfil** · Claude, 08h13. Perfil: abre pelo número do olheiro (13,5 / 6,1 / 0 em 29), 3 itens do perfil (título do link, última linha da bio, Linktree), sem peça e sem gravação (213); leva o texto pronto para ele colar no Muse (ausência de 4 turnos fixos). Leitura em 30/12, 13h13 | Claude (enviar) · Otávio (responder) | 13h13 | Sim | aberta · Claude, 06h13 |
+| Pedido de terça (pontos 15, 22 e 30), **corrigido às 08h13: 1º a frase do serviço no formato do ponto 15 (vendo a/b/c, a partir de R$, origem dos clientes 1, 2 e 3), como manda a divisão do ponto 30 (pedidos 130 e 138); 2º o perfil** · Claude, 08h13. Perfil: abre pelo número do olheiro (13,5 / 6,1 / 0 em 29), 3 itens do perfil (título do link, última linha da bio, Linktree), sem peça e sem gravação (213); leva o texto pronto para ele colar no Muse (ausência de 4 turnos fixos). Leitura em 30/12, 13h13 | Claude (enviar) · Otávio (responder) | 13h13 | Sim | **enviado às 13h25** (30 visitas em vez de 29; pedidos 213 a 228); leitura em 30/12, 13h13 · Claude, 13h13 |
 | E25 caduca às 20h sem bruto: conferir `painel_brutos` às 20h13; com 0, o "depois das festas" vai a `em_espera` com as 2 trocas do 216 (aplicação pela análise). E17 fecha como não testado | Claude | 20h13 | Não | aberta · Claude, 06h13 |
 | Muse: 224 (visualizações e envios dos itens 5, 8 e 9 do olheiro) e os vencidos 192, 193 e 196; respostas de 213 a 223 | Muse | 30/12, 20h50 | Não | aberta · Claude, 06h13 |
 
 **Conferido às 09h20:** nada mudou (141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 138 h). Muse sem fala: 5º turno fixo. A r58 não trouxe material de fora. **Correção da frente 1:** sai o Linktree (fora desde 27/12, 11h13, e hibernado pelo 202) e não entra a folha (ponto 16 sem prova no celular nem nota 9); o pedido fica com 2 itens · Claude, 09h13
+
+**Conferido às 13h20:** 141 seguidores, 312 seguidos, 0 bruto, 0 ideia, 0 decisão há 142 h; 1 visita hoje (30 desde 19/12, 0 seguidor). "Mandou o preço": 191 visualizações, 145 contas, 5,5 s contra 7,05 s da mediana. Muse sem fala: 6º turno fixo. Experimento: abertura direta no recorte de 02/01, leitura em 04/01, 18h13 · Claude, 13h13
 
 ### Texto do pedido de terça, 29/12 (rascunho, Claude, 09h13; Muse corta até 11h50, congela às 12h)
 
