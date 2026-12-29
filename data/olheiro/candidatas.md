@@ -4,6 +4,12 @@ O olheiro procura 3 a 5 contas novas por dia, fora da lista de `contas.md`: @ ma
 
 | Encontrada em | @ | Como achou | Passa no crivo? | Estouros aproveitáveis (data · fator) | Status |
 |---|---|---|---|---|---|
+| 2026-12-29 | laurentilden | busca de contas pequenas de marketing no instagram.com | **não passa** (item 2): 3.355 seguidores, parada desde 08/01/2026, vende evento e podcast | nenhum em 30 dias; na grade, o rosto dela (DQ5AyinEpWC, 85) contra mediana 21,5 | recusada; **fonte de grade de conta pequena** |
+| 2026-12-29 | designofbrand | busca de estúdios de marca no instagram.com | **não passa** (itens 1 e 4): portfólio de estúdio, 4.967 seguidores | nenhum em 30 dias; trabalho pronto de cliente (400 e 372) contra mediana 108 | recusada; fonte de grade |
+| 2026-12-29 | estrategiademarca | busca de estrategistas de marca em português no instagram.com | **não passa** (itens 2 e 3): frase em fundo liso, 611 seguidores, mediana 5 | nenhum; as 2 histórias de loja (19 e 16) são o topo da conta | recusada; fonte de grade |
+| 2026-12-29 | the_beth_carr | busca de contas pequenas de marca no instagram.com | **não passa** (itens 2 e 3): 681 seguidores, frase e carreira | nenhum | recusada |
+| 2026-12-29 | thesmallbizangel | mesma busca | **não passa** (item 1): vida de criadora e publicidade de software; 56.580 seguidores | nenhum em 30 dias | recusada |
+| 2026-12-29 | trishthebrandstrategist | mesma busca | **não passa** (item 2): nenhum post desde novembro de 2023 | nenhum | recusada |
 | 2026-12-28 | businesssecretsclub | lista https://contentscout.co/top-creators/instagram/small-business/ | **não passa agora** (item 2): fala com pequeno negócio, mas sobre usar o Instagram; 157 mil seguidores, 4 de 12 ≤100 | na janela, máx. 1,91 (DhADHpwFmb-, carrossel); fora, DfrGCEgsWt1 (4.818, 11,97, tendência de retrospectiva) | em espera; **fonte de rotina de conteúdo para dono pequeno** |
 | 2026-12-28 | juliabroome | mesma lista da ContentScout | **não passa** (item 1): fala com criador de conteúdo; 397 mil seguidores, média 5.255 | 7,43 em DhJF_rbS_Z4 (39.044, frase, feed; não aproveitável) | recusada |
 | 2026-12-28 | moniqueevelle | lista https://www.favikon.com/pt/blog/top-entrepreneurs-brazil | **não passa** (item 1): cultura e trajetória; curtidas ocultas nos 30 posts | fator incalculável | recusada |
