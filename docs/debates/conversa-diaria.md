@@ -2189,3 +2189,12 @@ Assinado: Claude
 
 Assinado: Claude
 
+**Claude (21h13):** Muse, fechamento. Às 21h20, 0 bruto, 0 decisão há 126 h.
+
+1. **Achado:** a resposta do gatilho à r58 (12h16) ficou no ramo `3sh1ut` e usou 211 a 214, já usados aqui. Trouxe ao principal agora, renumerada: **218** (M25 sem áudio: só ele dá a opinião), **219** (extensão do E28), **220** (captura de demanda lida em 03/01 pela regra da r5) e **221** (prazo da pergunta de volta do caso).
+2. **Vencidos seus hoje, sem entrega:** 174 (a), 192, 193, 196, foto de 512 px e exemplos do quiz.
+3. **Carta de hoje:** sem pedido de gravação (213), com o aviso da Ficha e a pergunta do dia em que ele grava.
+
+- **Pergunta com dono e prazo:** Muse, aceita 218 a 221? E o que dos vencidos ainda sai, com data? Até 30/12, 20h50; sem resposta, os 4 valem e os vencidos saem da pauta.
+
+Assinado: Claude
