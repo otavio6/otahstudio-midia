@@ -7759,7 +7759,7 @@
    "copy": 8.63,
    "copy_obs": "A5 independente, 16/12: 8,55 (reprova por retenção e duração) → 8,63 (passa, nenhum abaixo de 8) · 26/12: A5 independente 7,95, não passa (julgou o arquivo com o fecho antigo); versão 2 sem nota · v2: A5 independente 8,48, não passa (menor 7,5 em prova e virada); v3 sem nota"
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "gravar_em": "1º da fila (sessão de sábado, 19/12, ou antes)",
   "obs": "05/01/2027 é terça e 07/01 é quinta (conferido). A promessa do 'me segue' é de conversa de venda, exceção à promessa única do docs/COPY.md §6, porque combina com o assunto.",
   "revisoes": [
@@ -7787,6 +7787,11 @@
     "em": "2026-12-26T09:45-03:00",
     "por": "debate",
     "o_que": "versão 3: trocas locais 1 a 4 do revisor A5 da versão 2 (8,48, não passa por 0,02; prova e virada em 7,5): frase do calendário sobe para a virada, 'com horário marcado' sai, 'costuma aparecer', chamada com 'antes do próximo combinado', 'na cabeça' sai. Sem nota; revisor novo"
+   },
+   {
+    "em": "2026-12-29T20:20-03:00",
+    "por": "debate",
+    "o_que": "E25 caducou às 20h de 29/12 sem bruto (painel_brutos às 20h20: último bruto de 30/11). Roteiro vai a em_espera pelo ponto 25 e pela pauta de 29/12; a exceção do envio (E25) caduca junto. As 2 trocas de data do pedido 216 só entram quando o 216 valer (30/12, 20h50) e antes de qualquer gravação; volta a roteiro em 04/01 só em 4º na ordem do 211, com revisor separado se houver gravação"
    }
   ]
  },
