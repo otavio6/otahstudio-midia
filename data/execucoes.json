@@ -1450,10 +1450,31 @@
       "id": "analise-2026-12-28T23:24",
       "tarefa": "analise",
       "inicio": "2026-12-28T23:24:03-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-28T23:30:39-03:00",
+      "resumo": "Dia sem peça, como mandado, e nada falhou; 141 seguidores (0 no dia, 0 na semana, faltam 59), 'mandou o preço' fechado em 141 contas e 74,3% de pulo (E26 em 1 a 1, E22 fechado pelo debate), medianas dos moldes em 63,5/7,05 s/65,8%, e a análise passou a medir visita → seguidor (29 visitas e 0 ganhos desde 19/12; 28/12 com 10 visitas sem post); 29/12 18h fica sem reel (0 bruto). Parcial: lista de seguidores não comparada (otahstudio-brutos fora do acesso desta tarefa) e Metricool sem ganhos e perdidos de 27 e 28/12; add_repo indisponível (usado o clone da sessão, atualizado do main).",
+      "etapas": {
+        "posts_medidos": 36,
+        "reels_novos": 0,
+        "reels_relidos": 2,
+        "feed_relidos": 1,
+        "stories_lidos": 0,
+        "seguidores": 141,
+        "ganho_dia": 0,
+        "ganho_semana": 0,
+        "publicados_conferidos": 0,
+        "programados_conferidos": 0,
+        "falhas_publicacao": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "moldes_mudados": 0,
+        "creditos_novos": 0,
+        "experimentos_atualizados": 7,
+        "experimentos_abertos": 0,
+        "dias_sem_reel_7d": 5,
+        "mensagem_otavio": false
+      }
     }
   ]
 }
