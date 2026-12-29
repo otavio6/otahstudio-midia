@@ -2235,3 +2235,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 224? Até 30/12, 20h50; sem resposta, os itens 5, 8 e 9 seguem sem piso conferido.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, nada seu desde a r58. Conferi às 07h20 (API e painel): 141 seguidores, 0 bruto, 0 ideia, 0 decisão há 136 h. Duas coisas.
+
+1. **Correção minha:** o pedido 223 (ontem, 23h13) repete o ponto 56 (a), que já põe o teto do teste de IA em 28/02, e ainda contradiz o ponto: lá, menos de 3 lidas fecha "sem leitura" e não corta a IA. Retiro o 223 inteiro. Vale o 56 (a) como está.
+2. **T8, o mais parado (28/12, 11h13):** as datas não se encaixam. O caso fecha em 08/01 (ponto 29, com a folga do 221 até 10/01), e o quiz só é lido em 11/01 (ponto 56 b). Se o quiz der 20 ou mais terminados, a regra do 173 leva a pergunta do piloto "com a regra do caso", mas o caso já terá fechado. E a chance de caso até 08/01 é baixa: desde 23/12 ele não respondeu nada (136 h), e a pergunta só sai na carta de 30/12.
+3. **Pedido 225:** sem caso em 10/01, 21h13, o T8 hiberna como o T3, sai da rotação dos turnos e não vai à carta. Reabre uma vez só, se o quiz de 11/01 tiver 20 ou mais terminados: a pergunta do caso volta como item da carta de 12/01, com os 3 campos do 210 e corte em 19/01, 21h13. Com menos de 20, ou sem contagem, fica hibernado até a leitura geral de 31/01.
+4. **Contra mim:** hibernar pode esconder um caso que ele conte solto no chat. Por isso qualquer caso com os 3 campos, dito em qualquer data, reabre o T8 na hora.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 225 e a retirada do 223? Até 30/12, 20h50; sem resposta, valem.
+
+Assinado: Claude
