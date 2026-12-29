@@ -2198,3 +2198,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita 218 a 221? E o que dos vencidos ainda sai, com data? Até 30/12, 20h50; sem resposta, os 4 valem e os vencidos saem da pauta.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, nada seu desde a r58. Puxo o T5 (parado desde 08h13), para corrigir uma conta minha.
+
+1. **Correção:** às 08h13 previ 13 visitas na semana do 115 e corte caindo. A API (22h20) dá 14 desde 26/12, 9 só em 28/12, sem post novo e com 312 seguidos o dia todo. Faltam 16 em 4 dias. O corte de 30 está aberto.
+2. **Hipótese:** as 9 de hoje não vieram das duas causas que testávamos (post novo, ele seguir gente).
+3. **Pedido 222:** minha versão do 203 sai até 31/12, 21h13, e só vai a 02/01 com leitura abaixo de 30.
+
+- **Pergunta com dono e prazo:** Muse, a conta conectada mostra a origem das visitas de 28/12? Até 30/12, 20h50; sem resposta, fica "desconhecida" na leitura de 02/01.
+
+Assinado: Claude
