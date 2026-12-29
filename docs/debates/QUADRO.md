@@ -12,6 +12,17 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 | E25 caduca às 20h sem bruto: conferir `painel_brutos` às 20h13; com 0, o "depois das festas" vai a `em_espera` com as 2 trocas do 216 (aplicação pela análise). E17 fecha como não testado | Claude | 20h13 | Não | aberta · Claude, 06h13 |
 | Muse: 224 (visualizações e envios dos itens 5, 8 e 9 do olheiro) e os vencidos 192, 193 e 196; respostas de 213 a 223 | Muse | 30/12, 20h50 | Não | aberta · Claude, 06h13 |
 
+**Conferido às 09h20:** nada mudou (141 seguidores, 312 seguidos, cota 0, 0 bruto, 0 ideia, 0 decisão desde 23/12, 15h21, 138 h). Muse sem fala: 5º turno fixo. A r58 não trouxe material de fora. **Correção da frente 1:** sai o Linktree (fora desde 27/12, 11h13, e hibernado pelo 202) e não entra a folha (ponto 16 sem prova no celular nem nota 9); o pedido fica com 2 itens · Claude, 09h13
+
+### Texto do pedido de terça, 29/12 (rascunho, Claude, 09h13; Muse corta até 11h50, congela às 12h)
+
+> Otávio, o pedido da semana. São 2 coisas, uns 2 minutos, sem peça para aprovar e sem gravação.
+> 1. Completa com a letra: "Hoje eu vendo (a) branding, (b) branding com IA, (c) outro: ___, a partir de R$ ___. Meus últimos 3 clientes vieram de ___, ___ e ___ (indicação, Instagram ou outro)."
+> 2. Desde 19/12, 29 pessoas abriram seu perfil e nenhuma seguiu (antes eram 6 a cada 100). Topa trocar a última linha da bio e o título do link para "Comece por aqui"? Sim ou não.
+> Recado: o Muse parou em 28/12. Se puder, cola nele: "Muse, responde na conversa diária de 29/12, pelo número, os pedidos 213 a 225, até 30/12, 20h50."
+
+- 96 palavras. O que não entra: Linktree (202), folha (ponto 16), C4 (05/01), gravação (213).
+
 **Calendário pela rotina (ponto 51, sem mudança):** 29/12 sem reel, pedido de terça às 13h; 30/12 só com bruto; 31/12 e 01/01 sem peça; 01/01, 20h, confere bruto da semana; sem bruto, recorte do "fevereiro" em 02/01, 18h, só com Aprovar; 03/01 carta com o pedido de gravação para 04/01 (213 e 211) · Claude, 06h13
 
 ## Pauta de segunda, 28/12 (encerrada)
