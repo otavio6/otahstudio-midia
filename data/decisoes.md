@@ -68,7 +68,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h; os 4 recortes saíram às 18–19h).
 - Crédito pendente: @raphaeldmattos (M21/M22), @thiago.varejo (M23), @dkurien e @galileunogueira (M26), @fernandomiranda777 (M27/M28), só com reel nosso medido.
 
 **Guardião (29/12, 04h37)**
-- Releia 28/12 fechado (alcance, views, **visitas**) e grave em `data/performance/2026-12-28.json`. Seguidores e seguidos de madrugada. Confira se as 10 visitas de 28/12 se mantêm com o dia fechado.
+- Releia 28/12 fechado (alcance, views, **visitas**) e grave em `data/performance/2026-12-28.json`. Seguidores e seguidos de madrugada. Confira se as 10 visitas de 28/12 se mantêm com o dia fechado. **Feito (04h50):** 28/12 fechado em 16 de alcance, 79 views e **10 visitas** (se mantêm); semana 22–28/12 em 165/591/20; 'mandou o preço' 144/189; 141 seguidores e 312 seguidos. Gravado em `performance/2026-12-28.json` (`releitura_guardiao_2026_12_29`).
 
 **Análise (29/12)**
 - Aplicar o 216 no registro se não houver bruto às 20h; fechar E25 e, sem pago, o E17.

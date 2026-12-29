@@ -1801,5 +1801,51 @@
  "moldes_e_contas": {
   "moldes": "nenhum venceu ou caiu",
   "contas": "nenhum crédito novo"
+ },
+ "releitura_guardiao_2026_12_29": {
+  "lido_em": "2026-12-29T04:50-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights 28/12 e 22–28/12, media_insights)",
+  "conta": {
+   "seguidores": 141,
+   "seguindo": 312,
+   "posts": 98
+  },
+  "dia_28_12_fechado": {
+   "alcance": 16,
+   "views": 79,
+   "visitas_perfil": 10,
+   "contas_engajadas": 1,
+   "antes": "15 / 79 / 10 (aberto, 23h25)"
+  },
+  "semana_22_a_28_12": {
+   "alcance_unico": 165,
+   "views": 591,
+   "visitas": 20,
+   "contas_engajadas": 12,
+   "antes": "164 / 591 / 20"
+  },
+  "posts": {
+   "2026-12-26-reel-mandou-o-preco": {
+    "alcance": 144,
+    "views": 189,
+    "tempo_medio_s": 5.473,
+    "salvos": 1,
+    "compart": 0,
+    "interacoes": 7,
+    "horas_no_ar": "~58,8",
+    "antes": "143 / 189"
+   },
+   "2026-12-22-reel-pedem-desconto": {
+    "alcance": 29,
+    "views": 44,
+    "antes": "29 / 44"
+   },
+   "2026-12-16-muse-C5": {
+    "alcance": 17,
+    "views": 63,
+    "antes": "17 / 63"
+   }
+  },
+  "leitura": "tudo dentro de 1%: as 10 visitas de 28/12 se mantêm com o dia fechado; nenhum número sem fonte"
  }
 }
