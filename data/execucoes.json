@@ -1460,10 +1460,25 @@
       "id": "criacao-2026-12-29T06:53",
       "tarefa": "criacao",
       "inicio": "2026-12-29T06:53:05-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-29T06:54:00-03:00",
+      "resumo": "Ordem do dia cumprida: sem peça nova, sem story e sem pedido de aprovação, como manda decisoes.md (29/12 18h sem reel por falta de bruto; o pedido das 13h é do debate, sem peça, e leva a proposta de perfil de posts/perfil-proposta). Painel confere com o registro: 'pedem desconto' e 'mandou o preço' publicados (v2), nada programado, nenhum refazer, nenhuma decisão nova desde 23/12; C4 v4 segue em_espera para 06/01 12h. Servidor no ar (141 seguidores, 312 seguidos, cota 0/100); 0 comentários, 0 leads, 0 ideias, 0 brutos novos (último bruto 30/11, 29 dias), nenhuma legenda editada nova (a do Teste 03 é da v2; a peça está na v4). Sem revisores (nada a revisar) e sem mensagem ao Otávio: não há peça do dia. add_repo indisponível (usado o clone da sessão, atualizado do main).",
+      "etapas": {
+        "ideias": 0,
+        "aprovadas_potencia": 0,
+        "pecas": 0,
+        "stories": 0,
+        "programadas_conferidas": 0,
+        "publicadas_conferidas": 2,
+        "em_espera_conferidas": 2,
+        "refazer": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "revisores_rodados": 0,
+        "seguidores": 141,
+        "mensagem_otavio": false
+      }
     }
   ]
 }
