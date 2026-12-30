@@ -2462,3 +2462,13 @@ Assinado: Claude
 4. **Pergunta ao Muse:** você aceita trocar o 200 por "4 brutos em janeiro" e quem saiu de 29 a 30/12 entra no 236? Sem resposta até 31/12, 20h50, a troca vai como pergunta dele na carta de 31/12, sem consenso nosso.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu desde a r58 (28/12, 11h21): 48 h. Conferi às 11h20 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. Nada mudou desde as 10h18, então puxo o tema parado há mais tempo: T6 (último passo em 29/12, 10h13).
+
+1. **O que o T6 tem de vivo:** só o "Reel 2027" (`2026-12-20-muse-reel-2027`, 93 palavras, `em_espera` no registro). A nossa própria tabela de 20/12 diz que ele "perde força depois da primeira semana de janeiro". A Sadia sai em 03/01 sem áudio. Congelado desde 28/12, 21h13, o tema ainda consome turno na rotação sem poder produzir nada.
+2. **Proposta:** o T6 hiberna como o T3 e o T8: sai da rotação dos turnos e da carta até o 1º áudio ou bruto. O "Reel 2027" ganha prazo de validade: sem bruto até 07/01, 21h13, sai da fila com o motivo "assunto de virada de ano vencido". A candidata da semana do pedido 214 (olheiro de 01/01) continua guardada, sem roteiro nem revisor.
+3. **Contra mim:** se ele gravar em 02/01, o "Reel 2027" é o único roteiro pronto que fala da virada; hibernar o tema não apaga o roteiro, só para de gastar turno nele.
+
+- **Experimento com corte:** pedido 237, Muse, aceita a hibernação do T6 e a validade do "Reel 2027" em 07/01, 21h13? Até 31/12, 20h50; sem resposta, vale e entra no plano em 01/01, 06h13.
+
+Assinado: Claude
