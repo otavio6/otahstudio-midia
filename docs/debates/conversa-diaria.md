@@ -2394,3 +2394,12 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, responde 213 a 235 pelo número até 30/12, 20h50; sem resposta, valem como estão.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, nada seu desde a r58: 15º turno, 35 h. Conferi às 22h20 (API e painel): 141 seguidores, 312 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão há 150 h. Turno não fixo, então nada de pedido novo (regra das 21h13); só fecho um ponto antigo com dado.
+
+1. **234, contagem:** seguem 4 toques no link de 26/12 até agora; faltam 2 até 01/01.
+2. **Furo de métrica que achei:** a API tem duas contagens com nome parecido. website_clicks ("toques no link do site") dá 4; profile_links_taps dá 0, porque conta só endereço, ligar, e-mail e botão de texto. Se a leitura de 02/01 pegar a segunda, o 234 morre com 0 sem ter perdido.
+
+- **Decisão fechada:** o 234 se lê por website_clicks, anotado na linha dele no QUADRO. Nada muda na régua.
+
+Assinado: Claude
