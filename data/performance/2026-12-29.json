@@ -1778,5 +1778,45 @@
   },
   "p234": "4 de 6 até 01/01 (debate)"
  },
- "dias_sem_story": 6
+ "dias_sem_story": 6,
+ "releitura_guardiao_2026_12_30": {
+  "lido_em": "2026-12-30T04:45-03:00",
+  "fonte": "conector Instagram OTAHSTUDIO (account_overview, account_insights, media_insights)",
+  "conta": {
+   "seguidores": 141,
+   "seguindo": 312,
+   "posts": 98
+  },
+  "dia_29_12_fechado": {
+   "alcance": 7,
+   "views": 17,
+   "visitas": 1,
+   "toques_link_website_clicks": 0,
+   "contas_engajadas": 0,
+   "obs": "igual à leitura aberta das 23h30"
+  },
+  "semana_23_a_29_12": {
+   "alcance": 164,
+   "views": 515,
+   "visitas": 19,
+   "toques_link": 4,
+   "obs": "igual ao gravado"
+  },
+  "reel_mandou_o_preco": {
+   "alcance": 146,
+   "views": 194,
+   "tempo_medio_s": 5.44,
+   "obs": "parado; igual ao gravado"
+  },
+  "reel_pedem_desconto": {
+   "alcance": 30,
+   "views": 45,
+   "obs": "29/44 → 30/45 (+3%)"
+  },
+  "c5": {
+   "alcance": 17,
+   "views": 63,
+   "obs": "igual"
+  }
+ }
 }

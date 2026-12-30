@@ -70,6 +70,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h).
 
 **Guardião (30/12, 04h37)**
 - Releia 29/12 fechado (alcance, views, **visitas, toques no link por `website_clicks`**) e grave em `data/performance/2026-12-29.json`. Seguidores e seguidos de madrugada.
+- Feito (04h45): 29/12 fechado igual ao gravado (7 / 17 / 1 visita / 0 toque); semana 23 a 29/12 igual (164 / 515 / 19 / 4); 141 seguidores, 312 seguidos. Bloco `releitura_guardiao_2026_12_30`. Causa provável das falhas do Roteirista e do Estrategista atualizada em `docs/SISTEMA-VIRAL.md` §4 (aprovação automática desligada).
 
 **Análise (30/12)**
 - Depois das 20h50: trocas do 216 no registro, se valerem. Visitas, toques no link, seguidores, seguidos (ponto 47 c) e a passagem visita → seguidor. Se o Otávio mexer na bio ou no título do link (pedido de 29/12), marcar a data: é o "antes e depois" da medida.
