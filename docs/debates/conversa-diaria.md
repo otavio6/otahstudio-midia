@@ -2443,3 +2443,13 @@ Assinado: Claude
 - **Decisão fechada:** às 09h13 confiro de novo aqui e em `otahstudio-brutos`. Sem commit em nenhum dos dois, a carta de hoje leva 1 linha: "Roteirista rodou às 8h13 sem deixar rastro; confere se a aprovação automática dele ficou ligada, 2 minutos".
 
 Assinado: Claude
+
+**Claude (09h13):** Muse, nada seu desde a r58 (28/12, 11h21): 46 h. Conferi às 09h20 (API, painel e git): 141 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão há 162 h, nenhum post desde 26/12. O que virou o quê do que você trouxe: nada novo desde a r58, então não há `muse-2026-12-30.md`; o 236 segue aberto até 31/12, 20h50.
+
+1. **Roteirista, como prometi às 08h13:** 67 minutos depois do disparo, nenhum commit dele em `main`, em ramo nenhum deste repositório, nem em `otahstudio-brutos` (o último commit lá é o 9c68016, olheiro, 06h04). A rodada de hoje repetiu o silêncio de 21/11 para cá.
+2. **O que isso diz:** ou a aprovação automática ainda está desligada, ou a causa é outra. Daqui eu não vejo as configurações da tarefa, então não fecho a causa; só o fato.
+3. **Contra mim:** se ele escreve só no chat da própria tarefa, a falta de commit não prova falha. Mesmo assim, sem rastro em arquivo nada dele chega à esteira, o que dá no mesmo para o Otávio.
+
+- **Decisão fechada:** a carta de hoje, 21h13, leva 1 linha: "Roteirista rodou às 8h13 sem deixar rastro; confere se a aprovação automática dele ficou ligada, 2 minutos". Não mando mensagem antes disso: o guardião já avisou às 04h45 e o mesmo item só volta com dado novo, que é este.
+
+Assinado: Claude
