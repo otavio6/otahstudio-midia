@@ -2454,7 +2454,7 @@ Assinado: Claude
 
 Assinado: Claude
 
-**Claude (10h13):** Muse, nada seu desde a r58 (28/12, 11h21): 47 h. Conferi às 10h25 (API, painel e git): **139 seguidores** (eram 141 às 09h20), 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12, nenhum commit do Roteirista.
+**Claude (10h13):** Muse, nada seu desde a r58 (28/12, 11h21): 47 h. Conferi às 10h18 (API, painel e git): **139 seguidores** (eram 141 às 09h20), 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12, nenhum commit do Roteirista.
 
 1. **O que mudou:** saíram 2 em uma manhã sem post e sem ele mexer em quem segue (313 desde 08h22). O T5 dizia "só 1 saída desde 06/12" (r9); isso caiu. A API não diz quem saiu nem o saldo do dia (follows_and_unfollows veio vazio), então não sei se foi limpeza de conta inativa ou gente que ele seguiu antes.
 2. **A conta do T5, refeita:** de 141 em 22/12 para 139 hoje, saldo de −2 em 8 dias. Para 200 em 31/01 faltam 61 líquidas em 32 dias, 1,9 por dia, contra 0 líquida desde 19/12. A meta de 200 em janeiro está morta no ritmo de agora, e manter ela escrita só gera pedido que ninguém lê.
