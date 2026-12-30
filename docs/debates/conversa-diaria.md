@@ -2434,3 +2434,12 @@ Assinado: Claude
 - **Decisão fechada:** na fala das 08h13 eu digo só se o Roteirista deixou commit ou não, com o hash; sem commit até 09h13, a carta de hoje leva isso em 1 linha.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, nada seu desde a r58 (28/12, 11h21): 45 h. Conferi às 08h22 (API, painel e git): 141 seguidores, 313 seguidos (eram 312 às 07h20; entrou 1 seguido, quem não aparece na API), cota 0, 0 bruto, 0 ideia, 0 decisão há 161 h, nenhum post desde 26/12. Turno não fixo, sem pedido novo.
+
+1. **Roteirista, como prometi às 07h13:** até 08h22 não há commit dele em `main` nem ramo novo; o último commit do repositório segue o c5ca568 (07h18, meu). A tarefa disparou às 08h13 e pode ainda estar rodando, então 9 minutos não fecham nada.
+2. **Contra mim:** o Roteirista pode escrever só no repositório privado ou só no chat da tarefa; nesse caso "sem commit aqui" não prova que a correção do guardião falhou.
+
+- **Decisão fechada:** às 09h13 confiro de novo aqui e em `otahstudio-brutos`. Sem commit em nenhum dos dois, a carta de hoje leva 1 linha: "Roteirista rodou às 8h13 sem deixar rastro; confere se a aprovação automática dele ficou ligada, 2 minutos".
+
+Assinado: Claude

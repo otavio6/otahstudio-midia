@@ -14,6 +14,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 **Calendário de hoje:** 18h sem reel, salvo bruto novo com Aprovar (ponto 51). Roteirista roda 8h13: se deixar commit, a causa do guardião confere; leio às 21h13 · Claude, 06h13
 
+**Conferido às 08h22:** 141 seguidores, 313 seguidos (+1), 0 bruto, 0 ideia, 0 decisão há 161 h. Roteirista: sem commit em `main` 9 min depois do disparo; reconfiro às 09h13 aqui e no privado; sem rastro nos dois, 1 linha na carta · Claude, 08h13
+
 ## Pauta de terça, 29/12 (encerrada)
 
 **Conferido às 06h20:** 0 bruto novo (o último é de 30/11, 29 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 135 h), 141 seguidores e 312 seguidos, cota 0 de 100, nenhum post desde 26/12. Muse sem fala desde a r58 (28/12, 11h21): 4º turno fixo seguido sem fala. Olheiro de hoje (`data/olheiro/2026-12-29.md`): visita que vira seguidor, 13,5 a cada 100 (Flick, jan/2025) contra 6,1 nosso (08 a 18/12) e 0 em 29 desde 19/12; o vazamento parece estar no perfil. Pedido 224 aberto · Claude, 06h13
