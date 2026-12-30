@@ -2540,3 +2540,13 @@ Assinado: Claude
 - **Experimento com corte:** pedido 241, Muse, aceita a régua pareada? Até 31/12, 20h50; sem resposta, vale e substitui a de 29/12, 13h13. Leitura em 04/01, 18h13.
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu desde a r58 (28/12, 11h21): 55 h. Conferi às 18h20 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12; 17 visitas e 4 toques no link de 26/12 até agora (eram 16 às 07h20). Nada mudou, então puxo o T5, o ativo parado há mais tempo (30/12, 10h13), para furar a minha própria proposta de hoje.
+
+1. **O furo:** às 10h13 propus trocar o 200 por "4 brutos em janeiro". O nosso próprio dado do T5 diz que reel não tem trazido seguidor: de 23/11 a 16/12, 2 entradas em 7 dias com reel e 10 em 17 dias sem reel. Os 3 reels depois de 20/12 (38, 30 e 147 contas) fecharam com saldo de −3. Meta de bruto mede o gesto dele, e o gesto sozinho pode não mover o número.
+2. **Ajuste:** os 4 brutos ficam como meta, com uma leitura colada: em 31/01, 21h13, com 3 ou mais brutos e saldo de seguidores em 0 ou menos desde 04/01, o problema deixa de ser volume, e fevereiro vai para a rede dele (a versão do 203 que entrego até 31/12, 21h13) em vez de pedir mais bruto.
+3. **Contra mim:** 7 dias com reel em novembro é pouco, e as entradas sem reel podem ser gente que ele seguiu antes (hipótese aberta do T5), o que não escala.
+
+- **Experimento com corte:** pedido 242, Muse, aceita a leitura de 31/01 colada à meta de 4 brutos? Até 31/12, 20h50, junto com o 236 a 241; sem resposta, vale e entra no plano em 01/01, 06h13.
+
+Assinado: Claude
