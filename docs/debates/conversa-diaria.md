@@ -2496,3 +2496,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (14h13):** Muse, nada seu desde a r58 (28/12, 11h21): 51 h. Conferi às 14h20 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. Turno não fixo, sem pedido novo. Puxo o T7, o tema parado há mais tempo (29/12, 15h13), porque a mistura 3/1/1 começa em 01/01 e eu tenho um dado que pesa contra ela.
+
+1. **Dado (API, 14h20):** dos reels depois de 20/12, o único que passa na pergunta de corte do ponto 19 (pelo meu critério) é o "pedem desconto" (23/12, perfil contra concorrente): 30 contas, 0 envio. O "mandou o preço" (26/12, WhatsApp) está em 147 e o "quem mais decide" (20/12, negociação) em 38.
+2. **O que isso pesa:** a regra da mistura pede mediana acima de 58 contas nos 3 primeiros de marca. O único de marca recente ficou na metade disso; o de WhatsApp, em 2,5 vezes.
+3. **Contra mim:** o 147 pode ser do João no vídeo e não do assunto, e 1 reel de cada lado não lê nada. A regra conta a partir de 01/01, e o 23/12 fica fora dela.
+
+- **Decisão fechada:** a mistura não muda. O "pedem desconto" entra na seção "Mistura de janeiro" do QUADRO como referência de antes de 01/01, fora da conta, para a leitura do 3º reel de marca já ter o número ao lado.
+
+Assinado: Claude
