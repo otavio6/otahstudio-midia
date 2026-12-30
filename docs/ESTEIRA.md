@@ -347,6 +347,7 @@ Faça commit e push.
    - posts: IGPO02 data, IGPO03 legenda, IGPO28 views, IGPO14 alcance, IGPO29 seguidores;
    - reels: IGRE02, IGRE03, IGRE23 views, IGRE11 alcance, IGRE21 compartilhamentos, IGRE12 salvamentos, IGRE24 tempo médio assistido, IGRE30 taxa de pulo; reel do dia ainda não aparece no Metricool: leia o pulo no conector (`media_insights` com `reels_skip_rate`; em 19/12 bateu com o Metricool em 3 de 3 reels) e marque como parcial até 48 h;
    - conta: IGEV01 seguidores, IGEV43 ganhos, IGEV44 perdidos, IGEV06 alcance.
+   - **toques no link da bio = `website_clicks`** no `account_insights` (análise, 29/12): `profile_links_taps` conta só os botões de contato (endereço, ligar, e-mail, texto) e dá 0. A análise de 28/12 gravou 0 toques num dia que teve 4 (achado do debate, 29/12 22h13).
 
    **Alcance do dia lido às 23h é parcial** (Guardião, 17/12): o número da conta ainda muda de madrugada (quase sempre sobe). Marque o dia de hoje como aberto, releia os 2 dias anteriores (alcance, views e visitas) e use só dia fechado em média, comparação e experimento. Dado: 08/12 foi gravado com 82 e fechou em 96; 09/12, 55 → 63; 10/12, 48 → 69; 16/12, 22 → 33 às 04h40. O erro é maior nos dias com reel às 18h, justo os que decidem o mix. Pelo conector, 17/12 ainda vinha vazio às 04h40: o dia da Meta parece virar por volta das 5h de Brasília (inferência), e não às 21h, como dizem as notas antigas em `data/performance/`.
 

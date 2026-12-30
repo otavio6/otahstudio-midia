@@ -32,6 +32,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Análise 08/12 (crédito por fonte):** os 2 reels publicados hoje (Teste 03 e Teste 01) são da casa, sem conta de origem: nenhum crédito a dar. O mecanismo do Teste 03 (caso próprio com número nos primeiros segundos, 41,4% assistido) é o do M13 (@denerlippert, @garyvee, @alfredosoares, olheiro 08/12): fica anotado como sinal, sem crédito formal até um reel com `molde: M13` ir ao ar.
 
+**Análise 29/12:** nenhum crédito novo. Nenhum reel novo; o recorte "mandou o preço" (casa, controle) parou em 146 contas, sem crédito a conta de referência. M4 (@thiagoreis e @thechrisdo) segue **1 × 1**. Crédito pendente (só com reel nosso medido): @raphaeldmattos (M21/M22), @thiago.varejo (M23), @dkurien e @galileunogueira (M26), @fernandomiranda777 (M27/M28/M29).
+
 **Análise 28/12:** nenhum crédito novo. Nenhum reel novo; o recorte "mandou o preço" (casa, controle) fechou 48 h com 141 contas e 74,3% de pulo, sem crédito a conta de referência. M4 (@thiagoreis e @thechrisdo) segue **1 × 1**. @dkurien e @galileunogueira (M26), @thiago.varejo (M23), @raphaeldmattos (M21/M22) e @fernandomiranda777 (M27/M28) com crédito pendente até haver reel gravado e medido (0 brutos em 28 dias).
 
 **Análise 27/12:** nenhum crédito novo. Nenhum reel novo hoje; o recorte "mandou o preço" (casa, controle, origem Teste 07) está em 130 contas com ~29,5 h e não dá crédito a conta de referência. M4 (@thiagoreis e @thechrisdo) segue **1 × 1**. @dkurien e @galileunogueira (M26), @thiago.varejo (M23), @raphaeldmattos (M21/M22) e @fernandomiranda777 (candidata de hoje, M27/M28) com crédito pendente até haver reel gravado e medido. Saída de @profgalloway (olheiro de hoje) confere com a regra das 4 semanas.

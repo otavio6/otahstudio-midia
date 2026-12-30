@@ -11,9 +11,9 @@
    "visitas_perfil": 10,
    "contas_engajadas": 1,
    "interacoes": 1,
-   "toques_link": 0,
+   "toques_link": 4,
    "aberto": true,
-   "obs": "Dia aberto (leitura das 23h25), sem peça nova no ar (como mandado). 10 visitas com 15 de alcance e 79 views, sem post, sem story e com 312 seguidos o dia todo: as visitas não vieram de peça nova nem de seguir gente (ponto 47 c). O alcance do dia é quase só o 'mandou o preço' (132 → 143)."
+   "obs": "Dia aberto (leitura das 23h25), sem peça nova no ar (como mandado). 10 visitas com 15 de alcance e 79 views, sem post, sem story e com 312 seguidos o dia todo: as visitas não vieram de peça nova nem de seguir gente (ponto 47 c). O alcance do dia é quase só o 'mandou o preço' (132 → 143). Correção (análise 29/12): toques no link = 4 por website_clicks (era 0, lido por outra métrica)."
   },
   "ganho_dia": 0,
   "ganho_dia_obs": "27/12 = 141 → 28/12 = 141 (API, 23h25). follows_and_unfollows do dia sem valor na API.",

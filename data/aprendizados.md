@@ -1,64 +1,49 @@
-# Aprendizados · atualizado em 2026-12-28 23:30 (-03:00)
+# Aprendizados · atualizado em 2026-12-29 23:35 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (sem erro; dia 28/12 aberto, 27/12 e 26/12 fechados; janelas 22–28/12 e 15–21/12; "mandou o preço" com ~53,5 h, "te pedem desconto" com ~125 h e C5 relidos; posts sem releitura copiados da leitura de 27/12) e Metricool (brandId 8094677, reserva: 25 e 26/12 agora com 0 ganhos e 0 perdidos; 27/12 sem valor; 28/12 ainda não aparece). Leitura oficial de 48 h do "mandou o preço": debate, 28/12 18h20. Contas feitas em código; dado em `data/performance/2026-12-28.json`.
+Fonte: conector Instagram OTAHSTUDIO (sem erro; dia 29/12 aberto, 28/12 e 27/12 fechados; janelas 23–29/12, 16–22/12 e 19–29/12; "mandou o preço" relido com ~74,5 h; posts sem releitura copiados da leitura de 28/12) e Metricool (brandId 8094677, reserva: 27/12 agora com 0 ganhos e 0 perdidos; 28/12 sem valor; 29/12 ainda não aparece). Contas feitas em código; dado em `data/performance/2026-12-29.json`.
 
 ## Placar · meta atual: 200
 - Seguidores: **141**. Faltam **59** para 200 (e 859 para 1.000).
-- Ganho do dia: **0** (141 → 141). Semana (21/12 → 28/12): **0** (a anterior, 14 → 21/12: +1). Mês (28/11 → 28/12): **+3** (138 → 141). Desde 13/11: **+7** em 45 dias (0,16 por dia).
-- Ritmo: **0 por dia** em 7 dias. Para 200 em 31/03 (data de trabalho a partir de 31/12, ponto 12): **0,63 por dia** em 93 dias. Para 200 em 31/01: 1,74 por dia. Corte de 31/01: 156.
-- Quem entrou e quem saiu: por nome, não comparado (`otahstudio-brutos` fora do acesso desta tarefa). Em número (Metricool): 25 e 26/12 com 0 e 0; 27 e 28/12 sem valor (a API fica em 141).
-- Qual peça trouxe seguidor: **nenhuma medida.** A semana teve 2 reels, 1 carrossel e 1 story no ar e fechou em 0.
-- **No ar hoje:** nada, como mandado. Programado: nada. Nenhuma postagem aprovada falhou.
-- Alcance da conta: 27/12 **14** (fechado, sem post), 28/12 **15** (aberto, sem post). Contas únicas em 7 dias: **164** (22 a 28/12) contra 138 (15 a 21/12), **+19%**.
-- **Visitas ao perfil: 20 em 7 dias contra 24 (−17%)**; 12,2 a cada 100 de alcance contra 17,4. **14 das 20 vieram em 27 e 28/12, dias sem post** (4 e 10). Link da bio: 0 toques na semana.
-- **Aprovação:** nenhuma decisão nova desde 23/12 15h21 (**128 h**).
-- **Gravação:** 0 brutos desde 30/11 (**28 dias**). A carta de hoje (debate, 20h13) parou de pedir gravação até 03/01.
+- Ganho do dia: **0** (141 → 141). Semana (22/12 → 29/12): **−1** (142 → 141; a anterior, 15 → 22/12: +1). Mês (29/11 → 29/12): **+3** (138 → 141). Desde 13/11: **+7** em 46 dias (0,15 por dia).
+- Ritmo: **−0,14 por dia** em 7 dias. Para 200 em 31/03 (data de trabalho a partir de 31/12, ponto 12): **0,64 por dia** em 92 dias. Para 200 em 31/01: 1,79 por dia. Corte de 31/01: 156.
+- Quem entrou e quem saiu: por nome, não comparado (`otahstudio-brutos` fora do acesso desta tarefa, GitHub 403). Em número (Metricool): 27/12 com 0 e 0; 28 e 29/12 sem valor (a API fica em 141).
+- Qual peça trouxe seguidor: **nenhuma medida.** Nenhuma peça no ar desde 26/12.
+- **No ar hoje:** nada, como mandado (29/12 18h sem reel, 0 bruto). Programado: nada. Nenhuma postagem aprovada falhou.
+- Alcance da conta: 28/12 **16** (fechado, sem post), 29/12 **7** (aberto, sem post). Contas únicas em 7 dias: **164** (23 a 29/12) contra 139 (16 a 22/12), **+18%**; views 515 contra 626 (−18%).
+- **Visitas ao perfil: 19 em 7 dias contra 23 (−17%)**; 11,6 a cada 100 de alcance contra 16,5. 14 delas em 27 e 28/12, sem post.
+- **Toques no link da bio: 4 em 7 dias (todos em 28/12) contra 1.** Correção: a análise de 28/12 gravou 0 lendo a métrica errada; a certa é `website_clicks` (regra nova na Parte B do `docs/ESTEIRA.md`).
+- **Aprovação:** nenhuma decisão nova desde 23/12 15h21 (**152 h**). O pedido de terça saiu às 13h25 (debate), sem peça.
+- **Gravação:** 0 brutos desde 30/11 (**29 dias**). **Story:** nenhum desde 23/12 (6 dias).
 - Leads: **0**. Comentários sem resposta: **0**.
-
-## O reel de 26/12 fechado ("mandou o preço")
-| Medida | 5,4 h | 48 h (oficial, debate) | ~53,5 h | Régua |
-|---|---|---|---|---|
-| Alcance | 118 | **141** | 143 | 47 b: 50 (passou) |
-| Views | 156 | 188 | 189 | — |
-| Pulo | 74,0% | **74,3%** | 73,8% | E26: 68,2% (falhou) |
-| Tempo médio | 5,4 s | 5,3 s (16,9%) | 5,5 s | mediana 7,05 s / 21,3% |
-| Salvos, envios, comentários | 1, 0, 0 | 1, 0, 0 | 1, 0, 0 | E22: fechado sem veredito |
-| Visitas no dia | — | 1 (26/12 fechado) | — | E28 (não conta: pedia comentário) |
-
-- **O maior alcance de reel em 30 dias (1,42× a origem) e o 3º pior pulo:** chegou a gente de fora e quase ninguém passou dos 3 s. 84% do alcance de 48 h já estava lá com 5,4 h (E27, 2º reel acima de 60%).
-- **"Te pedem desconto" com ~125 h:** 29 contas e 62,1% (vale o de 48 h: 25 e 57,7%).
 
 ## Por andar
 | Andar | Formato | Peças novas | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
-| Topo | reel | 0 | alcance de quem não segue, seguidores | "mandou o preço" 141 em 48 h; 0 seguidores no dia e na semana | follows por reel e corte de não seguidores (o conector não dá) |
-| Meio | story | 0 | respostas e toques | nenhum story desde 23/12 (5 dias) | texto das respostas (só o Otávio vê) |
-| Fundo | carrossel | 0 | directs, conversas | 0 leads, 0 toques no link. C5 em 17 contas. C4 em 06/01 12h | o conector não lê direct |
+| Topo | reel | 0 | alcance de quem não segue, seguidores | "mandou o preço" parou em 146 contas (~74,5 h); 0 seguidores no dia, −1 na semana | follows por reel e corte de não seguidores (o conector não dá) |
+| Meio | story | 0 | respostas e toques | nenhum story desde 23/12 (6 dias) | texto das respostas (só o Otávio vê) |
+| Fundo | carrossel / perfil | 0 | directs, conversas, link | 0 leads; 4 toques no link em 28/12, 0 virou lead; C4 em 06/01 12h | o conector não lê direct nem diz quem tocou |
 
 - **Por molde:** nenhum reel novo, **nenhum molde venceu ou caiu.** **M4** 1 × 1, **M25** 0 reels, **M16** 0, **M23** 0, **M26** espera vaga.
-- **Por fonte:** casa (recortes), 4 com 48 h: 98, 36, 25 e 141 (razões contra a origem 1,81, 1,09, 0,29 e 1,42). Os 2 acima da origem são do assunto "venda que esfria no WhatsApp". Nenhuma conta de referência com reel nosso medido: nenhum crédito novo.
+- **Por fonte:** casa (recortes), 4 com 48 h: 98, 36, 25 e 141 (razões contra a origem 1,81, 1,09, 0,29 e 1,42). Nenhuma conta de referência com reel nosso medido: nenhum crédito novo.
 
 ## Do alcance à visita, e da visita ao seguidor
-| | Dias | Alcance | Visitas | Visitas a cada 100 de alcance | Ganhos (Metricool) | Ganhos a cada 100 visitas |
-|---|---|---|---|---|---|---|
-| 08 a 18/12 | 11 | 392 (soma dos dias) | 66 | 16,8 | 4 | **6,1** |
-| 19 a 28/12 | 10 | 379 (soma dos dias) | 29 | 7,7 | 0 (até 26/12; 27 e 28 com saldo 0 na API) | **0** |
-| 26/12 (reel de 119) | 1 | 119 | 1 | 0,84 | 0 | — |
-| 27 e 28/12 (sem post) | 2 | 29 | 14 | 48 | 0 líquido | 0 |
+| | Dias | Visitas | Ganhos (Metricool) | Ganhos a cada 100 visitas |
+|---|---|---|---|---|
+| 08 a 18/12 | 11 | 66 | 4 | **6,1** |
+| 19 a 29/12 | 11 | 30 | 0 (até 27/12; 28 e 29 com saldo 0 na API) | **0** |
 
-- **Visita sem post não é ruído:** 28/12 teve 10 visitas com 15 de alcance, sem story e com 312 seguidos o dia todo (ponto 47 c). Não veio de peça nova nem de ele seguir gente; a origem é desconhecida (o conector não dá).
-- **E a visita também não está virando seguidor:** na taxa de 08 a 18/12 (6,1 a cada 100 visitas), as 29 visitas desde 19/12 dariam ~1,8 seguidor; deram 0. Amostra pequena (sinal), mas aponta para o perfil, que é o que essas pessoas veem quando chegam.
-- **Médias de alcance:** dias com reel novo **69,0** (11 dias fechados) × sem **18,0** (24 dias fechados, 27/12 incluído): **3,8×**.
+- Na taxa de 08 a 18/12, 30 visitas dariam **1,8** seguidor. A chance de dar 0 por acaso é **16%** (Poisson, em código): sinal, não prova. A régua de fora (olheiro 29/12, Flick 2025) é 13,5 a cada 100.
+- **Visita sem post continua:** 28/12 teve 10 visitas e 4 toques no link com 16 de alcance, sem story e com 312 seguidos. A origem é desconhecida (o conector não dá). Quem tocou no link caiu no Linktree que promete "Baixe o mapa aqui" sem a folha pronta, e nenhum virou lead.
+- **Médias de alcance:** dias com reel novo **69,0** (11 dias fechados) × sem **17,9** (25 dias fechados, 28/12 incluído): **3,9×**.
 
 ## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
-Janela 29/11–28/12. Mudam as 3 linhas relidas hoje; o resto é a leitura de 26 e 27/12.
+Janela 30/11–29/12. Muda só o "mandou o preço" (relido); o resto é a leitura de 26 a 28/12.
 
 | Peça | Formato | Data/hora | Alcance | Views | Salv. | Compart. | Tempo médio | % assistido | Pulo |
 |---|---|---|---|---|---|---|---|---|---|
-| **mandou o preço (recorte, 48 h)** | reel | 26/12 18:01 | **141** | 188 | 1 | 0 | 5,3 s | 16,9% | 74,3% |
+| **mandou o preço (recorte; 48 h oficial: 141 / 74,3%)** | reel | 26/12 18:01 | **146** | 194 | 1 | 0 | 5,4 s | 17,3% | 73,9% |
 | **venda esquecida (recorte)** | reel | 19/12 18:01 | 101 | 135 | 0 | 0 | 4,0 s | 16,2% | 78,1% |
 | **"qualquer coisa me chama" (Teste 07)** | reel | 10/12 18:01 | 99 | 149 | 0 | 0 | **13,8 s** | 21,7% | 55,0% |
-| tem concorrente pior que você cobrando mais caro | reel | 29/11 18:20 | 87 | 131 | 0 | 0 | 8,1 s | 22,0% | 66,3% |
 | venda parada no WhatsApp (Teste 03) | reel | 08/12 13:51 | 86 | 142 | 0 | 0 | 10,7 s | **39,8%** | **53,3%** |
 | cada post de um jeito (Teste 01) | reel | 08/12 18:01 | 58 | 103 | 0 | 0 | 7,0 s | 30,8% | 59,7% |
 | vive de indicação (Teste 06) | reel | 09/12 12:01 | 52 | 83 | 0 | 0 | 6,5 s | 30,9% | 63,8% |
@@ -66,29 +51,29 @@ Janela 29/11–28/12. Mudam as 3 linhas relidas hoje; o resto é a leitura de 26
 | seus clientes de seis meses atrás | reel | 30/11 10:02 | 34 | 84 | 0 | 0 | 7,2 s | 19,2% | 72,1% |
 | "vou pensar" (Teste 02) | reel | 10/12 12:01 | 33 | 56 | 0 | 0 | 5,8 s | 10,0% | 66,7% |
 | te pedem desconto (recorte, 48 h) | reel | 23/12 18:01 | 25 | 40 | 0 | 0 | 7,1 s | 23,2% | 57,7% |
-| as peças de feed (C5 em 17) | feed | 29/11–23/12 | 13–27 | 31–77 | 0 | 0 | n/d | n/d | n/d |
+| as peças de feed (C5 em 17) | feed | 30/11–23/12 | 13–27 | 31–77 | 0 | 0 | n/d | n/d | n/d |
 
-- Saíram da janela: "deu desconto na Black? fevereiro" e "antes do anúncio" (28/11).
-- **Top 5 por alcance:** mandou o preço 141, venda esquecida 101, Teste 07 99, concorrente 87, Teste 03 86 (todos reels; 4 do assunto WhatsApp/preço). **Bottom 5:** todos de feed (13 a 16).
+- Saiu da janela: "tem concorrente pior que você cobrando mais caro" (29/11, 87).
+- **Top 5 por alcance:** mandou o preço 146, venda esquecida 101, Teste 07 99, Teste 03 86, Teste 01 58 (todos reels; 4 do assunto WhatsApp/preço). **Bottom 5:** todos de feed (13 a 16).
 - **Salvamento:** 1 na janela (mandou o preço). **Compartilhamento:** 0 na janela. **Seguidores por peça:** sem dado.
-- **Medianas para moldes (últimos 10 reels com 48 h+, fora os M4, valor de 48 h):** alcance **63,5**, tempo médio **7,05 s**, % assistido **21,3%**, pulo **65,8%** (antes 56 / 7,17 s / 21,3% / 64,55%). Entra o "mandou o preço", sai o "orçamento parado".
+- **Medianas para moldes (últimos 10 reels com 48 h+, fora os M4, valor de 48 h):** alcance **63,5**, tempo médio **7,05 s**, % assistido **21,3%**, pulo **65,8%** (sem mudança).
 
 ## O que funciona (com dados)
-1. **Reel é o formato que mais alcança:** 3,8× o alcance dos dias sem reel (69,0 × 18,0); nenhuma peça de feed passou de 27.
-2. **Assunto "venda que esfria no WhatsApp / sumiu depois do preço", com o dono falando:** 4 dos 5 maiores alcances (141, 101, 99, 86).
+1. **Reel é o formato que mais alcança:** 3,9× o alcance dos dias sem reel (69,0 × 17,9); nenhuma peça de feed passou de 27.
+2. **Assunto "venda que esfria no WhatsApp / sumiu depois do preço", com o dono falando:** 4 dos 5 maiores alcances (146, 101, 99, 86).
 3. **Recorte de reel antigo forte, sem gravação nova:** 2 de 4 passaram a origem (1,81× e 1,42×), os 2 desse assunto.
 4. **Reel às 18–19h** (E5): mediana 87 × 52 às 12h.
 
 ## O que não funciona (com dados)
-1. **Alcance que não vira visita:** o dia do reel de 119 teve 1 visita; os 2 dias seguintes, sem post, tiveram 14.
-2. **Visita que não vira seguidor:** 29 visitas desde 19/12 e 0 ganhos, contra 6,1 a cada 100 visitas de 08 a 18/12.
-3. **Pedir comentário sem audiência:** 0 comentários nos 2 reels do E22 (fechado sem veredito); 0 palavras em 7 posts do E4.
-4. **Abrir com "você manda o valor" para público de fora:** 74,3% de pulo em 48 h (E26 em 1 a 1).
-5. **Plano que depende de gravação nova não anda:** 0 vídeos em 28 dias; 128 h sem decisão no painel.
+1. **Sem peça no ar a conta some:** 3 dias sem post (27 a 29/12) com 14, 16 e 7 de alcance; nenhum story há 6 dias.
+2. **Visita que não vira seguidor:** 30 visitas desde 19/12 e 0 ganhos (6,1 a cada 100 de 08 a 18/12; 16% de chance de ser acaso).
+3. **Link que promete o que não existe:** 4 toques em 28/12 caíram num "Baixe o mapa aqui" sem folha; 0 lead.
+4. **Pedir comentário sem audiência:** 0 comentários nos 2 reels do E22; 0 palavras em 7 posts do E4.
+5. **Plano que depende de gravação nova ou de verba não anda:** 0 vídeos em 29 dias; E25 caducou e E17 fechou sem teste hoje; 152 h sem decisão no painel.
 6. **Feed não cresce a conta:** alcance de 13 a 27, 0 follows.
 
 ## O que testar a seguir (até 3)
-1. **Da visita ao seguidor** (medida nova da análise, sem peça nova): ganhos a cada 100 visitas por semana, até o perfil mudar (nome com "Branding", fixados, título do link: pedido de 29/12, ponto 30). Se o Otávio aplicar, comparar as 2 semanas seguintes com a base de 6,1 (08 a 18/12) e 0 (19 a 28/12).
+1. **Da visita ao seguidor** (medida da análise): ganhos a cada 100 visitas por semana, para ler o efeito quando o Otávio mexer no perfil (bio e título do link: pedido de 29/12; leitura do debate em 30/12, 13h13).
 2. **Da chegada à visita** (E28): só o "fevereiro" (02/01) mede até 15/01 sem gravação.
 3. **1ª frase que fala com o dono** (E26, 1 a 1): o "fevereiro" decide, se o começo for `dono`.
 
@@ -139,6 +124,7 @@ Nota mínima aceitável 8 em todo critério, meta 10. Vale para arte e vídeo. O
 - **Reel da agenda de maio (v15, 30/11 10:02, fechado com 61 h em 02/12: alcance 24, 66 views, tempo médio 7,9 s (21,1%), pulo 75,9% no Metricool).** Leitura de 38 h: Gancho CLIENTE DE 6 MESES ATRÁS / SUMIU no quadro 0 + fala-comando "pega a lista de quem comprou de você seis meses atrás"; formato curto (37,5 s); nota do revisor 9. Alcance **23**, 64 views (2,78 por conta, a maior repetição entre os reels), tempo médio **8,1 s (21,6%, o maior % assistido da esteira)**, pulo **81,0%** com 51 views no Metricool (o maior da conta). Quem passa do gancho fica; quase ninguém passa.
 - **Formato curto (≤ 37,5 s)**: concorrente 16,6% e agenda de maio 21,6% assistidos; os de 52 a 71 s ficam entre 18,2% e 19,6%. Com a leitura nova da agenda, fica **1 a favor, 1 contra** (regra só com 3).
 - **Placar das variáveis (regra só com 3+ reels):** afirmação contraintuitiva falada no 1º segundo (fevereiro, concorrente): **2 a favor em alcance** (63 e 82), pulo pior que a base nos 2. Gancho visual de tema + pergunta-condição (Black): **0 a favor, 1 contra**. "A primeira coisa que você deve fazer" (orçamento): **1 reel**, menor pulo, alcance médio (47). Comando/tarefa (agenda de maio): **1 reel contra** (menor alcance e maior pulo). Formato curto: **1 a favor, 1 contra** no % assistido. Nenhuma regra ainda.
+- **Leitura de 29/12 (conector):** nenhum reel novo. "Mandou o preço" com ~74,5 h: **146** contas, 194 views, pulo **73,9%**, 5,4 s (17,3%), 1 salvo, 0 envios, 0 comentários; +3 contas em ~21 h, parou. Vale a leitura de 48 h (141, 74,3%). Nada novo para medir edição nem gancho; a fase 1 segue com o vencedor provisório.
 - **Leitura de 28/12 (conector + debate):** nenhum reel novo. **"Mandou o preço" fechou 48 h** (debate, 18h20): **141** contas, **74,3%** de pulo, 5,3 s de 31,4 s (16,9%), 1 salvo, 0 envios, 0 comentários; com ~53,5 h, 143 e 73,8%. Contra as medianas novas (63,5 / 7,05 s / 21,3% / 65,8%) vence só o alcance; é controle e não conta para molde. Mesma origem e mesma 1ª frase do Teste 07 (55,0%, 13,8 s): a versão curta (31 s) chegou a 1,42× o público e segurou bem menos. **Gancho (fase 1):** "você manda o valor..." como 1ª frase ao dono fica **1 contra** em público de fora; o E26 está 1 a 1. "Te pedem desconto" com ~125 h: 29 e 62,1% (vale 57,7% de 48 h).
 - **Leitura de 26/12 (conector):** 1 reel novo, parcial. **"Mandou o preço"** (4º recorte, origem Teste 07, 31,4 s, 18h01, 1ª frase `dono`, CTA de comentário): **118** de alcance em 5,4 h, 156 views, pulo **74,0%**, 5,4 s (17,3%), 1 salvo, 0 comentários. Mesmo material e mesma 1ª frase da origem (Teste 07: 55,0%, 13,8 s), outra montagem e 31 s em vez de 63,6 s: chega a mais gente e, por ora, segura menos. Pulo cedo não decide (erro de 9 a 22 pontos); com 118 contas a trava do ponto 41 já tira o pulo dele da comparação com o "te pedem desconto". Leitura de 48 h em 28/12, 18h13. Relidos: "te pedem desconto" 25 e 57,7%; Teste 07 99 e 55,0%; recorte 19/12 101 e 78,1%.
 - **Leitura de 25/12 (conector):** nenhum reel novo (Natal). **"Te pedem desconto"** fechou com 48 h em **57,7%** de pulo (debate, 18h15), igual às 23h25 (74,4 h): 25 de alcance, 40 views, 7,1 s de 30,7 s (23,2%), 0 comentários, 0 envios, 0 salvamentos. É o 1º reel `dono` classificado antes de ir ao ar e passa na régua do E26 (68,2%); pelo ponto 41 o começo dele é o padrão dos recortes de janeiro. Relidos: Teste 07 99 e 55,0%, 13,8 s; recorte 19/12 101 e 78,1%; recorte 20/12 36 e 72,5%. Medianas na janela nova (26/11–25/12): pulo **64,55%**, 7,17 s, 21,3%. **Gancho (fase 1):** o vencedor provisório ganha o 5º reel a favor (este, 57,7%); a fase 1 segue até o pulo cair de forma consistente. **Chegada (E27):** 68% do alcance final com 5,6 h.

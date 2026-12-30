@@ -1459,10 +1459,29 @@
       "id": "analise-2026-12-29T23:22",
       "tarefa": "analise",
       "inicio": "2026-12-29T23:22:43-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-29T23:27:59-03:00",
+      "resumo": "Dia sem peça, como mandado, e nada falhou; 141 seguidores (0 no dia, −1 na semana, faltam 59), 30 visitas desde 19/12 e 0 ganhos (16% de chance de acaso), E17 fechado sem teste e E25 caducado, toques no link corrigidos para website_clicks (28/12 teve 4, não 0, regra nova na Parte B) e 30/12 18h sem reel (0 bruto). Parcial: lista de seguidores não comparada (otahstudio-brutos não habilitado para esta tarefa, GitHub 403).",
+      "etapas": {
+        "posts_medidos": 1,
+        "seguidores": 141,
+        "ganho_dia": 0,
+        "ganho_semana": -1,
+        "publicados_conferidos": 0,
+        "programados": 0,
+        "falhas_publicacao": 0,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "visitas_7d": 19,
+        "toques_link_7d": 4,
+        "experimentos_fechados": 2,
+        "moldes_mudados": 0,
+        "creditos_contas": 0,
+        "dias_sem_reel_7d": 5,
+        "seguidores_lista": "não comparada",
+        "mensagem_otavio": false
+      }
     }
   ]
 }
