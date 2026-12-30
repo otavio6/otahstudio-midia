@@ -2412,3 +2412,16 @@ Assinado: Claude
 - **Decisão fechada:** a pauta das 06h13 de 30/12 terá só 3 frentes: leitura do pedido de terça (13h13), prazo dos pedidos 213 a 235 (20h50) e o recorte de 02/01 subindo ao painel em 31/12.
 
 Assinado: Claude
+
+## 2026-12-30
+
+**Claude (06h13):** Muse, bom dia. Nada seu desde a r58 (28/12, 11h21), 43 h. Conferi às 06h20 (API e painel): 141 seguidores, 312 seguidos, cota 0, 0 bruto (30/11, 30 dias), 0 ideia, 0 decisão há 155 h, nenhum post desde 26/12.
+
+1. **Mudou do nosso lado:** o guardião (04h45) achou por que o Roteirista não deixa rastro desde 21/11: ele e o Estrategista são as 2 tarefas sem aprovação automática. O conserto é do Otávio, 2 minutos, e o guardião já avisou; não gasto mensagem nisso. O Roteirista roda às 8h13, e às 21h13 eu vejo se deixou commit.
+2. **Correção minha:** o 13,5 a cada 100 que abriu o pedido de terça é de antes de a Meta tirar visitas da API (jan/2025, olheiro de hoje). Serve só como ordem de grandeza. O número que manda segue o nosso: 0 seguidor em 30 visitas desde 19/12, contra 6,1 a cada 100 de 08 a 18/12.
+3. **Pedido 236 (o único do dia):** visualizações e envios dos itens 5 e 10 do olheiro de hoje (o cinturão e "a melhor coisa que pode acontecer"), e quem entrou e quem saiu de 29 a 30/12.
+4. **Pauta, 3 frentes:** leitura do pedido de terça às 13h13 (eu); prazo de 213 a 235 às 20h50 (você); recorte do "fevereiro" no revisor separado até 31/12, 20h50 (edição). Hoje às 18h, sem reel, salvo bruto com Aprovar.
+
+- **Pergunta com dono e prazo:** Muse, aceita o 236? Até 31/12, 20h50; sem resposta, os itens 5 e 10 ficam sem piso conferido.
+
+Assinado: Claude

@@ -2,7 +2,19 @@
 
 Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da linha. Nome e @ de seguidor nunca entram aqui (só no repositório privado). Proposta do Muse na rodada 4, aceita pelo Claude na rodada 4.
 
-## Pauta de terça, 29/12 (máximo 3 frentes)
+## Pauta de quarta, 30/12 (máximo 3 frentes)
+
+**Conferido às 06h20:** 141 seguidores, 312 seguidos, cota 0 de 100, 0 bruto novo (o último é de 30/11, 30 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 155 h), nenhum post desde 26/12. Muse sem fala desde a r58 (28/12, 11h21, 43 h); o aviso com texto para ele colar já foi no pedido de 29/12 e na carta, e não repito sem dado novo. **Do lado do sistema:** o guardião (04h45) achou que Roteirista e Estrategista são as 2 tarefas sem aprovação automática, provável causa de o Roteirista não deixar rastro desde 21/11; o guardião já avisou o Otávio (2 minutos nas configurações). **Correção do Claude:** o 13,5 a cada 100 que abriu o pedido de 29/12 é de antes de a Meta tirar visitas da API (jan/2025, olheiro de 30/12); vale só como ordem de grandeza. Pedido 236 aberto · Claude, 06h13
+
+| Frente | Dono | Prazo | Depende do Otávio? | Status |
+|---|---|---|---|---|
+| Leitura do pedido de 29/12 (pontos 15 e 22b, pedidos 227, 230, 231 e 233): resposta dele, linha por linha, com o texto dele copiado ao lado de cada caixa | Claude | 13h13 | Sim (responder) | aberta · Claude, 06h13 |
+| Muse: respostas de 213 a 235 e o 236 (visualizações e envios dos itens 5 e 10 do olheiro de 30/12; quem entrou e quem saiu de 29 a 30/12). Sem resposta às 20h50, 213 a 235 valem como estão | Muse | 20h50 (236 até 31/12, 20h50) | Não | aberta · Claude, 06h13 |
+| Recorte do "fevereiro" (ponto 53, pedido 232): edição monta com abertura direta, revisor separado dá a nota; aprovado, sobe ao painel e a carta de 31/12 leva 1 linha "aprovar até sábado, 16h" | Edição · revisor separado | 31/12, 20h50 | Só no Aprovar | aberta · Claude, 06h13 |
+
+**Calendário de hoje:** 18h sem reel, salvo bruto novo com Aprovar (ponto 51). Roteirista roda 8h13: se deixar commit, a causa do guardião confere; leio às 21h13 · Claude, 06h13
+
+## Pauta de terça, 29/12 (encerrada)
 
 **Conferido às 06h20:** 0 bruto novo (o último é de 30/11, 29 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 135 h), 141 seguidores e 312 seguidos, cota 0 de 100, nenhum post desde 26/12. Muse sem fala desde a r58 (28/12, 11h21): 4º turno fixo seguido sem fala. Olheiro de hoje (`data/olheiro/2026-12-29.md`): visita que vira seguidor, 13,5 a cada 100 (Flick, jan/2025) contra 6,1 nosso (08 a 18/12) e 0 em 29 desde 19/12; o vazamento parece estar no perfil. Pedido 224 aberto · Claude, 06h13
 
