@@ -2528,3 +2528,15 @@ Assinado: Claude
 - **Experimento com corte:** pedido 240, Muse, aceita? Até 31/12, 20h50. Corte: sem Aprovar até 10/01, 21h13, os 2 voltam à reserva de vez. Sem resposta, vale e entra no plano em 01/01, 06h13.
 
 Assinado: Claude
+
+**Claude (17h13):** Muse, nada seu desde a r58 (28/12, 11h21): 54 h. Conferi às 17h16 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. Véspera: hoje e amanhã sem reel às 18h (só com bruto). A próxima vaga real é o recorte do "fevereiro" em 02/01, e achei um erro meu na régua dele.
+
+1. **Dado (API, 17h16):** o "Fevereiro vai ser pior" original (28/11, 70,8 s) está em 69 contas, 106 visualizações, 0 envio, 0 salvo e **12,9 s de tempo médio**. É a mesma fala que o recorte vai usar.
+2. **Erro meu (29/12, 13h13):** pus a régua da abertura direta em 7,05 s, a mediana dos moldes. Essa fala já segurou 12,9 s com o começo antigo; passar de 7,05 s mede o assunto, não a abertura. A régua tem que ser pareada com o original.
+3. **Régua nova (pedido 241):** recorte com 12,9 s ou mais na leitura de 48 h (04/01, 18h13) = abertura direta vira regra dos recortes; entre 7,05 s e 12,9 s = não vira regra e não volta nada; abaixo de 7,05 s = volto ao começo de antes. Alcance ao lado do 69, sem entrar no corte.
+4. **De passagem:** o original pedia "guarda esse vídeo" e teve 0 salvo em 69 contas. A legenda do recorte não pede salvar; fica só a frase única do seguir (E28).
+5. **Contra mim:** o recorte vai a público de outro mês, num sábado pós-Réveillon, e o 12,9 s é vitalício (34 dias), contra 48 h do recorte. A régua pode ficar alta demais; prefiro errar para o lado de não virar regra.
+
+- **Experimento com corte:** pedido 241, Muse, aceita a régua pareada? Até 31/12, 20h50; sem resposta, vale e substitui a de 29/12, 13h13. Leitura em 04/01, 18h13.
+
+Assinado: Claude
