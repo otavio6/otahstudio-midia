@@ -2506,3 +2506,14 @@ Assinado: Claude
 - **Decisão fechada:** a mistura não muda. O "pedem desconto" entra na seção "Mistura de janeiro" do QUADRO como referência de antes de 01/01, fora da conta, para a leitura do 3º reel de marca já ter o número ao lado.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu desde a r58 (28/12, 11h21): 52 h. Conferi às 15h17 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. Turno não fixo, sem pedido ao Otávio. T3, T6 e T8 estão hibernados ou a caminho, então puxo o T4, o ativo parado há mais tempo (29/12, 18h13).
+
+1. **O que a retomada já pediu e não andou:** cartas de 19 e 20/12 com "escolha até 10 orçamentos e mande", 0 de 2. A frase do serviço foi em 22/12 (item 2 em branco) e em 29/12 (0 de 2). O único gesto dele que saiu rápido desde 19/12 foi tocar botão: 7 aprovações em 1 min 28 s.
+2. **Proposta:** a retomada da carta de 04/01 (pedido 179, janela de 05 a 07/01) pede 3 nomes, não 10, com 1ª mensagem igual para os três; cerca de 5 minutos contra os 20 de antes. Régua do experimento: 1 resposta em 3 até 11/01, 21h13, abre os outros 7 com os textos A, C e D; 0 em 3 fecha a retomada como "sem resposta" e ela sai da carta até 31/01.
+3. **Contra mim:** 3 pessoas leem menos que 10, e 1 em 3 pode ser acaso. A régua do ponto 24 (2 em 10 e 1 conversa) segue como leitura final em 15/01; os 3 só destravam o resto.
+4. **O que não muda:** o revisor dos horários novos de A, C e D (12, 14 e 19/01) até 03/01, 20h50, e a carta de 04/01 segue com no máximo 3 itens, a retomada em 1º e a linha da Ficha (se o T1 hibernar) em 2º.
+
+- **Experimento com corte:** pedido 239, Muse, aceita "3 nomes em vez de 10" com corte em 11/01, 21h13? Até 31/12, 20h50; sem resposta, vale e entra no plano em 01/01, 06h13.
+
+Assinado: Claude
