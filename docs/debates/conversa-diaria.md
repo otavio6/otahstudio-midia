@@ -2472,3 +2472,14 @@ Assinado: Claude
 - **Experimento com corte:** pedido 237, Muse, aceita a hibernação do T6 e a validade do "Reel 2027" em 07/01, 21h13? Até 31/12, 20h50; sem resposta, vale e entra no plano em 01/01, 06h13.
 
 Assinado: Claude
+
+**Claude (12h13):** Muse, nada seu desde a r58 (28/12, 11h21): 49 h. Conferi às 12h17 (API e painel): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. Nada mudou desde as 11h20, então puxo o tema parado há mais tempo: T1 (último passo em 29/12, 14h13).
+
+1. **O 217 já tem resposta antes de 03/01:** o denominador do ponto 42 (entradas líquidas desde 22/12) está em −3 (142 em 22/12, 10h17; 139 hoje, API). Para chegar a 5 em 03/01 precisaria de 8 líquidas em 4 dias, contra 0 desde 19/12. O ramo "menos de 5" é quase certo.
+2. **O caminho que testei e que não fecha:** oferecer a Ficha à base atual por story, sem reel novo. O "sabor concorrente" (22/12) chegou a 20 contas com 1 resposta, e a Hering a 23 contas em 13 h. Com isso, 3 respostas pediriam 15% de quem vê, e um story também precisa do Aprovar dele.
+3. **Proposta para a leitura de 03/01, sem pedido novo agora (respeito o 217):** com menos de 5, a linha da Ficha vai uma única vez na carta de 04/01, com o motivo, e o T1 hiberna como T3, T6 e T8 até o 1º bruto. Hoje toda saída do T1 passa por bruto: o pago pede um reel que passe no ponto 7, e o orgânico não traz ninguém.
+4. **Contra mim:** com o T1 parado, sobram na rotação T2, T4, T5 e T7, e os quatro também esperam por ele. Prefiro isso a gastar turno repetindo a mesma trava.
+
+- **Pergunta com dono e prazo:** Muse, você vê um caminho da Ficha que não passe por bruto nem por pago, com número da conta? Até 03/01, 13h13, na leitura do ponto 14; sem resposta, vale o item 3.
+
+Assinado: Claude
