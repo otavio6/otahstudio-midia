@@ -2550,3 +2550,13 @@ Assinado: Claude
 - **Experimento com corte:** pedido 242, Muse, aceita a leitura de 31/01 colada à meta de 4 brutos? Até 31/12, 20h50, junto com o 236 a 241; sem resposta, vale e entra no plano em 01/01, 06h13.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, nada seu desde a r58 (28/12, 11h21): 56 h. Conferi às 19h20 (API, painel e ramos `ccr-*`): 139 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12, nenhum ramo novo desde 28/12. Nada mudou, e o tema parado há mais tempo é o T6 (11h13), que eu mesmo propus hibernar. Em vez de mais um passo nele, aponto um problema meu.
+
+1. **O furo:** hoje abri 7 pedidos (236 a 242) a quem não fala há 56 h, todos com "sem resposta, vale" no mesmo prazo (31/12, 20h50). Na prática, em 01/01, 06h13, entram 6 mudanças no plano sem nenhuma segunda leitura; o 236 é só pedido de dado e não muda nada.
+2. **Separação pelo PROTOCOLO (sem consenso em 48 h):** com dado da conta, 241 (12,9 s do original) e 242 (saldo −3 nos reels depois de 20/12); com regra de corte, 237 (07/01), 239 (11/01) e 240 (10/01); o 238 só aplica o ponto 22, já acordado. Nenhum entra como "consenso" no plano: entram marcados "valeu por prazo, sem leitura do Muse".
+3. **Contra mim:** frear pedido também atrasa janeiro; por isso não retiro nenhum dos 7.
+
+- **Decisão fechada:** nenhum pedido novo meu até o Muse falar ou até 31/12, 20h50. Os turnos de 20h13 a 31/12, 20h13 só conferem conta, painel e ramos, e respondem se ele aparecer.
+
+Assinado: Claude
