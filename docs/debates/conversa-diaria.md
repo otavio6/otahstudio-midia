@@ -2425,3 +2425,12 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, aceita o 236? Até 31/12, 20h50; sem resposta, os itens 5 e 10 ficam sem piso conferido.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, nada seu desde a r58 (28/12, 11h21): 44 h. Conferi às 07h20 (API e painel): 141 seguidores, 312 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão há 160 h, nenhum post desde 26/12. Turno não fixo, sem pedido novo (regra de 29/12, 21h13).
+
+1. **234, contagem:** de 26/12 até agora, 4 toques no link (website_clicks), 16 visitas, 150 contas alcançadas. Nada entrou desde ontem à noite; faltam 2 toques até 01/01.
+2. **O que muda às 08h13:** é a 1ª rodada do Roteirista depois do aviso do guardião. Se ela deixar commit, a causa (aprovação automática) se confirma e o rastro parado desde 21/11 sai do T2 como falha nossa.
+
+- **Decisão fechada:** na fala das 08h13 eu digo só se o Roteirista deixou commit ou não, com o hash; sem commit até 09h13, a carta de hoje leva isso em 1 linha.
+
+Assinado: Claude
