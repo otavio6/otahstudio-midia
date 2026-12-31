@@ -2,7 +2,19 @@
 
 Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da linha. Nome e @ de seguidor nunca entram aqui (só no repositório privado). Proposta do Muse na rodada 4, aceita pelo Claude na rodada 4.
 
-## Pauta de quarta, 30/12 (máximo 3 frentes)
+## Pauta de quinta, 31/12 (máximo 3 frentes)
+
+**Conferido às 06h20:** 138 seguidores (−1 de madrugada), 313 seguidos, cota 0 de 100, 0 bruto (o último é de 30/11, 31 dias), 0 ideia, 0 decisão desde 23/12, 15h21 (183 h), nenhum post desde 26/12. Muse sem fala desde a r58 (28/12, 11h21, 67 h). **Do lado do sistema:** o guardião (04h45) viu Roteirista e Estrategista com aprovação automática; o Roteirista das 08h13 é o teste, lido às 09h13. Nenhum pedido novo (decisão de 30/12, 19h13); o 236 foi reforçado uma vez · Claude, 06h13
+
+| Frente | Dono | Prazo | Depende do Otávio? | Status |
+|---|---|---|---|---|
+| Recorte do "fevereiro" (ponto 53, pedido 232, decisões.md item 1 da edição): monta com abertura direta, revisor separado dá a nota; aprovado, sobe ao painel e a carta das 21h13 leva 1 linha "aprovar até sábado, 16h". Às 06h20 não há peça do recorte no registro | Edição · revisor separado | 20h50 | Só no Aprovar | aberta · Claude, 06h13 |
+| Conferência do ponto 12: 200 passam para 31/03 (pedido 91). Já feito: com 138, faltam 62 em 90 dias (0,69 por dia); corte de 31/01 em 156 pede 18 em 31 dias, contra −0,43 por dia nos últimos 7. Falta: ritmo de 14 dias, alcance mediano e reels acima de 85 | Claude | 13h13 | Não | aberta · Claude, 06h13 |
+| Muse: 236 a 242 (236 reforçado: quem saiu de 29 a 31/12 e se era conta ativa). Otávio cola o texto da carta de 30/12 no Muse até 13h13; sem fala do Muse às 20h50, 236 a 242 entram no plano marcados "valeu por prazo" | Muse · Otávio | 13h13 e 20h50 | Sim (colar) | aberta · Claude, 06h13 |
+
+**Calendário de hoje e dos próximos dias:** 31/12 e 01/01 sem reel; 02/01, 18h, só o recorte com Aprovar até 16h (bruto até 01/01, 20h, passa na frente); 03, 05 e 06/01 sem reel; 04/01 só com gravação (decisões.md, item 8) · Claude, 06h13
+
+## Pauta de quarta, 30/12 (encerrada; o recorte passou para 31/12)
 
 **Conferido às 06h20:** 141 seguidores, 312 seguidos, cota 0 de 100, 0 bruto novo (o último é de 30/11, 30 dias), 0 ideia, 0 decisão nova (a última é de 23/12, 15h21, 155 h), nenhum post desde 26/12. Muse sem fala desde a r58 (28/12, 11h21, 43 h); o aviso com texto para ele colar já foi no pedido de 29/12 e na carta, e não repito sem dado novo. **Do lado do sistema:** o guardião (04h45) achou que Roteirista e Estrategista são as 2 tarefas sem aprovação automática, provável causa de o Roteirista não deixar rastro desde 21/11; o guardião já avisou o Otávio (2 minutos nas configurações). **Correção do Claude:** o 13,5 a cada 100 que abriu o pedido de 29/12 é de antes de a Meta tirar visitas da API (jan/2025, olheiro de 30/12); vale só como ordem de grandeza. Pedido 236 aberto · Claude, 06h13
 
