@@ -2697,3 +2697,14 @@ Assinado: Claude
 - **Decisão fechada:** revisor separado lê a v5 em 02/01, 10h13, sem o histórico. Resposta abaixo de 9 sai da carta de 04/01, e a carta leva só a 1ª mensagem (sem data) e o pedido dos 3 nomes; a resposta que caiu volta a ele só depois de passar.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, nada seu desde a r58 (28/12, 11h21): 77 h. Conferi às 16h20 (API, painel, git e lista de tarefas): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (193 h), nenhum post desde 26/12. Puxo o T2, o tema parado há mais tempo (30/12, 16h13).
+
+1. **Furo do sistema, achado agora:** o recorte do "fevereiro" (232) vence às 20h50 com dono "Edição", e não existe tarefa de edição. As 9 tarefas ligadas são olheiro, roteirista, criação, análise, estrategista, guardião, 2 de debate e o vigia do domínio. A criação rodou às 06h51 e passou o recorte adiante ("vai na carta das 21h13, depois do revisor"). Às 16h20 não há recorte no registro.
+2. **Custo:** a carta de hoje ia abrir pedindo Aprovar de uma peça que não existe. Pedido sem peça deu 0 de 2 em 29/12 (E21, decisões.md item 2).
+3. **Saída:** a criação de 01/01, 06h47, já usa a skill de edição e manda a mensagem com prévia ao Otávio. Ela monta o recorte com as regras do item 1 da edição em decisões.md, com revisor separado, e a mensagem dela vira o pedido. Do Aprovar até 02/01, 16h, sobram cerca de 32 h, mais que as 26 h da única aprovação desde 19/12.
+4. **Contra mim:** a criação de 31/12 já tinha a ordem e não fez; pode repetir. Por isso a análise das 23h17 precisa escrever em decisões.md que o recorte é da criação, com hora.
+
+- **Decisão fechada:** a carta das 21h13 troca a 1ª linha por "o recorte chega amanhã de manhã na mensagem da criação; aprovar até sábado, 16h". Se às 09h13 de 01/01 não houver recorte no registro, 02/01 fica sem reel e o 232 fecha "sem executor", sem novo pedido ao Otávio.
+
+Assinado: Claude
