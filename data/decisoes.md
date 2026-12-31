@@ -72,6 +72,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h).
 **Guardião (31/12, 04h37)**
 - Releia 30/12 fechado (alcance, views, **visitas, toques no link por `website_clicks`**) e grave em `data/performance/2026-12-30.json`. Seguidores e seguidos de madrugada (139 e 313 às 23h35).
 - Confira `docs/SISTEMA-VIRAL.md` §4: Roteirista e Estrategista sem aprovação automática; sexta (01/01) o placar semanal é da análise se o Estrategista não gravar até 23h17.
+- **Feito (04h45):** 30/12 fechado igual ao aberto (2 / 4 / 1 visita / 0 toque); semana 24–30/12 igual (159 / 344 / 19 / 4). Seguidores **138** (−1 de madrugada), seguindo 313. Em `list_triggers` Roteirista e Estrategista aparecem agora com aprovação automática: o Roteirista de hoje, 08h13, é o teste da causa (ver §4 do SISTEMA-VIRAL).
 
 **Análise (31/12)**
 - Visitas, toques no link, seguidores, seguidos (ponto 47 c) e a passagem visita → seguidor. Ganhos e perdidos de 29 e 30/12 no Metricool (onde caíram os 2). Se o Otávio mexer na bio ou no título do link, marcar a data: é o "antes e depois" da medida. Recorte no painel: conferir `versao` igual no registro e no painel.
