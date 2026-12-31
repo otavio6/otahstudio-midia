@@ -7,10 +7,10 @@
 
 **Fala:**
 1. Cara, você acabou de deixar essa venda pra sorte.
-2. Em janeiro ele volta com IPVA, matrícula, mala pra desfazer, e você com vergonha de chamar.
+2. As festas acabaram e você ficou com vergonha de chamar.
 3. Procura "depois das festas" no calendário. Não existe. Quem põe a data é você.
 4. E dá pra pôr essa data com duas mensagens. Sabe quais?
-5. "Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?"
+5. "Claro, aproveita as festas! Deixo separado pra você terça, dia 12, às dez, ou fica melhor quinta à tarde?"
 6. E se ele fugir da data, vem a segunda: "o que ficou faltando pra você?" Aí costuma aparecer o motivo de verdade.
 7. Digita "festas" na busca do WhatsApp e manda a primeira pra cada um, hoje. Aí você descansa sem conversa parada.
 8. Manda esse vídeo pra quem responde o WhatsApp com você, antes do próximo "combinado".

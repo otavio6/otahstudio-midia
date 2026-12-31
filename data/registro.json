@@ -7740,10 +7740,10 @@
    "fala": [
     "Seu cliente falou \"depois das festas a gente vê\", e você respondeu \"combinado\".",
     "Cara, você acabou de deixar essa venda pra sorte.",
-    "Em janeiro ele volta com IPVA, matrícula, mala pra desfazer, e você com vergonha de chamar.",
+    "As festas acabaram e você ficou com vergonha de chamar.",
     "Procura \"depois das festas\" no calendário. Não existe. Quem põe a data é você.",
     "E dá pra pôr essa data com duas mensagens. Sabe quais?",
-    "\"Claro, aproveita as festas! Deixo separado pra você terça, dia 5, às dez, ou fica melhor quinta à tarde?\"",
+    "\"Claro, aproveita as festas! Deixo separado pra você terça, dia 12, às dez, ou fica melhor quinta à tarde?\"",
     "E se ele fugir da data, vem a segunda: \"o que ficou faltando pra você?\" Aí costuma aparecer o motivo de verdade.",
     "Digita \"festas\" na busca do WhatsApp e manda a primeira pra cada um, hoje. Aí você descansa sem conversa parada.",
     "Manda esse vídeo pra quem responde o WhatsApp com você, antes do próximo \"combinado\"."
@@ -7792,6 +7792,11 @@
     "em": "2026-12-29T20:20-03:00",
     "por": "debate",
     "o_que": "E25 caducou às 20h de 29/12 sem bruto (painel_brutos às 20h20: último bruto de 30/11). Roteiro vai a em_espera pelo ponto 25 e pela pauta de 29/12; a exceção do envio (E25) caduca junto. As 2 trocas de data do pedido 216 só entram quando o 216 valer (30/12, 20h50) e antes de qualquer gravação; volta a roteiro em 04/01 só em 4º na ordem do 211, com revisor separado se houver gravação"
+   },
+   {
+    "em": "2026-12-30T23:40-03:00",
+    "por": "análise 30/12",
+    "o_que": "pedido 216 valeu às 20h50 sem leitura do Muse (fechamento do debate, 21h20): fala 3 'Em janeiro ele volta com IPVA... e você com vergonha de chamar' → 'As festas acabaram e você ficou com vergonha de chamar'; fala 6 'terça, dia 5' → 'terça, dia 12'. Leitura: 'linha 1' é a frase que tem 'vergonha de chamar' (a fala 1 é o gancho e ficou). Segue em_espera, 4º na ordem do 211, sem nota (revisor separado só se houver gravação). Para o revisor: a fala 6 ainda abre com 'aproveita as festas!', que fica fora de tempo em janeiro; o 216 não mexeu nela."
    }
   ]
  },

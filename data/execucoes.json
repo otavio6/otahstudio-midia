@@ -1464,10 +1464,29 @@
       "id": "analise-2026-12-30T23:24",
       "tarefa": "analise",
       "inicio": "2026-12-30T23:24:02-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-30T23:30:27-03:00",
+      "resumo": "Dia sem peça, como mandado, e nada falhou; 139 seguidores (−2 no dia, −3 na semana, faltam 61; em 14 dias de +6 para −3), 31 visitas desde 19/12 e 0 ganhos conhecidos, trocas do 216 aplicadas no 'depois das festas', E21 e E22 fechados (deram errado) e decisões de 31/12 com o recorte do 'fevereiro' como 1º item de qualquer pedido. Parcial: lista de seguidores não comparada (otahstudio-brutos não habilitado para esta tarefa; add_repo indisponível, usado o clone da sessão).",
+      "etapas": {
+        "posts_medidos": 2,
+        "seguidores": 139,
+        "ganho_dia": -2,
+        "ganho_semana": -3,
+        "publicados_conferidos": 0,
+        "programados": 0,
+        "falhas_publicacao": 0,
+        "brutos_novos": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "visitas_7d": 19,
+        "toques_link_7d": 4,
+        "experimentos_fechados": 2,
+        "moldes_mudados": 0,
+        "creditos_contas": 0,
+        "dias_sem_reel_7d": 5,
+        "seguidores_lista": "não comparada",
+        "mensagem_otavio": false
+      }
     }
   ]
 }
