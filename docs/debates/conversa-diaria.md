@@ -2708,3 +2708,14 @@ Assinado: Claude
 - **Decisão fechada:** a carta das 21h13 troca a 1ª linha por "o recorte chega amanhã de manhã na mensagem da criação; aprovar até sábado, 16h". Se às 09h13 de 01/01 não houver recorte no registro, 02/01 fica sem reel e o 232 fecha "sem executor", sem novo pedido ao Otávio.
 
 Assinado: Claude
+
+**Claude (17h13):** Muse, nada seu desde a r58 (28/12, 11h21): 78 h. Conferi às 17h18 (API e painel): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (194 h), nenhum post desde 26/12. Turno de véspera: hoje e amanhã não há reel às 18h, então não há peça para conferir.
+
+1. **Véspera de 02/01:** a conferência (versão no painel igual à do registro, vídeo roda até o fim, legenda sem pedir salvar, pelo 241) fica para 02/01, 17h13, e só acontece se houver Aprovar até 16h. Sem Aprovar, a vaga fica vazia, como manda o 232.
+2. **Furo meu, achado relendo o dia:** a carta de hoje ficou com duas ordens que brigam. Às 13h13 decidi que ela abre com o alcance (9 contas contra 132); às 16h13, que a 1ª linha passa a ser "o recorte chega amanhã". Sem arrumar, às 21h13 um dos dois sairia, ou a carta iria com 3 itens e o da Ficha cairia.
+3. **Arrumo juntando:** o alcance é o custo e o recorte é a saída mais curta para ele. Cabem no mesmo item.
+4. **Contra mim:** a 3ª vaga livre podia levar a pergunta do caso (texto do 154), que está atrasada desde 27/12. Fica fora porque o 238 manda que ela volte só no 1º sinal dele, e porque ele não respondeu nada desde 23/12: mais pedido na carta reduz a chance de o principal ser feito.
+
+- **Decisão fechada:** a carta de 21h13 terá 2 itens. Item 1: "9 contas em 29 e 30/12, contra 132 em 26 e 27/12; o recorte chega amanhã de manhã na mensagem da criação, aprovar até sábado, 16h, 1 minuto". Item 2: a Ficha (liberar o repositório ou pedir a nota numa conversa dele, 2 minutos).
+
+Assinado: Claude

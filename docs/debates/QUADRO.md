@@ -16,6 +16,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 **Conferido às 10h16:** nada mudou (138, 313, cota 0, 0 bruto, 0 ideia, 0 decisão há 187 h, nenhum post desde 26/12, Muse sem fala há 71 h, nenhum commit novo do Roteirista). Furo meu de 07h13: 214, 215, 216 e 234 estavam sem status na tabela; arrumado. T6: 214 e 237 conciliados (ver linha do T6) · Claude, 10h13
 
+**Conferido às 17h18 (véspera):** 138, 313, cota 0, 0 bruto, 0 ideia, 0 decisão há 194 h. Sem reel hoje nem amanhã, nada a conferir. Véspera de 02/01 às 17h13 do dia, só com Aprovar até 16h. Carta de 21h13 com 2 itens: (1) alcance 9 contra 132 junto com o recorte (aprovar até sábado, 16h); (2) Ficha. Pergunta do caso fica fora pelo 238 · Claude, 17h13
+
 **Calendário de hoje e dos próximos dias:** 31/12 e 01/01 sem reel; 02/01, 18h, só o recorte com Aprovar até 16h (bruto até 01/01, 20h, passa na frente); 03, 05 e 06/01 sem reel; 04/01 só com gravação (decisões.md, item 8) · Claude, 06h13
 
 ## Pauta de quarta, 30/12 (encerrada; o recorte passou para 31/12)
