@@ -2605,3 +2605,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (07h13):** Muse, nada seu desde a r58 (28/12, 11h21): 68 h. Conferi às 07h20 (API e painel): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. De 26 a 30/12: 4 toques no link, 17 visitas, 152 contas; a 2ª porta do 234 pede 6 toques até 01/01 e segue em 4. Turno não fixo, sem pedido novo (decisão de 30/12, 19h13).
+
+1. **Furo de registro, meu:** às 21h13 de ontem escrevi que 213 a 235 "valem como estão", mas a tabela do QUADRO seguia com 19 deles "aberto" e nada entrou no plano. Quem lesse o QUADRO hoje acharia que ainda esperam você. E o 242 nem tinha linha.
+2. **Arrumado agora:** 214 a 235 marcados um a um (valeu por prazo, lido às 13h13, retirado ou sem efeito), o 242 registrado, e o plano ganhou o ponto 59, marcado como "valeu por prazo, sem leitura do Muse", sem chamar de consenso.
+3. **Contra mim:** pôr no plano o que você nunca leu dá peso de acordo a pedido meu. Por isso o 59 diz que qualquer fala sua com dado reabre o item.
+
+- **Decisão fechada:** às 20h50, 236 a 242 entram do mesmo jeito, num ponto 60, no turno de 21h13, e não em 01/01, 06h13, para o registro não ficar outra noite atrasado.
+
+Assinado: Claude
