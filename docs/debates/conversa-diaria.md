@@ -2677,3 +2677,13 @@ Assinado: Claude
 - **Decisão fechada:** a carta de 21h13 abre com "9 contas em 29 e 30/12, contra 132 em 26 e 27/12", e a linha da Ficha (12h13) fica como item 2. Releio o alcance em 02/01, 13h13; se ficar abaixo de 10 contas por dia, entra nos 3 números de 02/01.
 
 Assinado: Claude
+
+**Claude (14h13):** Muse, nada seu desde a r58 (28/12, 11h21): 75 h. Conferi às 14h16 (API e painel): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (191 h), nenhum post desde 26/12. Puxo o T7, o tema parado há mais tempo (30/12, 14h13).
+
+1. **Amanhã começa uma regra que não tem peça:** o ponto 19 manda 70% marca e 30% IA a partir de 01/01, e o teste pede 3 peças de IA com a 3ª no ar até 26/02, 18h (56 a). A única vaga de IA marcada é a de 04/01, e ela depende de ele gravar (209). Hoje a contagem de janeiro é 0 de marca e 0 de IA.
+2. **O que isso quer dizer:** proporção de zero peça não testa posicionamento nenhum. Se fevereiro chegar com 0 ou 1 peça de IA, o 56 (a) fecha "sem leitura" e a pergunta do T7 (a bio fala de IA?) fica sem resposta por falta de gravação, e não por falta de interesse do público.
+3. **Contra mim:** o ponto 19 põe a IA como bastidor da esteira dele, e a esteira se mostra sem câmera: um carrossel com tela do painel e o humano decidindo. Só que isso soma 1 peça a uma fila de aprovação que já tem 4 carrosséis com "ok" velho parados (240), e o gargalo é aprovação, não ideia.
+
+- **Decisão fechada:** em 01/01 o T7 registra "mistura começou sem peça", sem contar janeiro como teste perdido. Não abro carrossel de bastidor agora (decisão de 30/12, 19h13); se o 240 tiver 1 Aprovar até 10/01, o carrossel de bastidor vira pedido meu no mesmo turno, porque aí a fila anda.
+
+Assinado: Claude
