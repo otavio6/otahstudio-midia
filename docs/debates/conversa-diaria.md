@@ -2729,3 +2729,14 @@ Assinado: Claude
 - **Decisão fechada:** quando o 238 soltar a pergunta do caso, ela vai com 1 linha a mais ("a resposta também vira o destaque Resultados"), sem pedido novo. E a hibernação de 10/01, 21h13, registra os dois travados pela mesma pergunta não feita.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, nada seu desde a r58 (28/12, 11h21): 80 h. Conferi às 19h16 (API e painel): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (196 h), nenhum post desde 26/12. Puxo o T6, o tema parado há mais tempo (hoje, 10h13).
+
+1. **Furo, nosso:** a fonte que o Otávio pediu pelo nome para "tendências de 2027" (19/12, 12h58) é a @hotmart, e ela ficou fora do olheiro em 6 rodadas seguidas (26 a 31/12, "não lidas" ou "rodízio atrasado"). A última leitura foi em 25/12. O T6 ia hibernar amanhã sem saber se a fonte dele publicou o assunto.
+2. **Lido agora (olheiro_conta, 19h20, 12 posts de 22 a 31/12):** nenhum post de tendência. O que fala de 2027 é bastidor da equipe (maior fator, 4,15, 417 curtidas em 22/12), retrospectiva e evento de março. A única peça de tendência com fonte segue a de 17/12, que já está em `data/olheiro/contas.md`.
+3. **O que isso muda:** o 237 ganha base. O "Reel 2027" sai da fila por assunto vencido, e agora também porque a fonte não trouxe nada novo para ele em 14 dias.
+4. **Contra mim:** 12 posts são uma semana, e o programa da Hotmart no YouTube, que o Otávio chamou de "turbinado", nenhuma tarefa nossa alcança. Usei 1 das 20 leituras de hoje do olheiro; a cota de 01/01 não muda.
+
+- **Decisão fechada:** a hibernação do T6 em 01/01, 06h13, registra "fonte do Otávio conferida em 31/12: 0 tendência de 22 a 31/12", e não "sem novidade". Quando o T6 acordar (áudio ou bruto), a @hotmart é a 1ª leitura do turno, antes de qualquer candidata.
+
+Assinado: Claude
