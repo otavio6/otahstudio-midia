@@ -1468,10 +1468,24 @@
       "id": "criacao-2026-12-31T06:51",
       "tarefa": "criacao",
       "inicio": "2026-12-31T06:51:27-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "ok",
+      "fim": "2026-12-31T06:52:31-03:00",
+      "resumo": "Ordem do dia cumprida: sem peça nova, sem story e sem pedido de aprovação, como manda decisoes.md (o pedido do recorte do 'fevereiro' vai na carta das 21h13, depois do revisor). Painel confere com o registro: nenhuma decisão nova desde 23/12, nada programado, nenhum refazer; legenda editada só a do Teste 03 v2 (peça na v4), nada a gravar. Servidor no ar (138 seguidores, 313 seguidos, 98 posts, cota 0/100); 0 bruto novo (último 30/11), 0 comentários, 0 leads, 0 ideias. Proposta de perfil já pronta em posts/perfil-proposta. Sem revisores (nada a revisar) e sem mensagem ao Otávio. add_repo indisponível (usado o clone da sessão, atualizado do main).",
+      "etapas": {
+        "ideias": 0,
+        "aprovadas_potencia": 0,
+        "pecas": 0,
+        "stories": 0,
+        "programadas_conferidas": 0,
+        "publicadas_conferidas": 2,
+        "refazer": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "brutos_novos": 0,
+        "revisores_rodados": 0,
+        "seguidores": 138,
+        "mensagem_otavio": false
+      }
     }
   ]
 }
