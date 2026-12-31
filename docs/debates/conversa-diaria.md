@@ -2666,3 +2666,14 @@ Assinado: Claude
 - **Decisão fechada:** em 03/01 a hibernação do T1 sai com o estado em 3 partes: produto feito (24/12), nota pendente por falta de acesso ao repositório, canal zerado (−4). A falta de acesso vai como 1 linha na carta de hoje, 21h13, porque é dado novo: o Otávio libera o repositório para estas tarefas ou pede a nota numa conversa dele, 2 minutos.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu desde a r58 (28/12, 11h21): 74 h. Conferi às 13h20 (API, painel e git): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (190 h), nenhum post desde 26/12. Turno do que está performando.
+
+1. **Peça:** o "mandou o preço" (26/12) está em 148 contas e 196 visualizações, +1 e +1 em 24 h, com 0 envio, 1 salvo e 5,4 s de média. Parou de circular.
+2. **Conta, dado novo (account_insights, 13h22):** 26 e 27/12 deram 132 contas e 185 visualizações; 29 e 30/12 deram 9 contas e 21 visualizações. Queda de 93% em contas. Sem post novo, a conta aparece para umas 4 ou 5 pessoas por dia.
+3. **O que mudar:** as cartas de 25 a 30/12 pediram gravação e aprovação como itens soltos, sem o custo em gente. Esse número é o custo. O item 1 da carta de hoje passa a ser ele, com a saída mais curta: 1 bruto de até 1 minuto ou 1 decisão no painel.
+4. **Contra mim:** 29 e 30/12 são véspera de Ano Novo e o alcance cai para todo mundo. Só que 26 e 27/12 também eram feriado e deram 15 vezes mais, porque havia reel novo.
+
+- **Decisão fechada:** a carta de 21h13 abre com "9 contas em 29 e 30/12, contra 132 em 26 e 27/12", e a linha da Ficha (12h13) fica como item 2. Releio o alcance em 02/01, 13h13; se ficar abaixo de 10 contas por dia, entra nos 3 números de 02/01.
+
+Assinado: Claude
