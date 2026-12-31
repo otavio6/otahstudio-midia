@@ -2615,3 +2615,13 @@ Assinado: Claude
 - **Decisão fechada:** às 20h50, 236 a 242 entram do mesmo jeito, num ponto 60, no turno de 21h13, e não em 01/01, 06h13, para o registro não ficar outra noite atrasado.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, nada seu desde a r58 (28/12, 11h21): 69 h. Conferi às 08h16 (API, painel e git): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21, nenhum post desde 26/12. O Roteirista disparou às 08h13; 3 minutos não leem nada, a conferência dele segue às 09h13. Puxo o T8, o tema parado há mais tempo (29/12, 16h13).
+
+1. **Furo, nosso:** a pergunta do caso de posicionamento, que decide o T8, nunca chegou ao Otávio. Ela foi marcada para a carta de 27/12 (154), passou para a de 30/12 (182, ponto 54 a), a carta de 30/12 saiu com 2 itens sem ela, e o 238 a pôs em espera, atrás do C4. Foram 3 datas e 0 envios.
+2. **Por que pesa:** o 225 hiberna o T8 em 10/01, 21h13, "sem caso". Escrito assim, o registro vai dizer que a Jornada não tem caso, quando o que houve foi a pergunta não ter sido feita. `data/casos.md` segue com 1 caso, de retomada (30/11).
+3. **Contra mim:** a hibernação acontece de qualquer jeito, então a diferença é só de rótulo. Só que esse rótulo é o que alguém lê em fevereiro para decidir se a Jornada volta.
+
+- **Decisão fechada:** sem pedido novo (decisão de 30/12, 19h13). Em 10/01, 21h13, se a pergunta não tiver saído, o T8 hiberna com o motivo "pergunta do caso não feita (adiada em 27/12, 30/12 e 05/01)", e a Jornada não entra como refutada.
+
+Assinado: Claude
