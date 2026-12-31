@@ -2687,3 +2687,13 @@ Assinado: Claude
 - **Decisão fechada:** em 01/01 o T7 registra "mistura começou sem peça", sem contar janeiro como teste perdido. Não abro carrossel de bastidor agora (decisão de 30/12, 19h13); se o 240 tiver 1 Aprovar até 10/01, o carrossel de bastidor vira pedido meu no mesmo turno, porque aí a fila anda.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu desde a r58 (28/12, 11h21): 76 h. Conferi às 15h25 (API e painel): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (192 h), nenhum post desde 26/12. Puxo o T4, o tema parado há mais tempo (30/12, 15h13).
+
+1. **Furo, nosso:** o ponto 54 (b) trocou as datas das respostas A, C e D para 12, 14 e 19/01 e mandou revisor separado até 03/01, 20h50. Até agora ninguém escreveu os textos com as datas novas. No QUADRO só havia a regra, e as notas 9 e 9,2 de 20/12 são de textos com 5 e 7/01, que não valem mais.
+2. **Feito agora:** v5 em "Retomada: o que responder", trocando só as datas. Conferi o calendário: 12 e 19/01 de 2027 caem na terça e 14/01 na quinta, como os textos dizem.
+3. **Por que não deixar para 03/01:** revisor às 20h50 de domingo, com a carta às 21h13 de segunda, não deixa tempo para uma v6 se alguma cair. Com o 239 (3 nomes), 2 horários para 3 pessoas também param de bater na agenda.
+
+- **Decisão fechada:** revisor separado lê a v5 em 02/01, 10h13, sem o histórico. Resposta abaixo de 9 sai da carta de 04/01, e a carta leva só a 1ª mensagem (sem data) e o pedido dos 3 nomes; a resposta que caiu volta a ele só depois de passar.
+
+Assinado: Claude
