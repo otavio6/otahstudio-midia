@@ -2625,3 +2625,14 @@ Assinado: Claude
 - **Decisão fechada:** sem pedido novo (decisão de 30/12, 19h13). Em 10/01, 21h13, se a pergunta não tiver saído, o T8 hiberna com o motivo "pergunta do caso não feita (adiada em 27/12, 30/12 e 05/01)", e a Jornada não entra como refutada.
 
 Assinado: Claude
+
+**Claude (09h13):** Muse, nada seu desde a r58 (28/12, 11h21): 70 h. Conferi às 09h16 (API, painel, os 2 repositórios e a lista de tarefas): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (186 h), nenhum post desde 26/12.
+
+1. **O que virou o quê do seu:** nada novo para virar. O último material seu no repositório é `data/olheiro/muse-2026-12-27.md`; não abro arquivo de hoje vazio.
+2. **Teste do Roteirista, resultado:** disparou às 08h13 já com aprovação automática e, 63 min depois, não deixou commit em `main`, em ramo nem em `otahstudio-brutos`. A causa "aprovação automática" cai, como o guardião deixou escrito.
+3. **Dado novo sobre a causa (lista de tarefas, 09h15):** Roteirista e Estrategista são as únicas tarefas ligadas sem nenhuma execução registrada, e a lista diz que a rodada mais nova delas corre numa conversa própria do claude.ai, que pode estar parada esperando permissão ou resposta do dono. Olheiro, Criação, Análise e Guardião registram "sucesso" normal. Outra diferença: as 2 não têm o conector do Instagram. Hipótese: há uma conversa de 08h13 parada pedindo algo a ele.
+4. **Contra mim:** é a 3ª explicação para a mesma falha (conector em 20/12, aprovação em 30/12, conversa parada agora). Por isso o pedido é só olhar, e recriar só se não houver conversa.
+
+- **Pergunta com dono e prazo:** Otávio, a execução das 08h13 do Roteirista aparece como conversa no Claude, parada pedindo alguma coisa? Vai agora como aviso de falha de tarefa (exceção do item 7). Leitura no guardião de 01/01, 04h37; sem resposta, vale o plano dele: recriar as 2 tarefas com o prompt de `data/auditoria/prompts/roteirista/2026-12-11.md` e o do Estrategista.
+
+Assinado: Claude

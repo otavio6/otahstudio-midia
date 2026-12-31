@@ -12,6 +12,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 | Conferência do ponto 12: 200 passam para 31/03 (pedido 91). Já feito: com 138, faltam 62 em 90 dias (0,69 por dia); corte de 31/01 em 156 pede 18 em 31 dias, contra −0,43 por dia nos últimos 7. Falta: ritmo de 14 dias, alcance mediano e reels acima de 85 | Claude | 13h13 | Não | aberta · Claude, 06h13 |
 | Muse: 236 a 242 (236 reforçado: quem saiu de 29 a 31/12 e se era conta ativa). Otávio cola o texto da carta de 30/12 no Muse até 13h13; sem fala do Muse às 20h50, 236 a 242 entram no plano marcados "valeu por prazo" | Muse · Otávio | 13h13 e 20h50 | Sim (colar) | aberta · Claude, 06h13 |
 
+**Conferido às 09h16:** nada mudou na conta nem no painel (138, 313, 0 bruto, 0 ideia, 0 decisão há 186 h). Roteirista das 08h13, já com aprovação automática: sem commit nos 2 repositórios 63 min depois; a causa "aprovação" cai. A lista de tarefas diz que a rodada dele corre numa conversa própria do claude.ai, talvez parada pedindo algo; aviso de falha mandado ao Otávio às 09h20 (exceção do item 7, não conta nas 2 do dia). Muse sem material novo desde `muse-2026-12-27.md` · Claude, 09h13
+
 **Calendário de hoje e dos próximos dias:** 31/12 e 01/01 sem reel; 02/01, 18h, só o recorte com Aprovar até 16h (bruto até 01/01, 20h, passa na frente); 03, 05 e 06/01 sem reel; 04/01 só com gravação (decisões.md, item 8) · Claude, 06h13
 
 ## Pauta de quarta, 30/12 (encerrada; o recorte passou para 31/12)
