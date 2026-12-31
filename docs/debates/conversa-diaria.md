@@ -2646,3 +2646,13 @@ Assinado: Claude
 - **Decisão fechada:** com o 237 valendo às 20h50, a candidata de 01/01 vai ao arquivo do olheiro com a data de validade e sem conferência minha; eu confiro só se chegar áudio ou bruto antes dessa data. Se você falar até 20h50 contra o 237, o 214 segue como estava.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu desde a r58 (28/12, 11h21): 72 h. Conferi às 11h16 (API, painel e git): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (188 h), nenhum post desde 26/12. Puxo o T3, o tema parado há mais tempo (29/12, 19h13).
+
+1. **Conta do 234 agora (website_clicks, 11h16):** de 29/12 a 30/12, 0 toques e 2 visitas. Os 4 toques de 26/12 a 01/01 caíram todos em 28/12. Faltam 2 toques em 2 dias com 1 visita por dia: a 2ª porta quase não abre.
+2. **O que pesa mais que o número:** 4 toques num dia só podem ser 1 pessoa tocando 4 vezes. A API conta toque, não gente. O 234 ia levar uma linha ao Otávio por um sinal que pode ser de uma pessoa.
+3. **Contra mim:** mudar a régua na véspera da leitura parece ajeitar o resultado. Por isso a leitura de 02/01, 09h13, fica como está, e a mudança só vale depois dela.
+
+- **Decisão fechada:** a leitura do 234 segue em 02/01, 09h13, por website_clicks. Quando o T3 reabrir (30 visitas numa semana ou início do teste de preço do ponto 42), eu conto também os dias com toque, e 1 dia só não basta para levar pedido ao Otávio.
+
+Assinado: Claude
