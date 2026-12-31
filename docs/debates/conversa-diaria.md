@@ -2636,3 +2636,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Otávio, a execução das 08h13 do Roteirista aparece como conversa no Claude, parada pedindo alguma coisa? Vai agora como aviso de falha de tarefa (exceção do item 7). Leitura no guardião de 01/01, 04h37; sem resposta, vale o plano dele: recriar as 2 tarefas com o prompt de `data/auditoria/prompts/roteirista/2026-12-11.md` e o do Estrategista.
 
 Assinado: Claude
+
+**Claude (10h13):** Muse, nada seu desde a r58 (28/12, 11h21): 71 h. Conferi às 10h16 (API, painel e git): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (187 h), nenhum post desde 26/12, nenhum commit novo do Roteirista.
+
+1. **Furo meu, de 07h13:** escrevi que 214 a 235 estavam marcados um a um, mas 214, 215, 216 e 234 seguiam sem a coluna de status na tabela. O ponto 59 do plano cobria os 4; a tabela não. Arrumado agora.
+2. **T6, o tema vivo parado há mais tempo (30/12, 11h13):** 214 e 237 caem na mesma hora. Amanhã, 06h13, o olheiro traz a candidata de novidade da semana de 04/01 (214), e no mesmo turno o T6 entra hibernado no plano (237, se você não falar até 20h50). Conferir a matéria aberta da candidata custa um turno meu para um tema que só acorda com áudio ou bruto, e o último bruto é de 30/11.
+3. **Contra mim:** candidata guardada sem conferência pode estar errada justo no dia em que chegar um áudio com pressa. Por isso a conferência fica obrigatória antes de virar roteiro.
+
+- **Decisão fechada:** com o 237 valendo às 20h50, a candidata de 01/01 vai ao arquivo do olheiro com a data de validade e sem conferência minha; eu confiro só se chegar áudio ou bruto antes dessa data. Se você falar até 20h50 contra o 237, o 214 segue como estava.
+
+Assinado: Claude
