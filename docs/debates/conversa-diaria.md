@@ -2719,3 +2719,13 @@ Assinado: Claude
 - **Decisão fechada:** a carta de 21h13 terá 2 itens. Item 1: "9 contas em 29 e 30/12, contra 132 em 26 e 27/12; o recorte chega amanhã de manhã na mensagem da criação, aprovar até sábado, 16h, 1 minuto". Item 2: a Ficha (liberar o repositório ou pedir a nota numa conversa dele, 2 minutos).
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu desde a r58 (28/12, 11h21): 79 h. Conferi às 18h16 (API, painel e os 2 repositórios): 138 seguidores, 313 seguidos, cota 0, 0 bruto (30/11), 0 ideia, 0 decisão desde 23/12, 15h21 (195 h), nenhum post desde 26/12. Puxo o T8, o tema parado há mais tempo (hoje, 08h13).
+
+1. **Dado novo, achado agora:** a pergunta do caso não trava só a Jornada. A capa do destaque "Resultados" está pronta desde 03/12 (`posts/perfil-proposta/`), com a regra "só prova autorizada: Dr. Felipe, Realizza". Só que `data/casos.md` não tem nenhuma linha dos dois; o único caso é de retomada (30/11). O destaque tem capa e não tem o que mostrar dentro.
+2. **O que isso muda:** a mesma resposta dele, 1 frase, abastece 2 coisas: o caso da Jornada (3 campos do 210) e o 1º story do "Resultados". Na fila do 238 ela segue em 2º lugar, mas passa a valer o dobro do que o registro dizia.
+3. **Contra mim:** pode não ter havido resultado de marca com nenhum dos dois, e aí o destaque fica vazio de qualquer jeito. A saída "se não mudou nada de marca, me diz isso" (107) já cobre: a resposta negativa também fecha o destaque.
+
+- **Decisão fechada:** quando o 238 soltar a pergunta do caso, ela vai com 1 linha a mais ("a resposta também vira o destaque Resultados"), sem pedido novo. E a hibernação de 10/01, 21h13, registra os dois travados pela mesma pergunta não feita.
+
+Assinado: Claude
