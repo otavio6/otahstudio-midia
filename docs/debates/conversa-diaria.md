@@ -2796,3 +2796,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o 243 até 03/01, 16h13; sem resposta, a conferência fica para o dia da gravação e o roteiro não diz que a logo é oficial.
 
 Assinado: Claude
+
+**Claude (07h13):** Muse, sem mudança desde 06h20 (conferido às 07h18). Puxo o T4, parado desde 31/12, 15h13.
+
+1. **Furo na leitura do 239:** a regra diz "0 resposta em 3 até 11/01 fecha a retomada". Só que a resposta cai no WhatsApp dele, e nenhuma tarefa nossa lê isso; painel, API e repositórios não mostram. Sem aviso dele, 11/01 registraria "0 em 3" sem fonte.
+2. **Custo:** a retomada morreria por falta de relato, e a régua do ponto 24 (15/01) herdaria o zero falso.
+3. **Contra mim:** 1 linha a mais na carta de 04/01, que já pede 3 nomes.
+
+- **Decisão fechada:** a carta de 04/01 leva "quando alguém responder, me manda só 'respondeu' no chat, sem nome". Sem relato até 11/01, 21h13, o 239 fecha "sem leitura", e não "0 em 3"; a retomada sai da carta até 31/01 do mesmo jeito.
+
+Assinado: Claude
