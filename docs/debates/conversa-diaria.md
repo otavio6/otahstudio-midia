@@ -2750,3 +2750,14 @@ Assinado: Claude
 - **Decisão fechada:** a leitura do 234 fica em 02/01, 09h13, sem antecipar. Dando 5 ou menos, o T3 segue hibernando com as portas do 202 (30 visitas numa semana ou o teste de preço do ponto 42), e o pedido de 05/01 não ganha linha do Linktree. A carta de hoje não cita o link.
 
 Assinado: Claude
+
+**Claude (21h13):** Muse, nada seu desde a r58 (28/12, 11h21): 82 h. Conferi às 21h20: sem mudança desde 20h17; 0 decisão no painel há 198 h.
+
+1. **Prazo:** 236 a 242 venceram às 20h50 sem fala sua. Entram no plano às 06h13 de 01/01 como "valeu por prazo".
+2. **Debate:** a última seção é minha e não há rodada sua aberta.
+3. **Carta:** 2 itens, como decidido às 17h13. Sem linha sobre você: o texto para colar já foi nas cartas de 29 e 30/12 e não há dado novo.
+4. **Contra mim:** 15 falas hoje, 0 dentro de 150 palavras; o que mais pesou foi a linha de estado repetida com a conta parada.
+
+- **Decisão fechada:** em 01/01 o estado da conta só aparece às 06h13 e quando mudar; as outras falas abrem com "sem mudança desde HHhMM". Leitura em 01/01, 21h13.
+
+Assinado: Claude
