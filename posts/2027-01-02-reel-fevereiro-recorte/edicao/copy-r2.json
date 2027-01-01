@@ -1,0 +1,88 @@
+{
+  "peca": "posts/2027-01-02-reel-fevereiro-recorte (recorte de posts/2026-11-27-reel-fevereiro)",
+  "etapa": "A5 · revisor de copy, rodada 2",
+  "data": "2027-01-01",
+  "revisor": "agente separado",
+  "escopo": "O que é escrito e pode mudar: a tela do quadro 0 (0 a 1,5 s), a cartela final (menos a frase fixa do seguir) e a legenda. A fala gravada e os gráficos herdados entram na nota como parte da peça, mas não reprovam pela seção 7 por palavra deles (ex.: 'toda a jornada' é da fala).",
+  "comparacao_com_r1": {
+    "mudou": [
+      "Tela: 'O DESCONTO COBRA EM FEVEREIRO.' virou 'SEU DESCONTO COBRA EM FEVEREIRO.', com o texto sugerido na r1.",
+      "Tela: antes ficava de 0 a 9,1 s, agora fica de 0 a 1,5 s e dá lugar ao título herdado 'O DESCONTO, MUITAS VEZES / ADIANTA QUEM JÁ IA COMPRAR'. A r1 não pediu essa mudança. O lado bom é que a ressalva 'muitas vezes' aparece na tela em 1,5 s. O lado ruim é que a promessa 'cobra em fevereiro' some da tela muito antes de a fala chegar em fevereiro.",
+      "Legenda: as três trocas da r1 entraram palavra por palavra ('Cara, ... só adianta quem já ia comprar de você', 'que muitas vezes já é um mês mais fraco, e quem viu a promoção aprende a esperar a próxima', 'quem faz e como é feito, do começo ao fim')."
+    ],
+    "se_perdeu": "Nada forte. A frase mais forte da legenda original ('E quem viu a promoção aprende a esperar a próxima.') voltou. A única perda é o tempo em que a promessa da tela fica visível (9,1 s para 1,5 s).",
+    "refacao_local": "Sim. Só os trechos apontados mudaram, com o texto sugerido, e a legenda não ficou mais longa."
+  },
+  "notas": {
+    "forca_do_gancho": {"nota": 7.5, "motivo": "Com o 'SEU', a tela fala com o dono e usa uma data próxima (fevereiro, em 02/01). Ficou melhor. Mas o 1º segundo falado ainda abre pelo tema e com hesitação ('O desconto, muitas vezes, ele adianta...'), e a regra 'conversa' deixa abrir pelo tema abaixo de 8. Com 1,5 s a tela ainda dá para ler (5 palavras), mas fica no limite."},
+    "angulo_e_identificacao": {"nota": 8.5, "motivo": "Ângulo bolso/controle claro. O 'SEU' e o 'você dá desconto' da legenda põem o dono como sujeito. Em 02/01 quem deu desconto no fim do ano se reconhece."},
+    "retencao_e_loop": {"nota": 7.5, "motivo": "Ainda dá para parar satisfeito por volta de 15 s ('o movimento fica fraco'), antes do último terço. Agora o título herdado, a partir de 1,5 s, e a fala explicam o mecanismo na mesma hora, e a promessa da tela sai de cena cedo. Não piorou a ponto de tirar mais meio ponto, mas também não melhorou."},
+    "clareza": {"nota": 8.0, "motivo": "Dá para entender sem a Black. Na tela entram duas frases seguidas sobre desconto em 1,5 s ('SEU DESCONTO...' e depois 'O DESCONTO, MUITAS VEZES...'), e o 'AGORA' herdado em cima de novembro continua estranho num post de janeiro. A legenda ficou mais limpa."},
+    "prova_e_credibilidade": {"nota": 8.0, "motivo": "A ressalva voltou na legenda ('muitas vezes já é um mês mais fraco') e aparece na tela em 1,5 s. A afirmação é modesta e as falas de cliente dão verossimilhança ('nossa, eu vou comprar agora', 'vou esperar que seja novembro'). Ainda não há número, caso nem bastidor, e é isso que segura a nota em 8."},
+    "fecho_salvavel": {"nota": 8.0, "motivo": "Não mudou: termina numa tarefa (mostrar quem faz e como é feito), com checklist na tela. Funciona, mas é um conselho comum."},
+    "tom": {"nota": 8.5, "motivo": "'SEU DESCONTO COBRA' é mais direto e provoca sem culpar o dono."},
+    "impacto_de_mercado": {"nota": 7.5, "motivo": "A imagem é infográfico (linha do tempo, barras, calendário), e não uma foto da vida da pessoa (regra 'imagem'). E a solução ('valor e não só preço') é a mais repetida nos perfis de marketing. Nenhuma das duas coisas mudou."},
+    "conformidade": {"nota": 9.0, "motivo": "Acentos certos ('PERCEPÇÃO', 'tá'), nada de Black nem de #blackfriday, não pede comentário nem salvar, sem oferta e sem promessa de resultado. Hashtags sem acento seguem o padrão."},
+    "voz_da_legenda": {"nota": 8.5, "motivo": "Primeira pessoa, 'você', uma marca de fala só ('Cara'), seguir em primeira pessoa e com motivo. Perde ponto pelo 'muitas vezes' repetido nos dois primeiros parágrafos, que soa montado."},
+    "sem_cara_de_ia": {"nota": 9.0, "motivo": "Seção 7 aplicada à tela, à cartela e à legenda: nenhum item. A tríade da r1 saiu. Sem travessão longo, sem emoji e sem palavra de agência no escrito. Não reprova."},
+    "roteiro_como_conversa": {"nota": 8.5, "motivo": "A fala não mudou. É dele, do lado da pessoa ('fala assim: nossa...', 'né'). No fim vira conselho em série ('tenta... mostra... apresenta')."},
+    "publico_e_angulo": {"nota": 8.0, "motivo": "Pega 'Será que se eu baixar o preço eu vendo mais?' (COPY §2), e o comentário real de 28/11 confirma que o cliente espera o desconto. Preço e desconto já foram tema de vários reels de dezembro."},
+    "cena_concreta": {"nota": 7.5, "motivo": "A peça ainda entra por uma tese, e não por um momento. O 'SEU' aproxima, mas não traz gesto, objeto nem horário. A cena só chega na fala depois de uns 5 s."},
+    "linha_continua": {"nota": 8.0, "motivo": "Gancho, mecanismo, cliente esperando, ação e seguir, sem salto. O espaço da prova continua vazio."},
+    "prova_do_tamanho_da_promessa": {"nota": 8.5, "motivo": "A legenda voltou à ressalva da fala, e a tela sem ressalva aparece só por 1,5 s, seguida de 'MUITAS VEZES'. O 'aprende a esperar' põe a promoção como causa da espera, um pouco além do que a fala diz ('ficam esperando algum desconto'), mas a fala sustenta ('vou esperar que seja novembro... porque vai ter algum desconto')."},
+    "uma_chamada_principal": {"nota": 9.0, "motivo": "Uma chamada só, seguir, na cartela e na legenda, com a frase fixa. Não tem palavra-chave, como o topo pede."},
+    "dono": {"nota": 8.0, "motivo": "'Seu desconto cobra em fevereiro' tem jeito próprio. A solução cabe na boca de qualquer perfil de marketing."},
+    "refacao": {"nota": 8.5, "motivo": "A refação foi local e usou o texto sugerido, e a frase mais forte da legenda original voltou. Perde ponto por duas coisas: a tela passou a ficar só 1,5 s sem a r1 ter pedido, e juntar as duas trocas repetiu 'muitas vezes'."},
+    "emocao": {"nota": 8.0, "motivo": "Não mudou: o caixa de fevereiro está em jogo, mostrado pela barra 'FRACO' e pela fala de cliente. A emoção é contida."},
+    "curiosidade_sustentada": {"nota": 7.0, "motivo": "Continuam marcadas as frases que respondem sem abrir pergunta: 'Ou seja, ele viu que estava mais barato...', 'o movimento fica fraco' (fecha o loop da tela) e 'Mostra como é feito, quem faz...'. A partir de 1,5 s o título herdado responde junto com a fala. A chamada de topo está certa. Não há nome a guardar."}
+  },
+  "media": 8.14,
+  "calculo_media": "171 / 21 critérios = 8,143",
+  "media_r1": 8.05,
+  "decisao": "reprova",
+  "motivo_decisao": "Média 8,14, abaixo de 8,5, e 5 critérios abaixo de 8: gancho 7,5, retenção 7,5, impacto 7,5, cena concreta 7,5 e curiosidade sustentada 7,0. A seção 7 não reprova, porque nenhum item aparece no escrito. Na r1 eram 6 critérios abaixo de 8; prova e credibilidade subiu para 8.",
+  "limites": [
+    {"criterio": "forca_do_gancho", "nota": 7.5, "origem": "fala gravada", "corrigivel_neste_recorte": false, "por_que": "A 1ª fala abre pelo tema e com hesitação. O único recurso escrito no 1º segundo é a tela, que já está na melhor forma dentro do pedido (sem Black, sem frase de contexto, 5 palavras, fala com o dono)."},
+    {"criterio": "retencao_e_loop", "nota": 7.5, "origem": "fala gravada + gráficos herdados", "corrigivel_neste_recorte": false, "por_que": "O ponto de parar satisfeito em ~15 s vem da ordem da fala, e o calendário 'O CLIENTE FICA ESPERANDO' já é do vídeo. Pôr texto novo para abrir outra pergunta alongaria a peça e iria contra a regra de refação local."},
+    {"criterio": "impacto_de_mercado", "nota": 7.5, "origem": "vídeo (imagem infográfica) + fala (solução comum)", "corrigivel_neste_recorte": false, "por_que": "A imagem e a solução são gravadas. O escrito não muda nenhuma das duas."},
+    {"criterio": "cena_concreta", "nota": 7.5, "origem": "fala gravada", "corrigivel_neste_recorte": false, "por_que": "A fala entra pela tese. Uma tela de 1,5 s não tem espaço para uma cena com gesto, objeto ou horário sem virar frase de contexto, que o pedido proíbe."},
+    {"criterio": "curiosidade_sustentada", "nota": 7.0, "origem": "fala gravada + título herdado", "corrigivel_neste_recorte": false, "por_que": "As frases que respondem sem abrir pergunta são faladas. Mesmo que o título herdado fosse coberto, a fala continuaria respondendo no mesmo instante."}
+  ],
+  "teto_da_peca": "Com a fala e o vídeo como estão, este recorte não chega a 8 nesses 5 critérios, qualquer que seja o escrito. Mais uma rodada só mexeria em décimos de voz e legenda e não mudaria a decisão. Pela saída do A5, quem decide é quem encomendou: descartar a ideia ou publicar a melhor versão e registrar esta nota (8,14, reprovado).",
+  "trechos_que_tiram_ponto": [
+    {"onde": "fala (fixa)", "trecho": "O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você.", "criterios": ["forca_do_gancho", "cena_concreta"]},
+    {"onde": "fala (fixa)", "trecho": "Aí chega, muitas vezes, fevereiro, ... o movimento fica fraco.", "criterios": ["retencao_e_loop", "curiosidade_sustentada"], "nota": "ponto de parar satisfeito por volta de 15 s"},
+    {"onde": "fala (fixa)", "trecho": "Mostra como é feito, quem faz, todo o processo, toda a jornada, apresenta o valor e não só o preço.", "criterios": ["impacto_de_mercado", "dono", "curiosidade_sustentada"]},
+    {"onde": "vídeo herdado", "trecho": "título 'O DESCONTO, MUITAS VEZES / ADIANTA QUEM JÁ IA COMPRAR' a partir de 1,5 s; 'AGORA' sobre novembro", "criterios": ["curiosidade_sustentada", "clareza"]},
+    {"onde": "legenda", "trecho": "muitas vezes (1º parágrafo) + muitas vezes (2º parágrafo)", "criterios": ["voz_da_legenda", "refacao"]},
+    {"onde": "tela 0–1,5 s", "trecho": "SEU DESCONTO COBRA EM FEVEREIRO. (some em 1,5 s)", "criterios": ["retencao_e_loop", "clareza"], "nota": "o texto está certo. O que pesa é o tempo, no limite para ler e curto para sustentar a promessa"}
+  ],
+  "trocas_sugeridas": [
+    {
+      "onde": "legenda, 2º parágrafo",
+      "trecho": "Aí chega fevereiro, que muitas vezes já é um mês mais fraco, e quem viu a promoção aprende a esperar a próxima.",
+      "troca": "Aí chega fevereiro, que costuma ser um mês mais fraco, e quem viu a promoção aprende a esperar a próxima.",
+      "por_que": "Tira o 'muitas vezes' repetido do 1º parágrafo e mantém a ressalva (prova do tamanho da promessa). Sobe voz da legenda e refação em décimos, mas não muda a decisão."
+    },
+    {
+      "onde": "tela do quadro 0 (tempo, não texto)",
+      "trecho": "SEU DESCONTO COBRA EM FEVEREIRO. (0 a 1,5 s)",
+      "troca": "manter o texto; se o corte deixar, segurar até ~2,0 s antes de entrar o título herdado",
+      "por_que": "5 palavras em 1,5 s ficam no limite da leitura, e quem lê devagar perde a promessa que sustenta o vídeo. Ajuste opcional, de edição."
+    },
+    {
+      "onde": "cartela",
+      "trecho": "PERCEPÇÃO DE VALOR / Me segue que eu mostro como cobrar mais sem brigar por preço.",
+      "troca": "manter",
+      "por_que": "Repete a última fala e segue o pedido: frase única do seguir, sem pedido de comentário."
+    }
+  ],
+  "fatos_verificados": [
+    "Tela do quadro 0 com 5 palavras, sem pergunta, sem Black e sem frase de contexto antes da cena.",
+    "Legenda com 4 parágrafos e 4 hashtags (sem #blackfriday), uma marca de fala só ('Cara'), sem pedido de salvar nem de comentário, sem terceira pessoa.",
+    "Nenhum travessão longo, emoji, palavra de agência, antítese, par espelhado ou tríade no escrito.",
+    "As três trocas de legenda da r1 entraram palavra por palavra. A legenda em posts/2027-01-02-reel-fevereiro-recorte/legenda.txt é igual à enviada para revisão.",
+    "Uma chamada só (seguir), com a frase fixa da marca, na cartela e na legenda."
+  ],
+  "nao_lido": "Não li resposta-r1.json nem diagnostico-r1.json (raciocínio de quem produziu) para não contaminar a nota."
+}

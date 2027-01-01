@@ -1,0 +1,118 @@
+{
+  "post": "2027-01-02-reel-fevereiro-recorte",
+  "rodada": 3,
+  "video": "final.mp4 (md5 e23b22ce7fef02d249b72cf21575da1f, igual a posts/2027-01-02-reel-fevereiro-recorte/reel.mp4), 1080x1920, 24 fps, 1199 quadros, 49,958 s, h264 7,82 Mbit/s, AAC 48 kHz estéreo",
+  "revisor": "agente separado",
+  "data": "2027-01-01",
+  "notas": {
+    "1_audio": {
+      "nota": 9,
+      "motivo": "Medido: -14,2 LUFS integrado, pico real -2,9 dBTP, LRA 2,7 LU. O D2 da r2 está resolvido: o maior salto de amostra até 10 ms de cada emenda ficou em 0,0032 (9,129 s), 0,0039 (19,246 s) e 0,0049 (46,371 s), contra 0,043 e 0,039 na r2. Os agudos (>2 kHz) em janelas de 5 ms não mostram pico em nenhuma emenda (em 9,125 s ficam entre -57 e -52 dBFS dos dois lados). Não há silêncio digital (o maior trecho tem 0,06 ms). O fim de 'valor' decai igual ao original até 46,44 s, e o corte de 46,458 s cai no ruído de sala (-43 dB na banda de voz). A transcrição bate com a fala esperada; 'traicionar', 'falou' e 'a uma' são erros do Whisper, porque três transcrições minhas do trecho 0 a 3,2 s dão 'adianta uma'. Não leva 10 porque não consigo ouvir, só medir."
+    },
+    "2_imagem": {
+      "nota": 10,
+      "motivo": "Comparei os 1115 quadros do vídeo com o quadro correspondente do original pelo mapa de cortes (207-426, 667-910, 919-1572). Fora das camadas novas, a diferença absoluta média fica até 0,98 nível, com no máximo 81 pixels acima de 24 níveis. A nitidez e a cor são as do original, não há quadro repetido fora do mapa e a taxa é de 7,82 Mbit/s. Do quadro 462 em diante não sobra nenhum retoque (diferença dentro do ruído de compressão)."
+    },
+    "3_corte": {
+      "nota": 9,
+      "motivo": "A fala começa em 0,04 s com ruído de sala antes do 'O'. Em 9,125 s o corte cai entre 'oportunidade' e 'Aí', e em 19,25 s entre 'fraco' e 'E'. Em 46,458 s a cena corta para a cartela preta depois que 'valor' já decaiu, e o texto da cartela entra com fade. Não leva 10 porque a cartela entra por corte seco do rosto para o preto (quadro 1114 → 1115)."
+    },
+    "4_edicao_explica": {
+      "nota": 9,
+      "motivo": "O D1 da r2 está resolvido na sincronia. 'ELE ADIANTA UMA PESSOA' entra em 1,417 s (quadro 34). O 'ele' começa em 1,28 s pela energia (-24 → -15 dB na banda de 150 a 1500 Hz, com o tom subindo de 124 para 150 Hz) e em 1,36 a 1,44 s em três transcrições minhas com faster-whisper small. São de -0,03 a +0,14 s, dentro dos 0,2 s. (O 07_audio.json coloca o 'ele' em 1,64 s, o que daria 0,22 s; essa marca diverge das outras quatro medidas.) 'MUITAS VEZES' fica de 0,75 a 1,417 s (16 quadros, 0,667 s), na faixa de atenção, como a r2 previu. A checagem diz '0 blocos abaixo de 0,8 s', então a checagem não pegou esse bloco. Os gráficos explicam cada frase: linha do tempo NOV→JAN, barras com FEV fraco, grade ESPERANDO e lista 'mostra no seu perfil'."
+    },
+    "5_variedade": {
+      "nota": 9,
+      "motivo": "São seis registros sem loop: gráfico escuro, barras claras sobre o rosto, grade clara em tela cheia, lista escura com o rosto pequeno, rosto em tela cheia e cartela. A única repetição é o 'Seguir': a pílula gravada no original (43,3 a 46,45 s) e o botão da cartela."
+    },
+    "6_composicao": {
+      "nota": 9,
+      "motivo": "As linhas da cartela estão centradas (centros medidos entre 538,5 e 540,5 px, y de 747 a 1213), e a checagem não acha nenhum texto fora da faixa de 250 a 1580 px. O título novo fica sozinho até 1,5 s e faz fade cruzado com o título do original até 1,75 s. Não leva 10: no quadro 0, 'DESCONTO' aparece 3 vezes (sobretítulo, título novo e legenda), e o título novo ocupa x 72 a 1007, mais largo que os outros blocos."
+    },
+    "7_identidade": {
+      "nota": 9,
+      "motivo": "Só preto, lima e off-white, Inter, sem contorno nem sombra. As etiquetas 'DESCONTO' usam a mesma fonte, a mesma caixa e a mesma cor das etiquetas do original, e a cartela segue o modelo da cartela do original."
+    },
+    "8_nivel_referencia": {
+      "nota": 8,
+      "motivo": "Duas camadas novas ficaram abaixo do acabamento do sistema herdado, e as duas foram medidas. (a) O retoque do D1 da r2 fez o bloco 'ELE ADIANTA UMA PESSOA' entrar duas vezes. A animação de entrada roda em 1,417 s e volta a rodar em 1,625 s: a caixa passa de 758 para 703 px de largura no quadro 39 e volta a 758 px no quadro 41 (novo D1). (b) A troca BLACK→DESCONTO não cobre o começo do fade das etiquetas. 'BLACK' continua legível nos quadros 60 e 61 (2,500 e 2,542 s) e 237 e 238 (9,875 e 9,917 s), e o OCR lê 'BLACK' nos quatro. Logo depois, 'DESCONTO' entra já a 100% (novo D2)."
+    },
+    "9_proposito": {
+      "nota": 9,
+      "motivo": "Abre na cena da compra adiantada ('O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você'), com a bolinha COMPRA indo de JAN para NOV e o título 'SEU DESCONTO COBRA EM FEVEREIRO.', sem frase de contexto antes. O meio explica por que fevereiro fica fraco e por que o cliente passa a esperar, o fim diz o que fazer no lugar e fecha com a percepção de valor. Depois vem a cartela de frase única ('Me segue que eu mostro como cobrar mais sem brigar por preço.'), sem pedido de comentário. A fala não cita a Black Friday. Na imagem, porém, sobra 'BLACK' em 4 quadros (D2): são 83 ms de cada vez, com opacidade de 24 a 54% (linha do tempo) e de 31 a 58% (barras). Quase não se percebe em velocidade normal, por isso não derruba este critério, mas vai contra o objetivo e entra no D2."
+    }
+  },
+  "nota_final": 8,
+  "decisao": "refaz",
+  "encaminhamento": "3ª e última rodada. Pela regra do REVISOR.md, a lista aberta (D1 e D2) vai para o Otávio decidir. As duas correções são retoques de quadro, sem regravar.",
+  "conferencia_r2": [
+    {
+      "id": "D1",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido na sincronia, com efeito colateral medido (novo D1)",
+      "evidencia": "O bloco entra no quadro 34 (1,417 s), e o 'ele' começa entre 1,28 s (energia) e 1,36 a 1,44 s (3 transcrições): a diferença fica dentro dos 0,2 s. Fora da faixa da legenda, a diferença contra o original nos quadros 34 a 38 fica restrita ao título novo (y 1209 a 1364). Mas a ação da r2 partia de uma premissa errada ('do quadro 39 em diante nada muda, porque a caixa já está parada'). No original, o quadro 39 é o 1º quadro da animação de entrada do bloco. Como os quadros 34 a 38 ficaram iguais aos 39 a 43, a mesma animação volta a rodar no quadro 39. Caixa: 703 px (quadro 34), 758 px (35 a 38), 703 px (39), 756 px (40) e 758 px (41 em diante). O quadro 34 e o 39 são iguais (no máximo 42 níveis de diferença, só na compressão). O erro vem do diagnóstico da r2, não da execução do editor."
+    },
+    {
+      "id": "D2",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido",
+      "evidencia": "Maior salto de amostra até 10 ms de cada emenda: 0,0032 (9,129 s), 0,0039 (19,246 s) e 0,0049 (46,371 s). Na r2 eram 0,043 e 0,039. O p99 da diferença entre amostras no ruído em volta fica em 0,011, 0,007 e 0,020, então as emendas ficaram abaixo do próprio ruído. Não há pico de agudos nas emendas. O vídeo manteve 1199 quadros e 49,958 s, e o áudio tem 49,963 s. Alinhamento dos trechos com o original: 8,583 / 18,665 / 19,040 s de deslocamento, sem deriva. Os números do editor (0,0045 / 0,0056 / 0,0070) são da mesma ordem."
+    },
+    {
+      "id": "r1-D3",
+      "resposta_do_editor": "feito (registro corrigido)",
+      "resultado": "conferido",
+      "evidencia": "O registro agora bate com o arquivo, porque o cruzamento de 10 ms aparece na forma de onda (ver D2)."
+    },
+    {
+      "id": "r1-D5",
+      "resposta_do_editor": "feito (registro corrigido, retoque retirado)",
+      "resultado": "procede",
+      "evidencia": "Do quadro 462 em diante o vídeo é idêntico ao original (diferença dentro do ruído de compressão). 'E AÍ AS PESSOAS' entra em 19,25 s, junto com a troca para a grade. O 'E' fica em 19,26 s (minha transcrição) ou 19,36 s (07_audio), de 0,01 a 0,11 s depois da legenda, dentro dos 0,2 s."
+    },
+    {
+      "id": "legenda do post",
+      "resposta_do_editor": "feito",
+      "resultado": "conferido (só o fato; a copy não é avaliada aqui)",
+      "evidencia": "O 2º parágrafo de legenda.txt traz 'que costuma ser um mês mais fraco'. O arquivo tem 539 bytes."
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "D1",
+      "tempo": "1,625 a 1,708 s (quadros 39 e 40)",
+      "criterio": "8. Nível da referência (acabamento); também 3. Corte (pulo estranho)",
+      "tipo": "reprova",
+      "evidencia": "Caixa da legenda na faixa y 1440 a 1590, por quadro: 34 → x 188 a 891 (703 px); 35 → 162 a 917; 36 a 38 → 161 a 919 (758 px); 39 → 188 a 891 (703 px); 40 → 162 a 917; 41 em diante → 161 a 919. O quadro 39 é igual ao 34 (no máximo 42 níveis de diferença), e a diferença da faixa entre 39 e 44 chega a 255 níveis em 26014 pixels. Ou seja, a animação de entrada roda duas vezes, a 0,208 s de distância: a caixa encolhe 55 px e cresce de novo.",
+      "acao": "Nos quadros 39 e 40, trocar a faixa y 1440 a 1590 (largura toda) pela faixa do quadro 41, que já tem a caixa parada em 758 px (ou pela dos quadros 41 e 42, um para cada). Não mexer nos quadros 34 a 38. Conferir depois: a caixa fica em x 161 a 919 em todos os quadros de 36 até a troca para 'QUE JÁ IA COMPRAR', e a diferença da faixa entre quadros seguidos de 36 a 45 fica no ruído de compressão (no máximo 40 níveis e menos de 2000 px acima de 24).",
+      "ganho": "8: 8 → 9 (junto com D2)"
+    },
+    {
+      "id": "D2",
+      "tempo": "2,500 a 2,708 s (quadros 60 a 65, etiqueta da linha do tempo) e 9,875 a 10,083 s (quadros 237 a 242, etiqueta das barras)",
+      "criterio": "8. Nível da referência (acabamento da camada nova); também 9. Propósito (sem citar a Black Friday)",
+      "tipo": "reprova",
+      "evidencia": "Nos quadros 60 e 61 (caixa y 978 a 1041, x 62 a 298) e 237 e 238 (y 330 a 358, x 142 a 276), o vídeo é igual ao original e mostra 'BLACK' em fade. O tesseract lê 'BLACK' nos quatro quadros. A troca para 'DESCONTO' só começa nos quadros 62 e 239, e já a 100% de opacidade. No original, o fade da etiqueta é 0,24 / 0,54 / 0,74 / 0,88 / 0,95 / 0,99 / 1,0 (quadros 60 a 66) e 0,31 / 0,58 / 0,78 / 0,89 / 0,97 / 1,0 (quadros 237 a 242). No vídeo o que se vê é BLACK fraco, BLACK mais forte e de repente DESCONTO cheio.",
+      "acao": "Nos quadros 60 a 65, apagar a etiqueta (caixa y 970 a 1050, x 50 a 310, preenchida com o fundo do quadro 58) e compor 'DESCONTO' na mesma posição dos quadros 62 em diante, com opacidade de 0,24 / 0,54 / 0,74 / 0,88 / 0,95 / 0,99; a partir do 66, 100%. Nos quadros 237 a 241, fazer o mesmo (caixa y 322 a 364, x 130 a 290, fundo do quadro 236) com opacidade de 0,31 / 0,58 / 0,78 / 0,89 / 0,97; a partir do 242, 100%. Conferir depois: o OCR das duas caixas nos quadros 55 a 70 e 232 a 245 nunca lê 'BLACK', e a maior mudança de opacidade entre dois quadros seguidos fica em 0,30 ou menos.",
+      "ganho": "8: 8 → 9 (junto com D1); 9 continua 9, sem a ressalva"
+    }
+  ],
+  "observacoes_sem_nota": [
+    "checagem.json diz '0 blocos abaixo de 0,8 s', mas 'MUITAS VEZES' fica 0,667 s na tela (quadros 18 a 33). É atenção, não reprova; o script de checagem não leu esse bloco (03_cortes.json tem 'palavras' vazio).",
+    "07_audio.json coloca o 'ele' em 1,64 s, contra 1,28 s (energia) e 1,36 a 1,44 s (3 transcrições minhas). Vale refazer essa marca antes de usar o arquivo como prova de sincronia.",
+    "A checagem usa 'duração até 90 s', e a régua fixa do REVISOR.md (formato leve) diz 'até 28 s'. As rodadas anteriores não aplicaram a régua de 28 s a este recorte, e eu também não apliquei. O Otávio confirma qual régua vale para recortes."
+  ],
+  "frase_final": "Resolvidos D1 a D2, a nota vai para 9: todos os critérios ficam em 9 ou mais. Os dois itens são retoques de quadro (2 quadros na faixa da legenda e 11 quadros de etiqueta), sem regravar. Esta foi a 3ª e última rodada, então a lista aberta (D1 e D2) vai para o Otávio decidir: corrigir e liberar sem nova rodada, ou pedir mais uma revisão.",
+  "o_que_foi_conferido": [
+    "ffprobe e md5 do final (igual a reel.mp4 do post)",
+    "ebur128 do final: -14,2 LUFS, -2,9 dBTP, LRA 2,7",
+    "correlação cruzada do áudio com o original nos 3 trechos (8,583 / 18,665 / 19,040 s)",
+    "salto de amostra e envelopes de 5 ms (>2 kHz e banda de voz) em 9,125, 19,25, 46,375 e 46,458 s; silêncio digital no vídeo todo",
+    "envelope da banda de voz, tom e sibilância de 0 a 2,2 s; o trecho 0 a 3,2 s transcrito 3 vezes com faster-whisper small (recortes 0-3,2, 0,6-3,0 e 0,9-2,4 s); trecho 17,5 a 21 s transcrito",
+    "todos os 1199 quadros do final e os 1699 do original extraídos; diferença por quadro contra o mapa de cortes (0 a 1114), com a caixa das regiões alteradas",
+    "largura da caixa da legenda quadro a quadro de 32 a 45; trocas de bloco de legenda de 0 a 60",
+    "opacidade das etiquetas da linha do tempo e das barras quadro a quadro no original e no final; OCR (tesseract) dos quadros 60, 61, 237 e 238",
+    "transição e centralização da cartela (quadros 1112 a 1198)",
+    "folhas 0 a 3"
+  ]
+}

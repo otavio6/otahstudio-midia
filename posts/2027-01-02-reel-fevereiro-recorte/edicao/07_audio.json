@@ -1,0 +1,766 @@
+{
+ "transcricao_do_final": "O desconto, muitas vezes, ele adianta a uma pessoa que já ia comprar de você. Ou seja, ele viu que estava mais barato e falou assim, nossa, eu vou comprar agora, é uma oportunidade. Aí chega, muitas vezes, fevereiro, que o pessoal já fez o que tinha que fazer e agora vai começar a traicionar mesmo o que precisa. Ou fica fraco, né? O movimento fica fraco. E aí as pessoas, elas ficam esperando algum desconto, alguma coisa, crentes, ou até falam, ah, vou esperar que seja novembro que eu faço porque vai ter algum desconto. Tenta fazer uma coisa diferente, tenta mostrar no seu perfil o por que você cobra o valor que você cobra. Mostra como é feito, quem faz, todo o processo, toda a jornada apresenta o valor e não só o preço. Aí sim você vai começar a aumentar a sua percepção de valor.",
+ "palavras": [
+  {
+   "w": "O",
+   "i": 0.0,
+   "f": 0.12
+  },
+  {
+   "w": "desconto,",
+   "i": 0.12,
+   "f": 0.66
+  },
+  {
+   "w": "muitas",
+   "i": 0.76,
+   "f": 0.92
+  },
+  {
+   "w": "vezes,",
+   "i": 0.92,
+   "f": 1.38
+  },
+  {
+   "w": "ele",
+   "i": 1.64,
+   "f": 1.72
+  },
+  {
+   "w": "adianta",
+   "i": 1.72,
+   "f": 2.64
+  },
+  {
+   "w": "a",
+   "i": 2.64,
+   "f": 2.7
+  },
+  {
+   "w": "uma",
+   "i": 2.7,
+   "f": 2.78
+  },
+  {
+   "w": "pessoa",
+   "i": 2.78,
+   "f": 3.12
+  },
+  {
+   "w": "que",
+   "i": 3.12,
+   "f": 3.32
+  },
+  {
+   "w": "já",
+   "i": 3.32,
+   "f": 3.58
+  },
+  {
+   "w": "ia",
+   "i": 3.58,
+   "f": 3.82
+  },
+  {
+   "w": "comprar",
+   "i": 3.82,
+   "f": 4.12
+  },
+  {
+   "w": "de",
+   "i": 4.12,
+   "f": 4.32
+  },
+  {
+   "w": "você.",
+   "i": 4.32,
+   "f": 4.64
+  },
+  {
+   "w": "Ou",
+   "i": 4.84,
+   "f": 4.94
+  },
+  {
+   "w": "seja,",
+   "i": 4.94,
+   "f": 5.12
+  },
+  {
+   "w": "ele",
+   "i": 5.36,
+   "f": 5.36
+  },
+  {
+   "w": "viu",
+   "i": 5.36,
+   "f": 5.64
+  },
+  {
+   "w": "que",
+   "i": 5.64,
+   "f": 5.88
+  },
+  {
+   "w": "estava",
+   "i": 5.88,
+   "f": 6.0
+  },
+  {
+   "w": "mais",
+   "i": 6.0,
+   "f": 6.22
+  },
+  {
+   "w": "barato",
+   "i": 6.22,
+   "f": 6.7
+  },
+  {
+   "w": "e",
+   "i": 6.7,
+   "f": 6.86
+  },
+  {
+   "w": "falou",
+   "i": 6.86,
+   "f": 7.0
+  },
+  {
+   "w": "assim,",
+   "i": 7.0,
+   "f": 7.18
+  },
+  {
+   "w": "nossa,",
+   "i": 7.22,
+   "f": 7.34
+  },
+  {
+   "w": "eu",
+   "i": 7.44,
+   "f": 7.46
+  },
+  {
+   "w": "vou",
+   "i": 7.46,
+   "f": 7.52
+  },
+  {
+   "w": "comprar",
+   "i": 7.52,
+   "f": 7.72
+  },
+  {
+   "w": "agora,",
+   "i": 7.72,
+   "f": 8.06
+  },
+  {
+   "w": "é",
+   "i": 8.2,
+   "f": 8.26
+  },
+  {
+   "w": "uma",
+   "i": 8.26,
+   "f": 8.36
+  },
+  {
+   "w": "oportunidade.",
+   "i": 8.36,
+   "f": 9.0
+  },
+  {
+   "w": "Aí",
+   "i": 9.3,
+   "f": 9.42
+  },
+  {
+   "w": "chega,",
+   "i": 9.42,
+   "f": 9.9
+  },
+  {
+   "w": "muitas",
+   "i": 10.08,
+   "f": 10.36
+  },
+  {
+   "w": "vezes,",
+   "i": 10.36,
+   "f": 10.7
+  },
+  {
+   "w": "fevereiro,",
+   "i": 10.82,
+   "f": 11.42
+  },
+  {
+   "w": "que",
+   "i": 11.58,
+   "f": 11.6
+  },
+  {
+   "w": "o",
+   "i": 11.6,
+   "f": 12.04
+  },
+  {
+   "w": "pessoal",
+   "i": 12.04,
+   "f": 12.26
+  },
+  {
+   "w": "já",
+   "i": 12.26,
+   "f": 12.48
+  },
+  {
+   "w": "fez",
+   "i": 12.48,
+   "f": 12.68
+  },
+  {
+   "w": "o",
+   "i": 12.68,
+   "f": 12.78
+  },
+  {
+   "w": "que",
+   "i": 12.78,
+   "f": 12.82
+  },
+  {
+   "w": "tinha",
+   "i": 12.82,
+   "f": 12.96
+  },
+  {
+   "w": "que",
+   "i": 12.96,
+   "f": 13.04
+  },
+  {
+   "w": "fazer",
+   "i": 13.04,
+   "f": 13.4
+  },
+  {
+   "w": "e",
+   "i": 13.4,
+   "f": 13.58
+  },
+  {
+   "w": "agora",
+   "i": 13.58,
+   "f": 13.76
+  },
+  {
+   "w": "vai",
+   "i": 13.76,
+   "f": 13.92
+  },
+  {
+   "w": "começar",
+   "i": 13.92,
+   "f": 14.38
+  },
+  {
+   "w": "a",
+   "i": 14.38,
+   "f": 14.88
+  },
+  {
+   "w": "traicionar",
+   "i": 14.88,
+   "f": 15.52
+  },
+  {
+   "w": "mesmo",
+   "i": 15.52,
+   "f": 15.78
+  },
+  {
+   "w": "o",
+   "i": 15.78,
+   "f": 15.9
+  },
+  {
+   "w": "que",
+   "i": 15.9,
+   "f": 16.0
+  },
+  {
+   "w": "precisa.",
+   "i": 16.0,
+   "f": 16.5
+  },
+  {
+   "w": "Ou",
+   "i": 16.8,
+   "f": 16.98
+  },
+  {
+   "w": "fica",
+   "i": 16.98,
+   "f": 17.34
+  },
+  {
+   "w": "fraco,",
+   "i": 17.34,
+   "f": 17.86
+  },
+  {
+   "w": "né?",
+   "i": 17.96,
+   "f": 18.0
+  },
+  {
+   "w": "O",
+   "i": 18.14,
+   "f": 18.22
+  },
+  {
+   "w": "movimento",
+   "i": 18.22,
+   "f": 18.44
+  },
+  {
+   "w": "fica",
+   "i": 18.44,
+   "f": 18.78
+  },
+  {
+   "w": "fraco.",
+   "i": 18.78,
+   "f": 19.2
+  },
+  {
+   "w": "E",
+   "i": 19.36,
+   "f": 19.42
+  },
+  {
+   "w": "aí",
+   "i": 19.42,
+   "f": 19.6
+  },
+  {
+   "w": "as",
+   "i": 19.6,
+   "f": 19.76
+  },
+  {
+   "w": "pessoas,",
+   "i": 19.76,
+   "f": 20.12
+  },
+  {
+   "w": "elas",
+   "i": 20.16,
+   "f": 20.32
+  },
+  {
+   "w": "ficam",
+   "i": 20.32,
+   "f": 20.6
+  },
+  {
+   "w": "esperando",
+   "i": 20.6,
+   "f": 21.04
+  },
+  {
+   "w": "algum",
+   "i": 21.04,
+   "f": 21.36
+  },
+  {
+   "w": "desconto,",
+   "i": 21.36,
+   "f": 21.84
+  },
+  {
+   "w": "alguma",
+   "i": 22.02,
+   "f": 22.26
+  },
+  {
+   "w": "coisa,",
+   "i": 22.26,
+   "f": 22.74
+  },
+  {
+   "w": "crentes,",
+   "i": 23.26,
+   "f": 23.66
+  },
+  {
+   "w": "ou",
+   "i": 23.78,
+   "f": 23.82
+  },
+  {
+   "w": "até",
+   "i": 23.82,
+   "f": 24.02
+  },
+  {
+   "w": "falam,",
+   "i": 24.02,
+   "f": 24.28
+  },
+  {
+   "w": "ah,",
+   "i": 24.38,
+   "f": 24.44
+  },
+  {
+   "w": "vou",
+   "i": 24.56,
+   "f": 24.64
+  },
+  {
+   "w": "esperar",
+   "i": 24.64,
+   "f": 25.0
+  },
+  {
+   "w": "que",
+   "i": 25.0,
+   "f": 25.44
+  },
+  {
+   "w": "seja",
+   "i": 25.44,
+   "f": 25.64
+  },
+  {
+   "w": "novembro",
+   "i": 25.64,
+   "f": 26.26
+  },
+  {
+   "w": "que",
+   "i": 26.26,
+   "f": 26.4
+  },
+  {
+   "w": "eu",
+   "i": 26.4,
+   "f": 26.5
+  },
+  {
+   "w": "faço",
+   "i": 26.5,
+   "f": 26.76
+  },
+  {
+   "w": "porque",
+   "i": 26.76,
+   "f": 27.22
+  },
+  {
+   "w": "vai",
+   "i": 27.22,
+   "f": 27.86
+  },
+  {
+   "w": "ter",
+   "i": 27.86,
+   "f": 28.02
+  },
+  {
+   "w": "algum",
+   "i": 28.02,
+   "f": 28.16
+  },
+  {
+   "w": "desconto.",
+   "i": 28.16,
+   "f": 28.64
+  },
+  {
+   "w": "Tenta",
+   "i": 28.64,
+   "f": 29.12
+  },
+  {
+   "w": "fazer",
+   "i": 29.12,
+   "f": 29.38
+  },
+  {
+   "w": "uma",
+   "i": 29.38,
+   "f": 29.5
+  },
+  {
+   "w": "coisa",
+   "i": 29.5,
+   "f": 29.68
+  },
+  {
+   "w": "diferente,",
+   "i": 29.68,
+   "f": 29.92
+  },
+  {
+   "w": "tenta",
+   "i": 30.26,
+   "f": 30.5
+  },
+  {
+   "w": "mostrar",
+   "i": 30.5,
+   "f": 31.0
+  },
+  {
+   "w": "no",
+   "i": 31.0,
+   "f": 31.2
+  },
+  {
+   "w": "seu",
+   "i": 31.2,
+   "f": 31.3
+  },
+  {
+   "w": "perfil",
+   "i": 31.3,
+   "f": 31.82
+  },
+  {
+   "w": "o",
+   "i": 31.82,
+   "f": 32.36
+  },
+  {
+   "w": "por",
+   "i": 32.36,
+   "f": 32.6
+  },
+  {
+   "w": "que",
+   "i": 32.6,
+   "f": 32.88
+  },
+  {
+   "w": "você",
+   "i": 32.88,
+   "f": 33.2
+  },
+  {
+   "w": "cobra",
+   "i": 33.2,
+   "f": 33.56
+  },
+  {
+   "w": "o",
+   "i": 33.56,
+   "f": 33.66
+  },
+  {
+   "w": "valor",
+   "i": 33.66,
+   "f": 33.84
+  },
+  {
+   "w": "que",
+   "i": 33.84,
+   "f": 34.02
+  },
+  {
+   "w": "você",
+   "i": 34.02,
+   "f": 34.22
+  },
+  {
+   "w": "cobra.",
+   "i": 34.22,
+   "f": 34.6
+  },
+  {
+   "w": "Mostra",
+   "i": 34.88,
+   "f": 35.36
+  },
+  {
+   "w": "como",
+   "i": 35.36,
+   "f": 36.2
+  },
+  {
+   "w": "é",
+   "i": 36.2,
+   "f": 36.44
+  },
+  {
+   "w": "feito,",
+   "i": 36.44,
+   "f": 36.8
+  },
+  {
+   "w": "quem",
+   "i": 37.02,
+   "f": 37.3
+  },
+  {
+   "w": "faz,",
+   "i": 37.3,
+   "f": 37.74
+  },
+  {
+   "w": "todo",
+   "i": 38.22,
+   "f": 38.38
+  },
+  {
+   "w": "o",
+   "i": 38.38,
+   "f": 38.56
+  },
+  {
+   "w": "processo,",
+   "i": 38.56,
+   "f": 38.92
+  },
+  {
+   "w": "toda",
+   "i": 39.14,
+   "f": 39.22
+  },
+  {
+   "w": "a",
+   "i": 39.22,
+   "f": 39.4
+  },
+  {
+   "w": "jornada",
+   "i": 39.4,
+   "f": 39.98
+  },
+  {
+   "w": "apresenta",
+   "i": 39.98,
+   "f": 40.86
+  },
+  {
+   "w": "o",
+   "i": 40.86,
+   "f": 41.0
+  },
+  {
+   "w": "valor",
+   "i": 41.0,
+   "f": 41.46
+  },
+  {
+   "w": "e",
+   "i": 41.46,
+   "f": 42.02
+  },
+  {
+   "w": "não",
+   "i": 42.02,
+   "f": 42.18
+  },
+  {
+   "w": "só",
+   "i": 42.18,
+   "f": 42.42
+  },
+  {
+   "w": "o",
+   "i": 42.42,
+   "f": 42.58
+  },
+  {
+   "w": "preço.",
+   "i": 42.58,
+   "f": 42.76
+  },
+  {
+   "w": "Aí",
+   "i": 43.38,
+   "f": 43.54
+  },
+  {
+   "w": "sim",
+   "i": 43.54,
+   "f": 43.92
+  },
+  {
+   "w": "você",
+   "i": 43.92,
+   "f": 44.46
+  },
+  {
+   "w": "vai",
+   "i": 44.46,
+   "f": 44.58
+  },
+  {
+   "w": "começar",
+   "i": 44.58,
+   "f": 44.82
+  },
+  {
+   "w": "a",
+   "i": 44.82,
+   "f": 44.98
+  },
+  {
+   "w": "aumentar",
+   "i": 44.98,
+   "f": 45.14
+  },
+  {
+   "w": "a",
+   "i": 45.14,
+   "f": 45.3
+  },
+  {
+   "w": "sua",
+   "i": 45.3,
+   "f": 45.36
+  },
+  {
+   "w": "percepção",
+   "i": 45.36,
+   "f": 45.8
+  },
+  {
+   "w": "de",
+   "i": 45.8,
+   "f": 45.9
+  },
+  {
+   "w": "valor.",
+   "i": 45.9,
+   "f": 46.18
+  }
+ ],
+ "fala_esperada": "O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você, ou seja, ele viu que estava mais barato e fala assim, nossa, eu vou comprar agora, é uma oportunidade. Aí chega, muitas vezes, fevereiro, que o pessoal já fez o que tinha que fazer e agora vai começar a racionar mesmo o que precisa, ou fica fraco, né, o movimento fica fraco. E aí, as pessoas, elas ficam esperando algum desconto, alguma coisa, crentes, ou até falam, ah, vou esperar que seja novembro que eu faço, porque vai ter algum desconto. Tenta fazer uma coisa diferente, tenta mostrar no seu perfil o porquê você cobra, o valor que você cobra. Mostra como é feito, quem faz, todo o processo, toda a jornada, apresenta o valor e não só o preço. Aí sim você vai começar a aumentar sua percepção de valor.",
+ "emendas": [
+  {
+   "emenda_s": 9.125,
+   "antes": "agora, é uma oportunidade.",
+   "depois": "Aí chega, muitas"
+  },
+  {
+   "emenda_s": 19.25,
+   "antes": "O movimento fica fraco.",
+   "depois": "E aí as pessoas, elas ficam"
+  },
+  {
+   "emenda_s": 46.458,
+   "antes": "a sua percepção de valor.",
+   "depois": ""
+  }
+ ],
+ "fim_da_fala_s": 46.18,
+ "ferramenta": "faster-whisper small (local), 01/01",
+ "versao": "r3"
+}

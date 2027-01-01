@@ -1,0 +1,9 @@
+{"rodada": "r1", "itens": [
+ {"id": "D1", "feito": "título novo só de 0 a 1,50 s, com fade até 1,75 s; a partir daí fica só o título do original. Texto trocado para 'SEU DESCONTO COBRA EM FEVEREIRO.' (troca 1 do revisor de copy r1)"},
+ {"id": "D2", "feito": "exportação refeita: x264 -preset slow -tune film -crf 8 (era -crf 17 com teto de 14M); taxa 2,47 → ~8 Mbit/s; detalhe do rosto (variância do laplaciano, recorte 600x700 do rosto) contra o original: 10,0 s 1,025; 12,0 s 1,031; 15,0 s 1,031"},
+ {"id": "D3", "feito": "fade de entrada de cada trecho de 10 para 15 ms, cruzado com o ruído de sala (saída segue 40 ms)"},
+ {"id": "D4", "feito": "áudio do trecho 1 adiantado 40 ms (8,585 a 17,71 s da origem), mesma duração; a imagem não recuou"},
+ {"id": "D5", "feito": "trecho 3 começa em 38,292 s (quadro 919, 2 quadros antes); nesses 2 quadros a legenda antiga 'O MOVIMENTO FICA FRACO' é coberta com o fundo claro da cena. Pausa antes do 'E' passa de ~0,17 s para ~0,25 s"},
+ {"id": "D6", "contestado": "não existe camada do original sem a pílula 'Seguir' (ela está gravada na imagem do reel de 28/11); mantida, como o próprio item previa"},
+ {"id": "extra", "feito": "o novo alinhamento do trecho 1 fez o AAC passar de 0 dBTP em 2,0 s (plosiva); entrou limitador em -3 dBFS no mix: -14,2 LUFS e -2,8 dBTP (checar.py tudo verde)"}
+]}

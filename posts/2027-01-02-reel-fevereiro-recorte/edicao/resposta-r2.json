@@ -1,0 +1,7 @@
+{"rodada": "r2", "itens": [
+ {"id": "D1", "feito": "nos quadros 34 a 38 a faixa y 1440 a 1590 vem dos quadros 39 a 43 do trecho (origem 246 a 250): o bloco 'ELE ADIANTA UMA PESSOA' entra em 1,417 s (era 1,625 s)"},
+ {"id": "D2", "feito": "emendas refeitas com cruzamento de 10 ms (cosseno/seno): cada trecho leva 5 ms a mais de cada lado e os dois se sobrepõem; duração igual. Maior salto de amostra em ±10 ms da emenda: 9,125 s 0,0045; 19,25 s 0,0056; 46,375 s 0,0070 (eram ~0,04)"},
+ {"id": "r1-D3", "feito": "a resposta da r1 registrou um fade que não resolvia o salto (o ruído de sala de cada trecho não emendava com o do seguinte); trocado pelo cruzamento acima"},
+ {"id": "r1-D5", "feito": "registro corrigido: nos quadros 919 e 920 a legenda já é 'E AÍ AS PESSOAS'. A tampa saiu; a legenda entra 2 quadros (0,083 s) antes do 'E', dentro dos 0,2 s"},
+ {"id": "legenda do post", "feito": "2º parágrafo: 'que muitas vezes já é um mês mais fraco' → 'que costuma ser um mês mais fraco' (troca do revisor de copy r2)"}
+]}

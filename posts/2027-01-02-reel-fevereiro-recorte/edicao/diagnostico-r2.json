@@ -1,0 +1,126 @@
+{
+  "post": "2027-01-02-reel-fevereiro-recorte",
+  "rodada": 2,
+  "video": "final.mp4 (md5 3577b265845fa6ed30a1969ee0e664c7, igual a posts/2027-01-02-reel-fevereiro-recorte/reel.mp4), 1080x1920, 24 fps, 1199 quadros, 49,958 s, h264 7,82 Mbit/s, AAC 48 kHz estéreo",
+  "revisor": "agente separado",
+  "data": "2027-01-01",
+  "notas": {
+    "1_audio": {
+      "nota": 9,
+      "motivo": "Medido: -14,2 LUFS integrado, pico real -2,8 dBTP, LRA 2,8 LU. O limitador novo é leve: comparado amostra a amostra com o original alinhado, o ganho fica em -0,01 dB na mediana, e a maior redução é de 1,44 dB (p5 -0,70 dB no trecho 3). Não achatou a voz. A transcrição bate com a fala esperada (as diferenças 'traicionar', 'falou' e 'a sua' são do Whisper). As 3 emendas caem entre palavras. No início há 35 a 45 ms de ruído de sala antes do ataque do 'O', e o primeiro quadro começa em 0,0001 (D4 resolvido). Não há silêncio digital (o maior trecho tem 3,8 ms) e o fim tem fade. Não leva 10 porque o salto de amostra das emendas 9,125 s e 19,25 s continua igual ao da r1 (novo D2, para ouvir)."
+    },
+    "2_imagem": {
+      "nota": 10,
+      "motivo": "D2 da r1 resolvido. Taxa de 7,8 Mbit/s. A variância do laplaciano no rosto ficou entre 0,980 e 1,051 da do original (mediana 1,028, n=27, em 9,5 a 19 s e 43 a 46 s); em 12,0 s deu 122,7 contra 118,9. PSNR do rosto entre 42,9 e 48,8 dB. SSIM do quadro inteiro contra o quadro correspondente do original: mediana 0,9992. Só ficam abaixo disso as camadas novas (título, rótulos DESCONTO) e os 2 quadros retocados de 19,25 s, e o retoque é invisível (desvio padrão de 0 a 1,4 níveis, nenhuma borda). Nenhum quadro repetido ou trocado fora do mapa dos cortes."
+    },
+    "3_corte": {
+      "nota": 10,
+      "motivo": "A fala abre no quadro 0 com ruído de sala antes do 'O'. Em 9,125 s o corte cai na pausa entre 'oportunidade' e 'Aí'. Em 19,25 s 'fraco' acaba perto de 19,08 s e o 'E' entra em 19,34 s: são 0,26 s de pausa, 90 ms de ruído de sala depois do corte, e a grade ganhou 2 quadros de montagem (D5 resolvido). Em 46,458 s o corte cai 0,28 s depois de 'valor', e a cartela entra com fade. O rosto só aparece a partir de 9,125 s, então o atraso de 40 ms do áudio no trecho 1 não afeta a sincronia labial."
+    },
+    "4_edicao_explica": {
+      "nota": 8,
+      "motivo": "Os gráficos continuam explicando cada frase: linha do tempo NOV→JAN, barras com FEV fraco, grade ESPERANDO e lista 'mostra no seu perfil'. Mas a legenda (gravada na imagem e herdada do original) tem um bloco fora da régua de sincronia, que aceita até 0,2 s. 'ELE ADIANTA UMA PESSOA' só entra em 1,625 s, e o 'ele' começa em 1,28 s pela energia (Whisper: 1,36 s). São 0,26 a 0,35 s de atraso, e durante o 'ele' a tela ainda mostra 'MUITAS VEZES'. Medi os outros 44 blocos e todos ficam dentro de 0,2 s (D1 novo). O revisor da r1 não mediu este ponto, e o defeito já vinha do reel de 28/11."
+    },
+    "5_variedade": {
+      "nota": 9,
+      "motivo": "São seis registros sem repetição em loop: gráfico escuro, barras claras sobre o rosto, grade clara em tela cheia, lista escura com o rosto pequeno, rosto em tela cheia e cartela. A única repetição é o 'Seguir', com a pílula em 43,3 a 46,45 s e o botão da cartela. Ela está gravada no original e não pode sair (veja a conferência do D6)."
+    },
+    "6_composicao": {
+      "nota": 9,
+      "motivo": "D1 da r1 resolvido. O título novo fica sozinho de 0 a 1,50 s e faz fade cruzado com o título do original entre 1,50 e 1,75 s: o verde do título novo cai de 255 para 19 e o do original sobe de 63 para 253. A partir de 1,75 s só há um título. Todos os blocos estão centrados (centros medidos entre 538 e 540,5 px), e nada sai da faixa de 250 a 1580 px nem fica em cima do rosto. Não leva 10: no quadro 0, 'DESCONTO' aparece 3 vezes (rótulo do original em y 321, título novo em y 1209 e legenda em y 1459), e o título novo usa quase a largura toda (x 73 a 1007), mais largo que os outros blocos."
+    },
+    "7_identidade": {
+      "nota": 9,
+      "motivo": "Só preto, lima e off-white, Inter, sem contorno nem sombra. A cartela segue o modelo da cartela do original, com rótulo pequeno, frase e botão 'Seguir'. O espaçamento do título novo já não disputa com o título do original, porque os dois não ficam mais juntos na tela."
+    },
+    "8_nivel_referencia": {
+      "nota": 9,
+      "motivo": "Com D1 e D2 da r1 resolvidos, as camadas novas estão no acabamento do sistema de gráficos herdado, que tem um sistema visual coerente e telas chapadas de respiro (§8). O único ponto abaixo do nível é o bloco de legenda atrasado em 1,625 s (D1 novo)."
+    },
+    "9_proposito": {
+      "nota": 9,
+      "motivo": "Começa na cena da compra adiantada ('O desconto, muitas vezes ele adianta uma pessoa que já ia comprar de você'), com a bolinha COMPRA indo de JAN para NOV e o título 'SEU DESCONTO COBRA EM FEVEREIRO.', sem frase de contexto antes. O meio explica por que fevereiro fica fraco e por que o cliente passa a esperar. O fim diz o que fazer no lugar e fecha com a conclusão da percepção de valor, antes da cartela de frase única. Nem o áudio nem a imagem citam a Black Friday, e não há pedido de comentário. Não leva 10 porque a pílula 'Seguir' do original fica sobre a conclusão."
+    }
+  },
+  "nota_final": 8,
+  "decisao": "refaz",
+  "conferencia_r1": [
+    {
+      "id": "D1",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido",
+      "evidencia": "Nos quadros 0 a 35, o verde p99,5 do título novo (y 1190 a 1380) fica em 255 e o do título do original (y 340 a 520) em 19. A troca vai do quadro 36 (1,500 s; 255/63) ao 42 (1,750 s; 19/253). Do quadro 42 em diante há um título só. O texto mudou para 'SEU DESCONTO COBRA EM FEVEREIRO.' (5 palavras)."
+    },
+    {
+      "id": "D2",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido",
+      "evidencia": "7,82 Mbit/s. Razão do laplaciano no rosto contra o original entre 0,980 e 1,051 (mediana 1,028, n=27); em 12,0 s deu 1,032. PSNR do rosto de 42,9 a 48,8 dB e SSIM do quadro com mediana 0,9992."
+    },
+    {
+      "id": "D3",
+      "resposta_do_editor": "feito",
+      "resultado": "não resolvido: a mudança declarada não aparece no arquivo",
+      "evidencia": "Em 9,127 s (amostra 438094) a forma de onda salta de -0,0252 para +0,0177 numa amostra só, e em 19,252 s (amostra 924094) de -0,0214 para +0,0179. As duas amostras em volta de cada corte estão em amplitude cheia, o que não aconteceria com fade de saída de 40 ms e fade de entrada de 15 ms. O salto é de 0,043 e 0,039 (4,6x e 6,2x o p99 local), igual ao medido na r1 (0,042). O pico de agudos (>2 kHz) em 5 ms fica em -49 e -50 dBFS, contra -57 a -60 dBFS do ruído de sala em volta. A emenda de 46,458 s está limpa (salto de 0,0059). Continua para ouvir (novo D2)."
+    },
+    {
+      "id": "D4",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido",
+      "evidencia": "O áudio do trecho 1 começa em 8,583 s da origem (correlação: 8,585 - 2 ms de atraso do AAC, o mesmo nos 3 trechos). Na banda de voz, o início fica em -42 a -46 dBFS de 0 a 30 ms, sobe em 35 ms e chega a -18 dBFS em 65 ms. O ataque do 'O' está inteiro, e a primeira amostra vale 0,0001. Até 9,125 s não há rosto na tela, então os 40 ms não afetam a sincronia labial. As legendas do trecho 1 ficaram 40 ms mais perto da fala."
+    },
+    {
+      "id": "D5",
+      "resposta_do_editor": "feito",
+      "resultado": "resolvido (com uma correção no registro)",
+      "evidencia": "O trecho 3 começa no quadro 919 (38,292 s), há 0,26 s de pausa antes do 'E' (19,34 s) e 90 ms de ruído de sala depois do corte. O registro do editor está errado num ponto: nos quadros 919 e 920 do original a legenda já é 'E AÍ AS PESSOAS', e não 'O MOVIMENTO FICA FRACO'. O retoque tirou essa legenda dos quadros 462 e 463, então ela entra no quadro 464 (19,333 s), junto com o 'E'. O resultado está bom: o retoque não aparece (diferença 0 fora da caixa e desvio padrão de até 1,4 níveis dentro) e a legenda ficou em sincronia. Não precisa mudar nada, só corrigir a descrição no registro."
+    },
+    {
+      "id": "D6",
+      "resposta_do_editor": "contestado",
+      "resultado": "contestação procede",
+      "evidencia": "A pílula está gravada na imagem do reel de 28/11: os quadros 43,3 a 46,45 s do final têm SSIM de 0,999 contra o original, e não existe uma camada separada. A própria ação da r1 mandava manter a pílula nesse caso. O item era sugestão e não derrubava a nota."
+    },
+    {
+      "id": "extra",
+      "resposta_do_editor": "feito (limitador em -3 dBFS)",
+      "resultado": "conferido",
+      "evidencia": "-14,2 LUFS e -2,8 dBTP. A redução máxima do limitador é de 1,44 dB, e 39 de 1348 janelas de 20 ms do trecho 3 ficam mais de 1 dB abaixo da mediana. Não causa bombeamento nem perda audível de dinâmica."
+    }
+  ],
+  "diagnostico": [
+    {
+      "id": "D1",
+      "tempo": "1,292 a 1,625 s (bloco 'ELE ADIANTA UMA PESSOA', entra no quadro 39)",
+      "criterio": "4. A edição explica o que está sendo dito (régua fixa: sincronia até 0,2 s; também 8. Nível da referência)",
+      "tipo": "reprova",
+      "evidencia": "O bloco entra no quadro 39 (1,625 s). Na banda de 150 a 1500 Hz, o 'ele' começa em 1,28 s (sobe de -26 para -15 dB entre 1,26 e 1,30 s) e o 'adianta' em 1,92 s. O Whisper do trecho 0,6 a 3,0 s coloca o 'ele' de 1,36 a 1,68 s. O atraso fica entre 0,265 e 0,345 s, acima do limite de 0,2 s da régua. Os outros 44 blocos do vídeo (0,75; 3,08; 4,08; 4,79; 5,33; 5,96; 6,67; 7,21; 7,375; 8,17; 10,17 ... 45,79 s) entram a até 0,2 s da primeira palavra. O defeito vem do original (lá o atraso era de 0,30 a 0,38 s, e o D4 reduziu 40 ms). A faixa y 1440 a 1590 tem fundo parado nos quadros 33 a 45: fora da caixa, a diferença entre o quadro 34 e o 44 é 0, e as linhas 1380 a 1440 são idênticas.",
+      "acao": "Adiantar o bloco em 5 quadros, para 1,417 s (quadro 34). Nos quadros 34 a 38, trocar a faixa y 1440 a 1590 (largura toda) pela dos quadros 39 a 43 (34←39, 35←40, 36←41, 37←42, 38←43). Do quadro 39 em diante nada muda, porque a caixa já está parada. Assim 'MUITAS VEZES' fica de 0,75 a 1,417 s (0,667 s, dentro da faixa de atenção e nunca abaixo de 0,6 s) e 'ELE ADIANTA' entra entre 0,06 e 0,14 s depois do 'ele'. Não adiantar mais que isso, porque 'MUITAS VEZES' cairia abaixo de 0,6 s. Conferir depois que nos quadros 34 a 38 a diferença fora de x 150 a 930 é 0.",
+      "ganho": "4: 8 → 9; 8: 9 → 9"
+    },
+    {
+      "id": "D2",
+      "tempo": "9,127 s e 19,252 s",
+      "criterio": "1. Áudio",
+      "tipo": "ouvir",
+      "evidencia": "O fade declarado na resposta ao D3 da r1 não está no arquivo. Em 9,127 s a forma de onda salta de -0,0252 para +0,0177 numa amostra, e em 19,252 s de -0,0214 para +0,0179, com amplitude cheia dos dois lados do corte. É o mesmo salto da r1. O pico de agudos (>2 kHz) em 5 ms fica em -49 e -50 dBFS, contra -57 a -60 dBFS do ruído de sala em volta (9 a 10 dB acima). Fica abaixo do limite de 12 dB da régua, por isso continua 'ouvir' e não 'reprova'. O ruído de sala tem um grave forte (cerca de -30 dBFS no total contra -42 dBFS na banda de voz), e é esse grave que faz o degrau.",
+      "acao": "Ouvir os dois pontos de fone. Para tirar de vez: juntar os trechos 1→2 e 2→3 com acrossfade=d=0.01:c1=tri:c2=tri (sobreposição de 10 ms, sem mudar a duração dos quadros; se o acrossfade encurtar o áudio, adicionar 10 ms de ruído de sala no fim). Conferir que o maior salto de amostra até 3 ms de cada corte fica em 0,01 ou menos e que o pico de agudos fica até 3 dB acima do ruído de sala. Registrar na resposta os números medidos no arquivo final.",
+      "ganho": "1: 9 → 10"
+    }
+  ],
+  "frase_final": "Resolvidos D1 a D2, a nota vai para 9: todos os critérios ficam em 9 ou mais, e Áudio pode chegar a 10. Só o D1 é obrigatório para liberar; são 5 quadros de retoque na faixa da legenda, sem regravar. Esta foi a 2ª de no máximo 3 rodadas: se a r3 não fechar, a lista aberta vai para o Otávio.",
+  "o_que_foi_conferido": [
+    "ffprobe do final e do original; md5 do final igual ao reel.mp4 do post",
+    "ebur128 do final (-14,2 LUFS, -2,8 dBTP, LRA 2,8) e do original (-14,1 LUFS)",
+    "correlação cruzada do áudio do final com o original em cada trecho (deslocamentos 8,583 / 27,790 / 38,290 s) e ganho em janelas de 20 ms para medir o limitador",
+    "envelope total, >2 kHz e de 150 Hz a 4 kHz em janelas de 5 ms em volta de 0; 9,125; 19,25 e 46,458 s; amostras em volta do maior salto de cada emenda",
+    "silêncio digital no vídeo inteiro (maior trecho: 3,8 ms); início e fim do áudio",
+    "todos os 1199 quadros do final e os 1699 do original extraídos; SSIM por quadro contra o quadro correspondente do mapa de cortes (0 a 1114)",
+    "variância do laplaciano e PSNR no rosto em 27 instantes",
+    "opacidade dos dois títulos quadro a quadro de 1,25 a 1,96 s",
+    "posição e centro dos blocos de texto no quadro 0 e na cartela (quadro 1150)",
+    "retoque de 19,25 s comparado com os quadros 918 a 922 do original (diferença e desvio padrão na área retocada)",
+    "entrada de cada bloco de legenda (45 blocos) comparada com a transcrição e com a energia; trecho de 0,6 a 3,0 s transcrito de novo com faster-whisper small",
+    "quadros em volta de 9,125 s e 46,458 s (troca de cena e entrada da cartela) e folhas 0 a 3"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "post": "2027-01-02-reel-fevereiro-recorte",
+  "rodada": 1,
+  "video": "final.mp4 (md5 5509036268d883ca0770f448d6cb7439, igual a posts/2027-01-02-reel-fevereiro-recorte/reel.mp4), 1080x1920, 24 fps, 49,875 s",
+  "revisor": "agente separado",
+  "data": "2027-01-01",
+  "notas": {
+    "1_audio": {
+      "nota": 9,
+      "motivo": "Medido: -13,9 LUFS integrado, pico real -1,3 dBTP, LRA 3,1 LU; voz igual à do original (sem processamento novo). Transcrição do final bate com a fala esperada (diferenças 'falou'/'fala', 'traicionar', 'a sua' são do Whisper: a mesma palavra aparece igual no áudio do original). Emendas caem em pausa: 9,125 s fica 190 ms depois de 'oportunidade' e 160 ms antes de 'Aí'; 46,375 s fica 50 ms depois do fim de 'valor' e 160 ms antes de 'manda' (que ficou fora). Não leva 10 porque nenhuma das 3 emendas tem cruzamento: há um salto de amostra de 0,042 em cada corte (10x o p99 local) e um pico de agudos de 5 ms, 8,5 a 12 dB acima do ruído de sala (D3, para ouvir), e a emenda de 19,25 s entra só 10 ms antes do ataque do 'E' (D5)."
+    },
+    "2_imagem": {
+      "nota": 8,
+      "motivo": "Sem quadro repetido (os 7 quadros quase parados em 42,79 a 43,04 s são iguais no original), sem trepidação, cor igual à do original (SSIM do rosto 0,989 a 0,990, PSNR 46,9 dB). Mas o arquivo saiu a 2,47 Mbit/s, contra 11,6 Mbit/s do original, e o detalhe do rosto caiu: a variância do laplaciano no rosto ficou entre 84% e 98% da do original (mediana 91%, n=20; pior em 12,0 s: 107,8 contra 128,9). Está menos nítido que a fonte (D2)."
+    },
+    "3_corte": {
+      "nota": 9,
+      "motivo": "A fala começa no quadro 0 ('O desconto'), as 3 emendas caem entre palavras e as respirações ficam naturais (pausa de 0,35 s em 9,125 s). A imagem muda junto com a fala nas emendas. Não leva 10: em 19,25 s a pausa entre 'fraco' e 'E aí' caiu de 0,5 s para 0,17 s, e a grade de meses já entra pela metade da animação, porque os 0,4 s em que ela se monta ficaram fora (D5)."
+    },
+    "4_edicao_explica": {
+      "nota": 9,
+      "motivo": "Cada trecho tem um gráfico que mostra o que está sendo dito: linha do tempo com a compra puxada de JAN para NOV ('adianta quem já ia comprar'), barras de movimento com FEV baixo e o rótulo 'FRACO', grade de meses acendendo enquanto o cliente fica 'ESPERANDO' e lista de tarefas no 'mostra no seu perfil'. A troca BLACK→DESCONTO ficou centrada no mesmo lugar nos dois gráficos. A conclusão (42,8 a 46,3 s) fica só com rosto e legenda, o que é aceitável para fechar."
+    },
+    "5_variedade": {
+      "nota": 9,
+      "motivo": "Seis registros sem loop: gráfico em fundo escuro, barras claras sobre o rosto, grade clara em tela cheia, lista escura com o rosto pequeno, rosto em tela cheia e cartela. Nenhum truque aparece mais de 2 vezes sem motivo. Só o botão 'Seguir' aparece duas vezes (pílula em 43,5 a 46,375 s e botão da cartela), veja D6."
+    },
+    "6_composicao": {
+      "nota": 7,
+      "motivo": "Tudo centrado no eixo (centros medidos entre 538 e 541 px), nada fora de 250 a 1580 px e nada em cima do rosto. Reprova na hierarquia: de 1,54 s a 9,1 s ficam na tela dois títulos de mesmo peso e tamanho. São o título novo 'O DESCONTO COBRA EM FEVEREIRO.' (altura das maiúsculas 60 px, y 1209 a 1364) e o título do original 'ADIANTA QUEM JÁ IA COMPRAR' (cerca de 58 px, y 365 a 502), os dois em lima #D0F83A, com o gráfico entre eles e a legenda embaixo. São quatro camadas de texto e o olho não sabe qual é o título. No quadro 0 'O DESCONTO' aparece 3 vezes (rótulo, título e legenda)."
+    },
+    "7_identidade": {
+      "nota": 9,
+      "motivo": "Só preto, lima e off-white, Inter, sem contorno nem sombra. Os rótulos novos 'DESCONTO' seguem a caixa e o tamanho dos rótulos do original, e a cartela nova segue o modelo da cartela do original ('PERCEPÇÃO DE VALOR' e botão 'Seguir'). Detalhe: o título novo tem espaçamento normal entre as letras, enquanto o título do original tem espaçamento apertado. Isso fica resolvido junto com D1."
+    },
+    "8_nivel_referencia": {
+      "nota": 8,
+      "motivo": "Ao lado da referência (§8: sistema visual coerente, tela de cor chapada como respiro, dois registros tipográficos), o sistema de gráficos está no nível. O acabamento das camadas novas não está: o título novo foi encaixado no vão entre o gráfico e a legenda e disputa com o título do original (D1), e a exportação perdeu nitidez em relação à fonte (D2)."
+    },
+    "9_proposito": {
+      "nota": 9,
+      "motivo": "Tem começo, meio e fim. O gancho é a cena da compra adiantada com a tese em título. O meio explica que fevereiro fica fraco e que o cliente passa a esperar o desconto. A conclusão ('aí sim você vai começar a aumentar a sua percepção de valor') fecha o raciocínio antes da cartela. O áudio e a imagem não citam a Black (o 'na Black' do fim do original ficou fora, e não sobrou nenhum rótulo BLACK), não há pedido de comentário, e a cartela traz uma frase só ('Me segue que eu mostro como cobrar mais sem brigar por preço.'). Não leva 10 porque a pílula 'Seguir' do original aparece durante a conclusão (43,5 s) e repete o botão da cartela (D6)."
+    }
+  },
+  "nota_final": 7,
+  "decisao": "refaz",
+  "diagnostico": [
+    {
+      "id": "D1",
+      "tempo": "1,54 s a 9,1 s (e quadro 0)",
+      "criterio": "6. Composição (e 8. Nível da referência)",
+      "tipo": "reprova",
+      "evidencia": "A partir de 1,54 s (quadro 37, cheio em 1,75 s) entra o título do original 'ADIANTA QUEM JÁ IA COMPRAR' (y 365 a 502, maiúsculas de cerca de 58 px, lima 209/247/64). Ele fica na tela junto com o título novo 'O DESCONTO COBRA EM FEVEREIRO.' (y 1209 a 1364, maiúsculas de 60 px, mesma cor) até 9,1 s: são 7,6 s com dois títulos iguais em peso, mais o rótulo pequeno e a legenda. No quadro 0 'O DESCONTO' aparece 3 vezes (rótulo em y 321, título em y 1209 e legenda em y 1458). O espaçamento das letras do título novo também é diferente do espaçamento do título do original.",
+      "acao": "Deixar o título novo sozinho de 0 a 1,50 s e tirá-lo com um fade de 0,25 s (1,50 a 1,75 s), no mesmo tempo em que o título do original aparece, para que a partir de 1,75 s só haja um título. Se o gancho precisar ficar mais tempo, mantenha-o até 1,50 s e reduza a legenda 'O DESCONTO' do quadro 0 a 0,6 s; não leve o título além de 1,54 s. Se mesmo assim o título ficar, ponha as letras com o mesmo espaçamento apertado do título do original.",
+      "ganho": "6: 7 → 9; 8: 8 → 9 (junto com D2)"
+    },
+    {
+      "id": "D2",
+      "tempo": "vídeo inteiro (medido em 9,5 a 19,0 s e 42,9 a 46,2 s; pior em 12,0 s)",
+      "criterio": "2. Imagem (e 8. Nível da referência)",
+      "tipo": "reprova",
+      "evidencia": "Vídeo a 2,47 Mbit/s contra 11,6 Mbit/s do original. A variância do laplaciano no rosto (recorte 700x700 px) ficou entre 0,84 e 0,98 da do original (mediana 0,91, n=20); em 12,0 s foi 107,8 contra 128,9, e em 15,0 s 139,1 contra 155,9. O SSIM do rosto é 0,989: a cor é a mesma, mas o detalhe fino se perdeu na recompressão.",
+      "acao": "Exportar de novo em libx264 -crf 16 -preset slow -pix_fmt yuv420p (ou -b:v 11M -maxrate 14M -bufsize 22M), com o áudio copiado, e conferir que a razão do laplaciano no rosto em 12,0 s fica em 0,97 ou mais.",
+      "ganho": "2: 8 → 9; 8: 8 → 9 (junto com D1)"
+    },
+    {
+      "id": "D3",
+      "tempo": "9,125 s; 19,25 s; 46,375 s",
+      "criterio": "1. Áudio",
+      "tipo": "ouvir",
+      "evidencia": "Nas 3 emendas, a forma de onda salta de cerca de -0,026 para +0,017 numa única amostra (0,042; 10x o p99 local de 0,004; no original, nos mesmos pontos, o maior salto é de 0,002 a 0,004). Isso dá um pico de agudos (>2 kHz) de 5 ms em -48,5/-49,0/-48,9 dBFS, contra o ruído de sala de -57,0/-58,1/-60,7 dBFS: 8,5 a 11,8 dB acima. O formato do salto é o mesmo nos 3 cortes, o que indica emenda sem cruzamento. O checar.py passou porque o nível total fica no ruído de sala (-33 dBFS). Pode soar como um tique leve no fone.",
+      "acao": "Ouvir de fone os 3 pontos. Se o tique aparecer, refazer as emendas com cruzamento de 10 ms (acrossfade=d=0.01:c1=tri:c2=tri) e, na cartela, fazer fade-in de 10 ms no ruído de sala.",
+      "ganho": "1: 9 → 10"
+    },
+    {
+      "id": "D4",
+      "tempo": "0,0 s",
+      "criterio": "1. Áudio / 3. Corte",
+      "tipo": "ouvir",
+      "evidencia": "No original, o ataque do 'O' começa em 8,62 s (banda de 150 Hz a 4 kHz: -42,8 dB em 8,61 s, -37,6 em 8,62, -30,0 em 8,63, -16,8 em 8,65), e o trecho 1 começa em 8,625 s. O áudio do final já abre em 0,018 (cerca de -35 dBFS), sem nenhum ruído de sala antes, então pode ter ficado de fora até 5 ms do ataque. O Whisper reconhece o 'O' (0,00 a 0,08 s).",
+      "acao": "Ouvir o primeiro segundo. Se o 'O' soar comido, adiantar só o áudio do trecho 1 em 40 ms (8,585 a 17,71 s, mesma duração; em 17,71 s ainda é pausa, banda -40 dB) e pôr um fade-in de 10 ms. A imagem fica como está: até 9,125 s não há rosto na tela e a legenda continua dentro dos 0,2 s. Não recue a imagem para o quadro 206 (8,583 s), porque nele ainda aparece a legenda 'FALAR O PORQUÊ'.",
+      "ganho": "1: 9 → 10 (junto com D3)"
+    },
+    {
+      "id": "D5",
+      "tempo": "19,25 s",
+      "criterio": "3. Corte",
+      "tipo": "ouvir",
+      "evidencia": "O trecho 3 começa em 38,375 s do original, e o ataque do 'E' começa em 38,385 s (banda -31,4 dB em 38,38 s e -20,9 em 38,39; no final, -29,5 em 19,26 s): entram só 10 ms de ruído de sala antes da voz. A pausa entre 'fraco' e 'E aí' caiu de 0,5 s no original para 0,17 s. A grade de meses entra já montada pela metade, porque a animação dela no original vai de 37,96 a 38,375 s. A legenda 'E AÍ AS PESSOAS' já aparece em 38,27 s no original.",
+      "acao": "Começar o trecho 3 em 38,292 s (quadro 919), 83 ms mais cedo. Isso dá cerca de 90 ms de ruído de sala antes do 'E' e 2 quadros a mais da grade se montando, e a legenda já é 'E AÍ AS PESSOAS'. Empurrar a cartela 83 ms e manter 3,5 s.",
+      "ganho": "3: 9 → 10"
+    },
+    {
+      "id": "D6",
+      "tempo": "43,5 s a 46,375 s",
+      "criterio": "9. Propósito / 5. Variedade",
+      "tipo": "sugestao",
+      "evidencia": "A pílula 'Seguir' do original (x 408 a 671, y 280 a 379 px, sobre o teto) aparece durante a conclusão 'aí sim você vai começar a aumentar a sua percepção de valor' e repete o botão 'Seguir' da cartela (de 47,0 s em diante). São dois chamados para seguir, e um deles em cima da conclusão.",
+      "acao": "Se houver a camada do original sem a pílula (projeto ou gráficos separados), renderizar 43,5 a 46,375 s sem ela e deixar o 'Seguir' só na cartela. Se só existir o vídeo com tudo gravado, deixar como está: não vale remendar o teto.",
+      "ganho": "9: 9 → 10"
+    }
+  ],
+  "frase_final": "Resolvidos D1 a D2, a nota vai para 9 (todos os critérios ficam em 9 ou mais). Não depende de regravar. Se D3 a D6 também forem resolvidos, Áudio e Corte podem chegar a 10.",
+  "o_que_foi_conferido": [
+    "ebur128 do final: -13,9 LUFS integrado, pico real -1,3 dBTP, LRA 3,1 LU",
+    "transcrição própria (faster-whisper small) do final e do original inteiros, com tempo por palavra, e mapa das 3 emendas no original (17,75→27,79 s; 37,915→38,375 s; 65,5 s→cartela)",
+    "envelope de energia a cada 10 a 20 ms em volta de cada emenda, no original e no final; salto de amostra e agudos >2 kHz em cada corte",
+    "SSIM/PSNR do final contra o original nos trechos 1, 2 e 3 (alinhamento pelo quadro 667 do original no trecho 2) e variância do laplaciano no rosto em 20 pontos",
+    "quadros repetidos no vídeo inteiro (diferença média entre quadros seguidos)",
+    "quadros em resolução cheia em 0, 1,6, 9,0 a 9,17, 12,0, 26,5, 44,0, 46,5 e 48,0 s; tiras de quadros em volta das 3 emendas, no final e no original",
+    "posição, altura e cor dos blocos de texto medidas por pixel em 0, 1,6 e 48,0 s",
+    "troca BLACK→DESCONTO comparada lado a lado com o original (linha do tempo em 7,6 s e barras em 12,0 s): centrada e do mesmo tamanho; nenhum 'BLACK' sobrou na imagem nem no áudio"
+  ]
+}

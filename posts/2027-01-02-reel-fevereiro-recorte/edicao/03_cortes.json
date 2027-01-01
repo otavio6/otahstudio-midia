@@ -1,0 +1,45 @@
+{
+ "origem": "posts/2026-11-27-reel-fevereiro/reel.mp4",
+ "segmentos": [
+  {
+   "ini": 8.625,
+   "fim": 17.75
+  },
+  {
+   "ini": 27.791666666666668,
+   "fim": 37.916666666666664
+  },
+  {
+   "ini": 38.291666666666664,
+   "fim": 65.5
+  },
+  {
+   "ini": 0,
+   "fim": 3.5,
+   "obs": "cartela nova"
+  }
+ ],
+ "quadros": [
+  [
+   207,
+   426
+  ],
+  [
+   667,
+   910
+  ],
+  [
+   919,
+   1572
+  ]
+ ],
+ "cartela_quadros": 84,
+ "total_quadros": 1199,
+ "palavras": [],
+ "obs_palavras": "legenda palavra a palavra herdada (gravada na imagem) do reel de 28/11; blocos medidos pelos revisores r2 e r3",
+ "audio_offset_s": [
+  -0.04,
+  0,
+  0
+ ]
+}

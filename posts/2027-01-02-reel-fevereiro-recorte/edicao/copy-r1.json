@@ -1,0 +1,79 @@
+{
+  "peca": "posts/2027-01-02-reel-fevereiro-recorte (recorte de posts/2026-11-27-reel-fevereiro, 49,9 s)",
+  "etapa": "A5 · revisor de copy, rodada 1",
+  "data": "2027-01-01",
+  "revisor": "agente separado",
+  "escopo": "Escrito e mutável: texto de tela 0–9,1 s, cartela final (menos a frase fixa do seguir), legenda. A fala gravada entra como parte da peça, sem reprovar por palavra dela (ex.: 'toda a jornada', 'apresenta o valor e não só o preço' são da fala e não contam na seção 7).",
+  "notas": {
+    "forca_do_gancho": {"nota": 7.5, "motivo": "A 1ª fala abre pelo tema ('O desconto, muitas vezes, ele adianta...'), com hesitação no 1º segundo e sem cena. Pela regra 'conversa' (abrir pelo tema deixa o gancho abaixo de 8). A tela 'O DESCONTO COBRA EM FEVEREIRO.' é boa e cria tensão, mas não fala com o dono."},
+    "angulo_e_identificacao": {"nota": 8.5, "motivo": "Ângulo bolso/controle claro: o desconto que adianta a venda e esvazia fevereiro. Quem deu desconto no fim do ano se reconhece; em 02/01 fevereiro é o mês que vem."},
+    "retencao_e_loop": {"nota": 7.5, "motivo": "Ponto de parar satisfeito marcado por volta de 15 s ('o movimento fica fraco'): ali a tela já foi paga (o 'cobra' se explica), antes do último terço (~33 s). Até 'Tenta fazer uma coisa diferente' (~27 s) nenhuma pergunta nova é aberta."},
+    "clareza": {"nota": 8.0, "motivo": "Dá para entender sem a Black, com a linha do tempo e as barras. A fala dá voltas ('muitas vezes' duas vezes, 'crentes'), e o 'AGORA' em cima de novembro, herdado, soa estranho num post de janeiro."},
+    "prova_e_credibilidade": {"nota": 7.5, "motivo": "Nenhum número, caso ou bastidor no escrito. A tela diz 'cobra' sem ressalva, e a fala diz 'muitas vezes'. A legenda tira o 'muitas vezes' de fevereiro ('o movimento já é mais fraco'), o que aumenta a promessa em relação à fala."},
+    "fecho_salvavel": {"nota": 8.0, "motivo": "Termina com uma tarefa (mostrar no perfil por que cobra, como é feito, quem faz), com a checklist na tela. Serve, mas é um conselho comum: 'mostre o processo'."},
+    "tom": {"nota": 8.5, "motivo": "Provoca ('o desconto cobra') sem culpar o dono."},
+    "impacto_de_mercado": {"nota": 7.5, "motivo": "A moldura 'cobra em fevereiro' é nova, mas a solução ('valor e não só preço') é a mais repetida nos perfis de marketing. A imagem é infográfico (linha do tempo, barras, calendário) e não algo reconhecível da vida da pessoa (regra 'imagem'). A imagem não muda nesta peça."},
+    "conformidade": {"nota": 9.0, "motivo": "Acentos certos, sem Black no escrito, sem pedido de comentário, de salvar, oferta, preço ou isca, sem promessa de resultado. As hashtags sem acento são o padrão."},
+    "voz_da_legenda": {"nota": 8.5, "motivo": "Primeira pessoa e 'você' ('Eu usaria', 'pra', 'tá'), seguir em primeira pessoa e com motivo. Os dois primeiros parágrafos soam como resumo do vídeo, e tem 'compra'/'comprar' repetido na 1ª linha."},
+    "sem_cara_de_ia": {"nota": 8.5, "motivo": "Nenhum item da seção 7 no escrito: passa. Risco: 'quem faz, como é feito, o processo inteiro' tem ritmo de tríade. Julgo que não é tríade de efeito (são itens concretos tirados da fala), mas vale trocar por garantia."},
+    "roteiro_como_conversa": {"nota": 8.5, "motivo": "A fala é dele mesmo, do lado da pessoa ('fala assim: nossa, eu vou comprar agora', 'né'), sem tom de venda. No fim vira conselho em série ('tenta... mostra... apresenta')."},
+    "publico_e_angulo": {"nota": 8.0, "motivo": "Pega 'Será que se eu baixar o preço eu vendo mais?' (COPY §2), e o comentário real de 28/11 ('Não valeria mais a pena comprar em Fevereiro...') confirma que o cliente espera o desconto. Preço e desconto foram o tema de vários reels de dezembro, então o ângulo é pouco novo para quem já segue."},
+    "cena_concreta": {"nota": 7.5, "motivo": "A peça entra por uma tese e não por um momento. A cena ('nossa, eu vou comprar agora', 'vou esperar que seja novembro') só chega depois de uns 5 s. A tela não tem gesto, objeto nem horário."},
+    "linha_continua": {"nota": 8.0, "motivo": "Gancho → mecanismo → problema maior (cliente espera) → ação → seguir, sem salto. O espaço da prova fica vazio."},
+    "prova_do_tamanho_da_promessa": {"nota": 8.0, "motivo": "Diferenças pequenas: a tela sem ressalva, e a legenda 'o movimento já é mais fraco' contra a fala 'muitas vezes ... fica fraco'. A frase fixa 'cobrar mais' vai um pouco além do que a peça ensina (sustentar o preço), mas encaixa como promessa da série."},
+    "uma_chamada_principal": {"nota": 9.0, "motivo": "Uma chamada só, seguir (Otávio com botão e cartela), repetida na legenda. Não há palavra-chave, como o pedido manda para o topo."},
+    "dono": {"nota": 8.0, "motivo": "'O desconto cobra em fevereiro' tem jeito próprio. A solução ('mostra o processo, o valor e não só o preço') cabe na boca de qualquer perfil de marketing."},
+    "refacao": {"nota": 8.0, "motivo": "A frase mais forte do original, 'Deu desconto na Black pra vender mais?', saiu por ordem do pedido. A 2ª mais forte da legenda original, 'E quem viu a promoção aprende a esperar a próxima.', se perdeu sem necessidade: virou 'fica esperando o próximo desconto', que é mais fraca."},
+    "emocao": {"nota": 8.0, "motivo": "Há algo em jogo (o caixa de fevereiro), mostrado por objeto (barra 'FRACO') e por fala de cliente. Emoção contida."},
+    "curiosidade_sustentada": {"nota": 7.0, "motivo": "Frases que respondem sem abrir pergunta: 'Ou seja, ele viu que estava mais barato...', 'o movimento fica fraco' (fecha o loop da tela), 'Mostra como é feito, quem faz...'. A chamada de topo está certa. Não há nome a guardar (não é história de marca). Frase marcada deixa abaixo de 8."}
+  },
+  "media": 8.05,
+  "calculo_media": "169 / 21 critérios",
+  "decisao": "reprova",
+  "motivo_decisao": "Média 8,05 < 8,5 e 6 critérios abaixo de 8 (gancho 7,5, retenção 7,5, prova 7,5, impacto 7,5, cena concreta 7,5, curiosidade sustentada 7,0). A seção 7 não reprova: nenhum item no escrito.",
+  "menor_nota": {"criterio": "curiosidade_sustentada", "nota": 7.0},
+  "teto_da_peca": "Gancho, retenção, cena concreta, curiosidade sustentada e imagem vêm em grande parte da fala gravada e do vídeo herdado, que não mudam. As trocas abaixo melhoram o escrito (identificação, prova, refação, voz), mas sozinhas não devem levar esses 5 critérios a 8 pela régua. Se na rodada 2 não passar, vale a saída do A5: fazer a melhor versão e registrar a nota.",
+  "primeira_frase": {
+    "classe": "explicação",
+    "frase": "O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você.",
+    "motivo": "O sujeito é o desconto, e a frase explica como ele funciona. O dono só aparece no complemento ('de você'), sem viver o problema ('você dá desconto...'). Por isso este recorte não conta como 'dono' no E26."
+  },
+  "trocas_sugeridas": [
+    {
+      "onde": "tela 0–9,1 s",
+      "trecho": "O DESCONTO COBRA EM FEVEREIRO.",
+      "troca": "SEU DESCONTO COBRA EM FEVEREIRO.",
+      "por_que": "5 palavras, sem pergunta e sem Black. Faz a tela falar com o dono, que é a parte 'dor do dono na tela' do vencedor provisório do gancho (ROTEIRO, Degrau 2), e puxa o 'de você' da fala para o 1º segundo. Ajuda gancho, identificação e cena, mas não muda a classe da 1ª frase, que é falada."
+    },
+    {
+      "onde": "legenda, 1º parágrafo",
+      "trecho": "Você dá desconto pra vender mais e, muitas vezes, só adianta a compra de quem já ia comprar de você.",
+      "troca": "Cara, você dá desconto pra vender mais e, muitas vezes, só adianta quem já ia comprar de você.",
+      "por_que": "Tira a repetição 'compra/comprar' e põe uma marca de fala (máximo uma por legenda, COPY §6). Fica como no exemplo humano da COPY §8 ('O desconto só adianta quem já ia marcar')."
+    },
+    {
+      "onde": "legenda, 2º parágrafo",
+      "trecho": "Aí chega fevereiro, o movimento já é mais fraco, e o cliente fica esperando o próximo desconto.",
+      "troca": "Aí chega fevereiro, que muitas vezes já é um mês mais fraco, e quem viu a promoção aprende a esperar a próxima.",
+      "por_que": "Volta a ressalva da fala ('muitas vezes'): prova do tamanho da promessa. Recupera a frase mais forte da legenda original, que tinha se perdido (refação). A fala sustenta a frase: 'ficam esperando algum desconto... vou esperar que seja novembro'."
+    },
+    {
+      "onde": "legenda, 3º parágrafo",
+      "trecho": "quem faz, como é feito, o processo inteiro.",
+      "troca": "quem faz e como é feito, do começo ao fim.",
+      "por_que": "Por garantia: tira o ritmo de tríade (COPY §7) sem perder o conteúdo da fala."
+    },
+    {
+      "onde": "cartela (rótulo)",
+      "trecho": "PERCEPÇÃO DE VALOR",
+      "troca": "manter",
+      "por_que": "Repete a última fala ('percepção de valor') e amarra a cartela ao vídeo. A frase fixa do seguir encaixa: a peça ensina a não depender de desconto, e a promessa é cobrar sem brigar por preço."
+    }
+  ],
+  "fatos_verificados": [
+    "Tela do quadro 0 com 5 palavras, sem pergunta escrita, sem Black.",
+    "Legenda com 4 parágrafos e 4 hashtags, sem pedido de salvar, de comentário, oferta, preço ou isca, e sem terceira pessoa.",
+    "Nenhum travessão longo, emoji nem palavra da lista de agência no escrito.",
+    "Uma chamada só (seguir), com a frase fixa da marca."
+  ]
+}

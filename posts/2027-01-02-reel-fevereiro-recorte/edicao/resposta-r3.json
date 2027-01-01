@@ -1,0 +1,4 @@
+{"rodada": "r3", "obs": "3ª rodada foi a última (docs/REVISOR.md). Os 2 itens abertos foram aplicados depois dela e não têm nota de revisor; ficam para o Otávio decidir.", "itens": [
+ {"id": "D1", "feito": "quadros 39 e 40: faixa y 1440 a 1590 vem do quadro 41 do trecho; a animação de entrada do bloco roda uma vez só (quadros 34 a 38)"},
+ {"id": "D2", "feito": "quadros 60 a 65 (linha do tempo) e 237 a 241 (barras): a etiqueta antiga é coberta pelo fundo limpo do quadro anterior a ela e a DESCONTO entra com o fade medido pelo revisor (0,24/0,54/0,74/0,88/0,95/0,99 e 0,31/0,58/0,78/0,89/0,97); nenhum 'BLACK' nos quadros conferidos"}
+]}

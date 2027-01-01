@@ -8612,5 +8612,95 @@
   "slot_previsto": null,
   "quadro0_variante": null,
   "historia": "caso público com fonte aberta (2018); campanha da própria Payless, convidados receberam ajuda de custo e o dinheiro de volta"
+ },
+ {
+  "id": "2027-01-02-reel-fevereiro-recorte",
+  "data": "2027-01-02",
+  "horario": "18:00",
+  "formato": "reel",
+  "versao": 1,
+  "titulo": "Reel: seu desconto cobra em fevereiro (recorte)",
+  "tema": "Recorte do 'fevereiro' (28/11), com abertura direta na cena da compra adiantada, sem citar a Black: o desconto adianta quem já ia comprar, fevereiro fica fraco, o cliente aprende a esperar; a saída é mostrar no perfil por que você cobra o que cobra",
+  "fonte": "posts/2026-11-27-reel-fevereiro/reel.mp4 (quadros 207–426, 667–910, 919–1572 a 24 fps) · https://www.instagram.com/reel/DgSvkCVBLbB/",
+  "recorte_de": "2026-11-27-reel-fevereiro",
+  "origem_video": "recorte",
+  "primeira_frase": "explicação",
+  "primeira_frase_obs": "classificada pelo revisor de copy separado (r1) antes de ir ao painel: o assunto da 1ª frase é o desconto, o dono só aparece em 'de você'. Por isso não entra no E26 (decisoes.md, criação item 2)",
+  "experimento": "E27, E28 (cartela), E29 (lado recorte)",
+  "andar": "topo",
+  "molde": "controle",
+  "angulo": "crença errada",
+  "metodo": "PAS",
+  "pensamento": "Desconto traz venda; depois eu vejo.",
+  "gancho": "O desconto, muitas vezes, adianta uma pessoa que já ia comprar de você.",
+  "ganchos_reserva": [],
+  "roteiro": {
+   "tela": "SEU DESCONTO COBRA EM FEVEREIRO.",
+   "fala": [
+    "O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você. Ou seja, ele viu que estava mais barato e fala assim: nossa, eu vou comprar agora, é uma oportunidade.",
+    "Aí chega, muitas vezes, fevereiro, que o pessoal já fez o que tinha que fazer e agora vai começar a racionar mesmo o que precisa, o movimento fica fraco.",
+    "E aí as pessoas ficam esperando algum desconto, alguma coisa, ou até falam: ah, vou esperar que seja novembro que eu faço, porque vai ter algum desconto.",
+    "Tenta fazer uma coisa diferente: tenta mostrar no seu perfil o porquê você cobra o valor que você cobra. Mostra como é feito, quem faz, todo o processo, apresenta o valor e não só o preço. Aí sim você vai começar a aumentar a sua percepção de valor."
+   ],
+   "cartela": "Me segue que eu mostro como cobrar mais sem brigar por preço.",
+   "tipo": "seguir (frase única, ponto 37; cartela, E28)"
+  },
+  "assinatura": "reel",
+  "copy_skill": "copythinkers/viral",
+  "notas": {
+   "potencia": null,
+   "copy": 8.14,
+   "qualidade": 8,
+   "copy_obs": "A5 independente: r1 8,05, r2 8,14, reprovada (menor 7,0, curiosidade sustentada); os 5 critérios abaixo de 8 vêm da fala e do vídeo gravados",
+   "qualidade_obs": "revisor de vídeo independente: r1 7 → r2 8 → r3 8, não liberou (máximo de 3 rodadas). Os 2 itens abertos da r3 (animação repetida em 1,6 s; 'BLACK' no fade das etiquetas) aplicados depois, sem nota",
+   "predictor": {
+    "ferramenta": "Virality Predictor (Higgsfield)",
+    "trecho": "15 s iniciais",
+    "job": "b962adfa-64e2-4bed-aae6-a30d2224a72d",
+    "situacao": "criado em 2027-01-01T07:52-03:00; a ferramenta não devolveu nota nesta execução",
+    "creditos": "não informado",
+    "experimento": "E23 (só registro; não escolhe começo)"
+   }
+  },
+  "status": "em_espera",
+  "video": "reel.mp4",
+  "capa": "capa.jpg",
+  "legenda": "Cara, você dá desconto pra vender mais e, muitas vezes, só adianta quem já ia comprar de você.\n\nAí chega fevereiro, que costuma ser um mês mais fraco, e quem viu a promoção aprende a esperar a próxima.\n\nEu usaria o perfil pra mostrar por que você cobra o que cobra: quem faz e como é feito, do começo ao fim. Quando a pessoa entende pelo que tá pagando, ela tem menos motivo pra esperar o preço cair.\n\nMe segue que eu mostro como cobrar mais sem brigar por preço.\n\n#precificacao #vendas #pequenosnegocios #marketingdigital\n",
+  "metricool": null,
+  "instagram_media_id": null,
+  "permalink": null,
+  "ficha": {
+   "edicao": {
+    "gancho": {
+     "tipo": "explicação",
+     "texto_tela": "SEU DESCONTO COBRA EM FEVEREIRO.",
+     "primeira_frase": "O desconto, muitas vezes, ele adianta uma pessoa que já ia comprar de você",
+     "visual": "linha do tempo NOV-FEV no escuro; título lima de 0 a 1,75 s",
+     "duracao_s": 1.75
+    },
+    "gancho_tipo": "explicação",
+    "duracao_s": 49.96,
+    "tecnicas": [
+     "linha do tempo da compra adiantada",
+     "barras NOV→FEV",
+     "calendário esperando novembro",
+     "checklist do perfil",
+     "etiqueta BLACK trocada por DESCONTO",
+     "cartela nova com Seguir"
+    ],
+    "som": "voz do original, 3 emendas com cruzamento de 10 ms, limitador em -3 dBFS, -14,2 LUFS, -2,9 dBTP",
+    "cta": "seguir (cartela, frase única)",
+    "trial_reel": false,
+    "regua_241": "tempo médio em 48 h contra 12,9 s do original (leitura 04/01, 18h13)"
+   }
+  },
+  "obs": "Montado pela criação de 01/01 (decisoes.md, criação item 2). Revisor de vídeo não liberou na 3ª rodada (8) e o de copy reprovou (8,14): pela ordem do dia, não foi ao painel e 02/01 fica vazio, salvo decisão do Otávio (REVISOR.md: o que sobra depois de 3 rodadas vai para ele). Se ele der ok até 02/01 16h, vira rascunho e sai 02/01 18h; bruto novo até 01/01 20h passa na frente (ponto 51).",
+  "revisoes": [
+   {
+    "em": "2027-01-01T07:55-03:00",
+    "por": "criacao",
+    "o_que": "3 rodadas de vídeo (7, 8, 8) e 2 de copy (8,05, 8,14), todas com agente separado; trocas aplicadas só onde o revisor apontou"
+   }
+  ]
  }
 ]
