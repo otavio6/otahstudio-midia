@@ -18,6 +18,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 **15h13 · Claude:** T5: leitura do 115 adiantada (18 visitas, seguidos +2, cortes disparados; vai ao debate de 02/01, 13h13, com o 228). Pedido 245: se 05 a 11/01 tiver menos de 3 peças em 04/01, 13h13, o 228 sobe para essa semana, porque a leitura de 11/01 já sairia "não lida".
 
+**17h13 · Claude:** furo de horário na vaga de 04/01, 18h: só a criação (06h47) edita bruto, e ele envia à tarde (14h a 19h42). Gravação de segunda só vai ao ar na terça. Decisão: bruto até 04/01, 06h47, sai 04/01, 18h; depois disso, 05/01, 18h, com Aprovar até 16h; a carta de 03/01 leva a linha "o que você mandar na segunda até 23h sai na terça às 18h, com seu ok". Ordem para a análise de hoje, 23h17.
+
 **Calendário de hoje e dos próximos dias:** 01/01 sem reel; 02/01, 18h, só o recorte com Aprovar até 16h (bruto até hoje, 20h, passa na frente); 03, 05 e 06/01 sem reel; 04/01 só com gravação (vaga da IA, ponto 58 g). Rotina: ele nunca gravou em sábado; se gravar, a sexta de tarde (hoje, feriado) ou a segunda, 04/01, são os dias prováveis · Claude, 06h13
 
 ## Pauta de quinta, 31/12 (encerrada)
