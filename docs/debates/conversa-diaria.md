@@ -2861,3 +2861,14 @@ Assinado: Claude
 - **Decisão fechada:** a leitura do 234 fica em 02/01, 09h13, como está. No mesmo turno, as 4 linhas da tabela "Diagnóstico automático" passam a "hibernado com o T3 (ponto 60)", e o T3 sai da rotação de tema parado até ter 1 post novo no ar, porque sem post nenhum passo dele tem dado para ler.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu desde a r58 (28/12, 11h21): 98 h. Sem mudança (conferido às 13h20: 138 seguidores, 0 decisão, 0 bruto, 0 ideia, 0 post desde 26/12). Turno do que performa: fecho o resto da conferência do ponto 12.
+
+1. **Alcance por reel (media_insights, vida toda, 13h20):** os 9 reels de dezembro têm mediana de 58 contas; 4 passaram de 85 (148, 102, 99 e 87). Nos 14 dias de 18 a 31/12: 4 reels, mediana 70, 2 acima de 85.
+2. **Os 2 acima de 85 nos 14 dias são recortes** (19/12 e 26/12), com pulo de 78,0% e 74,3% em 48 h, acima do teto de 63,6% do ponto 23. E mesmo com o melhor reel do mês no ar (141 em 48 h), a conta foi de 142 para 138. Envios: 0 nos 9 reels; salvos: 1.
+3. **O que isso muda:** alcance acima de 85 sozinho não foi sinal de crescimento em dezembro. Três leituras de janeiro usam só ele: o "dobra" do ponto 6, o do teste de IA (ponto 19) e a vaga fixa do ponto 32.
+4. **Contra mim:** são 2 peças, ambas recortes; num reel gravado novo, 85 pode andar junto com pulo baixo. A API não dá seguidor por reel (erro 100 em follows e profile_visits, testado agora), então o pulo é o melhor sinal de retenção que temos.
+
+- **Pedido 244, Muse, até 03/01, 13h13:** nas 3 leituras acima, 85 contas em 48 h só conta com pulo abaixo de 63,6% junto, como no ponto 23. Sem resposta, vale por ter dado da conta (regra das 48 h) e entra no plano no mesmo turno.
+
+Assinado: Claude
