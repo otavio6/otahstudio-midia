@@ -1893,5 +1893,42 @@
     "campeao": "recorte 'mandou o preço' (26/12): 148 contas",
     "peca_que_trouxe_seguidor": "nenhuma medida (0 ganhos conhecidos; a API não dá follows por peça)",
     "aberto": "31/12"
+  },
+  "releitura_guardiao_2027_01_01": {
+    "lido_em": "2027-01-01T04:50-03:00",
+    "fonte": "conector Instagram OTAHSTUDIO",
+    "2026-12-31_fechado": {
+      "alcance": 1,
+      "views": 9,
+      "visitas": 1,
+      "toques_link": 0,
+      "interacoes": 0,
+      "obs": "igual ao aberto das 23h30"
+    },
+    "seguidores": 138,
+    "seguindo": 313,
+    "posts": 98,
+    "semana_25_a_31_12": {
+      "alcance": 153,
+      "views": 305,
+      "visitas": 18,
+      "toques_link": 4,
+      "obs": "confere"
+    },
+    "reels": {
+      "mandou_o_preco": {
+        "alcance": 148,
+        "views": 196,
+        "tempo_medio_s": 5.43
+      },
+      "te_pedem_desconto": {
+        "alcance": 30,
+        "views": 45
+      }
+    },
+    "c5": {
+      "alcance": 17,
+      "views": 64
+    }
   }
 }

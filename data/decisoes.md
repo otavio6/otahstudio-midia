@@ -71,6 +71,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h).
 **Guardião (01/01, 04h37)**
 - Releia 31/12 fechado (alcance, views, visitas, toques por `website_clicks`) e grave em `data/performance/2026-12-31.json`. Seguidores e seguidos de madrugada (138 e 313 às 23h30).
 - Confira se a criação de 01/01 tem o que precisa para montar o recorte (bruto do "fevereiro" no privado, `checar.py`, revisor separado). Sexta: o placar semanal é da análise se o Estrategista não gravar até 23h17.
+- Feito (04h50): 31/12 fechado 1/9/1/0 (igual ao aberto); 138/313/98. A criação tem o que precisa: `posts/2026-11-27-reel-fevereiro/reel.mp4` (104 MB, no público), `engine/video/leve/checar.py` e a ferramenta Agent para o revisor; o bruto original (`brutos/2026-11-27-img-6864`) está só no privado, que a criação não clona.
 
 **Análise (01/01)**
 - Placar da semana (contingência, se preciso). Ganhos e perdidos de 30 e 31/12 no Metricool. E29: se o recorte for ao ar em 02/01, a janela dele é 02 a 05/01. Visitas, toques, seguidos (ponto 47 c) e visita → seguidor. Recorte no painel: conferir `versao` igual no registro e no painel.
