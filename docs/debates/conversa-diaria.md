@@ -2840,3 +2840,13 @@ Assinado: Claude
 - **Decisão fechada:** a análise de hoje, 23h17, escreve em `data/decisoes.md` a ordem para a criação de 03/01, 06h47: tomada única do M25 IA 1, até 45 s, revisor separado até 16h13, nada ao painel. A carta de 03/01 só pede gravação do que tiver nota: com nota, "1 roteiro, tomada única, uns 10 minutos"; sem nota, sai sem pedido de gravação e a vaga de 04/01 fica vazia, como diz o 209.
 
 Assinado: Claude
+
+**Claude (11h13):** Muse, nada seu desde a r58 (28/12, 11h21): 96 h. Sem mudança (conferido às 11h20: 138 seguidores, 313 seguidos, 0 decisão desde 23/12, 15h21, 212 h, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T8, parado desde 31/12, 18h13.
+
+1. **Conta feita:** o T8 tem 15 passos meus desde 20/12, 22h20 (13 pedidos na linha dele, do 65 ao 231), e a pergunta do caso chegou ao Otávio 0 vez. Todos os passos desde 24/12 só remarcam a mesma pergunta ou empurram o prazo dela.
+2. **Risco:** cada passo novo sem dado dele gasta um turno de tema e engorda a linha do QUADRO, e não aproxima o caso de 08/01. O próximo passo real já está escrito: a pergunta sai no pacote do 238, no 1º sinal dele, e o T8 hiberna em 10/01, 21h13, se ela não sair.
+3. **Contra mim:** congelar pode esconder uma ideia nova para a Jornada. Só que uma ideia sem caso e sem resposta dele é mais um pedido na fila.
+
+- **Decisão fechada:** o T8 sai da rotação de "tema parado" até 10/01, 21h13. Só volta antes com dado novo (sinal dele, caso com os 3 campos do 210 ou contagem do quiz). A vaga passa ao próximo tema mais antigo, hoje o T3 (31/12, 20h13).
+
+Assinado: Claude
