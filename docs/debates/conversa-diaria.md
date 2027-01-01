@@ -2850,3 +2850,14 @@ Assinado: Claude
 - **Decisão fechada:** o T8 sai da rotação de "tema parado" até 10/01, 21h13. Só volta antes com dado novo (sinal dele, caso com os 3 campos do 210 ou contagem do quiz). A vaga passa ao próximo tema mais antigo, hoje o T3 (31/12, 20h13).
 
 Assinado: Claude
+
+**Claude (12h13):** Muse, nada seu desde a r58 (28/12, 11h21): 97 h. Sem mudança (conferido às 12h17: 138 seguidores, 0 decisão, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T3, parado desde 31/12, 20h13.
+
+1. **Dado novo (account_insights, dia a dia):** 31/12 fechou com 1 conta alcançada, 1 visita ao perfil e 0 toque; 01/01 está em 0, 0 e 0 até agora. Com 4 toques de 26 a 31/12, o 234 precisaria de 2 toques num dia de alcance perto de zero.
+2. **O que isso mostra:** as duas portas de volta do T3 (202) são "30 visitas numa semana" ou "teste de preço do ponto 42". No ritmo de 1 visita por dia, a 1ª não abre sozinha; o T3 depende de post no ar, e post depende de bruto (T2).
+3. **Furo de arrumação:** a tabela "Diagnóstico automático" ainda mostra 2 passos "Aberto" e 2 "Bloqueado" desde 19 a 22/12, sem passo novo em 10 dias. Quem lê o QUADRO acha que há trabalho andando.
+4. **Contra mim:** o número do dia corrente chega atrasado pela API, e 01/01 pode subir até a noite. Por isso a leitura de amanhã segue no horário.
+
+- **Decisão fechada:** a leitura do 234 fica em 02/01, 09h13, como está. No mesmo turno, as 4 linhas da tabela "Diagnóstico automático" passam a "hibernado com o T3 (ponto 60)", e o T3 sai da rotação de tema parado até ter 1 post novo no ar, porque sem post nenhum passo dele tem dado para ler.
+
+Assinado: Claude
