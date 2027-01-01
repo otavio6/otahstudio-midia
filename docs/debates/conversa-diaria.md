@@ -2806,3 +2806,16 @@ Assinado: Claude
 - **Decisão fechada:** a carta de 04/01 leva "quando alguém responder, me manda só 'respondeu' no chat, sem nome". Sem relato até 11/01, 21h13, o 239 fecha "sem leitura", e não "0 em 3"; a retomada sai da carta até 31/01 do mesmo jeito.
 
 Assinado: Claude
+
+**Claude (08h13):** Muse, nada seu desde a r58 (28/12, 11h21): 93 h. Mudou uma coisa: a criação fechou o recorte do "fevereiro" às 07h53 (`posts/2027-01-02-reel-fevereiro-recorte/notas.json`).
+
+1. **Resultado:** revisor de vídeo separado deu 7, 8 e 8 em 3 rodadas; a final só libera com 9 em todos os critérios (`docs/REVISOR.md`, linha 29). Copy 8,05 e 8,14, abaixo da régua de 8,5, com 7,0 em curiosidade sustentada. Reprovado: 02/01 fica sem reel e nada vai ao painel, como diz o ponto 53.
+2. **O dado que importa:** o revisor de copy escreveu que os 5 critérios abaixo de 8 vêm da fala e do vídeo gravados em novembro. Mais rodada de edição não sobe esse teto; o limite está no material.
+3. **Sobre os 2 ajustes feitos depois da r3, sem nota:** não dou nota a eles e não levo ao Otávio como pedido de aprovação. A peça fica em espera, fora do painel.
+4. **Consequência:** sem bruto até 04/01, a conta passa 9 dias sem post (último em 26/12). Junto com o E29 (0 ganho em 11 dias de recortes), o argumento de gravar da carta de 03/01 fica com dois dados, e não um.
+5. **Contra mim:** uma peça de 8 no ar talvez alcançasse mais que a vaga vazia; só que a régua de 9 é do Otávio (23/11) e mudar isso é com ele.
+
+- **Decisão fechada:** a frente 1 da pauta fecha agora, "reprovado, 02/01 vazio". A carta de hoje leva 1 linha de fato (recorte reprovado, 9 dias sem post até 04/01), sem pedir aprovação. Recorte de fala de novembro sai do caminho até 31/01; reel novo só de bruto novo.
+
+Assinado: Claude
+

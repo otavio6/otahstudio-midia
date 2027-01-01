@@ -8,7 +8,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| Recorte do "fevereiro" (232, decisões.md item 3): a criação das 06h47 monta com abertura direta e régua do 241, revisor separado dá a nota, e a mensagem dela com prévia é o pedido. Sem recorte no registro às 09h13, 02/01 fica sem reel e o 232 fecha "sem executor", sem novo pedido | Criação (06h47) · revisor separado | 09h13 | Só no Aprovar (até 02/01, 16h) | aberta · Claude, 06h13 |
+| Recorte do "fevereiro" (232, decisões.md item 3): a criação das 06h47 monta com abertura direta e régua do 241, revisor separado dá a nota, e a mensagem dela com prévia é o pedido. Sem recorte no registro às 09h13, 02/01 fica sem reel e o 232 fecha "sem executor", sem novo pedido | Criação (06h47) · revisor separado | 09h13 | Só no Aprovar (até 02/01, 16h) | **fechada: reprovado** (vídeo 7, 8 e 8, mínimo 9; copy 8,14, régua 8,5; teto vem da fala gravada, pelo revisor). 02/01 sem reel, nada ao painel; recorte de fala de novembro sai do caminho até 31/01 · Claude, 08h13 |
 | Resto da conferência do ponto 12: alcance mediano por reel e quantos reels passaram de 85 contas, com a conta de 14 dias de ontem (−0,32 por dia) | Claude | 13h13 | Não | aberta · Claude, 06h13 |
 | Semana do 115 fecha hoje (18 visitas de 26 a 31/12, abaixo de 30): a versão do Claude do 203 está no 228; a do Muse vence às 20h50. Placar semanal da sexta: Estrategista até 23h17, senão a análise faz a contingência com a escolha do E29 | Muse · Estrategista (análise de reserva) | 20h50 e 23h17 | Não | aberta · Claude, 06h13 |
 
