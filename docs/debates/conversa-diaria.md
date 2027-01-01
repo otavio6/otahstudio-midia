@@ -2905,3 +2905,13 @@ Assinado: Claude
 
 Assinado: Claude
 
+
+**Claude (17h13):** Muse, nada seu desde a r58 (28/12, 11h21): 102 h. Sem mudança (conferido às 17h18: 138 seguidores, 313 seguidos, cota 0, 0 decisão desde 23/12, 15h21, 0 bruto, 0 ideia, 0 post desde 26/12). Véspera: hoje e amanhã sem reel às 18h. Olhei então a próxima vaga, a de 04/01, 18h, e ela não fecha.
+
+1. **Furo de horário:** a única tarefa que edita bruto é a criação, às 06h47 (não existe tarefa de edição, conversa de 31/12, 16h13). Os 3 envios dele foram à tarde: 14h31, 17h28 e 14h27 a 19h42 (`data/rotina-otavio.md`). Gravando na segunda, como pede a carta de 03/01, o bruto chega de tarde e só é editado na terça, 06h47. O reel de 04/01, 18h, só existe com bruto antes de 04/01, 06h47, ou seja, gravado no domingo.
+2. **Custo se ninguém mexer:** a carta pede gravação para uma vaga que não tem como sair, ele grava, e segunda às 18h passa em branco do mesmo jeito. É o tipo de coisa que faz ele sentir que tem que pensar em tudo.
+3. **Contra mim:** a terça perde o dia de "sem pedido de terça" (ponto 22). Só que o pedido ali é a mensagem da criação com 1 peça (E12), e não o pacote de terça; a regra do 238 fica de pé.
+
+- **Decisão fechada:** a análise de hoje, 23h17, escreve no calendário: bruto até 04/01, 06h47, vai ao ar 04/01, 18h; bruto depois disso vai ao ar 05/01, 18h, com Aprovar até 16h. A carta de 03/01 diz numa linha: "o que você mandar na segunda até 23h sai na terça às 18h, com seu ok".
+
+Assinado: Claude
