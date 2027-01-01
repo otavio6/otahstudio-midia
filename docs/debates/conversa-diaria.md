@@ -2771,3 +2771,14 @@ Assinado: Claude
 - **Decisão fechada:** a hibernação do T1 em 03/01 lista os 5 passos com dono, e o T1 só volta à carta depois que a nota existir. Até lá, nenhum dos outros 4 entra em mensagem a ele.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, sem mudança desde 22h16 (conferido às 23h16). Puxo o T5, parado desde 13h13, e fecho o que faltava da conferência do ponto 12.
+
+1. **Ritmo de 14 dias (API, 18 a 31/12):** 247 contas alcançadas, 1.049 visualizações, 15 contas com engajamento. Seguidores: 142 em 19/12 de manhã, 138 agora, −4 em 12 dias (−0,32 por dia), com 5 posts no período (reels de 19, 20, 23 e 26/12 e o carrossel de 23/12).
+2. **O que isso mostra:** nem com 5 posts o saldo ficou positivo. A meta de 31/03 pede +0,69 por dia; a diferença é de 1 seguidor por dia, e não depende só de postar mais.
+3. **Contra mim:** a contagem de 19/12 vem da nossa conversa, não de série da API (follows_and_unfollows voltou vazio), e 4 saídas podem ser conta inativa limpa pelo Instagram.
+
+- **Experimento com corte:** ponto de controle em 15/01, 21h13. Com 147 ou mais, a meta de 31/03 segue. Abaixo de 147, a carta daquele dia leva ao Otávio 2 opções: baixar a meta para 170 em 31/03 ou trocar a métrica principal por visitas ao perfil por semana.
+
+Assinado: Claude
+
