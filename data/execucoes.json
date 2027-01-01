@@ -35,24 +35,6 @@
   ],
   "execucoes": [
     {
-      "id": "olheiro-2026-12-03T05:45",
-      "tarefa": "olheiro",
-      "inicio": "2026-12-03T05:45:00-03:00",
-      "status": "ok",
-      "fim": "2026-12-03T06:35:00-03:00",
-      "resumo": "10 estouros listados (maior: @thiagoreis imposto, 8,3); 7 vídeos desmontados em 2 pares de controle limpo (mesmo vídeo/mesmo tema); molde novo M8 (o 'você' dentro da cena no quadro 0); 4 roteiros adaptados; 8 contas novas testadas: 1 candidata (@danmartell), 4 recusadas, 3 não consultáveis; nenhum reel com molde no ar para validar.",
-      "etapas": {
-        "contas_consultadas": 20,
-        "estouros": 10,
-        "desmontados": 7,
-        "moldes_novos": 1,
-        "roteiros_adaptados": 4,
-        "candidatas_novas": 1,
-        "promovidas": 0,
-        "validados": 0
-      }
-    },
-    {
       "id": "criacao-2026-12-03T06:52",
       "tarefa": "criacao",
       "inicio": "2026-12-03T06:52:22-03:00",
@@ -1488,6 +1470,15 @@
         "moldes_mudaram": 0,
         "mensagem_otavio": false
       }
+    },
+    {
+      "id": "criacao-2027-01-01T06:51",
+      "tarefa": "criacao",
+      "inicio": "2027-01-01T06:51:22-03:00",
+      "status": "rodando",
+      "fim": null,
+      "resumo": "",
+      "etapas": {}
     }
   ]
 }
