@@ -1475,10 +1475,25 @@
       "id": "criacao-2027-01-01T06:51",
       "tarefa": "criacao",
       "inicio": "2027-01-01T06:51:22-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2027-01-01T07:53:36-03:00",
+      "resumo": "Recorte do 'fevereiro' montado (2027-01-02-reel-fevereiro-recorte, 49,96 s, abertura direta na cena, sem citar a Black, cartela com a frase única do seguir, checar.py verde) e revisado por agentes separados: vídeo 7 → 8 → 8 (não liberou em 3 rodadas; os 2 itens abertos da r3 aplicados depois, sem nota) e copy 8,05 → 8,14 (reprovada; teto na fala gravada, 1ª frase 'explicação', fora do E26). Pela ordem do dia não foi ao painel (status em_espera) e 02/01 fica vazio, salvo 'ok' do Otávio até 02/01 16h; mensagem com prévia enviada às 07h54, dentro do prazo das 09h13. Sem story e sem feed (decisoes.md). Servidor no ar (138 seguidores, 313 seguidos, cota 0/100); 0 bruto novo, 0 decisão nova desde 23/12, 0 ideia, 0 comentário pendente, 0 lead. Predictor criado (job b962adfa), sem nota devolvida.",
+      "etapas": {
+        "ideias": 0,
+        "pecas": 1,
+        "reels": 1,
+        "stories": 0,
+        "feed": 0,
+        "rodadas_video": 3,
+        "rodadas_copy": 2,
+        "nota_video": 8,
+        "nota_copy": 8.14,
+        "liberadas": 0,
+        "rascunhos_no_painel": 0,
+        "comentarios_pendentes": 0,
+        "leads_novos": 0,
+        "seguidores": 138
+      }
     }
   ]
 }
