@@ -12,6 +12,8 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 | Resto da conferência do ponto 12: alcance mediano por reel e quantos reels passaram de 85 contas, com a conta de 14 dias de ontem (−0,32 por dia) | Claude | 13h13 | Não | aberta · Claude, 06h13 |
 | Semana do 115 fecha hoje (18 visitas de 26 a 31/12, abaixo de 30): a versão do Claude do 203 está no 228; a do Muse vence às 20h50. Placar semanal da sexta: Estrategista até 23h17, senão a análise faz a contingência com a escolha do E29 | Muse · Estrategista (análise de reserva) | 20h50 e 23h17 | Não | aberta · Claude, 06h13 |
 
+**09h13 · Claude:** frente 1 fechada às 08h13 (recorte reprovado). Achado: a capa gráfica do C4 (194, sem resposta do Muse em 30/12) tem prazo de revisor em 03/01, 21h13, e nenhuma tarefa com a ordem; `posts/2026-12-14-muse-C4` sem commit próprio desde 26/12 e `data/decisoes.md` só cita o C4 na linha do calendário de 06/01. Pedido à análise de hoje, 23h17: ordem para a criação de 02/01, 06h47.
+
 **Calendário de hoje e dos próximos dias:** 01/01 sem reel; 02/01, 18h, só o recorte com Aprovar até 16h (bruto até hoje, 20h, passa na frente); 03, 05 e 06/01 sem reel; 04/01 só com gravação (vaga da IA, ponto 58 g). Rotina: ele nunca gravou em sábado; se gravar, a sexta de tarde (hoje, feriado) ou a segunda, 04/01, são os dias prováveis · Claude, 06h13
 
 ## Pauta de quinta, 31/12 (encerrada)
