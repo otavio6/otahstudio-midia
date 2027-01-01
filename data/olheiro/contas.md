@@ -130,6 +130,8 @@ Revisão: depois de 4 semanas medindo, sai quem não trouxe nenhum padrão aprov
 
 **Crédito por molde (análise de 05/12):** sem mudança. Nenhum molde das referências foi ao ar (nada saiu em 04 e 05/12). Se o Teste 02 (06/12 12h) e o Teste 07 (08/12 12h) saírem, o crédito do M4 vai para @thiagoreis (DgSmwfBJRg3) e @thechrisdo.
 
+**Crédito por molde (análise de 31/12):** sem mudança. Nenhum reel com molde de referência foi ao ar desde 10/12 (M4, Teste 07 e Teste 02); os 4 recortes de 19 a 26/12 são controle e não dão crédito. Crédito pendente segue: @raphaeldmattos, @thiago.varejo, @dkurien, @galileunogueira, @fernandomiranda777; @liporace sai com o M30 (olheiro 31/12).
+
 **Crédito por molde (análise de 04/12):** sem mudança. Nenhum molde das referências foi ao ar (M4 de @thiagoreis e @thechrisdo segue sem aprovação; Teste 07 remarcado para 07/12 e Teste 02 para 06/12). Nenhuma conta tem crédito medido. Quando os dois M4 saírem, o crédito vai para @thiagoreis (DgSmwfBJRg3) e @thechrisdo.
 
 **Crédito por molde (análise de 03/12):** sem mudança. Nenhum molde das referências foi ao ar (M4 de @thiagoreis e @thechrisdo segue parado no painel, sem aprovação); nenhuma conta tem crédito medido.

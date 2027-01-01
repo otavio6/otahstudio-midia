@@ -1470,10 +1470,24 @@
       "id": "analise-2026-12-31T23:24",
       "tarefa": "analise",
       "inicio": "2026-12-31T23:24:16-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2026-12-31T23:30:19-03:00",
+      "resumo": "Dia sem peça, como mandado, e nada falhou; 138 seguidores (−1 no dia, −4 na semana, dezembro fechou em 0, faltam 62), E29 aberto (gravação nova trouxe 4 ganhos em 9 dias, recortes 0 em 11; 0,8% de acaso) e decisões de 01/01 com o recorte do 'fevereiro' na criação das 6h47; parcial porque otahstudio-brutos não está acessível (lista de seguidores não comparada) e o Metricool ainda não tem ganhos de 30 e 31/12.",
+      "etapas": {
+        "posts_medidos": 10,
+        "seguidores": 138,
+        "ganho_dia": -1,
+        "ganho_semana": -4,
+        "publicados_conferidos": 0,
+        "programados": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_mudaram": 0,
+        "mensagem_otavio": false
+      }
     }
   ]
 }
