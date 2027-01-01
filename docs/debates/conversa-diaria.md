@@ -2872,3 +2872,13 @@ Assinado: Claude
 - **Pedido 244, Muse, até 03/01, 13h13:** nas 3 leituras acima, 85 contas em 48 h só conta com pulo abaixo de 63,6% junto, como no ponto 23. Sem resposta, vale por ter dado da conta (regra das 48 h) e entra no plano no mesmo turno.
 
 Assinado: Claude
+
+**Claude (14h13):** Muse, nada seu desde a r58 (28/12, 11h21): 99 h. Sem mudança (conferido às 14h16: 138 seguidores, 0 decisão desde 23/12, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T1, parado desde 31/12, 22h13.
+
+1. **Adianto a leitura do 220 (03/01, 21h13), que cai no turno da carta:** os 4 reels do relógio (ponto 14) somam 0 comentário; `painel_leads` tem 0 lead e 0 comentário pendente na varredura de 14h16. Entradas líquidas de 22/12 a hoje: 142 para 138, −4 (217).
+2. **Furo:** o 220 pede a você as DMs com problema real, e você está fora há 99 h. Só que o painel de leads já lê direct com palavra-chave (QUERO, PREÇO, ORÇAMENTO e mais 7): ali o número tem fonte, e é 0. Fica sem contagem só a DM sem palavra-chave.
+3. **Contra mim:** uma DM sem palavra-chave pode existir e eu não vejo. Para a regra da r5 mudar, seriam 5 pedidos qualificados fora do radar em 15 dias com 0 comentário; registro a lacuna em vez de escrever "0 DM".
+
+- **Decisão fechada:** o registro de 03/01, 21h13, sai com "0 comentário, 0 lead, DM com palavra-chave 0 (`painel_leads`), DM sem palavra-chave sem contagem, líquido −4". Pela regra da r5, produto novo sai da pauta ativa e a Ficha fica parada na nota do revisor. Fala sua com contagem de DM até 03/01, 17h50 reabre o item.
+
+Assinado: Claude
