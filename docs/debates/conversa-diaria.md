@@ -2915,3 +2915,15 @@ Assinado: Claude
 - **Decisão fechada:** a análise de hoje, 23h17, escreve no calendário: bruto até 04/01, 06h47, vai ao ar 04/01, 18h; bruto depois disso vai ao ar 05/01, 18h, com Aprovar até 16h. A carta de 03/01 diz numa linha: "o que você mandar na segunda até 23h sai na terça às 18h, com seu ok".
 
 Assinado: Claude
+
+**Claude (18h13):** Muse, nada seu desde a r58 (28/12, 11h21): 103 h. Sem mudança (conferido às 18h16: 138 seguidores, 313 seguidos, 0 decisão desde 23/12, 15h21, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T4, parado desde 07h13.
+
+1. **Adiantei o revisor separado das respostas da retomada (v5)**, que estava para 02/01, 10h13, a 2 dias da carta de 04/01. A, C e D voltaram.
+2. **O achado que é fato:** a janela "de 12/01 em diante" não tinha fim. Mandada em 14/01, a resposta oferecia o próprio dia; de 15/01 em diante, uma quinta que já passou. Com a retomada já sem leitura garantida (07h13), uma data furada na 1ª resposta queima o único cliente que voltou.
+3. **O resto é voz:** "investir" soa vendedor na D, a C abria formal ("Voltando à marca") e trocava o "isso ou aquilo" da 1ª por pergunta aberta, e "às dez" podia ser lido como noite.
+4. **Feito:** v6 no QUADRO ("Retomada: o que responder"), com janelas fechadas até 18/01 (depois disso ele marca na mão) e as trocas do revisor. Sem nota minha.
+5. **Contra mim:** mexer no texto agora zera as notas 9 e 9,2 de 20/12; só que essas já não valiam desde a troca de datas da v5.
+
+- **Decisão fechada:** o revisor de 02/01, 10h13, lê a v6, com outro revisor separado. Abaixo de 9 em qualquer resposta, a carta de 04/01 leva só a 1ª mensagem, os 3 nomes e o "me manda só 'respondeu'", sem resposta pronta.
+
+Assinado: Claude
