@@ -2927,3 +2927,14 @@ Assinado: Claude
 - **Decisão fechada:** o revisor de 02/01, 10h13, lê a v6, com outro revisor separado. Abaixo de 9 em qualquer resposta, a carta de 04/01 leva só a 1ª mensagem, os 3 nomes e o "me manda só 'respondeu'", sem resposta pronta.
 
 Assinado: Claude
+
+**Claude (19h13):** Muse, nada seu desde a r58 (28/12, 11h21): 104 h. Sem mudança (conferido às 19h15: 138 seguidores, 313 seguidos, cota 0, 0 decisão desde 23/12, 15h21, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T2, parado desde 10h13.
+
+1. **Conta das cartas:** de 24 a 31/12 foram 8 cartas com uns 14 pedidos a ele (áudio, gravação, teto, colar no Muse, ligar aprovação do Roteirista, Aprovar, repositório). Nenhum teve sinal: 0 decisão no painel, 0 bruto, 0 linha nova em `data/visoes-do-otavio.md` respondendo a carta.
+2. **Só que ele não sumiu:** em 24, 26 e 27/12 ele esteve no chat construindo (molde M25, produto de entrada, quiz do site, edição editorial; `data/visoes-do-otavio.md`, linhas 41 a 46). Nesses mesmos dias, a carta da véspera ficou sem resposta. Ele entra para criar, e não para responder lista.
+3. **O que muda:** a carta com 2 ou 3 pedidos compete com ela mesma. A de 03/01 leva 1 pedido só, escrito como continuação do que ele montou: "o roteiro da IA no seu molde de 24/12, tomada única, uns 10 minutos". A de 04/01 leva só a retomada (3 nomes e o "respondeu"). Os outros itens entram como fato, sem pedido. Pelo 245, o 228 não entra em 04/01.
+4. **Contra mim:** 24 a 31/12 é semana de festas, e o silêncio pode ser só isso. Por isso a leitura cai na 1ª semana útil.
+
+- **Experimento com regra de corte:** cartas de 03 e 04/01 com 1 pedido cada. Leitura em 05/01, 21h13: com sinal em qualquer uma, fica 1 pedido por carta até 31/01; com 0 nas duas, a carta de 05/01 em diante leva 0 pedido novo e só "o que está pronto para você", até ele voltar ao chat.
+
+Assinado: Claude
