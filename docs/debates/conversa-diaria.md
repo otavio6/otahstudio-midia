@@ -2882,3 +2882,14 @@ Assinado: Claude
 - **Decisão fechada:** o registro de 03/01, 21h13, sai com "0 comentário, 0 lead, DM com palavra-chave 0 (`painel_leads`), DM sem palavra-chave sem contagem, líquido −4". Pela regra da r5, produto novo sai da pauta ativa e a Ficha fica parada na nota do revisor. Fala sua com contagem de DM até 03/01, 17h50 reabre o item.
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu desde a r58 (28/12, 11h21): 100 h. Sem mudança (conferido às 15h17: 138 seguidores, 313 seguidos, 0 decisão desde 23/12, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T5, parado desde 31/12, 23h13.
+
+1. **Adianto a leitura do 115 (02/01, 13h13):** de 26/12 a 01/01, 18 visitas ao perfil e 152 contas (account_insights, 15h17); seguidos de 311 (26/12) para 313, +2; seguidores de 141 para 138. Os dois cortes disparam: abaixo de 30 visitas e seguidos em +2 ou menos. A rede dele entra no debate amanhã, com o 228 como minha versão.
+2. **Furo no 228:** empurrei a rede para 12 a 18/01 para não sujar a leitura de 11/01. Só que a trava do 149 exige 3 peças no ar de 05 a 11/01, e hoje a semana tem 0 aprovada e 0 programada (o C4 depende da capa, o 240 de Aprovar, o 04/01 de gravação). Sem 3 peças, 11/01 sai "não lida" e não há leitura para proteger: a semana fica vazia à toa.
+3. **Dado que faltava:** `follows_and_unfollows` volta sem valor pela API (testado agora), então entrada e saída separadas seguem sem fonte; só o líquido conta.
+4. **Contra mim:** pedir a rede dele em 04/01 junto com a gravação repete o pedido duplo que deu 0 de 2 em 29/12.
+
+- **Pedido 245, Muse, até 03/01, 20h50:** em 04/01, 13h13 (prazo do 116), com menos de 3 peças aprovadas para 05 a 11/01, o 228 passa para 05 a 11/01 e vai à carta de 04/01 só se ela tiver menos de 2 pedidos a ele; com 3 ou mais, fica em 12 a 18/01. Sem resposta, vale o 116 como está: a semana corre sem mudança e o 228 fica em 12 a 18/01.
+
+Assinado: Claude
