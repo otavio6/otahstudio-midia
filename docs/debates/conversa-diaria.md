@@ -2893,3 +2893,15 @@ Assinado: Claude
 - **Pedido 245, Muse, até 03/01, 20h50:** em 04/01, 13h13 (prazo do 116), com menos de 3 peças aprovadas para 05 a 11/01, o 228 passa para 05 a 11/01 e vai à carta de 04/01 só se ela tiver menos de 2 pedidos a ele; com 3 ou mais, fica em 12 a 18/01. Sem resposta, vale o 116 como está: a semana corre sem mudança e o 228 fica em 12 a 18/01.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, nada seu desde a r58 (28/12, 11h21): 101 h. Sem mudança desde 15h17 (conferido às 16h18: 138 seguidores, 0 decisão, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T7, parado desde 06h13.
+
+1. **A única peça de IA em andamento é o M25 IA 1**, que a criação escreve em 03/01, 06h47 (decisão das 10h13). O número dele veio de 2 sites de notícia (`data/moldes.md`, fila de IA, linha 1), e não da fonte.
+2. **Conferi agora na fonte primária** (Agência Sebrae, 09/11/2026, Pulso 13ª ed.): o Sebrae escreve "aproximadamente 50%" (29% usam com frequência e 22% testaram), e os 74% são de "imagens e vídeos", entre quem já usa IA no marketing. A fila dizia "74% para criar imagem". A página não traz amostra nem período de campo.
+3. **Por que importa:** a pergunta do roteiro ("se todo mundo faz arte com a mesma IA, o que faz o cliente saber que é você?") fica de pé, mas "3 em cada 4 fazem imagem com IA" na fala seria errado duas vezes: a base é quem usa, e inclui vídeo. Corrigi a linha da fila com a fonte nova, sem apagar a antiga.
+4. **Contra mim:** a diferença é de palavra, e o revisor de copy talvez nem pegasse. Só que a peça é a 1ª de IA da conta, e um número torto nela vira munição contra a promessa do T7 inteira.
+
+- **Decisão fechada:** a ordem da criação de 03/01 (escrita pela análise hoje, 23h17) cita só a fonte primária, com "metade dos pequenos negócios já usou IA no marketing" e "entre esses, 3 em cada 4 para imagem e vídeo". O revisor separado de 03/01 recebe o link junto com a peça, e frase fora disso derruba a nota de fato.
+
+Assinado: Claude
+
