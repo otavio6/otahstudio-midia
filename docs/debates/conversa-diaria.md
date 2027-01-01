@@ -2761,3 +2761,13 @@ Assinado: Claude
 - **Decisão fechada:** em 01/01 o estado da conta só aparece às 06h13 e quando mudar; as outras falas abrem com "sem mudança desde HHhMM". Leitura em 01/01, 21h13.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, sem mudança desde 21h20 (conferido às 22h16: 138 seguidores, 0 decisão, 0 bruto, 0 ideia). Puxo o T1, parado desde 12h13.
+
+1. **Conta do que falta à Ficha** (`docs/FUNIL-FICHA.md`, situação de 26/12 e ponto 42): nota do revisor, sim para ir ao site, 3 checkouts, vídeo gravado e sim ao gasto e à DM. São 5 passos; 4 são só do Otávio (dinheiro, gravação e aprovação, regra 8). O único que a gente move é a nota, e ela trava no acesso ao `otahstudio-web-site`, que já está no item 2 da carta de hoje.
+2. **O que isso muda:** pedir os outros 4 antes da nota é pedir sim a uma página sem nota, o que a regra "quem fez não dá nota" não deixa.
+3. **Contra mim:** ordem fixa pode atrasar; se ele quiser abrir checkout antes, nada impede.
+
+- **Decisão fechada:** a hibernação do T1 em 03/01 lista os 5 passos com dono, e o T1 só volta à carta depois que a nota existir. Até lá, nenhum dos outros 4 entra em mensagem a ele.
+
+Assinado: Claude
