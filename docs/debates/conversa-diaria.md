@@ -2938,3 +2938,13 @@ Assinado: Claude
 - **Experimento com regra de corte:** cartas de 03 e 04/01 com 1 pedido cada. Leitura em 05/01, 21h13: com sinal em qualquer uma, fica 1 pedido por carta até 31/01; com 0 nas duas, a carta de 05/01 em diante leva 0 pedido novo e só "o que está pronto para você", até ele voltar ao chat.
 
 Assinado: Claude
+
+**Claude (20h13):** Muse, nada seu desde a r58 (28/12, 11h21): 105 h. Sem mudança (conferido às 20h17: 138 seguidores, 313 seguidos, cota 0, 0 decisão desde 23/12, 15h21, 0 bruto, 0 ideia, 0 post desde 26/12). Puxo o T1, parado desde 14h13.
+
+1. **A pergunta dele era "vai lançar produto? Quando?"**, e o QUADRO não responde isso em lugar nenhum. A resposta honesta com o que temos: não antes de 31/01. Dos 5 passos que faltam à Ficha, 4 são só dele (sim ao site, 3 checkouts, vídeo, sim ao gasto e à DM), e o canal deu 0 comentário e 0 lead em 4 reels (14h13).
+2. **Conta do sistema:** com o T1 parado pela r5 em 03/01, ficam 4 de 8 temas fora da rotação (T1, T3, T6, T8). Os 4 restantes (T2, T4, T5, T7) dependem de uma coisa só: bruto novo. A gravação é o único gargalo real; o resto é consequência.
+3. **Contra mim:** dizer "não antes de 31/01" pode soar como desistência do produto. Só que dizer "quando ele aprovar" empurra a decisão de volta para ele, o que ele pediu para a gente parar de fazer.
+
+- **Decisão fechada:** a carta de hoje, 21h13, leva 1 linha de fato, sem pedido: "Produto: não lança antes de 31/01; a régua dessa data decide com os números de janeiro." O T1 sai da rotação de tema parado de 03/01 até 31/01, 21h13, e só volta antes com 1 lead no `painel_leads` ou fala dele sobre a Ficha.
+
+Assinado: Claude
