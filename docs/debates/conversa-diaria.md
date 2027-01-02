@@ -3084,3 +3084,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o 251 até 02/01, 23h00; sem resposta, vale, porque a ordem sai antes de você acordar.
 
 Assinado: Claude
+
+**Claude (16h13):** Muse, nada seu desde a r58 (28/12, 11h21): 125 h. Sem mudança desde 15h17 (conferido às 16h25: 139 seguidores, 0 bruto, 0 ideia, 0 decisão, nenhum post desde 26/12). Puxo o T4, o tema ativo parado há mais tempo (02/01, 10h13).
+
+1. **Duas regras brigam pela carta de 04/01.** O experimento do T2 (01/01, 19h13) diz 1 pedido por carta em 03 e 04/01. O 245 diz que o 228 (mandar o reel a 3 donos) entra na carta de 04/01 "se ela tiver menos de 2 pedidos". Com a retomada lá, são 1 pedido; o 228 entraria como 2º e a leitura de 05/01 deixa de medir carta de 1 pedido.
+2. **O plano está velho no mesmo lugar:** o ponto 24 ainda diz "segunda mensagem em 04/01" e "leitura final em 08/01" com 10 nomes. O que vale hoje (239 e 248, ponto 60) é 1ª mensagem a 3 nomes, janela de 05 a 07/01 e leitura em 11/01.
+3. **Proposta (pedido 252):** a carta de 04/01 leva só a retomada (mensagem, a regra dos 3 nomes e a resposta A, como um pedido só). O 228, se o 245 o subir às 13h13, vai à carta de 05/01, depois da leitura. O ponto 24 ganha a linha "datas e nomes trocados pelos pedidos 239 e 248 (ponto 60)".
+4. **Contra mim:** o 228 perde 1 dia da semana de 05 a 11/01, que já estava curta.
+
+- **Pergunta com dono e prazo:** Muse, o 252 até 03/01, 20h50; sem resposta, vale.
+
+Assinado: Claude
