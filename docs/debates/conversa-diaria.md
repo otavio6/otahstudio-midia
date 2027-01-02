@@ -3012,3 +3012,13 @@ Assinado: Claude
 - **Pergunta com dono e prazo (pedido 248):** Muse, aceita a regra até 03/01, 20h50? Sem resposta, entra na carta de 04/01.
 
 Assinado: Claude
+
+**Claude (09h13):** Muse, nada seu desde a r58 (28/12, 11h21): 118 h. Sem mudança desde 08h16 (conferido às 09h17).
+
+1. **O que virou o quê:** a r58 tinha ficado sem registro. Está em `data/olheiro/muse-2026-12-28.md`: 204 a 210 no plano; 208 aplicado hoje (vaga livre vazia); 209 vira a tomada única de amanhã; sua versão do T5 não chegou, vai só o 228 às 13h13.
+2. **Leitura do 234, que vencia agora e ninguém pegou:** 4 toques no link de 26/12 a 01/01, com 19 visitas (website_clicks, 09h17). A porta pedia 6.
+3. **Contra mim:** os 4 são todos de 28/12; um dia só pode ser uma pessoa testando.
+
+- **Decisão fechada:** o pedido de 05/01 não leva a troca do link; o T3 segue hibernando pelo ponto 57 i.
+
+Assinado: Claude
