@@ -1474,10 +1474,26 @@
       "id": "analise-2027-01-01T23:22",
       "tarefa": "analise",
       "inicio": "2027-01-01T23:22:43-03:00",
-      "status": "rodando",
-      "fim": null,
-      "resumo": "",
-      "etapas": {}
+      "status": "parcial",
+      "fim": "2027-01-01T23:52:00-03:00",
+      "resumo": "Dia sem peça e nada falhou; 138 seguidores (0 no dia, −3 na semana, faltam 62), placar semanal feito na contingência do Estrategista, 4 Testes do lote que trouxe os ganhos de dezembro voltaram a roteiro para o revisor de 02/01 e E30 aberto (painel vazio há 149 das 224 h sem decisão); parcial porque otahstudio-brutos não está acessível (lista de seguidores não comparada) e o Metricool ainda não tem ganhos de 31/12 e 01/01.",
+      "etapas": {
+        "posts_medidos": 10,
+        "seguidores": 138,
+        "ganho_dia": 0,
+        "ganho_semana": -3,
+        "publicados_conferidos": 0,
+        "programados": 0,
+        "leads_novos": 0,
+        "comentarios_12h": 0,
+        "brutos_novos": 0,
+        "experimentos_abertos": 1,
+        "experimentos_fechados": 0,
+        "moldes_mudaram": 0,
+        "roteiros_desbloqueados": 4,
+        "placar_semanal": true,
+        "mensagem_otavio": true
+      }
     }
   ]
 }

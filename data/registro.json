@@ -2119,10 +2119,10 @@
  },
  {
   "id": "2026-12-01-teste-09-link-do-whatsapp-com-mensagem",
-  "data": "2026-12-01",
-  "horario": "20:00",
+  "data": null,
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 09 · Link do WhatsApp com mensagem",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Dá pra saber quem te chamou no WhatsApp por causa do Instagram.",
@@ -2145,7 +2145,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "em_espera",
+  "status": "roteiro",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2156,9 +2156,19 @@
     "em": "2026-12-04T04:50-03:00",
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   },
+   {
+    "em": "2027-01-01T23:40-03:00",
+    "por": "analise",
+    "o_que": "em_espera → roteiro. O bloqueio era só o Trial Reel (erro 2207081, abaixo de 200); os irmãos do mesmo lote (Testes 01, 02, 03, 06 e 07) saíram como reel normal e são os reels de gravação nova que tiveram os 4 ganhos de 08 a 16/12 (E29). Sem data até passar no revisor separado com as regras de hoje (fecho com a frase única do seguir, sem 'Instagram' como promessa do perfil, T7; 20 a 30 s como o Teste 06). Ordem à criação de 02/01. Se passar (média 8,5, piso 8), entra na carta de 03/01 como vaga livre da gravação de 04/01 (211). O Otávio gravou 5 dos 9 roteiros desse lote em 30/11; estes 4 ficaram sem gravar, motivo não registrado."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "em_espera",
+  "origem_video": "gravacao_nova",
+  "molde": "controle",
+  "historia": "sem história: roteiro de regra curta, sem caso",
+  "data_anterior": "2026-12-01"
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
@@ -2272,10 +2282,10 @@
  },
  {
   "id": "2026-12-01-teste-10-posta-so-quando-sobra-tempo",
-  "data": "2026-12-01",
-  "horario": "21:30",
+  "data": null,
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 10 · Posta só quando sobra tempo",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Você só posta quando sobra tempo. E sobra tempo justo quando o movimento está fraco.",
@@ -2298,7 +2308,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "em_espera",
+  "status": "roteiro",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2309,9 +2319,19 @@
     "em": "2026-12-04T04:50-03:00",
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   },
+   {
+    "em": "2027-01-01T23:40-03:00",
+    "por": "analise",
+    "o_que": "em_espera → roteiro. O bloqueio era só o Trial Reel (erro 2207081, abaixo de 200); os irmãos do mesmo lote (Testes 01, 02, 03, 06 e 07) saíram como reel normal e são os reels de gravação nova que tiveram os 4 ganhos de 08 a 16/12 (E29). Sem data até passar no revisor separado com as regras de hoje (fecho com a frase única do seguir, sem 'Instagram' como promessa do perfil, T7; 20 a 30 s como o Teste 06). Ordem à criação de 02/01. Se passar (média 8,5, piso 8), entra na carta de 03/01 como vaga livre da gravação de 04/01 (211). O Otávio gravou 5 dos 9 roteiros desse lote em 30/11; estes 4 ficaram sem gravar, motivo não registrado."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "em_espera",
+  "origem_video": "gravacao_nova",
+  "molde": "controle",
+  "historia": "sem história: roteiro de regra curta, sem caso",
+  "data_anterior": "2026-12-01"
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
@@ -2535,10 +2555,10 @@
  },
  {
   "id": "2026-12-01-teste-04-escada-do-post",
-  "data": "2026-12-01",
-  "horario": "12:30",
+  "data": null,
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 04 · Escada do post",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "Posta e ninguém te chama? Falta degrau.",
@@ -2561,7 +2581,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "em_espera",
+  "status": "roteiro",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2572,16 +2592,26 @@
     "em": "2026-12-04T04:50-03:00",
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   },
+   {
+    "em": "2027-01-01T23:40-03:00",
+    "por": "analise",
+    "o_que": "em_espera → roteiro. O bloqueio era só o Trial Reel (erro 2207081, abaixo de 200); os irmãos do mesmo lote (Testes 01, 02, 03, 06 e 07) saíram como reel normal e são os reels de gravação nova que tiveram os 4 ganhos de 08 a 16/12 (E29). Sem data até passar no revisor separado com as regras de hoje (fecho com a frase única do seguir, sem 'Instagram' como promessa do perfil, T7; 20 a 30 s como o Teste 06). Ordem à criação de 02/01. Se passar (média 8,5, piso 8), entra na carta de 03/01 como vaga livre da gravação de 04/01 (211). O Otávio gravou 5 dos 9 roteiros desse lote em 30/11; estes 4 ficaram sem gravar, motivo não registrado."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "em_espera",
+  "origem_video": "gravacao_nova",
+  "molde": "controle",
+  "historia": "sem história: roteiro de regra curta, sem caso",
+  "data_anterior": "2026-12-01"
  },
  {
   "id": "2026-12-01-teste-08-nome-do-perfil-na-busca",
-  "data": "2026-12-01",
-  "horario": "18:30",
+  "data": null,
+  "horario": "18:00",
   "formato": "reel",
-  "trial": true,
+  "trial": false,
   "titulo": "Teste 08 · Nome do perfil na busca",
   "tema": "Reel de Teste (só para quem não segue)",
   "gancho": "No nome do seu perfil tá só o seu nome? Quem procura o que você faz tem mais dificuldade de te achar.",
@@ -2604,7 +2634,7 @@
    "copy": 8,
    "qualidade": null
   },
-  "status": "em_espera",
+  "status": "roteiro",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
@@ -2615,9 +2645,19 @@
     "em": "2026-12-04T04:50-03:00",
     "por": "guardiao",
     "o_que": "status roteiro → em_espera · bloqueado até 200 seguidores (erro 2207081); data de 01/12 vencida. Ordem da análise de 02 e 03/12 que o roteirista não cumpriu (tarefa sem rastro)."
+   },
+   {
+    "em": "2027-01-01T23:40-03:00",
+    "por": "analise",
+    "o_que": "em_espera → roteiro. O bloqueio era só o Trial Reel (erro 2207081, abaixo de 200); os irmãos do mesmo lote (Testes 01, 02, 03, 06 e 07) saíram como reel normal e são os reels de gravação nova que tiveram os 4 ganhos de 08 a 16/12 (E29). Sem data até passar no revisor separado com as regras de hoje (fecho com a frase única do seguir, sem 'Instagram' como promessa do perfil, T7; 20 a 30 s como o Teste 06). Ordem à criação de 02/01. Se passar (média 8,5, piso 8), entra na carta de 03/01 como vaga livre da gravação de 04/01 (211). O Otávio gravou 5 dos 9 roteiros desse lote em 30/11; estes 4 ficaram sem gravar, motivo não registrado."
    }
   ],
-  "andar": "topo"
+  "andar": "topo",
+  "status_anterior": "em_espera",
+  "origem_video": "gravacao_nova",
+  "molde": "controle",
+  "historia": "sem história: roteiro de regra curta, sem caso",
+  "data_anterior": "2026-12-01"
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",

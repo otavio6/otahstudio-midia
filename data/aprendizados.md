@@ -1,56 +1,63 @@
-# Aprendizados · atualizado em 2026-12-31 23:40 (-03:00)
+# Aprendizados · atualizado em 2027-01-01 23:45 (-03:00)
 
-Fonte: conector Instagram OTAHSTUDIO (sem erro; dia 31/12 aberto, 30/12 fechado; janelas 25–31/12 e 18–24/12; "mandou o preço" relido com ~122 h e "te pedem desconto" relido; posts sem releitura copiados da leitura de 28/12) e Metricool (brandId 8094677, reserva: 29/12 agora com 0 ganhos e 2 perdidos; 30/12 com IGEV01 138 e ganhos/perdidos sem valor; 31/12 ainda não aparece). Contas feitas em código; dado em `data/performance/2026-12-31.json`.
+Fonte: conector Instagram OTAHSTUDIO (sem erro; dia 01/01 aberto, 31/12 fechado; janelas 26/12–01/01 e 19–25/12; "mandou o preço" relido com ~150 h, "te pedem desconto" e C5 relidos; posts sem releitura copiados da leitura de 28/12) e Metricool (brandId 8094677, reserva: 30/12 agora com 0 ganhos e 1 perdido; 31/12 com IGEV01 138 e ganhos/perdidos sem valor; 01/01 ainda não aparece). Contas feitas em código; dado em `data/performance/2027-01-01.json`.
 
 ## Placar · meta atual: 200
 - Seguidores: **138**. Faltam **62** para 200 (e 862 para 1.000).
-- Ganho do dia: **−1** (139 → 138, de madrugada; o guardião já via 138 às 04h45). Semana (24/12 → 31/12): **−4** (142 → 138; a anterior, 17 → 24/12: 0). **Dezembro fechou em 0** (30/11 138 → 31/12 138). Desde 13/11: **+4** em 48 dias (0,08 por dia).
-- **Dezembro em ganhos e perdidos (Metricool, 01 a 29/12): 9 ganhos e 8 perdidos.** A conta perde 0,28 por dia. Para 200 em 31/03 são 62 de saldo em 90 dias (0,69 por dia), o que pede **~87 ganhos (0,96 por dia) contra 0,31 de dezembro: 3 vezes o ritmo de ganho.**
-- Ritmo: **−0,57 por dia** em 7 dias. Corte de 31/01: 156.
-- Quem entrou e quem saiu: por nome, não comparado (`otahstudio-brutos` fora do acesso desta tarefa). Em número: 29/12 com 0 ganhos e 2 perdidos; 30 e 31/12 sem valor (API −1).
-- Qual peça trouxe seguidor: **nenhuma medida.** Nenhuma peça no ar desde 26/12 (5 dias).
-- **No ar hoje:** nada, como mandado. Programado: nada. Nenhuma postagem aprovada falhou.
-- Alcance da conta: 30/12 **2** (fechado, igual ao aberto), 31/12 **1** (aberto). Contas únicas em 7 dias: **153** (25 a 31/12) contra 128 (18 a 24/12), +19,5%; views 305 contra 744 (−59%).
-- **Visitas ao perfil: 18 em 7 dias contra 15**; 11,8 a cada 100 de alcance contra 11,7.
+- Ganho do dia: **0** (138 → 138). Semana (25/12 → 01/01): **−3** (141 → 138; a anterior, 18 → 25/12: −1). Janeiro: 0 em 1 dia. Desde 13/11: **+4** em 49 dias (0,08 por dia).
+- **Dezembro em ganhos e perdidos (Metricool, 01 a 30/12): 9 ganhos e 9 perdidos** (0,30 e 0,30 por dia; 31/12 sem valor, API parada em 138). Para 200 em 31/03 são 62 de saldo em 89 dias (0,70 por dia): **~89 ganhos (1,0 por dia) contra 0,30 de dezembro, 3,3 vezes o ritmo de ganho.**
+- Ritmo: **−0,43 por dia** em 7 dias, −0,29 em 14. Corte de 31/01: 156 (18 em 30 dias, 0,6 por dia).
+- Quem entrou e quem saiu: por nome, não comparado (`otahstudio-brutos` fora do acesso desta tarefa). Em número: 26 a 30/12 com 0 ganhos e 3 perdidos; 31/12 e 01/01 sem valor (API sem mudança).
+- Qual peça trouxe seguidor: **nenhuma medida.** Nenhuma peça no ar desde 26/12 (6 dias).
+- **No ar hoje:** nada. O recorte do "fevereiro" foi reprovado pelo revisor separado (vídeo 8, copy 8,14) e ficou fora do painel. Programado: nada. Nenhuma postagem aprovada falhou.
+- Alcance da conta: 31/12 **1** (fechado, igual ao aberto), 01/01 **1** (aberto). Contas únicas em 7 dias: **152** (26/12 a 01/01) contra 128 (19 a 25/12), +18,8%; views 300 contra 745 (−59,7%).
+- **Visitas ao perfil: 19 em 7 dias contra 14**; 12,5 a cada 100 de alcance contra 10,9.
 - **Toques no link (`website_clicks`): 4 em 7 dias (todos em 28/12) contra 1.** 0 lead.
-- **Aprovação:** nenhuma decisão desde 23/12 15h21 (**200 h**). **Gravação:** 0 brutos desde 30/11 (**31 dias**). **Story:** nenhum desde 23/12 (8 dias).
+- **Aprovação:** nenhuma decisão desde 23/12 15h21 (**224 h**), mas **o painel está vazio há 149 h** (desde 26/12, 18h01, nenhuma peça esperando Aprovar). **Gravação:** 0 brutos desde 30/11 (**32 dias**). **Story:** nenhum desde 23/12 (9 dias).
 - Leads: **0**. Comentários sem resposta: **0**.
+
+## Placar da semana (sexta, 26/12 a 01/01; contingência do estrategista, sem commit dele desde 18h07)
+| Seguidores | Ganhos / perdidos | Alcance único | Visitas | Toques no link | Peças no ar | Campeão | Pior |
+|---|---|---|---|---|---|---|---|
+| 141 → **138 (−3)** | 0 / 3 (26 a 30/12) | 152 (+18,8%) | 19 | 4 | 1 reel (recorte, 26/12) | "mandou o preço": 148 contas (141 em 48 h) | sem 2ª peça; 27/12 a 01/01 com 14, 16, 7, 2, 1 e 1 de alcance |
+- Ideias da semana: **sistema 3** (E28, E29, E30) × **Otávio 2** (quiz do site, 26/12; edição editorial, 27/12). As 2 dele viraram falha de proatividade em `data/experimentos.md`.
+- O que travou: 0 gravação nova há 32 dias e um calendário só de recortes, que não trazem seguidor (E29). O 5º recorte nem passou no revisor.
 
 ## Por andar
 | Andar | Formato | Peças novas | O que mede | Resultado | Falta |
 |---|---|---|---|---|---|
-| Topo | reel | 0 | alcance de quem não segue, seguidores | "mandou o preço" parado em 148 contas (~122 h); −1 seguidor no dia, −4 na semana | follows por reel e corte de não seguidores (o conector não dá) |
-| Meio | story | 0 | respostas e toques | nenhum story desde 23/12 (8 dias) | texto das respostas (só o Otávio vê) |
-| Fundo | carrossel / perfil | 0 | directs, conversas, link | 0 leads; 0 toques em 31/12; C4 em 06/01 12h (em espera) | o conector não lê direct nem diz quem tocou |
+| Topo | reel | 0 | alcance de quem não segue, seguidores | "mandou o preço" parado em 148 contas (~150 h); 0 seguidor no dia, −3 na semana | follows por reel e corte de não seguidores (o conector não dá) |
+| Meio | story | 0 | respostas e toques | nenhum story desde 23/12 (9 dias) | texto das respostas (só o Otávio vê) |
+| Fundo | carrossel / perfil | 0 | directs, conversas, link | 0 leads; 0 toques em 01/01; C4 em 06/01 12h (em espera, capa pela criação de 02/01) | o conector não lê direct nem diz quem tocou |
 
-- **Por molde:** nenhum reel novo, **nenhum molde venceu ou caiu.** M4 1 × 1 ("depois das festas" em `em_espera`), M25 0 reels, M16 0, M23 0, M26 espera vaga. M30 descartado pelo olheiro de 31/12 (teste às cegas).
-- **Por fonte:** casa (recortes), 4 com 48 h: 98, 36, 25 e 141 (razões contra a origem 1,81, 1,09, 0,29 e 1,42). **Casa (gravação nova, Testes de 30/11):** 5 reels, 4 ganhos nos 9 dias em que estavam no ar. Nenhuma conta de referência com reel nosso medido: nenhum crédito novo.
+- **Por molde:** nenhum reel novo, **nenhum molde venceu ou caiu.** M4 1 × 1 ("depois das festas" em `em_espera`), M25 0 reels (M25 IA 1 em tomada única na criação de 03/01), M16 0, M23 0, M26 espera vaga.
+- **Por fonte:** casa (recortes), 4 com 48 h: 98, 36, 25 e 141. **Casa (gravação nova, Testes de 30/11):** 5 reels, 4 ganhos nos 9 dias em que estavam no ar. Nenhuma conta de referência com reel nosso medido: nenhum crédito novo.
 
-## De onde veio o seguidor em dezembro (análise, 31/12 · E29)
+## De onde veio o seguidor em dezembro (E29)
 | Período | O que estava no ar | Dias | Ganhos | Perdidos | Visitas por dia |
 |---|---|---|---|---|---|
 | 08 a 16/12 | 5 reels de **gravação nova** (Testes, 08 a 10/12), C3, 2 stories | 9 | **4** | 1 | 6,0 (08 a 18/12) |
 | 19 a 29/12 | 4 **recortes** de reels já gravados, C5, 4 stories | 11 | **0** | 3 | 2,5 (19 a 31/12) |
+| 30/12 a 01/01 | nada | 3 | 0 (só 30/12 medido) | 1 | 1,0 |
 
-- Na taxa de 08 a 16/12, os 11 dias dos recortes dariam **4,9** ganhos; a chance de 0 por acaso é **0,8%** (Poisson, em código). Corte feito depois de ver o dado e sem follows por peça: sinal forte, não prova. No mesmo período houve festas e queda das visitas.
-- Os 9 ganhos de dezembro caíram todos de 03 a 16/12, nas duas semanas depois dos reels de gravação nova (28/11 a 10/12). Desde 17/12: 0.
-- **Perda com conta parada não se separa:** 0,21 perdido por dia com peça recente (19 dias) e 0,40 parado (10 dias), 8 perdidos no mês. O que separa dezembro é o **ganho**, não a perda.
+- Na taxa de 08 a 16/12, os 11 dias dos recortes dariam **4,9** ganhos; a chance de 0 por acaso é **0,8%** (Poisson, em código). Corte feito depois de ver o dado e sem follows por peça: sinal forte, não prova.
+- **Achado de hoje:** dos 9 roteiros curtos do lote de Testes de 30/11, ele gravou 5 (os do período com ganho); os outros 4 (Testes 04, 08, 09 e 10) ficaram `em_espera` desde 04/12 só pelo bloqueio do Trial Reel, que não vale para reel normal. Voltaram a `roteiro` e vão ao revisor separado em 02/01.
 
 ## Da visita ao seguidor
 | | Dias | Visitas | Ganhos | A cada 100 visitas |
 |---|---|---|---|---|
 | 08 a 18/12 | 11 | 66 | 4 | **6,1** |
-| 19 a 31/12 | 13 | 32 | 0 conhecidos (até 29/12; 30 e 31/12 sem valor, API −1) | **0** |
+| 19/12 a 01/01 | 14 | 33 | 0 conhecidos (até 30/12; 31/12 e 01/01 sem valor, API sem mudança) | **0** |
 
-- Na taxa de 08 a 18/12, 32 visitas dariam **1,95** seguidor; chance de 0 por acaso **14%**.
+- Na taxa de 08 a 18/12, 33 visitas dariam **2,0** seguidores; chance de 0 por acaso **13%**.
 - **Médias de alcance:** dias com reel novo **69,0** (11 dias fechados) × sem **17,5** (26 dias fechados): **3,9×**.
 
 ## Ranking dos últimos 30 dias (posts e reels; amostra pequena: sinal, não regra)
-Janela 02/12–31/12. Mudam só os 2 reels relidos; o resto é a leitura de 26 a 28/12.
+Janela 03/12–01/01. Mudam só os 2 reels relidos; o resto é a leitura de 26 a 28/12.
 
 | Peça | Formato | Data/hora | Alcance | Views | Salv. | Compart. | Tempo médio | % assistido | Pulo |
 |---|---|---|---|---|---|---|---|---|---|
-| **mandou o preço (recorte; 48 h oficial: 141 / 74,3%)** | reel | 26/12 18:01 | **148** | 196 | 1 | 0 | 5,4 s | 17,3% | 73,5% |
+| **mandou o preço (recorte; 48 h oficial: 141 / 74,3%)** | reel | 26/12 18:01 | **148** | 197 | 1 | 0 | 5,4 s | 17,2% | 73,7% |
 | **venda esquecida (recorte)** | reel | 19/12 18:01 | 101 | 135 | 0 | 0 | 4,0 s | 16,2% | 78,1% |
 | **"qualquer coisa me chama" (Teste 07)** | reel | 10/12 18:01 | 99 | 149 | 0 | 0 | **13,8 s** | 21,7% | 55,0% |
 | venda parada no WhatsApp (Teste 03) | reel | 08/12 13:51 | 86 | 142 | 0 | 0 | 10,7 s | **39,8%** | **53,3%** |
@@ -58,35 +65,35 @@ Janela 02/12–31/12. Mudam só os 2 reels relidos; o resto é a leitura de 26 a
 | vive de indicação (Teste 06) | reel | 09/12 12:01 | 52 | 83 | 0 | 0 | 6,5 s | 30,9% | 63,8% |
 | faltou gente na reunião (recorte) | reel | 20/12 19:00 | 36 | 61 | 0 | 0 | 6,1 s | 18,9% | 72,5% |
 | "vou pensar" (Teste 02) | reel | 10/12 12:01 | 33 | 56 | 0 | 0 | 5,8 s | 10,0% | 66,7% |
-| te pedem desconto (recorte; 48 h: 25 / 57,7%) | reel | 23/12 18:01 | 30 | 45 | 0 | 0 | 6,5 s | 21,1% | 60,0% |
+| te pedem desconto (recorte; 48 h: 25 / 57,7%) | reel | 23/12 18:01 | 30 | 46 | 0 | 0 | 6,5 s | 21,1% | 60,0% |
 | as peças de feed (C5 em 17) | feed | 03/12–23/12 | 13–27 | 31–77 | 0 | 0 | n/d | n/d | n/d |
 
-- **Top 5 por alcance:** mandou o preço 148, venda esquecida 101, Teste 07 99, Teste 03 86, Teste 01 58 (todos reels; 4 do assunto WhatsApp/preço). **Bottom 5:** todos de feed (13 a 16).
-- **Salvamento:** 1 na janela (mandou o preço). **Compartilhamento:** 0. **Seguidores por peça:** sem dado (ver E29 acima para o corte por período).
+- **Top 5 por alcance:** mandou o preço 148, venda esquecida 101, Teste 07 99, Teste 03 86, Teste 01 58 (todos reels; 4 do assunto WhatsApp/preço). **Bottom 5:** todos de feed (13 a 17).
+- **Salvamento:** 1 na janela (mandou o preço). **Compartilhamento:** 0. **Seguidores por peça:** sem dado (ver E29 acima).
 - **Medianas para moldes (últimos 10 reels com 48 h+, fora os M4, valor de 48 h):** alcance **63,5**, tempo médio **7,05 s**, % assistido **21,3%**, pulo **65,8%** (sem mudança).
-- **Recorte alcança, gravação nova segura:** os 2 maiores alcances são recortes (148 e 101), mas com os piores tempos (5,4 e 4,0 s); os Testes gravados têm os melhores tempos (13,8 e 10,7 s) e o único período com ganho.
+- **Recorte alcança, gravação nova segura:** os 2 maiores alcances são recortes (148 e 101), com os piores tempos (5,4 e 4,0 s); os Testes gravados têm os melhores tempos (13,8 e 10,7 s) e o único período com ganho.
 
 ## O que funciona (com dados)
 1. **Reel de gravação nova do Otávio:** o único período de dezembro com seguidor ganho (4 em 9 dias, 08 a 16/12) e os maiores tempos médios (13,8 e 10,7 s).
 2. **Reel é o formato que mais alcança:** 3,9× o alcance dos dias sem reel (69,0 × 17,5); nenhuma peça de feed passou de 27.
 3. **Assunto "venda que esfria no WhatsApp / sumiu depois do preço", com o dono falando:** 4 dos 5 maiores alcances (148, 101, 99, 86).
 4. **Reel às 18–19h** (E5): mediana 87 × 52 às 12h.
-5. **Quando o Otávio abre o painel, decide tudo de uma vez** (E20: 7 em 1 min 28 s); o pedido que anda é o de peça pronta para um toque (E12, E21).
+5. **Quando há peça no painel, ele decide tudo de uma vez** (E20: 7 em 1 min 28 s em 19/12; 2 em 26 h em 23/12). Os 5 Testes gravados saíram de um lote de 9 roteiros curtos e chegaram no mesmo dia (30/11, 14h27 a 19h42).
 
 ## O que não funciona (com dados)
-1. **Recorte tapa o calendário, mas não traz seguidor:** 4 recortes de 19 a 26/12 (até 148 contas) e 0 ganhos em 11 dias (E29).
-2. **Visita que não vira seguidor:** 32 visitas desde 19/12 e 0 ganhos conhecidos (6,1 a cada 100 de 08 a 18/12; 14% de chance de ser acaso).
-3. **Conta parada:** 5 dias sem post com 14, 16, 7, 2 e 1 de alcance; −4 seguidores em 7 dias. A perda por dia parado (0,40) e ativo (0,21) não se separa com 8 perdidos; o que falta é ganho.
-4. **Link que promete o que não existe:** 4 toques em 28/12 num "Baixe o mapa aqui" sem folha; 0 lead.
-5. **Pedir comentário sem audiência:** 0 comentários nos 2 reels do E22; 0 palavras em 7 posts do E4.
-6. **Pedido sem peça para um toque não volta** (E21); 200 h sem decisão no painel.
-7. **Plano que depende de gravação nova ou de verba não anda:** 0 vídeos em 31 dias; E25 e E17 fecharam sem teste.
+1. **Recorte tapa o calendário, mas não traz seguidor:** 4 recortes de 19 a 26/12 (até 148 contas) e 0 ganhos em 11 dias (E29). O 5º ("fevereiro") não passou no revisor: o teto é a fala gravada.
+2. **Visita que não vira seguidor:** 33 visitas desde 19/12 e 0 ganhos conhecidos (6,1 a cada 100 de 08 a 18/12; 13% de chance de ser acaso).
+3. **Conta parada:** 6 dias sem post com 14, 16, 7, 2, 1 e 1 de alcance; −3 seguidores em 7 dias. O que falta é ganho (9 ganhos e 9 perdidos em dezembro).
+4. **Painel vazio:** 149 h sem nenhuma peça para aprovar. Contar "horas sem decisão" como silêncio dele escondia isso (E30).
+5. **Link que promete o que não existe:** 4 toques em 28/12 num "Baixe o mapa aqui" sem folha; 0 lead.
+6. **Pedir comentário sem audiência:** 0 comentários nos 2 reels do E22; 0 palavras em 7 posts do E4.
+7. **Plano que depende de gravação nova ou de verba não anda:** 0 vídeos em 32 dias; E25 e E17 fecharam sem teste.
 8. **Feed não cresce a conta:** alcance de 13 a 27, 0 follows.
 
 ## O que testar a seguir (até 3)
-1. **E29 (gravação nova × recorte):** ganhos nos 4 dias depois de cada reel, separando os de gravação nova dos recortes. O "fevereiro" (02/01) é a 1ª medida do lado recorte; a 1ª gravação nova abre o outro lado.
-2. **Da visita ao seguidor** (medida da análise): ganhos a cada 100 visitas por semana, para ler o efeito quando o Otávio mexer no perfil.
-3. **1ª frase que fala com o dono** (E26, 1 a 1): o "fevereiro" decide, se o começo for `dono`.
+1. **E29 (gravação nova × recorte):** o lado recorte perdeu a 1ª medida; o lado gravação abre com a 1ª gravação (M25 IA 1 ou os Testes que passarem no revisor).
+2. **E30 (painel nunca vazio):** toda peça aprovada no revisor vai ao painel com data; 1ª é o C4 (06/01, 12h). Mede horas até a 1ª decisão dele.
+3. **1ª frase que fala com o dono** (E26, 1 a 1): o próximo reel `dono` até 08/01, 18h.
 
 ## Lições da primeira revisão independente (21/11, 3 carrosséis reprovados)
 Notas de copy entre 6,1 e 6,3 e de visual entre 6,4 e 7,1. Os problemas se repetiram nos três:
