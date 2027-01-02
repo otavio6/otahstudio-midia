@@ -1945,8 +1945,51 @@
     "campeao": "recorte 'mandou o preço' (26/12): 148 contas (141 em 48 h), o único post da semana",
     "pior": "não há 2ª peça; dias sem peça de 27/12 a 01/01 com 14, 16, 7, 2, 1 e 1 de alcance",
     "peca_que_trouxe_seguidor": "nenhuma (0 ganhos conhecidos)",
-    "ideias_sistema": 2,
+    "ideias_sistema": 3,
     "ideias_otavio": 2,
-    "aberto": "01/01"
+    "aberto": "01/01",
+    "ideias_sistema_obs": "Guardião 02/01: era 2; experimentos.md e aprendizados.md contam 3 (E28 26/12, E29 31/12, E30 01/01)."
+  },
+  "releitura_guardiao_2027_01_02": {
+    "lido_em": "2027-01-02T04:50-03:00",
+    "fonte": "conector Instagram OTAHSTUDIO",
+    "conta": {
+      "seguidores": 138,
+      "seguindo": 313,
+      "posts": 98
+    },
+    "2027-01-01_fechado": {
+      "alcance": 1,
+      "views": 6,
+      "visitas_perfil": 1,
+      "contas_engajadas": 0,
+      "interacoes": 0,
+      "toques_link": 0,
+      "obs": "igual ao aberto da análise (23h25)"
+    },
+    "semana_26_12_a_01_01": {
+      "alcance": 152,
+      "views": 300,
+      "visitas": 19,
+      "toques_link": 4
+    },
+    "reels": {
+      "mandou_o_preco": {
+        "alcance": 148,
+        "views": 197,
+        "tempo_medio_s": 5.402,
+        "salvos": 1,
+        "compart": 0
+      },
+      "te_pedem_desconto": {
+        "alcance": 30,
+        "views": 46
+      },
+      "C5": {
+        "alcance": 17,
+        "views": 65
+      }
+    },
+    "obs": "tudo confere com o gravado (diferença de +1 view no \"te pedem desconto\" e no C5)."
   }
 }

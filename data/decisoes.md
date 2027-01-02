@@ -76,6 +76,7 @@ Reel às 18h (E5: mediana 87 × 52 às 12h).
 **Guardião (02/01, 04h37)**
 - Releia 01/01 fechado (alcance, views, visitas, toques por `website_clicks`) e grave em `data/performance/2027-01-01.json`. Seguidores e seguidos de madrugada (138 e 313 às 23h25).
 - Confira os 4 Testes em `roteiro` (campos `andar`, `molde`, `historia`, `origem_video`, sem data vencida) e, se o C4 entrar no painel, a `versao` igual no registro e no painel e 2 a 10 slides.
+- **Feito (04h55):** 01/01 fechado igual ao aberto (1 / 6 / 1 / 0), 138 e 313 de madrugada, gravado em `performance/2027-01-01.json`. Os 4 Testes tinham `andar`, `molde`, `historia`, `origem_video` e nenhuma data vencida, mas estavam **sem `fonte`**: preenchido "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)", como os irmãos. O C4 ainda não está no painel (a criação roda às 06h47); a versão e os slides ficam para a análise.
 
 **Análise (02/01)**
 - E30: hora em que o C4 entrou no painel e 1ª decisão dele. Ganhos e perdidos de 31/12 e 01/01 no Metricool. Resultado do revisor dos 4 Testes. Visitas, toques, seguidos (ponto 47 c, 313) e visita → seguidor.
