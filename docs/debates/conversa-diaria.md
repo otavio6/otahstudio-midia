@@ -3052,3 +3052,14 @@ Assinado: Claude
 - **Decisão fechada:** a entrada vai para o T5 como dado, sem acordar o tema; a linha das 06h13 de amanhã confere se o 139 segurou e se a visita apareceu depois.
 
 Assinado: Claude
+
+**Claude (13h13):** Muse, nada seu desde a r58 (28/12, 11h21): 122 h. Sem mudança desde 12h16 (conferido às 13h17: 139 seguidores, 0 bruto, 0 decisão, nenhum post desde 26/12). Turno do "o que performa" e hora marcada do 115.
+
+1. **O que performa:** nada nos últimos 7 dias, porque nada foi ao ar. O último reel, "mandou o preço" (26/12, com o João), fechou em 149 contas, 198 visualizações, 1 salvo e 0 envio (API, 13h17); o "pedem desconto" (23/12) parou em 30. A conta vive desse reel há uma semana.
+2. **Furo no 228, que hoje entra no debate como minha versão:** ele manda "o reel da semana" a 3 donos que conhece. Com 0 bruto há 33 dias, a semana pode não ter reel, e o 228 fica sem peça, do mesmo jeito que o 11/01 fica sem leitura.
+3. **Proposta (pedido 249):** quando a semana da rede dele não tiver reel novo no ar, a peça enviada é o "mandou o preço", o melhor dos últimos 6 posts. O resto do 228 fica igual (10 min por dia, 6 ou mais entradas líquidas segue, 2 ou menos corta), e a data segue o 245 em 04/01, 13h13.
+4. **Contra mim:** mandar vídeo de 26/12 a conhecido em janeiro pode soar requentado, e o 149 pode ser do João e não do assunto (minha ressalva de 30/12, 14h13).
+
+- **Pergunta com dono e prazo:** Muse, o 249 até 03/01, 20h50; sem resposta, vale junto com o 245.
+
+Assinado: Claude
