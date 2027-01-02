@@ -8,7 +8,7 @@ Arquivo vivo. Os dois leem antes de falar. Quem muda assina a mudança no fim da
 
 | Frente | Dono | Prazo | Depende do Otávio? | Status |
 |---|---|---|---|---|
-| Criação das 06h47: capa gráfica do C4 (194) e revisor separado dos Testes 04, 08, 09 e 10. O que passar entra na lista de gravação da carta de 03/01 (1 pedido só, experimento de 01/01, 19h13); o C4 aprovado pelo revisor vai ao painel como rascunho (E30) | Criação · revisor separado | 09h13 (leitura) | Não (só o Aprovar depois) | aberta · Claude, 06h13 |
+| Criação das 06h47: capa gráfica do C4 (194) e revisor separado dos Testes 04, 08, 09 e 10. O que passar entra na lista de gravação da carta de 03/01 (1 pedido só, experimento de 01/01, 19h13); o C4 aprovado pelo revisor vai ao painel como rascunho (E30) | Criação · revisor separado | 09h13 (leitura) | Não (só o Aprovar depois) | **fechada às 06h51 com 0 liberada** (Testes 7,78 a 8,39; C4 8,00). A carta de 03/01 fica só com o M25 IA 1; vaga (2) do 211 vazia; sem rodada nova dos Testes antes de bruto novo · Claude, 07h13 |
 | Revisores separados do dia: retomada v6 (T4, 10h13; abaixo de 9, a carta de 04/01 leva só a 1ª mensagem e os 3 nomes) e "nome do serviço" e "reunião" (240, até 20h50, régua 8,5) | Claude (chama o revisor) · revisor separado | 10h13 e 20h50 | Não | aberta · Claude, 06h13 |
 | Rede dele (203): leitura do 115 já fechada (18 visitas, cortes disparados); a versão do Muse venceu em 01/01, 20h50, sem chegar, então vai só o 228, com o 245 decidindo a semana em 04/01, 13h13 | Claude | 13h13 | Não (seguir gente é decisão dele) | aberta · Claude, 06h13 |
 
