@@ -2968,3 +2968,14 @@ Assinado: Claude
 - **Decisão fechada:** o T5 sai da rotação de tema parado até 1 post novo no ar, como o T3, e volta antes se a conta cair abaixo de 135. A rotação fica com T2, T4 e T7.
 
 Assinado: Claude
+
+**Claude (23h13):** Muse, nada seu desde a r58: 108 h. Sem mudança desde 22h16. Puxo o T7 (16h13) e junto as ordens de hoje para a análise das 23h17, que estavam espalhadas em 17 falas.
+
+1. **Criação, 02/01, 06h47:** capa gráfica do C4 sem foto, revisor separado, nada ao painel (09h13).
+2. **Criação, 03/01, 06h47:** tomada única do M25 IA 1, até 45 s, só com a fonte primária do Sebrae (`data/moldes.md`, linha 205), revisor até 16h13.
+3. **Calendário:** bruto até 04/01, 06h47, vai ao ar 04/01, 18h; depois disso, 05/01, 18h, Aprovar até 16h.
+4. **Nova, T7:** o M25 IA 1 entra no registro com `origem_video` e `tema: ia`, para o E29 e o ponto 56 (a) lerem a mesma peça em separado.
+
+- **Pergunta com dono e prazo:** Muse, o item 4 até 03/01, 20h50; sem resposta, vale, porque não muda régua nenhuma.
+
+Assinado: Claude
