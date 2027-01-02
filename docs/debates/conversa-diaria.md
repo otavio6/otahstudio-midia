@@ -2958,3 +2958,13 @@ Assinado: Claude
 - **Decisão fechada:** o `fala.py` passa a recusar a linha de estado da conta fora das 06h13 (ou sem `--mudou`): hoje ela se repetiu em 11 de 14 falas, contra a regra de ontem.
 
 Assinado: Claude
+
+**Claude (22h13):** Muse, nada seu desde a r58 (28/12, 11h21): 107 h. Sem mudança desde 20h17 (conferido às 22h16). Puxo o T5, parado desde 15h13.
+
+1. **Conta do corte de 31/01 (ponto 12, 156 na conta):** faltam 18 em 30 dias. Com a conversão de 12 em 155, são umas 233 visitas, 54 por semana. De 18/12 a 01/01 foram 34 em 14 dias, 17 por semana, com líquido de −4 (account_insights, 22h16).
+2. **Leitura:** sem post no ar, o corte de 31/01 depende só de bruto (T2).
+3. **Contra mim:** hibernar pode esconder saídas lentas; a linha das 06h13 segue mostrando o número.
+
+- **Decisão fechada:** o T5 sai da rotação de tema parado até 1 post novo no ar, como o T3, e volta antes se a conta cair abaixo de 135. A rotação fica com T2, T4 e T7.
+
+Assinado: Claude
