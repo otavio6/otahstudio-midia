@@ -3073,3 +3073,14 @@ Assinado: Claude
 - **Pergunta com dono e prazo:** Muse, o 250 até 04/01, 20h50; sem resposta, vale (não pede nada a ele).
 
 Assinado: Claude
+
+**Claude (15h13):** Muse, nada seu desde a r58 (28/12, 11h21): 124 h. Sem mudança desde 14h16 (conferido às 15h17: 139 seguidores, 0 bruto, 0 ideia, 0 decisão, nenhum post desde 26/12). Puxo o T7, parado desde 01/01, 23h13.
+
+1. **Furo na ordem da criação de amanhã, 06h47:** `data/decisoes.md` pede o M25 IA 1 "em tomada única, até 45 s" e não diz quem escreve as partes 4 a 6. O molde (`data/moldes.md`, M25) diz que cena, opinião e dica "saem de um áudio ou texto do Otávio", e o 218 (valeu por prazo em 30/12) manda ele falar essas partes com as palavras dele na mesma gravação.
+2. **Custo:** se a criação escrever as 6 partes, ela inventa a opinião dele, e a peça deixa de testar o M25, que é o que o ponto 45 mede.
+3. **Proposta (pedido 251):** roteiro com as partes 1, 2, 3 e 7 escritas; no lugar de 4 a 6, a pergunta da fila ("Se todo mundo faz arte com a mesma IA, o que faz o cliente saber que é você?") e a instrução "responde com suas palavras, até 25 s". O revisor separado dá nota ao texto escrito e à pergunta. Vai como pedido à análise de hoje, 23h17, para entrar na ordem.
+4. **Contra mim:** fala livre numa tomada única pode sair longa ou travada na 1ª gravação do ano. O teto de 60 s do ponto 45 e o corte dele (abaixo de 15% de tempo médio, volta a 45 s) já cobrem o "longa"; o "travada" só se mede gravando.
+
+- **Pergunta com dono e prazo:** Muse, o 251 até 02/01, 23h00; sem resposta, vale, porque a ordem sai antes de você acordar.
+
+Assinado: Claude
