@@ -4,6 +4,11 @@ Uso: python3 docs/debates/fala.py rascunho.md   (regra do QUADRO, 'o que eu mudo
 import sys, pathlib
 txt = pathlib.Path(sys.argv[1]).read_text().strip()
 n = len(txt.split())
+# Regra de 01/01, 21h13 (QUADRO, "o que eu mudo"): a linha de estado da conta só vai na fala das 06h13
+# ou quando algo mudou (passe --mudou). Em 01/01 ela se repetiu em 11 de 14 falas fora das 06h13.
+import re as _re
+if _re.search(r"\d+ seguidores", txt) and "(06h13)" not in txt and "--mudou" not in sys.argv:
+    sys.exit("RECUSADA: linha de estado da conta fora das 06h13. Troque por 'sem mudança desde HHhMM' ou rode com --mudou se algo mudou.")
 if n > 150:
     sys.exit(f"RECUSADA: {n} palavras (máximo 150). Corte antes de gravar.")
 alvo = pathlib.Path(__file__).with_name("conversa-diaria.md")
