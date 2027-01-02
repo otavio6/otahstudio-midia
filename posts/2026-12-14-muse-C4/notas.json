@@ -1,6 +1,6 @@
 {
  "peca": "2026-12-14-muse-C4",
- "versao": 4,
+ "versao": 5,
  "revisores": "subagentes independentes (A2 potência, A5 copy, A7 qualidade), sem o raciocínio da criação",
  "rodadas": {
   "potencia": [
@@ -90,6 +90,63 @@
     },
     "depois_da_nota": "corrigidos os 4 detalhes que o revisor listou (desfoque do PDF com borda dura, prévia mostrando as 2 perguntas do slide 3, números repetidos no slide 5, respiro da capa); sem nova nota"
    }
+  ],
+  "qualidade_v5_2027-01-02": [
+   {
+    "rodada": 1,
+    "media": 7.81,
+    "portao": {
+     "rapport": 6,
+     "layout": 8.5
+    },
+    "criterios": {
+     "composicao": 7.5,
+     "alinhamento": 9,
+     "espacamento": 8.5,
+     "legibilidade": 8.5,
+     "fidelidade": 7.5,
+     "novidade": 6.5,
+     "imagem": 6.5,
+     "acabamento": 8.5
+    }
+   },
+   {
+    "rodada": 2,
+    "media": 7.88,
+    "portao": {
+     "rapport": 7,
+     "layout": 8.5
+    },
+    "criterios": {
+     "composicao": 7.5,
+     "alinhamento": 9,
+     "espacamento": 8.5,
+     "legibilidade": 8.5,
+     "fidelidade": 8,
+     "novidade": 7,
+     "imagem": 7,
+     "acabamento": 7.5
+    }
+   },
+   {
+    "rodada": 3,
+    "media": 8.0,
+    "portao": {
+     "rapport": 7.5,
+     "layout": 8
+    },
+    "criterios": {
+     "composicao": 8,
+     "alinhamento": 8.5,
+     "espacamento": 8,
+     "legibilidade": 8.5,
+     "fidelidade": 8,
+     "novidade": 7.5,
+     "imagem": 7.5,
+     "acabamento": 8
+    },
+    "pendente": "Friends na imagem sem foto/print de terceiro; slide 05 com estrutura do 04; seta da capa; 46 px entre cartão e rodapé"
+   }
   ]
  },
  "notas": {
@@ -123,5 +180,6 @@
   },
   "copy_obs": "v4, A5 independente 17/12: 8,59 → 8,62 → 8,66 → 8,68 (passa)",
   "qualidade_obs": "A7 independente 17/12: v3 8,06 (reprova; rapport 7,5, layout 7) → v4 8,19 → 8,44 → 8,56 → 8,68 (passa; média 8,6875)"
- }
+ },
+ "resultado_2027-01-02": "reprovado na arte após 3 rodadas de A7 separado (régua 8,5, piso 8); em_espera"
 }

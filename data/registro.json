@@ -2133,23 +2133,24 @@
     "Coloca na bio o link wa.me com o seu número e uma mensagem. O modelo tá na legenda.",
     "A pessoa clica, a mensagem aparece escrita, e ela só aperta enviar.",
     "Se ela não apagar, você sabe de onde ela veio.",
-    "Salva e arruma o seu link hoje."
+    "Arruma o seu link hoje. Me segue que eu mostro como cobrar mais sem brigar por preço."
    ],
    "cena": "Sentado no computador ou com o celular, digitando o link (tela sem aparecer). Na última frase, vira para a câmera.",
    "tipo": "teste",
-   "duracao": "5 a 15 s"
+   "duracao": "20 a 30 s"
   },
   "assinatura": "reel-teste",
   "notas": {
    "potencia": null,
-   "copy": 8,
-   "qualidade": null
+   "copy": 7.92,
+   "qualidade": null,
+   "copy_obs": "revisores A5 separados 02/01: 7,92 → 7,78 (médias; pisos 7, 7); reprovado, régua 8,5 e piso 8. Guardada a versão de maior nota (v2 da rodada)."
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "revisoes": [
    {
@@ -2166,15 +2167,21 @@
     "em": "2027-01-02T04:55-03:00",
     "por": "guardiao",
     "o_que": "fonte vazia → \"da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)\". Motivo: roteiro em status roteiro sem fonte (SISTEMA-VIRAL §2, item 3); os irmãos do lote (Testes 01, 03 e 06) já têm \"da casa\"."
+   },
+   {
+    "em": "2027-01-02T07:10-03:00",
+    "por": "criacao",
+    "o_que": "fecho trocado pela promessa única do seguir (ponto 37) e 'Instagram' fora da promessa do perfil; 2 rodadas de revisor separado, refação local com os consertos dele (que mexeram além do fecho, pois a promessa de preço não conversa com o tema). Não passou: dono 7 e retenção 7 nas 2 rodadas: dica comum e solução entregue na fala 2; a promessa de preço não tem ponte com rastrear a origem. roteiro → em_espera; não entra na lista de gravar da carta de 03/01."
    }
   ],
   "andar": "topo",
-  "status_anterior": "em_espera",
+  "status_anterior": "roteiro",
   "origem_video": "gravacao_nova",
   "molde": "controle",
   "historia": "sem história: roteiro de regra curta, sem caso",
   "data_anterior": "2026-12-01",
-  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)"
+  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)",
+  "copy_skill": "copythinkers/viral"
  },
  {
   "id": "2026-12-01-teste-03-venda-parada-no-whatsapp",
@@ -2299,26 +2306,27 @@
    "tela": "SEU INSTAGRAM SOME NA AGENDA CHEIA",
    "fala": [
     "Você só posta quando sobra tempo. E sobra tempo justo quando o movimento está fraco.",
-    "Aí o Instagram fica parado quando a agenda está cheia, e lá na frente o movimento cai de novo.",
-    "Num dia mais tranquilo, grava três vídeos e deixa agendado.",
-    "Assim o seu Instagram continua trabalhando mesmo quando você está lotado.",
-    "Salva e marca hoje o dia de gravar."
+    "Aí o Instagram fica parado quando a agenda está cheia, e quando o movimento cai, não tem nada no ar chamando cliente.",
+    "Num dia calmo, grava três vídeos e deixa agendado.",
+    "Assim, no mês fraco, você não precisa sair dando desconto.",
+    "Marca hoje o dia de gravar. Me segue que eu mostro como cobrar mais sem brigar por preço."
    ],
    "cena": "No fim do expediente, fechando a loja ou o escritório, olhando o celular cansado. Na regra, apoia o celular e fala para a câmera.",
    "tipo": "teste",
-   "duracao": "5 a 15 s"
+   "duracao": "20 a 30 s"
   },
   "assinatura": "reel-teste",
   "notas": {
    "potencia": null,
-   "copy": 8,
-   "qualidade": null
+   "copy": 8.19,
+   "qualidade": null,
+   "copy_obs": "revisores A5 separados 02/01: 8,14 → 8,19 → 8,08 (médias; pisos 7,5, 7,5, 7,5); reprovado, régua 8,5 e piso 8. Guardada a versão de maior nota (v3 da rodada)."
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "revisoes": [
    {
@@ -2335,15 +2343,21 @@
     "em": "2027-01-02T04:55-03:00",
     "por": "guardiao",
     "o_que": "fonte vazia → \"da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)\". Motivo: roteiro em status roteiro sem fonte (SISTEMA-VIRAL §2, item 3); os irmãos do lote (Testes 01, 03 e 06) já têm \"da casa\"."
+   },
+   {
+    "em": "2027-01-02T07:10-03:00",
+    "por": "criacao",
+    "o_que": "fecho trocado pela promessa única do seguir (ponto 37) e 'Instagram' fora da promessa do perfil; 3 rodadas de revisor separado, refação local com os consertos dele (que mexeram além do fecho, pois a promessa de preço não conversa com o tema). Não passou: retenção 7,5 (dá pra parar satisfeito na fala 3) e promessa maior que a prova; v4 passou de 30 s. roteiro → em_espera; não entra na lista de gravar da carta de 03/01."
    }
   ],
   "andar": "topo",
-  "status_anterior": "em_espera",
+  "status_anterior": "roteiro",
   "origem_video": "gravacao_nova",
   "molde": "controle",
   "historia": "sem história: roteiro de regra curta, sem caso",
   "data_anterior": "2026-12-01",
-  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)"
+  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)",
+  "copy_skill": "copythinkers/viral"
  },
  {
   "id": "2026-12-01-teste-01-cada-post-de-um-jeito",
@@ -2580,24 +2594,25 @@
     "Posta e ninguém te chama? Falta degrau.",
     "Se você posta só o serviço, quase ninguém para.",
     "Se junta o caso de um cliente, tipo \"ele chegou achando que ia ser caro\", a pessoa se vê ali.",
-    "E se ainda aparece você fazendo, aí ela pensa em te chamar.",
-    "Então, no próximo post, junta os três degraus. Me segue que eu falo muito de Instagram pra quem tem negócio."
+    "E se ainda aparece você fazendo o serviço, aí ela pensa em te chamar, e já chega entendendo o preço.",
+    "No próximo post, junta os três. Me segue que eu mostro como cobrar mais sem brigar por preço."
    ],
    "cena": "Começa com a parede vazia e os três post-its na mão, escritos SERVIÇO, CASO, VOCÊ FAZENDO. A cada degrau ele cola um acima do outro; no fim aponta para o de cima.",
    "tipo": "teste",
-   "duracao": "5 a 15 s"
+   "duracao": "20 a 30 s"
   },
   "assinatura": "reel-teste",
   "notas": {
    "potencia": null,
-   "copy": 8,
-   "qualidade": null
+   "copy": 8.39,
+   "qualidade": null,
+   "copy_obs": "revisores A5 separados 02/01: 8,33 → 8,39 → 8,25 (médias; pisos 8, 8, 7,5); reprovado, régua 8,5 e piso 8. Guardada a versão de maior nota (v3 da rodada)."
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "revisoes": [
    {
@@ -2614,15 +2629,21 @@
     "em": "2027-01-02T04:55-03:00",
     "por": "guardiao",
     "o_que": "fonte vazia → \"da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)\". Motivo: roteiro em status roteiro sem fonte (SISTEMA-VIRAL §2, item 3); os irmãos do lote (Testes 01, 03 e 06) já têm \"da casa\"."
+   },
+   {
+    "em": "2027-01-02T07:10-03:00",
+    "por": "criacao",
+    "o_que": "fecho trocado pela promessa única do seguir (ponto 37) e 'Instagram' fora da promessa do perfil; 3 rodadas de revisor separado, refação local com os consertos dele (que mexeram além do fecho, pois a promessa de preço não conversa com o tema). Não passou: teto em impacto e dono (8): a dica serviço + caso + você fazendo é conselho comum; a v4 passou de 30 s. roteiro → em_espera; não entra na lista de gravar da carta de 03/01."
    }
   ],
   "andar": "topo",
-  "status_anterior": "em_espera",
+  "status_anterior": "roteiro",
   "origem_video": "gravacao_nova",
   "molde": "controle",
   "historia": "sem história: roteiro de regra curta, sem caso",
   "data_anterior": "2026-12-01",
-  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)"
+  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)",
+  "copy_skill": "copythinkers/viral"
  },
  {
   "id": "2026-12-01-teste-08-nome-do-perfil-na-busca",
@@ -2640,23 +2661,24 @@
     "Esse campo aparece na busca do Instagram.",
     "Muda pra nome e o que você faz, tipo Ana Souza, Contabilidade.",
     "Aí quem digita contabilidade na busca tem mais chance de cair em você.",
-    "Salva e troca o seu hoje."
+    "Troca o seu hoje. Me segue que eu mostro como cobrar mais sem brigar por preço."
    ],
    "cena": "Sentado na mesa de um café ou padaria, celular na mão abrindo a edição do perfil (tela sem aparecer). Na fala 3, digita e depois olha para a câmera.",
    "tipo": "teste",
-   "duracao": "5 a 15 s"
+   "duracao": "20 a 30 s"
   },
   "assinatura": "reel-teste",
   "notas": {
    "potencia": null,
-   "copy": 8,
-   "qualidade": null
+   "copy": 8.03,
+   "qualidade": null,
+   "copy_obs": "revisores A5 separados 02/01: 8,03 → 7,72 (médias; pisos 7, 7); reprovado, régua 8,5 e piso 8. Guardada a versão de maior nota (v2 da rodada)."
   },
-  "status": "roteiro",
+  "status": "em_espera",
   "metricool": null,
   "instagram_media_id": null,
   "permalink": null,
-  "versao": 1,
+  "versao": 2,
   "obs": "Linha de Reels de Teste (docs/ROTEIRO.md). Gravar e subir no painel com o título exato.",
   "revisoes": [
    {
@@ -2673,15 +2695,21 @@
     "em": "2027-01-02T04:55-03:00",
     "por": "guardiao",
     "o_que": "fonte vazia → \"da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)\". Motivo: roteiro em status roteiro sem fonte (SISTEMA-VIRAL §2, item 3); os irmãos do lote (Testes 01, 03 e 06) já têm \"da casa\"."
+   },
+   {
+    "em": "2027-01-02T07:10-03:00",
+    "por": "criacao",
+    "o_que": "fecho trocado pela promessa única do seguir (ponto 37) e 'Instagram' fora da promessa do perfil; 2 rodadas de revisor separado, refação local com os consertos dele (que mexeram além do fecho, pois a promessa de preço não conversa com o tema). Não passou: dono e impacto 7 nas 2 rodadas: dica de domínio comum; só sobe com fato real do Otávio (bastidor do perfil que ele cuida) ou troca de ideia; a promessa de preço não tem ponte com busca. roteiro → em_espera; não entra na lista de gravar da carta de 03/01."
    }
   ],
   "andar": "topo",
-  "status_anterior": "em_espera",
+  "status_anterior": "roteiro",
   "origem_video": "gravacao_nova",
   "molde": "controle",
   "historia": "sem história: roteiro de regra curta, sem caso",
   "data_anterior": "2026-12-01",
-  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)"
+  "fonte": "da casa (lote de Reels de Teste de 01/12; roteiro ainda não gravado)",
+  "copy_skill": "copythinkers/viral"
  },
  {
   "id": "2026-12-01-teste-02-vou-pensar",
@@ -4715,30 +4743,35 @@
     "por": "análise 27/12",
     "o_que": "2026-12-29 12:00 → 2027-01-06 12:00. Versão igual (4), status em_espera.",
     "por_que": "Debate de 27/12, 19h13 (regra do pedido 119): sem capa com print e revisor separado até 27/12 21h13, o C4 sai do pedido de 29/12 e vai para o de 05/01. O pedido de terça é às 13h; a peça às 12h do mesmo dia não teria como ser aprovada nele (o mesmo choque que havia em 29/12). Capa: pedido 194 (print com direito de uso ou quadro gráfico nosso, revisor separado até 03/01, 21h13)."
+   },
+   {
+    "em": "2027-01-02T07:10-03:00",
+    "por": "criacao",
+    "o_que": "pedido 194: capa refeita como gráfico próprio (foto do sofá removida da pasta), título da capa em 7 palavras, alternância escuro/claro corrigida (04 claro, 05 escuro, 06 claro), 1 acento por slide nos 03, 04 e 06, título do 06 sem contradição. 3 rodadas de A7 separado: 7,81 → 7,88 → 8,00. Não passou (régua 8,5, piso 8): fica em_espera e 06/01 12h fica vazio (ordem 2 de decisoes.md). v4 → v5 (arte mudou; nunca foi aprovada nesta forma)."
    }
   ],
-  "versao": 4,
+  "versao": 5,
   "slides": 6,
   "tema": "Os sinais do carrossel (curtida, envio, 2º slide, salvamento, comentário) lidos como perguntas de marca. Gatilho: Adam Mosseri (Uppbeat, 03/11/2026: envios por alcance são 'provavelmente uma das métricas mais importantes' para criador novo; carrossel pode voltar no feed aberto no 2º slide) e Social Media Today (22/01/2025: curtida pesa um pouco mais com quem segue, envio com quem não segue). 2 das 5 perguntas do checklist MARCA no slide 3; as 5 no direct.",
   "angulo": "crença errada + mecanismo",
   "metodo": "mecanismo único",
   "pensamento": "Posto toda semana e só a mesma turma curte. Ninguém novo chega.",
-  "gancho": "Posta toda semana e só a mesma turma curte?",
+  "gancho": "Todo post, só a mesma turma curte?",
   "ganchos_reserva": [
    "Gente nova chega pelo direct dos outros.",
    "O seu carrossel já está dizendo o que falta na sua marca."
   ],
-  "assinatura": "capa:A-titulo+foto-sofa-Friends+faixa-4-icones-escura | B-citacao+grade-100-pontos-largos-claro | O2-dois-indices+icones-escuro | dois-blocos-icone-contorno+pergunta-grande-escuro | 3-caixas-de-marcar-claro | M2-cta+cartao-do-PDF-com-2-de-5-perguntas-legiveis-escuro",
+  "assinatura": "capa:A-titulo-curto+cartao-de-post-desenhado-Aquele-em-que+6-curtidas-iguais+2-cartoes-apagados-escura | B-citacao+grade-100-pontos-claro | O2-dois-indices+icones-cinza-escuro | dois-blocos-icone-contorno+pergunta-grande-claro | 3-caixas-de-marcar-escuro | M2-cta+cartao-do-PDF-cinza-claro",
   "notas": {
    "potencia": 7.5,
    "copy": 8.68,
-   "qualidade": 8.68,
+   "qualidade": 8.0,
    "portao": {
-    "rapport": 9.0,
-    "layout": 9.0
+    "rapport": 7.5,
+    "layout": 8.0
    },
    "copy_obs": "v4, A5 independente 17/12: 8,59 → 8,62 → 8,66 → 8,68 (passa)",
-   "qualidade_obs": "A7 independente 17/12: v3 8,06 (reprova; rapport 7,5, layout 7) → v4 8,19 → 8,44 → 8,56 → 8,68 (passa; média 8,6875)"
+   "qualidade_obs": "v5, A7 separado 02/01: 7,81 (rapport 6) → 7,88 (rapport 7) → 8,00 (rapport 7,5, layout 8); reprovado, régua 8,5 e piso 8. Teto: Friends só em texto, sem sinal visual na miniatura (foto e print de terceiro vetados pelo 194); slide 05 repete a estrutura do 04."
   },
   "rodadas": {
    "potencia": [
@@ -4766,7 +4799,7 @@
   "status_anterior": "agendado",
   "erro_publicacao": "14/12 18h: 'Não consegui ler o registro no GitHub agora. Tente de novo em instantes.'",
   "alerta": "Não depende mais do C5: a capa agora é o sofá de Friends. Fontes do Mosseri abertas e conferidas em 17/12 (Uppbeat, 03/11/2026; Social Media Today, 22/01/2025). Antes de sair: o servidor ainda lê a lista antiga de palavras e não manda o PDF do MARCA sozinho; e o PDF tem 2 itens da seção 7 do COPY.md ('Siga @otaviohenriqve' e 'não é logo que falta. É posicionamento'). Guardião, 24/12: a capa é a foto do evento com crédito ('Foto: The Friends Experience, via AdoroCinema'), e não o print da matéria com a fonte na tela que o docs/FOTO.md pede (fonte 1); crédito não é licença. Antes do pedido de 29/12: trocar pelo print da página da matéria ou deixar o Otávio decidir com esse aviso escrito no pedido.",
-  "imagem": "sofá de Friends, exposição The Friends Experience, via https://www.adorocinema.com/noticias/filmes/noticia-1000148182/"
+  "imagem": "capa: gráfico próprio (cartão de post desenhado), sem foto nem print de terceiro (pedido 194)"
  },
  {
   "id": "2026-12-15-muse-R14",
